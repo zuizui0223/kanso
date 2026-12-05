@@ -1,0 +1,25 @@
+name: Grassland drought source schema
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/grassland-drought-schema.yml'
+      - 'scripts/grassland_drought_schema.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pandas pyreadr
+      - run: python scripts/grassland_drought_schema.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grassland-schema-receipt
+          path: build/grassland_schema/
+          retention-days: 30

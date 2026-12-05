@@ -1,0 +1,1154 @@
+{
+  "schema": "284b.stage_stock_passage_climate_receipt.v1",
+  "status": "completed_exploratory_stock_passage",
+  "run_id": 46273198118,
+  "execution_commit": "3a2f26af10e872f1991223c179eaeba2243e14b7",
+  "source_archives_verified_distinct": 61,
+  "artifact_digests_from_github_not_independently_download_verified": true,
+  "all_region_jobs_completed": true,
+  "new_confirmatory_endpoints": 0,
+  "totals": {
+    "reference_plots": 12510,
+    "evaluation_plots": 6469,
+    "baseline_saplings": 57824,
+    "explicit_known": 57285,
+    "measured_live": 46834,
+    "dead_removed": 10441,
+    "known_shrunk": 10,
+    "unresolved": 539
+  },
+  "regions": {
+    "northeast": {
+      "job_id": 141378515403,
+      "artifact_id": 15314916735,
+      "artifact_sha256": "7f33109888c498a5da66316f9020b77e6f55e6c638d293a0af2076f9788b9c3a",
+      "summary": {
+        "schema": "284b.stage_stock_passage_climate.v1",
+        "status": "exploratory_stage_stock_passage",
+        "region": "northeast",
+        "hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "ME",
+            "design_visits": 13217,
+            "complete_area_visits": 7945,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 1065,
+            "evaluation_plots": 854,
+            "baseline_saplings": 14726,
+            "explicit_known": 14691,
+            "measured_live": 12493,
+            "dead_removed": 2195,
+            "known_shrunk": 3,
+            "unresolved": 35
+          },
+          {
+            "state": "NH",
+            "design_visits": 3135,
+            "complete_area_visits": 2065,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 302,
+            "evaluation_plots": 233,
+            "baseline_saplings": 2523,
+            "explicit_known": 2516,
+            "measured_live": 2068,
+            "dead_removed": 448,
+            "known_shrunk": 0,
+            "unresolved": 7
+          },
+          {
+            "state": "VT",
+            "design_visits": 2967,
+            "complete_area_visits": 1950,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 298,
+            "evaluation_plots": 220,
+            "baseline_saplings": 1795,
+            "explicit_known": 1774,
+            "measured_live": 1390,
+            "dead_removed": 383,
+            "known_shrunk": 1,
+            "unresolved": 21
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "early_late": {
+          "reference": {
+            "reference_species": 15,
+            "supported_species_bins": 64,
+            "supported_climate_bins": 10,
+            "baseline_supported_stems": 13153,
+            "baseline_supported_plots": 1150,
+            "baseline_supported_species": 12
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 13153,
+            "resolved": 13116,
+            "unknown": 37,
+            "plots": 1150,
+            "species": 12,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": 0.004004403437937303,
+            "conditional_ci95": [
+              -0.016924526409537802,
+              0.020220434919788213
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.07288807563281488,
+            "plot_equal_mean_among_resolved": 0.08565115983403904,
+            "all_eligible_ols_identification_bounds_unknown_0_1": [
+              -0.0002264465336085349,
+              0.005841756680753942
+            ],
+            "all_eligible_lower_passage_fraction": 0.07268303809016954,
+            "all_eligible_upper_passage_fraction": 0.07549608454345016
+          },
+          "passage_adjusted_climate": {
+            "eligible": 13153,
+            "resolved": 13116,
+            "unknown": 37,
+            "plots": 1150,
+            "species": 12,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": -0.002836502634032221,
+            "conditional_ci95": [
+              -0.026051501307566092,
+              0.015869991367462886
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.07288807563281488,
+            "plot_equal_mean_among_resolved": 0.08565115983403904
+          },
+          "loss": {
+            "eligible": 13153,
+            "resolved": 13116,
+            "unknown": 37,
+            "plots": 1150,
+            "species": 12,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": -0.008523430891408508,
+            "conditional_ci95": [
+              -0.032703140519722854,
+              0.017218053394016032
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.17032631899969503,
+            "plot_equal_mean_among_resolved": 0.16051440499680425
+          },
+          "passage_given_measured_live": {
+            "eligible": 13153,
+            "resolved": 10878,
+            "unknown": 2275,
+            "plots": 1127,
+            "species": 12,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": 0.005295933535846374,
+            "conditional_ci95": [
+              -0.02162227104269047,
+              0.026705634869268424
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.08788380216951645,
+            "plot_equal_mean_among_resolved": 0.10161444363779795
+          },
+          "growth_given_measured_live": {
+            "eligible": 13153,
+            "resolved": 10878,
+            "unknown": 2275,
+            "plots": 1127,
+            "species": 12,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": 0.003407529588439707,
+            "conditional_ci95": [
+              -0.0028140949490437776,
+              0.00880323753517187
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.04382487808508217,
+            "plot_equal_mean_among_resolved": 0.048756034170775175
+          }
+        },
+        "late_adult": {
+          "reference": {
+            "reference_species": 15,
+            "supported_species_bins": 66,
+            "supported_climate_bins": 10,
+            "baseline_supported_stems": 2998,
+            "baseline_supported_plots": 921,
+            "baseline_supported_species": 8
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 2998,
+            "resolved": 2995,
+            "unknown": 3,
+            "plots": 921,
+            "species": 8,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": -0.009237829473456274,
+            "conditional_ci95": [
+              -0.047256498450006,
+              0.019226429693020436
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.1362270450751252,
+            "plot_equal_mean_among_resolved": 0.14369270342397378,
+            "all_eligible_ols_identification_bounds_unknown_0_1": [
+              -0.010019502974748835,
+              -0.00878887234909478
+            ],
+            "all_eligible_lower_passage_fraction": 0.13609072715143428,
+            "all_eligible_upper_passage_fraction": 0.1370913942628419
+          },
+          "passage_adjusted_climate": {
+            "eligible": 2998,
+            "resolved": 2995,
+            "unknown": 3,
+            "plots": 921,
+            "species": 8,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": -0.028808337319425916,
+            "conditional_ci95": [
+              -0.0688060719074721,
+              -0.0016619147722856348
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.1362270450751252,
+            "plot_equal_mean_among_resolved": 0.14369270342397378
+          },
+          "loss": {
+            "eligible": 2998,
+            "resolved": 2995,
+            "unknown": 3,
+            "plots": 921,
+            "species": 8,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": -0.006492022574181194,
+            "conditional_ci95": [
+              -0.04320009535732584,
+              0.015625328250416185
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.08948247078464107,
+            "plot_equal_mean_among_resolved": 0.09881214107119451
+          },
+          "passage_given_measured_live": {
+            "eligible": 2998,
+            "resolved": 2727,
+            "unknown": 271,
+            "plots": 885,
+            "species": 8,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": 0.008656741588013585,
+            "conditional_ci95": [
+              -0.03301068726673143,
+              0.03781597119830124
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.1496149614961496,
+            "plot_equal_mean_among_resolved": 0.15855755807650124
+          },
+          "growth_given_measured_live": {
+            "eligible": 2998,
+            "resolved": 2727,
+            "unknown": 271,
+            "plots": 885,
+            "species": 8,
+            "blocks": 27,
+            "status": "evaluated",
+            "slope_per_doubling": 0.0038009686826214165,
+            "conditional_ci95": [
+              -0.004234931383375395,
+              0.01027427434035037
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.0801897689768977,
+            "plot_equal_mean_among_resolved": 0.08183319260842761
+          }
+        }
+      }
+    },
+    "appalachia": {
+      "job_id": 141378515975,
+      "artifact_id": 15314842041,
+      "artifact_sha256": "c14417ecad9b26d23193cb3abf59ee4503bff393129da0bc887c31417e7e84d2",
+      "summary": {
+        "schema": "284b.stage_stock_passage_climate.v1",
+        "status": "exploratory_stage_stock_passage",
+        "region": "appalachia",
+        "hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "PA",
+            "design_visits": 10260,
+            "complete_area_visits": 5082,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 845,
+            "evaluation_plots": 470,
+            "baseline_saplings": 2286,
+            "explicit_known": 2249,
+            "measured_live": 1693,
+            "dead_removed": 556,
+            "known_shrunk": 0,
+            "unresolved": 37
+          },
+          {
+            "state": "WV",
+            "design_visits": 6158,
+            "complete_area_visits": 3444,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 604,
+            "evaluation_plots": 355,
+            "baseline_saplings": 1715,
+            "explicit_known": 1699,
+            "measured_live": 1364,
+            "dead_removed": 335,
+            "known_shrunk": 0,
+            "unresolved": 16
+          },
+          {
+            "state": "VA",
+            "design_visits": 13213,
+            "complete_area_visits": 6414,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 904,
+            "evaluation_plots": 664,
+            "baseline_saplings": 4331,
+            "explicit_known": 4281,
+            "measured_live": 3471,
+            "dead_removed": 810,
+            "known_shrunk": 0,
+            "unresolved": 50
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "early_late": {
+          "reference": {
+            "reference_species": 18,
+            "supported_species_bins": 83,
+            "supported_climate_bins": 13,
+            "baseline_supported_stems": 3100,
+            "baseline_supported_plots": 893,
+            "baseline_supported_species": 10
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 3100,
+            "resolved": 3071,
+            "unknown": 29,
+            "plots": 890,
+            "species": 10,
+            "blocks": 43,
+            "status": "evaluated",
+            "slope_per_doubling": -0.0042275554501836655,
+            "conditional_ci95": [
+              -0.02887173967512926,
+              0.021545428820752735
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.07945294692282644,
+            "plot_equal_mean_among_resolved": 0.07215361709557663,
+            "all_eligible_ols_identification_bounds_unknown_0_1": [
+              -0.013110474122437116,
+              0.0038373173306068178
+            ],
+            "all_eligible_lower_passage_fraction": 0.07870967741935483,
+            "all_eligible_upper_passage_fraction": 0.08806451612903225
+          },
+          "passage_adjusted_climate": {
+            "eligible": 3100,
+            "resolved": 3071,
+            "unknown": 29,
+            "plots": 890,
+            "species": 10,
+            "blocks": 43,
+            "status": "evaluated",
+            "slope_per_doubling": -0.005512704605111077,
+            "conditional_ci95": [
+              -0.029274716568844283,
+              0.01761423216146113
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.07945294692282644,
+            "plot_equal_mean_among_resolved": 0.07215361709557663
+          },
+          "loss": {
+            "eligible": 3100,
+            "resolved": 3071,
+            "unknown": 29,
+            "plots": 890,
+            "species": 10,
+            "blocks": 43,
+            "status": "evaluated",
+            "slope_per_doubling": 0.006835355185767767,
+            "conditional_ci95": [
+              -0.02875556349298295,
+              0.04021045257558083
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.22044936502767828,
+            "plot_equal_mean_among_resolved": 0.21175575791238502
+          },
+          "passage_given_measured_live": {
+            "eligible": 3100,
+            "resolved": 2394,
+            "unknown": 706,
+            "plots": 809,
+            "species": 10,
+            "blocks": 42,
+            "status": "evaluated",
+            "slope_per_doubling": -0.01251903753059861,
+            "conditional_ci95": [
+              -0.047015931690013196,
+              0.013085026079162579
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.10192147034252297,
+            "plot_equal_mean_among_resolved": 0.09606192105213947
+          },
+          "growth_given_measured_live": {
+            "eligible": 3100,
+            "resolved": 2394,
+            "unknown": 706,
+            "plots": 809,
+            "species": 10,
+            "blocks": 42,
+            "status": "evaluated",
+            "slope_per_doubling": -0.0069843698092160395,
+            "conditional_ci95": [
+              -0.014126786820071877,
+              -0.0011602946320958339
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.048919322114810836,
+            "plot_equal_mean_among_resolved": 0.04441712267503561
+          }
+        },
+        "late_adult": {
+          "reference": {
+            "reference_species": 18,
+            "supported_species_bins": 83,
+            "supported_climate_bins": 13,
+            "baseline_supported_stems": 570,
+            "baseline_supported_plots": 370,
+            "baseline_supported_species": 3
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 570,
+            "resolved": 570,
+            "unknown": 0,
+            "plots": 370,
+            "species": 3,
+            "blocks": 39,
+            "status": "evaluated",
+            "slope_per_doubling": 0.010566467603503025,
+            "conditional_ci95": [
+              -0.026005517165896903,
+              0.06059901030538416
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.09824561403508772,
+            "plot_equal_mean_among_resolved": 0.09842342342342342,
+            "all_eligible_ols_identification_bounds_unknown_0_1": [
+              0.010566467603502718,
+              0.010566467603502718
+            ],
+            "all_eligible_lower_passage_fraction": 0.09824561403508772,
+            "all_eligible_upper_passage_fraction": 0.09824561403508772
+          },
+          "passage_adjusted_climate": {
+            "eligible": 570,
+            "resolved": 570,
+            "unknown": 0,
+            "plots": 370,
+            "species": 3,
+            "blocks": 39,
+            "status": "evaluated",
+            "slope_per_doubling": 0.008129781742107708,
+            "conditional_ci95": [
+              -0.027876502357898222,
+              0.05534884069746474
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.09824561403508772,
+            "plot_equal_mean_among_resolved": 0.09842342342342342
+          },
+          "loss": {
+            "eligible": 570,
+            "resolved": 570,
+            "unknown": 0,
+            "plots": 370,
+            "species": 3,
+            "blocks": 39,
+            "status": "evaluated",
+            "slope_per_doubling": 0.011337926190882143,
+            "conditional_ci95": [
+              -0.06270229204958815,
+              0.06994653250101811
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.10701754385964912,
+            "plot_equal_mean_among_resolved": 0.1004054054054054
+          },
+          "passage_given_measured_live": {
+            "eligible": 570,
+            "resolved": 509,
+            "unknown": 61,
+            "plots": 344,
+            "species": 3,
+            "blocks": 38,
+            "status": "evaluated",
+            "slope_per_doubling": 0.004431215184507741,
+            "conditional_ci95": [
+              -0.03207534239517571,
+              0.0569879584549724
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.1100196463654224,
+            "plot_equal_mean_among_resolved": 0.10717054263565892
+          },
+          "growth_given_measured_live": {
+            "eligible": 570,
+            "resolved": 509,
+            "unknown": 61,
+            "plots": 344,
+            "species": 3,
+            "blocks": 38,
+            "status": "evaluated",
+            "slope_per_doubling": -0.003016238492906801,
+            "conditional_ci95": [
+              -0.01673186844789196,
+              0.0077947881453857195
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.04517167181214332,
+            "plot_equal_mean_among_resolved": 0.04455189876338132
+          }
+        }
+      }
+    },
+    "great_lakes": {
+      "job_id": 141378515638,
+      "artifact_id": 15315146328,
+      "artifact_sha256": "d00d5f133ca30a948d319bef70661286927ccd242a46847bc53efead11286a4d",
+      "summary": {
+        "schema": "284b.stage_stock_passage_climate.v1",
+        "status": "exploratory_stage_stock_passage",
+        "region": "great_lakes",
+        "hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "MI",
+            "design_visits": 17821,
+            "complete_area_visits": 9126,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 2114,
+            "evaluation_plots": 684,
+            "baseline_saplings": 5438,
+            "explicit_known": 5393,
+            "measured_live": 4363,
+            "dead_removed": 1030,
+            "known_shrunk": 0,
+            "unresolved": 45
+          },
+          {
+            "state": "WI",
+            "design_visits": 21396,
+            "complete_area_visits": 8755,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 1531,
+            "evaluation_plots": 694,
+            "baseline_saplings": 5574,
+            "explicit_known": 5533,
+            "measured_live": 4243,
+            "dead_removed": 1290,
+            "known_shrunk": 0,
+            "unresolved": 41
+          },
+          {
+            "state": "MN",
+            "design_visits": 26119,
+            "complete_area_visits": 12020,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 1752,
+            "evaluation_plots": 1222,
+            "baseline_saplings": 12836,
+            "explicit_known": 12720,
+            "measured_live": 10821,
+            "dead_removed": 1895,
+            "known_shrunk": 4,
+            "unresolved": 116
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "early_late": {
+          "reference": {
+            "reference_species": 25,
+            "supported_species_bins": 140,
+            "supported_climate_bins": 9,
+            "baseline_supported_stems": 16094,
+            "baseline_supported_plots": 2166,
+            "baseline_supported_species": 21
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 16094,
+            "resolved": 15994,
+            "unknown": 100,
+            "plots": 2162,
+            "species": 21,
+            "blocks": 79,
+            "status": "evaluated",
+            "slope_per_doubling": -0.016718822029991996,
+            "conditional_ci95": [
+              -0.04285389088209599,
+              0.01502558526739529
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.11054145304489184,
+            "plot_equal_mean_among_resolved": 0.11515416855946338,
+            "all_eligible_ols_identification_bounds_unknown_0_1": [
+              -0.026885851119045453,
+              -0.0030164553010168706
+            ],
+            "all_eligible_lower_passage_fraction": 0.1098546042003231,
+            "all_eligible_upper_passage_fraction": 0.11606809991301106
+          },
+          "passage_adjusted_climate": {
+            "eligible": 16094,
+            "resolved": 15994,
+            "unknown": 100,
+            "plots": 2162,
+            "species": 21,
+            "blocks": 79,
+            "status": "evaluated",
+            "slope_per_doubling": -0.021445177323545932,
+            "conditional_ci95": [
+              -0.04827226212447363,
+              0.011961556040500816
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.11054145304489184,
+            "plot_equal_mean_among_resolved": 0.11515416855946338
+          },
+          "loss": {
+            "eligible": 16094,
+            "resolved": 15994,
+            "unknown": 100,
+            "plots": 2162,
+            "species": 21,
+            "blocks": 79,
+            "status": "evaluated",
+            "slope_per_doubling": -0.014634334800172125,
+            "conditional_ci95": [
+              -0.05177890147844518,
+              0.01633345125316542
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.1888208078029261,
+            "plot_equal_mean_among_resolved": 0.191947760256922
+          },
+          "passage_given_measured_live": {
+            "eligible": 16094,
+            "resolved": 12970,
+            "unknown": 3124,
+            "plots": 2057,
+            "species": 21,
+            "blocks": 79,
+            "status": "evaluated",
+            "slope_per_doubling": -0.02639084505328309,
+            "conditional_ci95": [
+              -0.061393521920374235,
+              0.010241350540985083
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.13631457208943717,
+            "plot_equal_mean_among_resolved": 0.1445182580148895
+          },
+          "growth_given_measured_live": {
+            "eligible": 16094,
+            "resolved": 12970,
+            "unknown": 3124,
+            "plots": 2057,
+            "species": 21,
+            "blocks": 79,
+            "status": "evaluated",
+            "slope_per_doubling": -0.003001437630011493,
+            "conditional_ci95": [
+              -0.01316566712515586,
+              0.006700179065703763
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.061584902889451856,
+            "plot_equal_mean_among_resolved": 0.06229983732121472
+          }
+        },
+        "late_adult": {
+          "reference": {
+            "reference_species": 25,
+            "supported_species_bins": 141,
+            "supported_climate_bins": 9,
+            "baseline_supported_stems": 4680,
+            "baseline_supported_plots": 1531,
+            "baseline_supported_species": 12
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 4680,
+            "resolved": 4662,
+            "unknown": 18,
+            "plots": 1528,
+            "species": 12,
+            "blocks": 74,
+            "status": "evaluated",
+            "slope_per_doubling": -0.024811815795135486,
+            "conditional_ci95": [
+              -0.07047143141320947,
+              0.02324510006577271
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.15744315744315746,
+            "plot_equal_mean_among_resolved": 0.1634392832872097,
+            "all_eligible_ols_identification_bounds_unknown_0_1": [
+              -0.03264795017655963,
+              -0.016803106225820916
+            ],
+            "all_eligible_lower_passage_fraction": 0.15683760683760684,
+            "all_eligible_upper_passage_fraction": 0.1606837606837607
+          },
+          "passage_adjusted_climate": {
+            "eligible": 4680,
+            "resolved": 4662,
+            "unknown": 18,
+            "plots": 1528,
+            "species": 12,
+            "blocks": 74,
+            "status": "evaluated",
+            "slope_per_doubling": -0.021533089662865573,
+            "conditional_ci95": [
+              -0.07121485083846253,
+              0.029176052870517964
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.15744315744315746,
+            "plot_equal_mean_among_resolved": 0.1634392832872097
+          },
+          "loss": {
+            "eligible": 4680,
+            "resolved": 4662,
+            "unknown": 18,
+            "plots": 1528,
+            "species": 12,
+            "blocks": 74,
+            "status": "evaluated",
+            "slope_per_doubling": 0.011604037201542135,
+            "conditional_ci95": [
+              -0.03431695951144714,
+              0.06654386801723397
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.1154011154011154,
+            "plot_equal_mean_among_resolved": 0.13157163873584293
+          },
+          "passage_given_measured_live": {
+            "eligible": 4680,
+            "resolved": 4124,
+            "unknown": 556,
+            "plots": 1430,
+            "species": 12,
+            "blocks": 74,
+            "status": "evaluated",
+            "slope_per_doubling": -0.02985980414889227,
+            "conditional_ci95": [
+              -0.07425625815415927,
+              0.01971064262719299
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.17798254122211446,
+            "plot_equal_mean_among_resolved": 0.18939185134989328
+          },
+          "growth_given_measured_live": {
+            "eligible": 4680,
+            "resolved": 4124,
+            "unknown": 556,
+            "plots": 1430,
+            "species": 12,
+            "blocks": 74,
+            "status": "evaluated",
+            "slope_per_doubling": -0.01060015959166416,
+            "conditional_ci95": [
+              -0.023012102856603354,
+              0.0009270966677337952
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.08110000692808646,
+            "plot_equal_mean_among_resolved": 0.08162205765938284
+          }
+        }
+      }
+    },
+    "central_hardwoods": {
+      "job_id": 141378515699,
+      "artifact_id": 15314612371,
+      "artifact_sha256": "1a49a71d4b5c98f5dee05dba3c1c02a07b8546d0f59255320631087a908453f0",
+      "summary": {
+        "schema": "284b.stage_stock_passage_climate.v1",
+        "status": "exploratory_stage_stock_passage",
+        "region": "central_hardwoods",
+        "hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "OH",
+            "design_visits": 5007,
+            "complete_area_visits": 1756,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 326,
+            "evaluation_plots": 135,
+            "baseline_saplings": 706,
+            "explicit_known": 700,
+            "measured_live": 528,
+            "dead_removed": 172,
+            "known_shrunk": 0,
+            "unresolved": 6
+          },
+          {
+            "state": "IN",
+            "design_visits": 4721,
+            "complete_area_visits": 1655,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 405,
+            "evaluation_plots": 90,
+            "baseline_saplings": 353,
+            "explicit_known": 349,
+            "measured_live": 266,
+            "dead_removed": 82,
+            "known_shrunk": 1,
+            "unresolved": 4
+          },
+          {
+            "state": "IL",
+            "design_visits": 3330,
+            "complete_area_visits": 1218,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 226,
+            "evaluation_plots": 109,
+            "baseline_saplings": 413,
+            "explicit_known": 409,
+            "measured_live": 331,
+            "dead_removed": 78,
+            "known_shrunk": 0,
+            "unresolved": 4
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "early_late": {
+          "reference": {
+            "reference_species": 4,
+            "supported_species_bins": 17,
+            "supported_climate_bins": 7,
+            "baseline_supported_stems": 141,
+            "baseline_supported_plots": 78,
+            "baseline_supported_species": 1
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 141,
+            "resolved": 141,
+            "unknown": 0,
+            "plots": 78,
+            "species": 1,
+            "blocks": 26,
+            "status": "unresolved_support"
+          },
+          "passage_adjusted_climate": {
+            "eligible": 141,
+            "resolved": 141,
+            "unknown": 0,
+            "plots": 78,
+            "species": 1,
+            "blocks": 26,
+            "status": "unresolved_support"
+          },
+          "loss": {
+            "eligible": 141,
+            "resolved": 141,
+            "unknown": 0,
+            "plots": 78,
+            "species": 1,
+            "blocks": 26,
+            "status": "unresolved_support"
+          },
+          "passage_given_measured_live": {
+            "eligible": 141,
+            "resolved": 118,
+            "unknown": 23,
+            "plots": 66,
+            "species": 1,
+            "blocks": 25,
+            "status": "unresolved_support"
+          },
+          "growth_given_measured_live": {
+            "eligible": 141,
+            "resolved": 118,
+            "unknown": 23,
+            "plots": 66,
+            "species": 1,
+            "blocks": 25,
+            "status": "unresolved_support"
+          }
+        },
+        "late_adult": {
+          "reference": {
+            "reference_species": 4,
+            "supported_species_bins": 17,
+            "supported_climate_bins": 7,
+            "baseline_supported_stems": 0,
+            "baseline_supported_plots": 0,
+            "baseline_supported_species": 0
+          },
+          "status": "unresolved_support"
+        }
+      }
+    },
+    "southern_uplands": {
+      "job_id": 141378515690,
+      "artifact_id": 15314922656,
+      "artifact_sha256": "6051455c71f068d4013cfc7b9a22adc0e4f0c87699b8b4d27f889ef41a163f79",
+      "summary": {
+        "schema": "284b.stage_stock_passage_climate.v1",
+        "status": "exploratory_stage_stock_passage",
+        "region": "southern_uplands",
+        "hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "KY",
+            "design_visits": 7876,
+            "complete_area_visits": 3305,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 590,
+            "evaluation_plots": 126,
+            "baseline_saplings": 835,
+            "explicit_known": 812,
+            "measured_live": 602,
+            "dead_removed": 210,
+            "known_shrunk": 0,
+            "unresolved": 23
+          },
+          {
+            "state": "TN",
+            "design_visits": 9682,
+            "complete_area_visits": 4435,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 804,
+            "evaluation_plots": 256,
+            "baseline_saplings": 1582,
+            "explicit_known": 1564,
+            "measured_live": 1191,
+            "dead_removed": 373,
+            "known_shrunk": 0,
+            "unresolved": 18
+          },
+          {
+            "state": "NC",
+            "design_visits": 12143,
+            "complete_area_visits": 4500,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots": 744,
+            "evaluation_plots": 357,
+            "baseline_saplings": 2711,
+            "explicit_known": 2595,
+            "measured_live": 2010,
+            "dead_removed": 584,
+            "known_shrunk": 1,
+            "unresolved": 116
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "early_late": {
+          "reference": {
+            "reference_species": 16,
+            "supported_species_bins": 90,
+            "supported_climate_bins": 15,
+            "baseline_supported_stems": 1680,
+            "baseline_supported_plots": 435,
+            "baseline_supported_species": 8
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 1680,
+            "resolved": 1667,
+            "unknown": 13,
+            "plots": 434,
+            "species": 8,
+            "blocks": 47,
+            "status": "evaluated",
+            "slope_per_doubling": 0.034295398404300466,
+            "conditional_ci95": [
+              -0.02571945241423357,
+              0.0864591024571067
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.09358128374325135,
+            "plot_equal_mean_among_resolved": 0.07650177665855684,
+            "all_eligible_ols_identification_bounds_unknown_0_1": [
+              0.03250844028934583,
+              0.03924840711922579
+            ],
+            "all_eligible_lower_passage_fraction": 0.09285714285714286,
+            "all_eligible_upper_passage_fraction": 0.1005952380952381
+          },
+          "passage_adjusted_climate": {
+            "eligible": 1680,
+            "resolved": 1667,
+            "unknown": 13,
+            "plots": 434,
+            "species": 8,
+            "blocks": 47,
+            "status": "evaluated",
+            "slope_per_doubling": 0.03523351714635877,
+            "conditional_ci95": [
+              -0.020377675106188722,
+              0.09082733204919344
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.09358128374325135,
+            "plot_equal_mean_among_resolved": 0.07650177665855684
+          },
+          "loss": {
+            "eligible": 1680,
+            "resolved": 1667,
+            "unknown": 13,
+            "plots": 434,
+            "species": 8,
+            "blocks": 47,
+            "status": "evaluated",
+            "slope_per_doubling": 0.034955981158312506,
+            "conditional_ci95": [
+              -0.04193734162525212,
+              0.0982791073715297
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.2495500899820036,
+            "plot_equal_mean_among_resolved": 0.24476792121983132
+          },
+          "passage_given_measured_live": {
+            "eligible": 1680,
+            "resolved": 1251,
+            "unknown": 429,
+            "plots": 386,
+            "species": 8,
+            "blocks": 45,
+            "status": "evaluated",
+            "slope_per_doubling": 0.048606775637821835,
+            "conditional_ci95": [
+              -0.028055195533835484,
+              0.11220519550922727
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.12470023980815348,
+            "plot_equal_mean_among_resolved": 0.1047234896651995
+          },
+          "growth_given_measured_live": {
+            "eligible": 1680,
+            "resolved": 1251,
+            "unknown": 429,
+            "plots": 386,
+            "species": 8,
+            "blocks": 45,
+            "status": "evaluated",
+            "slope_per_doubling": 0.014543093719076791,
+            "conditional_ci95": [
+              -0.002228842410874228,
+              0.028279762822630387
+            ],
+            "valid_bootstraps": 500,
+            "raw_mean_among_resolved": 0.05245251417913288,
+            "plot_equal_mean_among_resolved": 0.04758903547235108
+          }
+        },
+        "late_adult": {
+          "reference": {
+            "reference_species": 16,
+            "supported_species_bins": 91,
+            "supported_climate_bins": 15,
+            "baseline_supported_stems": 159,
+            "baseline_supported_plots": 101,
+            "baseline_supported_species": 1
+          },
+          "status": "evaluated",
+          "primary_passage": {
+            "eligible": 159,
+            "resolved": 158,
+            "unknown": 1,
+            "plots": 100,
+            "species": 1,
+            "blocks": 32,
+            "status": "unresolved_support"
+          },
+          "passage_adjusted_climate": {
+            "eligible": 159,
+            "resolved": 158,
+            "unknown": 1,
+            "plots": 100,
+            "species": 1,
+            "blocks": 32,
+            "status": "unresolved_support"
+          },
+          "loss": {
+            "eligible": 159,
+            "resolved": 158,
+            "unknown": 1,
+            "plots": 100,
+            "species": 1,
+            "blocks": 32,
+            "status": "unresolved_support"
+          },
+          "passage_given_measured_live": {
+            "eligible": 159,
+            "resolved": 137,
+            "unknown": 22,
+            "plots": 91,
+            "species": 1,
+            "blocks": 30,
+            "status": "unresolved_support"
+          },
+          "growth_given_measured_live": {
+            "eligible": 159,
+            "resolved": 137,
+            "unknown": 22,
+            "plots": 91,
+            "species": 1,
+            "blocks": 30,
+            "status": "unresolved_support"
+          }
+        }
+      }
+    }
+  }
+}

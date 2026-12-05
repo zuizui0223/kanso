@@ -1,0 +1,74 @@
+[
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/EXTERNAL_DROUGHT_CONTEXT_DECISION_20261202.md",
+    "destination_path": "docs/EXTERNAL_DROUGHT_CONTEXT_DECISION_20261202.md",
+    "record": "Local complete analysis bundle: 284b_external_drought_audit_20261202.zip; SHA-256 cee54d9777a413f7b89f921e9c93c9f24903d6f830209b22508579daf185c14b. Executed audit script SHA-256 597a2092b2c70adf0c5b26183d92a09690e584d6cbf424eade462d818ac9c768; full audit_result.json SHA-256 eb5c6c2342d1b671b799adfacbef84a497a55b61aadeaf2cbcf7da0d9dc44277; event_context_support.csv SHA-256 590e070f625a0868f09682949d05a81f208d323b58bac122f6947f26ba89a41a. The local ZIP contains exact executed script, full outputs and manifest; this commit is the compact decision record rather than a claim that local artifacts were committed."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/ITRDB_EXTERNAL_CONCENTRATION_DECISION_20261204.md",
+    "destination_path": "docs/ITRDB_EXTERNAL_CONCENTRATION_DECISION_20261204.md",
+    "record": "Local results ZIP 284b_itrdb_external_concentration_results_20261204.zip, 220188 bytes, SHA256 4dffec3983b93e4682240b482648089f12727869dd106c8eff485822d6fe98c8. All fourteen manifest payloads and CRC verified. Executed analysis SHA256 00395e55ceffb61abf6ea0e8022ca9b06700467dfb6a2d6634b5bdce14dcc4cb; summary SHA256 5f8a554936af476ff77e2bf612072d03369f1030ab85883a40ffa92481302c57; audit SHA256 bcaa10d62e7fbaec6deb72b4a394aa1dda35a30a90ac6e511910131ec4f9798c. Exact executed code, annual/event tables, exclusions and logs in delivered local ZIP, not committed as full executable repository source. Input archives listed in README. Prior source and results unchanged."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/NOAA_MACRO_ATMOSPHERIC_DEMAND_DECISION_20261204.md",
+    "destination_path": "docs/NOAA_MACRO_ATMOSPHERIC_DEMAND_DECISION_20261204.md",
+    "record": "Exact executed local script SHA256 3ccbbc77a8f3f92d7eacc7ff1a120d68db8ef310b81df933f4c11f7997f445e1. Summary SHA256 067958f16b9a6b0d6dee5995fd737b6badea4fb54442a8652084228ccd6c48a0. Independent pair-difference audit reproduced 732 coefficients, maximum discrepancy 6.04e-13 in 100×RWI units; audit SHA256 50e4145d9a92637ddb2124a4c77b720d80b418949c002c7ea1902b5304e836c4. Compact CSV SHA256 b3ab299e2b7cdd9c26d6cf09d35a631e7ebd2932102d4109d365d8bfa9bd7fc8. Verified local bundle 284b_noaa_atmospheric_demand_results_20261204.zip, 26,298,680 bytes, SHA256 17bb950ccce46f69a4bd40e80993d602d10efb0d91591b284247a6689978792e, all 21 manifest payloads and CRC checked; includes both pinned preceding input result ZIPs, all seven CRU subset ZIPs, exact scripts, output tables and README. Repository stores protocol, acquisition code and this durable decision; executed analysis script and full results are in delivered bundle rather than a committed copy."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/NOAA_MACRO_DROUGHT_DECISION_20261203.md",
+    "destination_path": "docs/NOAA_MACRO_DROUGHT_DECISION_20261203.md",
+    "record": "Local ZIP 284b_noaa_macro_drought_results_20261203.zip 1,104,759 bytes, SHA256 661aad2f3758be8375a43c01c5c13b7a9f065da5b93795dc05c3f01206d934bd. ZIP CRC and 14 payload hashes independently verified. Full exact script dc318cee48efef8b70690428f5d9a6565ed5cf81faad547970fab11deaba2cf1, full summary 68dcbc6890356d34ba8abfb3517237b1465d72dc5babaf9c619fffbcd224cec6, independent audit 1cc23e3904f035ec533d500fe30ac84971ab97e1434903b4dc97a5088fada6bd. Independently recomputed all six additive slopes from the exported event rows in all three panels, maximum difference 5.42e-16. Exact identities verified at all rows and bootstrap estimates. Source ZIP separately delivered. Repository contains protocols, acquisition script and decision record; full executed local analysis and outputs in the ZIP rather than a committed copy."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/NOAA_MACRO_SEASONAL_HISTORY_DECISION_20261203.md",
+    "destination_path": "docs/NOAA_MACRO_SEASONAL_HISTORY_DECISION_20261203.md",
+    "record": "Local archive 284b_noaa_seasonal_history_results_20261203.zip, 646433 bytes, SHA256 4d6cfc43a861211d448c28dd1d29a367527b954a3e6fcfa3149c88bc3ae7a827. Eight manifest payloads and CRC verified. Exact executed script SHA256 c690cf53780c598cde568ee4f597d7e14459598727ed21a9a18b078902232e02; full summary 04bcabacc049d72fec4a1e4008bad8fc947e905566768f13544dac01ca50e1f2; independent audit bc40de70d38e97eabf2f25f89adf24cb6a11193f3ab01fe645ea39b2f9206775. Independently reproduced 96 history coefficients by pairwise weighted differences; maximum discrepancy 6.384e-16. Exact local code and results in verified ZIP; repository stores this decision record and protocol, not a committed copy of the executed local script. Both prior input ZIPs required to rerun; original source records remain unchanged."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/NOAA_MACRO_TEMPORAL_CONCENTRATION_DECISION_20261204.md",
+    "destination_path": "docs/NOAA_MACRO_TEMPORAL_CONCENTRATION_DECISION_20261204.md",
+    "record": "Verified local archive 284b_noaa_temporal_concentration_results_20261204.zip, 4,280,833 bytes, SHA256 93f4bd35ee85b1bc1d7b07706b476e41b9392babcf39b56bae0863b516f4fa21; CRC and all 15 manifest payload hashes verified. Executed analysis SHA256 68c7c9dbf323988f8bb9cd389878a3f3ab262404c8307b4ec801de8c4ebe50c0; independent audit script 05a67dfd2445000c488a157f9c4a559b65340782e56bb46bd7ef14f84d2750dd; summary 5785da1ed5bd51aa1bdd191b770649174867ffad6cd64a1b7587b93573d4c2c5; audit 9252bb16351781abb1dec54786efbf962c2eae98f18acd19cfcd48b6846a0fdc; coefficient CSV 1b9e73dd4297156c7c03cbd4231a20f446ef07b93b1e3c46e6bf6aeb9ae3204b; CV CSV d41c1abad59eab1f359ed29634ea9d6619ed880556853d49a36647724e6b003a. Independent weighted pair-difference WLS reproduced 5304 coefficients (max error 1.91e-12 100×RWI); 138264 OOF prediction/observed/loss entries (max 3.17e-15), 64 MSE values (max 2.23e-16). Bundle includes exact local scripts, all event rows, predictions, summary, diagnostics and logs, not duplicate original source ZIPs. Previous two pinned input archives needed for rerun. Repository stores protocol and decision; local full analysis code/results not committed."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/NOAA_MACRO_TRAIT_CONTEXT_DECISION_20261203.md",
+    "destination_path": "docs/NOAA_MACRO_TRAIT_CONTEXT_DECISION_20261203.md",
+    "record": "Independent weighted pair-difference audit reproduced 432 coefficients in seven panels, maximum absolute difference 1.942890293094024e-15 RWI. All primary and bootstrap phase identities checked. Local delivered archive 284b_noaa_macro_trait_context_results_20261203.zip, 4,754,152 bytes, SHA256 c1c5fdc905bb28967e84cddd565b77219530b7f6402568d79a3e2ca34d3a16b8; CRC and 13 payload hashes verified. Exact executed analyze_trait_context.py SHA256 e78d6811baa9a7e5d473039d90ac1644ee867b380a3cf114c2519125353190e5; independent_audit.py SHA256 2f12fd255b45efcdc540b298d757f7bb984b727a4493de077792e23852f39e0b; summary d5e2fb5b7f19249412843a890d1736796bf9c8bdff880750d79c39a957ae54e9; audit f24b34ae0769f0cfbe522530a372045e8969199f8cdad142aaf6ea74217024c3; CSV 8eb40e91cccc8b62d3b6f29489dafb75c38349f348b37039a9ad8bda39bf2274. Archive contains exact analysis scripts, support tables, full fit outputs, audit and trait-source archive. The repository stores the protocol, acquisition code and this decision, not the full local executed script/results ZIP. Reproduction requires three earlier pinned NOAA ZIPs as documented in archive README."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/SEEDLING_HEAT_DROUGHT_ACCESS_DECISION_20261202.md",
+    "destination_path": "docs/SEEDLING_HEAT_DROUGHT_ACCESS_DECISION_20261202.md",
+    "record": "Local runnable analysis bundle: 284b_seedling_rank_ready_20261202.zip, SHA-256 b80026eca80665b8738d88732c4a4511c79abf8679f0d839ae3ced03d2b98fff. All 11 manifest payload hashes and ZIP CRC verified. Executed local analyze_seedling_ranks.py SHA-256 886888ed0048ca67487ecbb258d4ea1f81061fcae5c6057338d65cfb401934bb. Artificial fixture self-test passed seven contrasts with 28/28 constructed discordant pairs, rejected mismatched identity, and marked missing living height unresolved. These are synthetic correctness tests ONLY, not ecological effects. The executable script and outputs are supplied in the local bundle; not committed as repository source. Primary analysis requires the exact downloaded files, unique individual keys and all three chambers per arm; shared chamber bootstrap is descriptive, not independent species or experimental blocks. No reproduction/biomass claim. Status BLOCKED_REAL_DATA_ACCESS, new confirmatory endpoints 0. Prior drought, FIA, and original invited 284b results remain unchanged."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/SOIL_LEGACY_REPEAT_DROUGHT_DECISION_20261203.md",
+    "destination_path": "docs/SOIL_LEGACY_REPEAT_DROUGHT_DECISION_20261203.md",
+    "record": "Local results ZIP 284b_soil_legacy_repeat_results_20261203.zip, 14270090 bytes, SHA256 0b18b5d9101ca33fafc9da39066966560b0062811049b0fc70c1eeb87f250fcd. Contains original verified source ZIP, exact executed Python scripts, all 20 factorial panels with resampling intervals, pot totals, component and dose diagnostics, run log and instructions. All 12 manifest payload hashes and CRC verified. Main executed script SHA256 90342c4ed62cc47a048057c6c3f305602df1ddd18390d02ef8493f6b44943592; summary SHA256 22f2e77727979ef1e12cd6fd6201404a8e288c2f60836dbae2335af901ec6761; factorial CSV SHA256 732acb9b41b3ed5264ad3cdb666524be1f0327a180fc609cf520d3627f478564. This repository commit records the decision; full local code and data/results are in the ZIP, not committed."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/UNDERSTORY_DROUGHT_COMPENSATION_DECISION_20261202.md",
+    "destination_path": "docs/UNDERSTORY_DROUGHT_COMPENSATION_DECISION_20261202.md",
+    "record": "Local verified ZIP 284b_understory_compensation_results_20261202.zip (461781 bytes), SHA256 7dbb57fc6bd419c19bc9639d77101a0639699dea38a85ce5aa84a5a125fe602d, CRC and ten manifest payloads verified. Includes original source ZIP, exact local analyze_compensation.py SHA256 6292bb197086bd7b1dd0e70b68a08bd1c75f4bb9419219c389056b767ceb0001, full summary.json SHA256 6abcaf6c959a071f75f53b9c5b8b02333bbab0cc1a3f7ebce75e5b7d2ad53f16, complete patch/shoot tables, paired-site results, covariance products and run log. Repository receives this durable result record and protocol; exact executed source and full outputs are in the local ZIP, not committed."
+  },
+  {
+    "source_commit": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+    "source_path": "docs/UNDERSTORY_DROUGHT_ENDPOINT_DECISION_20261202.md",
+    "destination_path": "docs/UNDERSTORY_DROUGHT_ENDPOINT_DECISION_20261202.md",
+    "record": "Local reproducibility bundle: 284b_understory_drought_rank_results_20261202.zip, 445294 bytes, SHA256 51433bff31eb86b9129e7d2fb2936932135e7af0ed8ee927d02b937b76cc642b, ZIP CRC and all 14 manifest payload hashes verified. Includes original source ZIP, exact analysis script (SHA256 83bb99a05c85451d5e6a853c61dcf567a6e6e4256646617dac5c934c20b5da39), timing script (e7a4e710f768a9fd61a153e37cebe7edb33b06f692783bb5462bb6f371217818), full summary (d281f34db2942e1ac170b6a944c4b1796fd01b9714d8ab910fd16274e8dc883e), timing diagnostic (ff924b2bcf6d4ad1a850865e2625620da316509dc25ae864f67b99fd3739a18a), CSVs and audit. Repository receives this decision record, not the local ZIP or exact analysis scripts."
+  },
+  {
+    "source_commit": "9058006f5fe82d5db197dbc6ad49628cbde697b2",
+    "source_path": "docs/SATELLITE_DROUGHT_CONCENTRATION_PREFLIGHT_20261204.md",
+    "destination_path": "archive/satellite/docs/SATELLITE_DROUGHT_CONCENTRATION_PREFLIGHT_20261204.md",
+    "record": "Local executable preflight bundle 284b_satellite_drought_preflight_20261204.zip, 1783885 bytes, SHA256 a5c2e97c79c3493f005dbc8ebd2d4bdba02399762687054a63841cdd05f61ca6; CRC and eight manifest payloads verified. Contains actual eligibility CSV, source receipt, verified first decade ZIP, analysis implementation, manifest template and instructions. Analysis script SHA256 57bc878ca0f586046306954043d4cce8cd5325298fccf62606b008b377d78383; climate preflight script SHA256 9ffbc37c0491d0e0818f52816e96d1bd7e72042d3e921b97b78b1fea5d7541a3. Synthetic WLS and coefficient accounting checks passed, not biological effects. Full source acquisition, sample support and outcome analysis are unresolved. New confirmatory endpoints 0."
+  }
+]

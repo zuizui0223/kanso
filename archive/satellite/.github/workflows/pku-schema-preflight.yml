@@ -1,0 +1,28 @@
+name: Satellite product schema preflight
+on:
+  push:
+    branches: [analysis/macro-satellite-drought-20261204]
+    paths: ['scripts/inspect_pku_satellite_schema.py', '.github/workflows/pku-schema-preflight.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests rasterio
+      - run: python scripts/inspect_pku_satellite_schema.py
+      - run: pdftotext -layout build/pku-schema/*.pdf build/pku-schema/readme.txt && cat build/pku-schema/readme.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pku-schema-preflight
+          path: |
+            build/pku-schema/
+            !build/pku-schema/*.zip
+          if-no-files-found: warn

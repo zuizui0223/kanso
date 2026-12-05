@@ -1,0 +1,50 @@
+name: Satellite greenness macro source capture
+on:
+  push:
+    branches: [analysis/macro-satellite-drought-20261204]
+    paths: ['scripts/capture_pku_ndvi_samples_v1.py', 'scripts/capture_satellite_forest_context_v1.py', '.github/workflows/satellite-greenness-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ndvi:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        span: [1982_1990, 1991_2000, 2001_2010, 2011_2015]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy requests rasterio
+      - run: python scripts/capture_pku_ndvi_samples_v1.py --span "${{ matrix.span }}" --out build/ndvi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pku-ndvi-${{ matrix.span }}
+          path: |
+            build/ndvi/
+            !build/ndvi/source.zip
+          if-no-files-found: warn
+          retention-days: 30
+  forest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests
+      - run: python scripts/capture_satellite_forest_context_v1.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mod44b-forest-context
+          path: build/forest-context/
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,173 @@
+name: Independent low-latitude satellite quality support
+on:
+  push:
+    branches: [analysis/macro-satellite-drought-20261204]
+    paths:
+      - scripts/build_lowlat_quality_target_v1.py
+      - scripts/capture_viirs_lowlat_v1.py
+      - scripts/capture_pku_ndvi_lowlat_v1.py
+      - scripts/assemble_pku_ndvi_lowlat_v1.py
+      - scripts/analyze_lowlat_quality_support_v1.py
+      - .github/workflows/lowlat-satellite-quality.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  target:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas xarray netCDF4 cftime
+      - name: Retrieve forest and climate independent of satellite outcomes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15802881666/zip" > forest.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15670227975/zip" > climate.zip
+      - run: python scripts/build_lowlat_quality_target_v1.py --forest forest.zip --climate climate.zip --out build/target
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lowlat-target
+          path: build/target/
+          retention-days: 30
+  viirs:
+    needs: target
+    strategy:
+      fail-fast: false
+      matrix:
+        year: [2014, 2015]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn
+      - uses: actions/download-artifact@v4
+        with:
+          name: lowlat-target
+          path: build/target
+      - run: python scripts/capture_viirs_lowlat_v1.py --year ${{ matrix.year }} --target build/target --out build/raw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: viirs-lowlat-${{ matrix.year }}
+          path: build/raw/
+          retention-days: 30
+  avhrr:
+    needs: target
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        span: [1982_1990, 1991_2000, 2001_2010, 2011_2015]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy requests rasterio
+      - run: python scripts/capture_pku_ndvi_lowlat_v1.py --span "${{ matrix.span }}" --out build/raw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pku-ndvi-${{ matrix.span }}
+          path: |
+            build/raw/
+            !build/raw/source.zip
+          retention-days: 30
+  viirs-analysis:
+    needs: [target, viirs]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn
+      - uses: actions/download-artifact@v4
+        with:
+          name: lowlat-target
+          path: build/target
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: viirs-lowlat-*
+          path: build/input
+      - run: python scripts/analyze_lowlat_quality_support_v1.py --product viirs --target build/target --input build/input --out build/viirs-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lowlat-viirs-results
+          path: build/viirs-results/
+          retention-days: 30
+  avhrr-analysis:
+    needs: [target, avhrr]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn
+      - uses: actions/download-artifact@v4
+        with:
+          name: lowlat-target
+          path: build/target
+      - name: Retrieve exact four completed artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/input
+          for span in 1982_1990 1991_2000 2001_2010 2011_2015; do
+            id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq ".artifacts[] | select(.name==\"pku-ndvi-$span\") | .id")
+            test -n "$id"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "build/input/pku-ndvi-$span.zip"
+          done
+      - run: python scripts/assemble_pku_ndvi_lowlat_v1.py --artifact-dir build/input --out build/panel
+      - run: python scripts/analyze_lowlat_quality_support_v1.py --product avhrr --target build/target --input build/panel --out build/avhrr-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lowlat-avhrr-results
+          path: |
+            build/avhrr-results/
+            build/panel/
+          retention-days: 30
+  joint:
+    needs: [viirs-analysis, avhrr-analysis]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: lowlat-viirs-results
+          path: build/viirs
+      - uses: actions/download-artifact@v4
+        with:
+          name: lowlat-avhrr-results
+          path: build/avhrr
+      - name: Joint gate on exact same independent target
+        run: |
+          mkdir -p build/joint
+          python - <<'PY'
+          import json,pathlib
+          v=json.loads(pathlib.Path('build/viirs/summary.json').read_text())
+          a=json.loads(pathlib.Path('build/avhrr/avhrr-results/summary.json').read_text())
+          assert v['target_sha256']==a['target_sha256'] and v['cells']==a['cells']
+          r={'schema':'284b.lowlat_joint_quality.v1','cells':v['cells'],'target_sha256':v['target_sha256'],'viirs_gate':v['recurrence_gate'],'avhrr_gate':a['recurrence_gate'],'joint_gate':v['recurrence_gate'] and a['recurrence_gate'],'new_confirmatory_endpoints':0}
+          pathlib.Path('build/joint/summary.json').write_text(json.dumps(r,indent=2)+'\n')
+          print('LOWLAT_JOINT_JSON',json.dumps(r))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lowlat-joint-results
+          path: build/joint/
+          retention-days: 30

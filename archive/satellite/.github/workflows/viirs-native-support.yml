@@ -1,0 +1,59 @@
+name: VIIRS native QA support locked
+on:
+  push:
+    branches: [analysis/macro-satellite-drought-20261204]
+    paths:
+      - scripts/analyze_viirs_native_qa_v2.py
+      - .github/workflows/viirs-native-support.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn
+      - name: Fetch exact frozen raw samples and target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/input/viirs-2014 build/input/viirs-2015 build/native
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15818649841/zip" > target.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15825013030/zip" > viirs2014.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15824673263/zip" > viirs2015.zip
+          unzip -tq viirs2014.zip
+          unzip -tq viirs2015.zip
+          unzip -q viirs2014.zip -d build/input/viirs-2014
+          unzip -q viirs2015.zip -d build/input/viirs-2015
+      - name: Native QA synthetic checks
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import numpy as np
+          import pandas as pd
+          from analyze_viirs_native_qa_v2 import flags
+          qa=[0,8,9,10,11,4,1024,16,24,40,256,32768,65535,32769]
+          d=pd.DataFrame(dict(cell=0,pixel=range(len(qa)),date='20140515',qa_raw=qa,ndvi_raw=[5000]*len(qa)))
+          f=flags(d)
+          assert list(f.clear)==[True,True,True,False,False,False,False,False,False,False,True,True,False,False]
+          assert list(f.strict)==[True,True,True,False,False,False,False,False,False,False,False,False,False,False]
+          assert f.clear_coastal.iloc[9] and not f.land.iloc[9]
+          assert f.qa_valid.sum()==12
+          print('NATIVE_QA_SYNTHETIC_PASS')
+          PY
+      - run: python scripts/analyze_viirs_native_qa_v2.py --target target.zip --input build/input --out build/native
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: viirs-native-support-results
+          path: build/native/
+          if-no-files-found: warn
+          retention-days: 30

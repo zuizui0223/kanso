@@ -1,0 +1,26 @@
+name: ITRDB external regional chronology capture
+on:
+  push:
+    branches: [analysis/macro-drought-history-20261203]
+    paths: ['scripts/capture_itrdb_external_v713.py', '.github/workflows/itrdb-external-v713.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests
+      - run: python scripts/capture_itrdb_external_v713.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: itrdb-external-v713
+          path: build/itrdb-external/
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,26 @@
+{
+  "schema": "kanso.284b_ecology_migration.v1",
+  "original_method_main": "6fa79aa89d961d53c031e24cef7cf8e558a5e3a7",
+  "core_head": "a8a416b8a56b560572136c8e6314e7d80f998a8c",
+  "satellite_head": "9058006f5fe82d5db197dbc6ad49628cbde697b2",
+  "frog_heads": {
+    "frog_chorus_incubator": "d0dff5dad5853a378e8f93179fc72334207bb8a5",
+    "frog_climate_cue": "54bbc5bce9e213b5e53d3538cb9dcd0a28eb9c2b",
+    "frog_demography": "4e8602895a03610b75257bd93f5aa73db72ca8d1",
+    "frog_chorus_standalone": "8616df05b3dc0d2417e8f2e0f2f91221c2722111"
+  },
+  "counts": {
+    "core_drought_ecology": 96,
+    "other_ecology_frog_chorus_incubator": 150,
+    "other_ecology_frog_chorus_standalone": 49,
+    "other_ecology_frog_climate_cue": 4,
+    "other_ecology_frog_demography": 83,
+    "satellite_and_observation_audit": 66
+  },
+  "files": 448,
+  "bytes": 2493867,
+  "lfs_pointers": 0,
+  "inherited_dependencies": [],
+  "verification": "byte comparison, Git blob SHA1 and SHA256 for every copied file; historical analyses not rerun",
+  "new_confirmatory_endpoints": 0
+}

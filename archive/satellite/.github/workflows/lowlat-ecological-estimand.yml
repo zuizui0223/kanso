@@ -1,0 +1,45 @@
+name: Low-latitude ecological estimand transport benchmark
+on:
+  push:
+    branches: [analysis/macro-satellite-drought-20261204]
+    paths:
+      - scripts/analyze_lowlat_ecological_estimand_transport_v1.py
+      - .github/workflows/lowlat-ecological-estimand.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  reference-benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn xarray cftime
+      - name: Retrieve exact reference archive and previously frozen masks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/target build/avhrr build/results
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15828940077/zip" > target.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15828199186/zip" > avhrr.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15802881666/zip" > forest.zip
+          unzip -tq target.zip
+          unzip -tq avhrr.zip
+          unzip -tq forest.zip
+          unzip -q target.zip -d build/target
+          unzip -q avhrr.zip -d build/avhrr
+      - run: python scripts/analyze_lowlat_ecological_estimand_transport_v1.py --target build/target --avhrr build/avhrr --forest forest.zip --out build/results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lowlat-ecological-estimand-results
+          path: build/results/
+          if-no-files-found: warn
+          retention-days: 30

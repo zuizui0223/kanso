@@ -1,0 +1,23 @@
+{
+  "run_id": 47309470965,
+  "job_id": 144960819046,
+  "artifact_id": 15828940077,
+  "head_sha": "3a6af944554d957745b1e3f52291c9d195ba43ee",
+  "schema": "284b.lowlat_target.v1",
+  "cells": 473,
+  "target_sha256": "414a99c8e93e01600fcd32785fdab972f6f762eded7f03f7e7b444168d8d654e",
+  "forest_classes": {
+    "sparse": 279,
+    "middle": 128,
+    "rich": 66
+  },
+  "sectors": {
+    "WE": 285,
+    "EA": 118,
+    "AM": 70
+  },
+  "climate_complete": 473,
+  "forest_md5": "6559d55e424d3486d967143bc6e2e52c",
+  "gpcc_sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+  "new_confirmatory_endpoints": 0
+}

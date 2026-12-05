@@ -1,0 +1,464 @@
+{
+  "schema": "284b.cohort_ba_crowding_modifier.compact_receipt.v1",
+  "date": "2026-12-02",
+  "status": "completed_postoutcome_exploratory_no_recurrent_mortality_offset",
+  "source_run": 46824213410,
+  "protocol_commit": "0af35d6707a55037b86c3c1fe1032763eca7e62b",
+  "source_hashes_and_crc_verified": true,
+  "initial_species_region_combinations": 84,
+  "eligible_species_region_combinations": 54,
+  "distinct_species_codes": 35,
+  "known_stems": 50140,
+  "species_plot_rows": 8175,
+  "excluded": {
+    "climate_overlap": 19,
+    "half_support": 11
+  },
+  "model_fit_failures": 0,
+  "species_contrast_records": 1944,
+  "bootstrap_draws_per_record": 1000,
+  "primary_joint_criterion_pass_regions": 0,
+  "new_confirmatory_endpoints": 0,
+  "units": "percentage points of initial live BA ratio per oriented 2 C, change from crowding Q25 to Q75, estimates and intervals rounded to 0.001 pp",
+  "regions": {
+    "northeast": {
+      "initial_species": 16,
+      "retained_species": 13,
+      "resolved_stems": 17737,
+      "species_plot_rows": 2696,
+      "variants": {
+        "initial_ba": {
+          "gain": {
+            "estimate": 0.687,
+            "conditional_ci95": [
+              -2.364,
+              3.168
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -1.726,
+            "conditional_ci95": [
+              -3.499,
+              -0.322
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": 2.413,
+            "conditional_ci95": [
+              -0.721,
+              5.944
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "equal_stem": {
+          "gain": {
+            "estimate": 0.636,
+            "conditional_ci95": [
+              -2.431,
+              3.187
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -1.591,
+            "conditional_ci95": [
+              -3.476,
+              -0.077
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": 2.227,
+            "conditional_ci95": [
+              -1.041,
+              5.867
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "augmented_initial_ba": {
+          "gain": {
+            "estimate": 0.448,
+            "conditional_ci95": [
+              -2.875,
+              3.348
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -2.344,
+            "conditional_ci95": [
+              -4.62,
+              -0.408
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": 2.792,
+            "conditional_ci95": [
+              -1.406,
+              7.184
+            ],
+            "valid_bootstraps": 1000
+          }
+        }
+      }
+    },
+    "appalachia": {
+      "initial_species": 20,
+      "retained_species": 15,
+      "resolved_stems": 7692,
+      "species_plot_rows": 1973,
+      "variants": {
+        "initial_ba": {
+          "gain": {
+            "estimate": -1.415,
+            "conditional_ci95": [
+              -3.168,
+              0.595
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": 2.651,
+            "conditional_ci95": [
+              -0.089,
+              4.351
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": -4.066,
+            "conditional_ci95": [
+              -7.002,
+              -0.194
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "equal_stem": {
+          "gain": {
+            "estimate": -1.411,
+            "conditional_ci95": [
+              -3.419,
+              0.665
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": 2.262,
+            "conditional_ci95": [
+              -0.267,
+              4.039
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": -3.673,
+            "conditional_ci95": [
+              -6.798,
+              0.234
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "augmented_initial_ba": {
+          "gain": {
+            "estimate": -1.432,
+            "conditional_ci95": [
+              -3.165,
+              0.799
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": 3.201,
+            "conditional_ci95": [
+              0.028,
+              5.237
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": -4.633,
+            "conditional_ci95": [
+              -7.198,
+              -0.514
+            ],
+            "valid_bootstraps": 1000
+          }
+        }
+      }
+    },
+    "great_lakes": {
+      "initial_species": 30,
+      "retained_species": 18,
+      "resolved_stems": 22244,
+      "species_plot_rows": 2958,
+      "variants": {
+        "initial_ba": {
+          "gain": {
+            "estimate": -2.15,
+            "conditional_ci95": [
+              -3.725,
+              -0.89
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -1.974,
+            "conditional_ci95": [
+              -4.538,
+              0.722
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": -0.177,
+            "conditional_ci95": [
+              -3.777,
+              3.124
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "equal_stem": {
+          "gain": {
+            "estimate": -2.162,
+            "conditional_ci95": [
+              -3.931,
+              -0.74
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -2.159,
+            "conditional_ci95": [
+              -4.771,
+              0.607
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": -0.002,
+            "conditional_ci95": [
+              -3.91,
+              3.424
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "augmented_initial_ba": {
+          "gain": {
+            "estimate": -1.726,
+            "conditional_ci95": [
+              -3.568,
+              -0.438
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -1.82,
+            "conditional_ci95": [
+              -4.213,
+              1.76
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": 0.095,
+            "conditional_ci95": [
+              -5.045,
+              3.206
+            ],
+            "valid_bootstraps": 1000
+          }
+        }
+      }
+    },
+    "central_hardwoods": {
+      "initial_species": 5,
+      "retained_species": 4,
+      "resolved_stems": 921,
+      "species_plot_rows": 242,
+      "variants": {
+        "initial_ba": {
+          "gain": {
+            "estimate": -0.659,
+            "conditional_ci95": [
+              -5.301,
+              5.799
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": 8.755,
+            "conditional_ci95": [
+              0.426,
+              16.781
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": -9.414,
+            "conditional_ci95": [
+              -20.822,
+              3.682
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "equal_stem": {
+          "gain": {
+            "estimate": -1.606,
+            "conditional_ci95": [
+              -7.15,
+              5.525
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": 8.8,
+            "conditional_ci95": [
+              0.646,
+              18.314
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": -10.406,
+            "conditional_ci95": [
+              -24.404,
+              3.393
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "augmented_initial_ba": {
+          "gain": {
+            "estimate": -2.345,
+            "conditional_ci95": [
+              -9.273,
+              5.644
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": 9.95,
+            "conditional_ci95": [
+              2.986,
+              17.338
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": -12.295,
+            "conditional_ci95": [
+              -24.937,
+              0.213
+            ],
+            "valid_bootstraps": 1000
+          }
+        }
+      }
+    },
+    "southern_uplands": {
+      "initial_species": 13,
+      "retained_species": 4,
+      "resolved_stems": 1546,
+      "species_plot_rows": 306,
+      "variants": {
+        "initial_ba": {
+          "gain": {
+            "estimate": 4.681,
+            "conditional_ci95": [
+              -2.023,
+              11.223
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -8.373,
+            "conditional_ci95": [
+              -15.697,
+              2.192
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": 13.054,
+            "conditional_ci95": [
+              -0.413,
+              24.989
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "equal_stem": {
+          "gain": {
+            "estimate": 4.394,
+            "conditional_ci95": [
+              -3.5,
+              11.825
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -8.769,
+            "conditional_ci95": [
+              -16.447,
+              1.699
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": 13.164,
+            "conditional_ci95": [
+              -1.711,
+              26.245
+            ],
+            "valid_bootstraps": 1000
+          }
+        },
+        "augmented_initial_ba": {
+          "gain": {
+            "estimate": 4.236,
+            "conditional_ci95": [
+              -1.261,
+              11.865
+            ],
+            "valid_bootstraps": 1000
+          },
+          "mortality_loss": {
+            "estimate": -11.235,
+            "conditional_ci95": [
+              -17.083,
+              -1.5
+            ],
+            "valid_bootstraps": 1000
+          },
+          "net": {
+            "estimate": 15.471,
+            "conditional_ci95": [
+              3.342,
+              26.218
+            ],
+            "valid_bootstraps": 1000
+          }
+        }
+      }
+    }
+  },
+  "local_output_bundle": {
+    "name": "284b_crowding_modifier_results_20261202.zip",
+    "sha256": "6a2525dafc9fc80c21c56442d9e74f4fcab951e98402cde16caffc48a3ab78bb",
+    "executed_source_sha256": "8a7f1b99de078da24151c85c36eb059cf90be59138b5489d3b3675d169da6edf",
+    "full_summary_sha256": "aac5449f760b2d13c100bb212bbee4fef44a83272873864b45ce0cf1f6e3a601",
+    "species_contrasts_sha256": "6315581f0eb6945ed83be7be7b0d1bfccd68ade6e300eeda4c3f7942455eea2f",
+    "species_support_sha256": "560fde82576162acbb93628412a5ea41cdf587791a239c0a92794a7db70b5fcf",
+    "note": "Exact executed local source and complete CSV/JSON/log are provided separately in verified ZIP; this repository record contains rounded regional interaction summaries, not a committed copy of the executed script or full raw results."
+  }
+}

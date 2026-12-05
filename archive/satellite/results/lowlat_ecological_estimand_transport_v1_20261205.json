@@ -1,0 +1,1236 @@
+{
+  "run_id": 47420888891,
+  "job_id": 145348812369,
+  "artifact_id": 15888355586,
+  "head_sha": "3c58ab7561d85ec67844b8c069149b1aa20d4007",
+  "schema": "284b.lowlat_ecological_estimand_transport.v1",
+  "target_sha256": "414a99c8e93e01600fcd32785fdab972f6f762eded7f03f7e7b444168d8d654e",
+  "target_cells": 473,
+  "baseline_max_error": 0,
+  "reference_complete": {
+    "cover2000": {
+      "full": 473,
+      "primary": 256,
+      "strict": 35
+    },
+    "change": {
+      "full": 473,
+      "primary": 256,
+      "strict": 35
+    }
+  },
+  "results": {
+    "cover2000": {
+      "main": {
+        "full_reference_cells": 473,
+        "rain_log_sd_full": 2.0396287136366404,
+        "step": 5,
+        "area_weights": false,
+        "stages": {
+          "full": {
+            "cells": 473,
+            "forest_classes": {
+              "sparse": 279,
+              "middle": 128,
+              "rich": 66
+            },
+            "rain_log_min": 0.0780230139619565,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 20.100004463125693,
+            "blocks": 148
+          },
+          "primary": {
+            "cells": 256,
+            "forest_classes": {
+              "middle": 110,
+              "sparse": 91,
+              "rich": 55
+            },
+            "rain_log_min": 3.9719947641363587,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 21.092472523634267,
+            "blocks": 86
+          },
+          "strict": {
+            "cells": 35,
+            "forest_classes": {
+              "sparse": 23,
+              "middle": 9,
+              "rich": 3
+            },
+            "rain_log_min": 4.218550163505628,
+            "rain_log_max": 7.001968730833415,
+            "outcome_sd": 16.916865186053528,
+            "blocks": 22
+          }
+        },
+        "models": {
+          "mean": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 15.218268055368217,
+                  "lo": 12.03638703489536,
+                  "hi": 18.588321367359853
+                },
+                "condition_number": 1
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 24.025035887709837,
+                  "lo": 19.567091242007134,
+                  "hi": 28.57443338092463
+                },
+                "condition_number": 1
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 12.223892381021024,
+                  "lo": 7.0922064390342,
+                  "hi": 19.304807729518654
+                },
+                "condition_number": 1
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 8.80676783234162,
+                "lo": 5.996319916416289,
+                "hi": 11.78166460391184
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": -11.801143506688813,
+                "lo": -17.322380949355946,
+                "hi": -5.763232031407859
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": -2.994375674347193,
+                "lo": -7.966695587970161,
+                "hi": 3.045370023791415
+              }
+            }
+          },
+          "marginal": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 12.418564175093856,
+                  "lo": 10.366014673410396,
+                  "hi": 14.673209493482553
+                },
+                "condition_number": 1.0000000000000009
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 37.98094274744944,
+                  "lo": 29.832532916196055,
+                  "hi": 48.44592023928451
+                },
+                "condition_number": 24.467795388988193
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 40.887506699380594,
+                  "lo": 24.234431548574726,
+                  "hi": 61.12204444854987
+                },
+                "condition_number": 15.557292736878114
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 25.562378572355584,
+                "lo": 18.044903967769898,
+                "hi": 35.20113668236842
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 2.9065639519311546,
+                "lo": -14.18713594520212,
+                "hi": 22.48850059869389
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 28.46894252428674,
+                "lo": 12.012327189348092,
+                "hi": 48.19788196659753
+              }
+            }
+          },
+          "adjusted": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 5.400460867142525,
+                  "lo": 1.5435658749617147,
+                  "hi": 10.167055013766369
+                },
+                "condition_number": 55.82830715768845
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 25.583921088049486,
+                  "lo": 10.928893134611522,
+                  "hi": 38.29901417698833
+                },
+                "condition_number": 575.3893734251801
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 43.329943119496775,
+                  "lo": 28.814204542176164,
+                  "hi": 55.54197655386466
+                },
+                "condition_number": 268.74107319657213
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 20.183460220906962,
+                "lo": 5.941658687024219,
+                "hi": 32.243594362970974
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 17.74602203144729,
+                "lo": -0.3126810686891426,
+                "hi": 35.084920131570954
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 37.92948225235425,
+                "lo": 23.061878467404885,
+                "hi": 50.53410661586571
+              }
+            }
+          }
+        },
+        "max_shift_identity_error": 8.23163759378076e-12,
+        "max_telescope_error": 1.4210854715202004e-14
+      },
+      "10deg": {
+        "full_reference_cells": 473,
+        "rain_log_sd_full": 2.0396287136366404,
+        "step": 10,
+        "area_weights": false,
+        "stages": {
+          "full": {
+            "cells": 473,
+            "forest_classes": {
+              "sparse": 279,
+              "middle": 128,
+              "rich": 66
+            },
+            "rain_log_min": 0.0780230139619565,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 20.100004463125693,
+            "blocks": 49
+          },
+          "primary": {
+            "cells": 256,
+            "forest_classes": {
+              "middle": 110,
+              "sparse": 91,
+              "rich": 55
+            },
+            "rain_log_min": 3.9719947641363587,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 21.092472523634267,
+            "blocks": 32
+          },
+          "strict": {
+            "cells": 35,
+            "forest_classes": {
+              "sparse": 23,
+              "middle": 9,
+              "rich": 3
+            },
+            "rain_log_min": 4.218550163505628,
+            "rain_log_max": 7.001968730833415,
+            "outcome_sd": 16.916865186053528,
+            "blocks": 15
+          }
+        },
+        "models": {
+          "mean": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 15.218268055368217,
+                  "lo": 10.329073963527039,
+                  "hi": 21.173615109957183
+                },
+                "condition_number": 1
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 24.025035887709837,
+                  "lo": 17.486143056725215,
+                  "hi": 30.71637870187049
+                },
+                "condition_number": 1
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 12.223892381021024,
+                  "lo": 7.137518523963926,
+                  "hi": 21.265427244867904
+                },
+                "condition_number": 1
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 8.80676783234162,
+                "lo": 5.308331449850408,
+                "hi": 12.78803942860948
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": -11.801143506688813,
+                "lo": -17.723833675258064,
+                "hi": -4.287674896742441
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": -2.994375674347193,
+                "lo": -8.945779997706165,
+                "hi": 5.264058482923314
+              }
+            }
+          },
+          "marginal": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 12.418564175093856,
+                  "lo": 9.517417386324508,
+                  "hi": 15.983808573089844
+                },
+                "condition_number": 1.0000000000000009
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 37.98094274744944,
+                  "lo": 26.53444348160748,
+                  "hi": 53.08771538555864
+                },
+                "condition_number": 24.467795388988193
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 40.887506699380594,
+                  "lo": 22.685065324054985,
+                  "hi": 65.05130310546896
+                },
+                "condition_number": 15.557292736878114
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 25.562378572355584,
+                "lo": 14.616935693527749,
+                "hi": 39.499219532245256
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 2.9065639519311546,
+                "lo": -17.632760392174188,
+                "hi": 24.56692427852252
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 28.46894252428674,
+                "lo": 10.284650370374923,
+                "hi": 52.85114553078324
+              }
+            }
+          },
+          "adjusted": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 5.400460867142525,
+                  "lo": 0.29495841735365175,
+                  "hi": 12.019806528106612
+                },
+                "condition_number": 55.82830715768845
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 25.583921088049486,
+                  "lo": 5.254467553874534,
+                  "hi": 41.22093442626407
+                },
+                "condition_number": 575.3893734251801
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 43.329943119496775,
+                  "lo": 30.557597254476445,
+                  "hi": 59.643735461720226
+                },
+                "condition_number": 268.74107319657213
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 20.183460220906962,
+                "lo": 1.3565420126083232,
+                "hi": 35.597894207596774
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 17.74602203144729,
+                "lo": -2.485956526185511,
+                "hi": 40.90731065877256
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 37.92948225235425,
+                "lo": 22.150908564189535,
+                "hi": 55.12141848896395
+              }
+            }
+          }
+        },
+        "max_shift_identity_error": 1.2387646464162572e-11,
+        "max_telescope_error": 1.4210854715202004e-14
+      },
+      "area": {
+        "full_reference_cells": 473,
+        "rain_log_sd_full": 2.0396287136366404,
+        "step": 5,
+        "area_weights": true,
+        "stages": {
+          "full": {
+            "cells": 473,
+            "forest_classes": {
+              "sparse": 279,
+              "middle": 128,
+              "rich": 66
+            },
+            "rain_log_min": 0.0780230139619565,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 20.100004463125693,
+            "blocks": 148
+          },
+          "primary": {
+            "cells": 256,
+            "forest_classes": {
+              "middle": 110,
+              "sparse": 91,
+              "rich": 55
+            },
+            "rain_log_min": 3.9719947641363587,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 21.092472523634267,
+            "blocks": 86
+          },
+          "strict": {
+            "cells": 35,
+            "forest_classes": {
+              "sparse": 23,
+              "middle": 9,
+              "rich": 3
+            },
+            "rain_log_min": 4.218550163505628,
+            "rain_log_max": 7.001968730833415,
+            "outcome_sd": 16.916865186053528,
+            "blocks": 22
+          }
+        },
+        "models": {
+          "mean": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 15.56070884319019,
+                  "lo": 12.288663949353447,
+                  "hi": 19.03531995900733
+                },
+                "condition_number": 1
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 24.206128707310295,
+                  "lo": 19.747365407853852,
+                  "hi": 28.87076579656051
+                },
+                "condition_number": 1
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 12.408247273632549,
+                  "lo": 7.177641455260091,
+                  "hi": 19.483006781263033
+                },
+                "condition_number": 1
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 8.645419864120106,
+                "lo": 5.881632496028349,
+                "hi": 11.634664119906187
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": -11.797881433677746,
+                "lo": -17.516429781586766,
+                "hi": -5.650316385466141
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": -3.152461569557641,
+                "lo": -8.263848142745056,
+                "hi": 3.2555719227029667
+              }
+            }
+          },
+          "marginal": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 12.647230836939505,
+                  "lo": 10.522203708040514,
+                  "hi": 14.972303650171433
+                },
+                "condition_number": 1.0522074647630464
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 38.09060745403644,
+                  "lo": 29.76453820771771,
+                  "hi": 48.94081051382981
+                },
+                "condition_number": 24.36991639413489
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 41.29590913155465,
+                  "lo": 24.125359661982603,
+                  "hi": 62.08042564028133
+                },
+                "condition_number": 15.371368327990195
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 25.44337661709693,
+                "lo": 17.878579480699997,
+                "hi": 35.39259571636542
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 3.2053016775182144,
+                "lo": -14.297495089236238,
+                "hi": 23.290396136991774
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 28.648678294615145,
+                "lo": 11.709159074519077,
+                "hi": 49.23240829107754
+              }
+            }
+          },
+          "adjusted": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 5.433440882019887,
+                  "lo": 1.6262897082520198,
+                  "hi": 10.259218245618444
+                },
+                "condition_number": 53.99939203780346
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 25.40513271666462,
+                  "lo": 10.946979948935414,
+                  "hi": 38.19054423608153
+                },
+                "condition_number": 597.4511141235089
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 43.54925597633227,
+                  "lo": 29.13584192409543,
+                  "hi": 55.640588896387904
+                },
+                "condition_number": 269.9005896690719
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 19.971691834644734,
+                "lo": 5.496601508311124,
+                "hi": 32.16554511348522
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 18.144123259667648,
+                "lo": -0.005022653150793348,
+                "hi": 35.98423131276241
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 38.11581509431238,
+                "lo": 23.3033791173067,
+                "hi": 50.54034537190569
+              }
+            }
+          }
+        },
+        "max_shift_identity_error": 8.112621685540944e-12,
+        "max_telescope_error": 1.4210854715202004e-14
+      }
+    },
+    "change": {
+      "main": {
+        "full_reference_cells": 473,
+        "rain_log_sd_full": 2.0396287136366404,
+        "step": 5,
+        "area_weights": false,
+        "stages": {
+          "full": {
+            "cells": 473,
+            "forest_classes": {
+              "sparse": 279,
+              "middle": 128,
+              "rich": 66
+            },
+            "rain_log_min": 0.0780230139619565,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 3.0937713827714615,
+            "blocks": 148
+          },
+          "primary": {
+            "cells": 256,
+            "forest_classes": {
+              "middle": 110,
+              "sparse": 91,
+              "rich": 55
+            },
+            "rain_log_min": 3.9719947641363587,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 3.9054652248247623,
+            "blocks": 86
+          },
+          "strict": {
+            "cells": 35,
+            "forest_classes": {
+              "sparse": 23,
+              "middle": 9,
+              "rich": 3
+            },
+            "rain_log_min": 4.218550163505628,
+            "rain_log_max": 7.001968730833415,
+            "outcome_sd": 2.827325774738555,
+            "blocks": 22
+          }
+        },
+        "models": {
+          "mean": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.30061747820313933,
+                  "lo": -0.10741952041143375,
+                  "hi": 0.7112923215765294
+                },
+                "condition_number": 1
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.48843945448259085,
+                  "lo": -0.2330228946881901,
+                  "hi": 1.162994729008106
+                },
+                "condition_number": 1
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.5197807156696759,
+                  "lo": 0.5316217741457134,
+                  "hi": 2.5535342933677114
+                },
+                "condition_number": 1
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 0.18782197627945152,
+                "lo": -0.1641149672828576,
+                "hi": 0.5150470385358557
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 1.0313412611870851,
+                "lo": -0.1019042634007583,
+                "hi": 2.1501409112836547
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 1.2191632374665367,
+                "lo": 0.17592223932431028,
+                "hi": 2.2461014618042476
+              }
+            }
+          },
+          "marginal": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.21678732686419788,
+                  "lo": -0.07654426809793628,
+                  "hi": 0.5186917879856401
+                },
+                "condition_number": 1.0000000000000009
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.14345661387262942,
+                  "lo": -1.201267023657989,
+                  "hi": 2.0019005858839964
+                },
+                "condition_number": 24.467795388988193
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.1768530626978635,
+                  "lo": -2.0703457126168305,
+                  "hi": 4.684401025309872
+                },
+                "condition_number": 15.557292736878114
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": -0.07333071299156846,
+                "lo": -1.3001550166154436,
+                "hi": 1.6300318430079053
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 1.033396448825234,
+                "lo": -2.28947794063317,
+                "hi": 4.661091385118716
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 0.9600657358336656,
+                "lo": -2.105250849499735,
+                "hi": 4.514758253339486
+              }
+            }
+          },
+          "adjusted": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.3514688571776807,
+                  "lo": 0.667660225872359,
+                  "hi": 2.1455508984367215
+                },
+                "condition_number": 55.82830715768845
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.4439811848968915,
+                  "lo": -2.1077114899477847,
+                  "hi": 5.2331951828443
+                },
+                "condition_number": 575.3893734251801
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": -3.1464098353866063,
+                  "lo": -10.570453867709238,
+                  "hi": 2.629496497601653
+                },
+                "condition_number": 268.74107319657213
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 0.09251232771921081,
+                "lo": -3.3244780211027845,
+                "hi": 3.6657442358289267
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": -4.590391020283498,
+                "lo": -11.623249171052729,
+                "hi": 0.7962535995456582
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": -4.497878692564287,
+                "lo": -11.985921686774885,
+                "hi": 1.2079985939457596
+              }
+            }
+          }
+        },
+        "max_shift_identity_error": 4.973799150320701e-13,
+        "max_telescope_error": 3.552713678800501e-15
+      },
+      "10deg": {
+        "full_reference_cells": 473,
+        "rain_log_sd_full": 2.0396287136366404,
+        "step": 10,
+        "area_weights": false,
+        "stages": {
+          "full": {
+            "cells": 473,
+            "forest_classes": {
+              "sparse": 279,
+              "middle": 128,
+              "rich": 66
+            },
+            "rain_log_min": 0.0780230139619565,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 3.0937713827714615,
+            "blocks": 49
+          },
+          "primary": {
+            "cells": 256,
+            "forest_classes": {
+              "middle": 110,
+              "sparse": 91,
+              "rich": 55
+            },
+            "rain_log_min": 3.9719947641363587,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 3.9054652248247623,
+            "blocks": 32
+          },
+          "strict": {
+            "cells": 35,
+            "forest_classes": {
+              "sparse": 23,
+              "middle": 9,
+              "rich": 3
+            },
+            "rain_log_min": 4.218550163505628,
+            "rain_log_max": 7.001968730833415,
+            "outcome_sd": 2.827325774738555,
+            "blocks": 15
+          }
+        },
+        "models": {
+          "mean": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.30061747820313933,
+                  "lo": -0.2380815503962785,
+                  "hi": 0.8806329094603713
+                },
+                "condition_number": 1
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.48843945448259085,
+                  "lo": -0.4437225489828005,
+                  "hi": 1.4373359215551262
+                },
+                "condition_number": 1
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.5197807156696759,
+                  "lo": 0.6785426191007714,
+                  "hi": 2.224806921336771
+                },
+                "condition_number": 1
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 0.18782197627945152,
+                "lo": -0.2246380811125975,
+                "hi": 0.648180601250903
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 1.0313412611870851,
+                "lo": -0.22239326469210247,
+                "hi": 2.1274038845009673
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 1.2191632374665367,
+                "lo": 0.23748436415131996,
+                "hi": 2.050249609067384
+              }
+            }
+          },
+          "marginal": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.21678732686419788,
+                  "lo": -0.18585039328079728,
+                  "hi": 0.6321116889297502
+                },
+                "condition_number": 1.0000000000000009
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.14345661387262942,
+                  "lo": -1.5983106839109418,
+                  "hi": 2.45243574705704
+                },
+                "condition_number": 24.467795388988193
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.1768530626978635,
+                  "lo": -1.7739455645764102,
+                  "hi": 3.699836738281767
+                },
+                "condition_number": 15.557292736878114
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": -0.07333071299156846,
+                "lo": -1.5917018010542063,
+                "hi": 2.129545931435109
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 1.033396448825234,
+                "lo": -2.5164748136967146,
+                "hi": 3.9459616272502296
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 0.9600657358336656,
+                "lo": -1.9569878078512541,
+                "hi": 3.4313768436263836
+              }
+            }
+          },
+          "adjusted": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.3514688571776807,
+                  "lo": 0.5586424579456,
+                  "hi": 2.2675419314198213
+                },
+                "condition_number": 55.82830715768845
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.4439811848968915,
+                  "lo": -1.7361680832734696,
+                  "hi": 5.742824819938598
+                },
+                "condition_number": 575.3893734251801
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": -3.1464098353866063,
+                  "lo": -12.357893654969226,
+                  "hi": 2.623593265330637
+                },
+                "condition_number": 268.74107319657213
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 0.09251232771921081,
+                "lo": -3.002059692659816,
+                "hi": 4.0223029374259776
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": -4.590391020283498,
+                "lo": -13.54505503881944,
+                "hi": 0.9631250253761775
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": -4.497878692564287,
+                "lo": -13.708643524956,
+                "hi": 1.4215419376823994
+              }
+            }
+          }
+        },
+        "max_shift_identity_error": 5.204725539442734e-13,
+        "max_telescope_error": 3.552713678800501e-15
+      },
+      "area": {
+        "full_reference_cells": 473,
+        "rain_log_sd_full": 2.0396287136366404,
+        "step": 5,
+        "area_weights": true,
+        "stages": {
+          "full": {
+            "cells": 473,
+            "forest_classes": {
+              "sparse": 279,
+              "middle": 128,
+              "rich": 66
+            },
+            "rain_log_min": 0.0780230139619565,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 3.0937713827714615,
+            "blocks": 148
+          },
+          "primary": {
+            "cells": 256,
+            "forest_classes": {
+              "middle": 110,
+              "sparse": 91,
+              "rich": 55
+            },
+            "rain_log_min": 3.9719947641363587,
+            "rain_log_max": 7.694514099946009,
+            "outcome_sd": 3.9054652248247623,
+            "blocks": 86
+          },
+          "strict": {
+            "cells": 35,
+            "forest_classes": {
+              "sparse": 23,
+              "middle": 9,
+              "rich": 3
+            },
+            "rain_log_min": 4.218550163505628,
+            "rain_log_max": 7.001968730833415,
+            "outcome_sd": 2.827325774738555,
+            "blocks": 22
+          }
+        },
+        "models": {
+          "mean": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.25732331381569795,
+                  "lo": -0.16190330977257045,
+                  "hi": 0.6547243886966391
+                },
+                "condition_number": 1
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.409254008437726,
+                  "lo": -0.30184128255475395,
+                  "hi": 1.0769691802263988
+                },
+                "condition_number": 1
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.4938774221226216,
+                  "lo": 0.4869971122466373,
+                  "hi": 2.539363735233178
+                },
+                "condition_number": 1
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 0.15193069462202807,
+                "lo": -0.18957639576587487,
+                "hi": 0.47537861307402823
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 1.0846234136848956,
+                "lo": -0.045739294255311654,
+                "hi": 2.213866218410694
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 1.2365541083069238,
+                "lo": 0.18906427820381427,
+                "hi": 2.26615093015307
+              }
+            }
+          },
+          "marginal": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.18367482460828494,
+                  "lo": -0.11178030718964597,
+                  "hi": 0.482175492408196
+                },
+                "condition_number": 1.0522074647630464
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 0.08267256875779007,
+                  "lo": -1.236896927481266,
+                  "hi": 1.9506068356928634
+                },
+                "condition_number": 24.36991639413489
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.2097818031302954,
+                  "lo": -2.0828540656932524,
+                  "hi": 4.769297561980172
+                },
+                "condition_number": 15.371368327990195
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": -0.10100225585049487,
+                "lo": -1.3374699052874508,
+                "hi": 1.614661045401889
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": 1.1271092343725053,
+                "lo": -2.2041842092693473,
+                "hi": 4.785106341670556
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": 1.0261069785220105,
+                "lo": -2.0620115397665773,
+                "hi": 4.6153522009267425
+              }
+            }
+          },
+          "adjusted": {
+            "stage_estimates": {
+              "full": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.3355082428425618,
+                  "lo": 0.6326998183267505,
+                  "hi": 2.1444482392724242
+                },
+                "condition_number": 53.99939203780346
+              },
+              "primary": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": 1.4944806158973327,
+                  "lo": -2.193597282130376,
+                  "hi": 5.267067228022597
+                },
+                "condition_number": 597.4511141235089
+              },
+              "strict": {
+                "status": "estimated",
+                "estimate": {
+                  "estimate": -3.1841000738175125,
+                  "lo": -10.585841946832177,
+                  "hi": 2.5204734357650276
+                },
+                "condition_number": 269.9005896690719
+              }
+            },
+            "contrasts": {
+              "primary_minus_full": {
+                "status": "estimated",
+                "estimate": 0.15897237305477097,
+                "lo": -3.349565838699946,
+                "hi": 3.8335914019685253
+              },
+              "strict_minus_primary": {
+                "status": "estimated",
+                "estimate": -4.678580689714845,
+                "lo": -11.672919939885002,
+                "hi": 0.6082049813323311
+              },
+              "strict_minus_full": {
+                "status": "estimated",
+                "estimate": -4.519608316660074,
+                "lo": -12.05153756751099,
+                "hi": 1.1874718154895292
+              }
+            }
+          }
+        },
+        "max_shift_identity_error": 5.941913627793838e-13,
+        "max_telescope_error": 3.552713678800501e-15
+      }
+    }
+  },
+  "new_confirmatory_endpoints": 0,
+  "scope": "reference optical forest-cover proxy; fixed nested mask benchmark, no causal or biological-truth interpretation"
+}

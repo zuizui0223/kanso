@@ -1,0 +1,35 @@
+name: Cohort BA current-source sensitivity
+on:
+  push:
+    branches: [analysis/niche-demographic-divergence-20261127]
+    paths: ['scripts/cohort_ba_current_source_sensitivity.py', '.github/workflows/cohort-ba-current-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sensitivity:
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [northeast, appalachia, great_lakes, central_hardwoods, southern_uplands]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas numpy requests rasterio
+      - run: python scripts/cohort_ba_mortality_offset.py --self-test
+      - run: python scripts/cohort_ba_current_source_sensitivity.py --region ${{ matrix.region }} --data build/fia-raw --out build/current-ba-offset
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cohort-ba-current-source-${{ matrix.region }}
+          path: build/current-ba-offset/
+          if-no-files-found: error
+          retention-days: 30

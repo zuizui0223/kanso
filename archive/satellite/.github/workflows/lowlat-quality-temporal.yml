@@ -1,0 +1,96 @@
+name: Low-latitude quality stage decomposition and temporal transfer
+on:
+  push:
+    branches: [analysis/macro-satellite-drought-20261204]
+    paths:
+      - scripts/analyze_lowlat_gate_decomposition_v1.py
+      - scripts/capture_viirs_lowlat_temporal_v1.py
+      - scripts/analyze_viirs_lowlat_temporal_v1.py
+      - .github/workflows/lowlat-quality-temporal.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  decomposition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn
+      - name: Retrieve frozen target and completed AVHRR endpoint
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/target build/avhrr
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15828940077/zip" > target.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15828199186/zip" > avhrr.zip
+          unzip -q target.zip -d build/target
+          unzip -q avhrr.zip -d build/avhrr
+      - run: python scripts/analyze_lowlat_gate_decomposition_v1.py --target build/target --avhrr build/avhrr --out build/results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lowlat-stage-decomposition
+          path: build/results/
+          retention-days: 30
+  viirs:
+    strategy:
+      fail-fast: false
+      matrix:
+        year: [2016, 2017]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn
+      - name: Retrieve unchanged 473-cell target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/target
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15828940077/zip" > target.zip
+          unzip -q target.zip -d build/target
+      - run: python scripts/capture_viirs_lowlat_temporal_v1.py --year ${{ matrix.year }} --target build/target --out build/raw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: viirs-lowlat-${{ matrix.year }}
+          path: build/raw/
+          retention-days: 30
+  temporal:
+    needs: viirs
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn
+      - name: Retrieve exact target and earlier period
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/target build/old
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15828940077/zip" > target.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15828522486/zip" > old.zip
+          unzip -q target.zip -d build/target
+          unzip -q old.zip -d build/old
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: viirs-lowlat-*
+          path: build/input
+      - run: python scripts/analyze_viirs_lowlat_temporal_v1.py --target build/target --input build/input --old build/old --out build/results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lowlat-viirs-temporal-results
+          path: build/results/
+          retention-days: 30

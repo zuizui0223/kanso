@@ -1,0 +1,67 @@
+name: VIIRS independent sensor support
+on:
+  push:
+    branches: [analysis/macro-satellite-drought-20261204]
+    paths:
+      - scripts/capture_viirs_independent_support_v1.py
+      - scripts/analyze_viirs_independent_support_v1.py
+      - .github/workflows/viirs-independent-support.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  capture:
+    strategy:
+      fail-fast: false
+      matrix:
+        year: [2014, 2015]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4
+      - name: Fetch exact prior 182-cell target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15818649841/zip" > target.zip
+      - run: python scripts/capture_viirs_independent_support_v1.py --year ${{ matrix.year }} --target target.zip --out build/viirs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: viirs-${{ matrix.year }}
+          path: build/viirs/
+          if-no-files-found: warn
+          retention-days: 30
+  analysis:
+    needs: capture
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests netCDF4 scipy scikit-learn
+      - name: Fetch exact prior target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15818649841/zip" > target.zip
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: viirs-*
+          path: build/input
+      - run: python scripts/analyze_viirs_independent_support_v1.py --target target.zip --input build/input --out build/results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: viirs-independent-support-results
+          path: build/results/
+          if-no-files-found: warn
+          retention-days: 30

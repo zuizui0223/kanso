@@ -1,0 +1,26 @@
+name: Independent drought demography source capture
+on:
+  push:
+    branches: [analysis/drought-demography-external-20261202]
+    paths: ['scripts/capture_external_drought_v1.py', '.github/workflows/external-drought-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests pandas
+      - run: python scripts/capture_external_drought_v1.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: external-drought-source-v1
+          path: build/drought-external/
+          if-no-files-found: error
+          retention-days: 30

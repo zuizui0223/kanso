@@ -1,0 +1,77 @@
+name: Satellite drought concentration locked regression
+on:
+  push:
+    branches: [analysis/macro-satellite-drought-20261204]
+    paths:
+      - scripts/analyze_satellite_drought_concentration_v1.py
+      - scripts/assemble_pku_ndvi_complete_panel_v1.py
+      - .github/workflows/satellite-drought-concentration.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  locked-analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'numpy>=1.26,<3' 'pandas>=2.2,<3' 'xarray>=2024.6,<2027' netCDF4 cftime
+      - name: Retrieve exact successful source artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/artifacts build/ndvi-panel build/satellite-results
+          for spec in '15802471947 pku-ndvi-1982_1990' '15802502365 pku-ndvi-1991_2000' '15802197539 pku-ndvi-2001_2010' '15802991441 pku-ndvi-2011_2015' '15802881666 mod44b-forest-context' '15670227975 noaa-macro-drought-source'; do
+            read -r id name <<< "$spec"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "build/artifacts/$name.zip"
+            unzip -tq "build/artifacts/$name.zip"
+          done
+      - name: Verify fixed-pixel masks on synthetic arrays
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import numpy as np
+          from assemble_pku_ndvi_complete_panel_v1 import aggregate
+          from analyze_satellite_drought_concentration_v1 import fit
+          import pandas as pd
+          a=np.full((34,18,144,36),65535,dtype=np.uint16)
+          a[:,0,0,:29]=4000
+          a[:,0,1,:29]=4000; a[0,0,1,0]=65535
+          m,n=aggregate(a)
+          assert n[0,0]==29 and np.allclose(m[:,0,0],.5)
+          assert n[0,1]==28 and np.isnan(m[:,0,1]).all()
+          print('SYNTHETIC_MASK_TEST_PASS')
+          from analyze_satellite_drought_concentration_v1 import FEATURES,OUTCOMES
+          rng=np.random.default_rng(42); rows=[]
+          for cell in range(45):
+              for k in range(8):
+                  r=dict(zip(FEATURES,rng.normal(size=len(FEATURES))))
+                  d=2*r['sA']+rng.normal(scale=.01); p=-4*r['sA']+rng.normal(scale=.01); b=rng.normal(scale=.01)
+                  r.update(dict(zip(OUTCOMES,[d,p,b,p-d,d-b,p-b,d,p,b,p,p])))
+                  r.update(cell=cell,year=1985+k,H=k%2,lat=31.25+5*(cell//9),lon=-171.25+10*(cell%9))
+                  rows.append(r)
+          out=fit(pd.DataFrame(rows))
+          assert out['status']=='estimated'
+          assert abs(out['parameters']['D']['estimate']-2)<.02
+          assert abs(out['parameters']['P']['estimate']+4)<.02
+          print('SYNTHETIC_WLS_TEST_PASS')
+          PY
+      - name: Verify complete 34-year fixed-pixel panel
+        run: python scripts/assemble_pku_ndvi_complete_panel_v1.py --artifact-dir build/artifacts --out build/ndvi-panel
+      - name: Reconstruct prior eligibility then fit frozen contrasts
+        run: python scripts/analyze_satellite_drought_concentration_v1.py --artifacts build/artifacts --panel build/ndvi-panel/annual_ndvi_panel.npz --out build/satellite-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: satellite-concentration-locked-results
+          path: |
+            build/ndvi-panel/
+            build/satellite-results/
+          if-no-files-found: warn
+          retention-days: 30

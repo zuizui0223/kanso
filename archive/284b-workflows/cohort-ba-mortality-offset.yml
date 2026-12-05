@@ -1,0 +1,35 @@
+name: Cohort basal area mortality offset
+on:
+  push:
+    branches: [analysis/niche-demographic-divergence-20261127]
+    paths: ['scripts/cohort_ba_mortality_offset.py', '.github/workflows/cohort-ba-mortality-offset.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  decompose:
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [northeast, appalachia, great_lakes, central_hardwoods, southern_uplands]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas numpy requests rasterio
+      - run: python scripts/cohort_ba_mortality_offset.py --self-test
+      - run: python scripts/cohort_ba_mortality_offset.py --region ${{ matrix.region }} --data build/fia-raw --out build/cohort-ba-offset
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cohort-ba-mortality-offset-${{ matrix.region }}
+          path: build/cohort-ba-offset/
+          if-no-files-found: warn
+          retention-days: 30

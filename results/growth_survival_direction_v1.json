@@ -1,0 +1,1983 @@
+{
+  "schema": "284b.growth_survival_direction_receipt.v1",
+  "status": "completed_exploratory_direction_transport",
+  "run_id": 46441837351,
+  "execution_commit": "867b08a4f524d134c1f8bb4bfe4dba6bd1caacdd",
+  "completed_regions": 5,
+  "expected_regions": 5,
+  "new_confirmatory_endpoints": 0,
+  "github_artifact_digests_reported_not_independently_verified": true,
+  "totals": {
+    "baseline_trees": 238821,
+    "known_primary": 237246,
+    "measured_survivor": 211026,
+    "known_shrunk": 33,
+    "explicit_dead": 26187,
+    "explicit_removed": 0,
+    "unresolved_excluding_removed": 1575,
+    "evaluation_plots": 6469
+  },
+  "jobs": [
+    {
+      "id": 141928665115,
+      "name": "paired (southern_uplands)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 141928665390,
+      "name": "paired (northeast)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 141928665408,
+      "name": "paired (appalachia)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 141928665500,
+      "name": "paired (great_lakes)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 141928665552,
+      "name": "paired (central_hardwoods)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "regions": {
+    "southern_uplands": {
+      "job_id": 141928665115,
+      "artifact_id": 15390460797,
+      "artifact_sha256": "sha256:d10874af5b385a58e053185b05ca3317687e3576b6d148ebd300b1b70529e3a0",
+      "summary": {
+        "schema": "284b.growth_survival_direction.v1",
+        "region": "southern_uplands",
+        "source_hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "KY",
+            "design_visits": 7876,
+            "complete_area_visits": 3305,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 590,
+            "evaluation_plots": 126,
+            "baseline_trees": 3799,
+            "known_primary": 3714,
+            "measured_survivor": 3245,
+            "known_shrunk": 1,
+            "explicit_dead": 468,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 85
+          },
+          {
+            "state": "TN",
+            "design_visits": 9682,
+            "complete_area_visits": 4435,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 804,
+            "evaluation_plots": 256,
+            "baseline_trees": 8064,
+            "known_primary": 7987,
+            "measured_survivor": 7044,
+            "known_shrunk": 3,
+            "explicit_dead": 940,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 77
+          },
+          {
+            "state": "NC",
+            "design_visits": 12143,
+            "complete_area_visits": 4500,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 744,
+            "evaluation_plots": 357,
+            "baseline_trees": 13308,
+            "known_primary": 13035,
+            "measured_survivor": 11623,
+            "known_shrunk": 3,
+            "explicit_dead": 1409,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 273
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "baseline_stems": 25171,
+        "baseline_plots": 736,
+        "baseline_species": 119,
+        "direction_blocks": 26,
+        "validation_blocks": 26,
+        "paired_species": 1,
+        "paired_species_codes": [
+          "316"
+        ],
+        "support_failures": [
+          {
+            "sp": "316",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 95,
+              "plots": 68,
+              "blocks": 19,
+              "MAT_range": 7.0248212814331055
+            },
+            "validation": {
+              "n": 76,
+              "plots": 40,
+              "blocks": 14,
+              "MAT_range": 4.3010101318359375
+            }
+          }
+        ],
+        "stages": {
+          "early": {
+            "status": "evaluated",
+            "species": 1,
+            "stems_direction": 359,
+            "stems_validation": 303,
+            "warm_direction_species": 1,
+            "growth_direction_agrees": 1,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.17443250512096853,
+                "conditional_ci95": [
+                  -0.3014324788364612,
+                  0.33517459528895066
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 222
+              },
+              "survival": {
+                "estimate": -0.06091352856382189,
+                "conditional_ci95": [
+                  -0.16001054968996978,
+                  0.24570657759797232
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 301,
+                "mean_all_eligible_bounds": [
+                  -0.06445892904311183,
+                  -0.061074054519183095
+                ]
+              },
+              "joint_success": {
+                "estimate": 0.09331950168887135,
+                "conditional_ci95": [
+                  -0.26484739112006017,
+                  0.23603764206221706
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 301,
+                "mean_all_eligible_bounds": [
+                  0.0891909377135272,
+                  0.09257581223745592
+                ]
+              },
+              "retention": {
+                "estimate": -0.06091352856382189,
+                "conditional_ci95": [
+                  -0.16001054968996978,
+                  0.24570657759797232
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 301
+              },
+              "joint_retention": {
+                "estimate": 0.09331950168887135,
+                "conditional_ci95": [
+                  -0.26484739112006017,
+                  0.23603764206221706
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 301
+              },
+              "growth_annual": {
+                "estimate": 0.010019413151676359,
+                "conditional_ci95": [
+                  -0.01656804952008807,
+                  0.021788105052806744
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 222
+              },
+              "survivor_ba_ratio": {
+                "estimate": 0.17956618957575493,
+                "conditional_ci95": [
+                  -0.4549750278375371,
+                  0.3868193313391036
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 222
+              },
+              "joint_live_ba_ratio": {
+                "estimate": 0.01822119748611782,
+                "conditional_ci95": [
+                  -0.2669906699039137,
+                  0.25520665586006647
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 301
+              }
+            }
+          },
+          "late": {
+            "status": "unresolved_no_paired_species"
+          },
+          "adult": {
+            "status": "evaluated",
+            "species": 1,
+            "stems_direction": 1489,
+            "stems_validation": 730,
+            "warm_direction_species": 1,
+            "growth_direction_agrees": 1,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.1287914005299125,
+                "conditional_ci95": [
+                  -0.004290195235077052,
+                  0.27579985155058145
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 627
+              },
+              "survival": {
+                "estimate": -0.135333613297063,
+                "conditional_ci95": [
+                  -0.2589438463531087,
+                  -0.0721275955926226
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 726,
+                "mean_all_eligible_bounds": [
+                  -0.1380417772026091,
+                  -0.13511486839274545
+                ]
+              },
+              "joint_success": {
+                "estimate": 0.09653165300629163,
+                "conditional_ci95": [
+                  -0.03183682591320784,
+                  0.20071957853506278
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 726,
+                "mean_all_eligible_bounds": [
+                  0.09591104777447201,
+                  0.09883795658433565
+                ]
+              },
+              "retention": {
+                "estimate": -0.135333613297063,
+                "conditional_ci95": [
+                  -0.2589438463531087,
+                  -0.0721275955926226
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 726
+              },
+              "joint_retention": {
+                "estimate": 0.09653165300629163,
+                "conditional_ci95": [
+                  -0.03183682591320784,
+                  0.20071957853506278
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 726
+              },
+              "growth_annual": {
+                "estimate": 0.003957391764291003,
+                "conditional_ci95": [
+                  -0.00026926057126209834,
+                  0.007905731269948165
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 627
+              },
+              "survivor_ba_ratio": {
+                "estimate": 0.0612626058149386,
+                "conditional_ci95": [
+                  0.006570468946757445,
+                  0.11815257046605313
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 627
+              },
+              "joint_live_ba_ratio": {
+                "estimate": -0.1006189259820438,
+                "conditional_ci95": [
+                  -0.24484820509326888,
+                  -0.01735311767733928
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 726
+              }
+            }
+          }
+        },
+        "adult_minus_early": {
+          "growth_success": {
+            "estimate": -0.045641104591056025,
+            "conditional_ci95": [
+              -0.21168730290256438,
+              0.5303947505967228
+            ],
+            "valid_bootstraps": 500
+          },
+          "survival": {
+            "estimate": -0.0744200847332411,
+            "conditional_ci95": [
+              -0.4888799391022597,
+              0.04028399180297307
+            ],
+            "valid_bootstraps": 500
+          },
+          "joint_success": {
+            "estimate": 0.003212151317420281,
+            "conditional_ci95": [
+              -0.14490135430949744,
+              0.3839005456463632
+            ],
+            "valid_bootstraps": 500
+          }
+        },
+        "same_thermal_direction_species": 1,
+        "status": "evaluated"
+      }
+    },
+    "northeast": {
+      "job_id": 141928665390,
+      "artifact_id": 15388964722,
+      "artifact_sha256": "sha256:32273b98af017f4d48087af351e805392d42dc0ebbdfc7b0ae9bc8739e7bf1ef",
+      "summary": {
+        "schema": "284b.growth_survival_direction.v1",
+        "region": "northeast",
+        "source_hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "ME",
+            "design_visits": 13217,
+            "complete_area_visits": 7945,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 1065,
+            "evaluation_plots": 854,
+            "baseline_trees": 41719,
+            "known_primary": 41632,
+            "measured_survivor": 37609,
+            "known_shrunk": 6,
+            "explicit_dead": 4017,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 87
+          },
+          {
+            "state": "NH",
+            "design_visits": 3135,
+            "complete_area_visits": 2065,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 302,
+            "evaluation_plots": 233,
+            "baseline_trees": 10783,
+            "known_primary": 10769,
+            "measured_survivor": 9529,
+            "known_shrunk": 0,
+            "explicit_dead": 1240,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 14
+          },
+          {
+            "state": "VT",
+            "design_visits": 2967,
+            "complete_area_visits": 1950,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 298,
+            "evaluation_plots": 220,
+            "baseline_trees": 8438,
+            "known_primary": 8380,
+            "measured_survivor": 7303,
+            "known_shrunk": 1,
+            "explicit_dead": 1076,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 58
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "baseline_stems": 60940,
+        "baseline_plots": 1305,
+        "baseline_species": 54,
+        "direction_blocks": 10,
+        "validation_blocks": 18,
+        "paired_species": 10,
+        "paired_species_codes": [
+          "12",
+          "241",
+          "261",
+          "316",
+          "318",
+          "371",
+          "375",
+          "531",
+          "95",
+          "97"
+        ],
+        "support_failures": [
+          {
+            "sp": "241",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 38,
+              "plots": 20,
+              "blocks": 4,
+              "MAT_range": 3.254124641418457
+            },
+            "validation": {
+              "n": 52,
+              "plots": 34,
+              "blocks": 7,
+              "MAT_range": 3.8507707118988037
+            }
+          },
+          {
+            "sp": "261",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 34,
+              "plots": 22,
+              "blocks": 6,
+              "MAT_range": 2.454864501953125
+            },
+            "validation": {
+              "n": 64,
+              "plots": 40,
+              "blocks": 9,
+              "MAT_range": 2.4834060668945312
+            }
+          },
+          {
+            "sp": "318",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 40,
+              "plots": 28,
+              "blocks": 7,
+              "MAT_range": 4.664739608764648
+            },
+            "validation": {
+              "n": 104,
+              "plots": 80,
+              "blocks": 14,
+              "MAT_range": 5.008978843688965
+            }
+          },
+          {
+            "sp": "371",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 63,
+              "plots": 42,
+              "blocks": 9,
+              "MAT_range": 4.822906255722046
+            },
+            "validation": {
+              "n": 143,
+              "plots": 99,
+              "blocks": 15,
+              "MAT_range": 6.269718408584595
+            }
+          },
+          {
+            "sp": "375",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 70,
+              "plots": 44,
+              "blocks": 8,
+              "MAT_range": 4.477697849273682
+            },
+            "validation": {
+              "n": 138,
+              "plots": 89,
+              "blocks": 10,
+              "MAT_range": 5.340083360671997
+            }
+          },
+          {
+            "sp": "95",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 32,
+              "plots": 18,
+              "blocks": 4,
+              "MAT_range": 3.3290624618530273
+            },
+            "validation": {
+              "n": 88,
+              "plots": 22,
+              "blocks": 6,
+              "MAT_range": 3.270385503768921
+            }
+          }
+        ],
+        "stages": {
+          "early": {
+            "status": "evaluated",
+            "species": 10,
+            "stems_direction": 4841,
+            "stems_validation": 7840,
+            "warm_direction_species": 3,
+            "growth_direction_agrees": 8,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.09293052339948894,
+                "conditional_ci95": [
+                  0.03694678957694094,
+                  0.2838902149114204
+                ],
+                "valid_bootstraps": 413,
+                "species": 10,
+                "resolved_validation_stems": 6537
+              },
+              "survival": {
+                "estimate": 0.024682967388643267,
+                "conditional_ci95": [
+                  -0.08649951790368553,
+                  0.17760149702047134
+                ],
+                "valid_bootstraps": 413,
+                "species": 10,
+                "resolved_validation_stems": 7822,
+                "mean_all_eligible_bounds": [
+                  0.02002945314876886,
+                  0.026206067678452138
+                ]
+              },
+              "joint_success": {
+                "estimate": 0.10392463318331349,
+                "conditional_ci95": [
+                  0.05619514886276032,
+                  0.24545274060676048
+                ],
+                "valid_bootstraps": 413,
+                "species": 10,
+                "resolved_validation_stems": 7822,
+                "mean_all_eligible_bounds": [
+                  0.1016257627000475,
+                  0.10780237722973081
+                ]
+              },
+              "retention": {
+                "estimate": 0.024682967388643267,
+                "conditional_ci95": [
+                  -0.08649951790368553,
+                  0.17760149702047134
+                ],
+                "valid_bootstraps": 413,
+                "species": 10,
+                "resolved_validation_stems": 7822
+              },
+              "joint_retention": {
+                "estimate": 0.10392463318331349,
+                "conditional_ci95": [
+                  0.05619514886276032,
+                  0.24545274060676048
+                ],
+                "valid_bootstraps": 413,
+                "species": 10,
+                "resolved_validation_stems": 7822
+              },
+              "growth_annual": {
+                "estimate": 0.004894001051678968,
+                "conditional_ci95": [
+                  -0.08108207896817796,
+                  0.010622604173472976
+                ],
+                "valid_bootstraps": 413,
+                "species": 10,
+                "resolved_validation_stems": 6534
+              },
+              "survivor_ba_ratio": {
+                "estimate": 0.08470025698168629,
+                "conditional_ci95": [
+                  -1.700410703516066,
+                  0.23123795918917778
+                ],
+                "valid_bootstraps": 413,
+                "species": 10,
+                "resolved_validation_stems": 6534
+              },
+              "joint_live_ba_ratio": {
+                "estimate": 0.11489890598960337,
+                "conditional_ci95": [
+                  -1.831075997313767,
+                  0.3582292325615658
+                ],
+                "valid_bootstraps": 413,
+                "species": 10,
+                "resolved_validation_stems": 7819
+              }
+            }
+          },
+          "late": {
+            "status": "evaluated",
+            "species": 4,
+            "stems_direction": 918,
+            "stems_validation": 1519,
+            "warm_direction_species": 2,
+            "growth_direction_agrees": 2,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.02020588048009297,
+                "conditional_ci95": [
+                  -0.026804824614722913,
+                  0.10847776171023844
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 1396
+              },
+              "survival": {
+                "estimate": -0.06734692015421032,
+                "conditional_ci95": [
+                  -0.13008142087000613,
+                  -0.0356075952939243
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 1519,
+                "mean_all_eligible_bounds": [
+                  -0.0673469201541879,
+                  -0.0673469201541879
+                ]
+              },
+              "joint_success": {
+                "estimate": -0.007593638981213952,
+                "conditional_ci95": [
+                  -0.055384308850557576,
+                  0.05611336695663306
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 1519,
+                "mean_all_eligible_bounds": [
+                  -0.0075936389811998815,
+                  -0.0075936389811998815
+                ]
+              },
+              "retention": {
+                "estimate": -0.06734692015421032,
+                "conditional_ci95": [
+                  -0.13008142087000613,
+                  -0.0356075952939243
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 1519
+              },
+              "joint_retention": {
+                "estimate": -0.007593638981213952,
+                "conditional_ci95": [
+                  -0.055384308850557576,
+                  0.05611336695663306
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 1519
+              },
+              "growth_annual": {
+                "estimate": -0.00007108615079901877,
+                "conditional_ci95": [
+                  -0.0011450070329747902,
+                  0.0031462779648875755
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 1396
+              },
+              "survivor_ba_ratio": {
+                "estimate": 0.0013110691806466953,
+                "conditional_ci95": [
+                  -0.01695761045437268,
+                  0.0455489651815599
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 1396
+              },
+              "joint_live_ba_ratio": {
+                "estimate": -0.08228144595278479,
+                "conditional_ci95": [
+                  -0.14762415072352109,
+                  -0.03131756759643421
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 1519
+              }
+            }
+          },
+          "adult": {
+            "status": "evaluated",
+            "species": 10,
+            "stems_direction": 12601,
+            "stems_validation": 22247,
+            "warm_direction_species": 4,
+            "growth_direction_agrees": 7,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.03497526464529245,
+                "conditional_ci95": [
+                  0.006199560328810387,
+                  0.0770457012452788
+                ],
+                "valid_bootstraps": 474,
+                "species": 10,
+                "resolved_validation_stems": 20458
+              },
+              "survival": {
+                "estimate": 0.0018577934351004118,
+                "conditional_ci95": [
+                  -0.014639922255902783,
+                  0.2587529466592556
+                ],
+                "valid_bootstraps": 477,
+                "species": 10,
+                "resolved_validation_stems": 22219,
+                "mean_all_eligible_bounds": [
+                  -0.00021544358762825045,
+                  0.0029294205839994663
+                ]
+              },
+              "joint_success": {
+                "estimate": 0.03080914432188716,
+                "conditional_ci95": [
+                  0.004546839038192575,
+                  0.08189994089910686
+                ],
+                "valid_bootstraps": 477,
+                "species": 10,
+                "resolved_validation_stems": 22219,
+                "mean_all_eligible_bounds": [
+                  0.02907486227634847,
+                  0.03221972644797619
+                ]
+              },
+              "retention": {
+                "estimate": 0.0018577934351004118,
+                "conditional_ci95": [
+                  -0.014639922255902783,
+                  0.2587529466592556
+                ],
+                "valid_bootstraps": 477,
+                "species": 10,
+                "resolved_validation_stems": 22219
+              },
+              "joint_retention": {
+                "estimate": 0.03080914432188716,
+                "conditional_ci95": [
+                  0.004546839038192575,
+                  0.08189994089910686
+                ],
+                "valid_bootstraps": 477,
+                "species": 10,
+                "resolved_validation_stems": 22219
+              },
+              "growth_annual": {
+                "estimate": 0.001201447005100315,
+                "conditional_ci95": [
+                  0.000240116915642004,
+                  0.00434280414336041
+                ],
+                "valid_bootstraps": 474,
+                "species": 10,
+                "resolved_validation_stems": 20455
+              },
+              "survivor_ba_ratio": {
+                "estimate": 0.015287145633169772,
+                "conditional_ci95": [
+                  0.002643552373563932,
+                  0.05492638857426026
+                ],
+                "valid_bootstraps": 474,
+                "species": 10,
+                "resolved_validation_stems": 20455
+              },
+              "joint_live_ba_ratio": {
+                "estimate": 0.015073788435412785,
+                "conditional_ci95": [
+                  -0.0071228625785778625,
+                  0.29043733541520644
+                ],
+                "valid_bootstraps": 477,
+                "species": 10,
+                "resolved_validation_stems": 22216
+              }
+            }
+          }
+        },
+        "adult_minus_early": {
+          "growth_success": {
+            "estimate": -0.05795525875419649,
+            "conditional_ci95": [
+              -0.26891137747475835,
+              0.01994839113954799
+            ],
+            "valid_bootstraps": 413
+          },
+          "survival": {
+            "estimate": -0.022825173953542856,
+            "conditional_ci95": [
+              -0.13381307128461178,
+              0.08548920475912827
+            ],
+            "valid_bootstraps": 413
+          },
+          "joint_success": {
+            "estimate": -0.07311548886142631,
+            "conditional_ci95": [
+              -0.19857559295829977,
+              -0.009408355146862696
+            ],
+            "valid_bootstraps": 413
+          }
+        },
+        "same_thermal_direction_species": 9,
+        "status": "evaluated"
+      }
+    },
+    "appalachia": {
+      "job_id": 141928665408,
+      "artifact_id": 15390815372,
+      "artifact_sha256": "sha256:9f47b5d6243d5cf8d33a96e36132a7c9f7fdeeb62fce6180d20d2c1184890567",
+      "summary": {
+        "schema": "284b.growth_survival_direction.v1",
+        "region": "appalachia",
+        "source_hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "PA",
+            "design_visits": 10260,
+            "complete_area_visits": 5082,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 845,
+            "evaluation_plots": 470,
+            "baseline_trees": 14873,
+            "known_primary": 14793,
+            "measured_survivor": 12939,
+            "known_shrunk": 1,
+            "explicit_dead": 1853,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 80
+          },
+          {
+            "state": "WV",
+            "design_visits": 6158,
+            "complete_area_visits": 3444,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 604,
+            "evaluation_plots": 355,
+            "baseline_trees": 11579,
+            "known_primary": 11506,
+            "measured_survivor": 10386,
+            "known_shrunk": 0,
+            "explicit_dead": 1120,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 73
+          },
+          {
+            "state": "VA",
+            "design_visits": 13213,
+            "complete_area_visits": 6414,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 904,
+            "evaluation_plots": 664,
+            "baseline_trees": 23173,
+            "known_primary": 22973,
+            "measured_survivor": 20929,
+            "known_shrunk": 6,
+            "explicit_dead": 2038,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 200
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "baseline_stems": 49625,
+        "baseline_plots": 1488,
+        "baseline_species": 118,
+        "direction_blocks": 20,
+        "validation_blocks": 24,
+        "paired_species": 4,
+        "paired_species_codes": [
+          "316",
+          "372",
+          "531",
+          "693"
+        ],
+        "support_failures": [
+          {
+            "sp": "372",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 76,
+              "plots": 52,
+              "blocks": 13,
+              "MAT_range": 5.211167335510254
+            },
+            "validation": {
+              "n": 43,
+              "plots": 29,
+              "blocks": 10,
+              "MAT_range": 5.144927024841309
+            }
+          },
+          {
+            "sp": "531",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 109,
+              "plots": 77,
+              "blocks": 12,
+              "MAT_range": 6.869385719299316
+            },
+            "validation": {
+              "n": 24,
+              "plots": 18,
+              "blocks": 13,
+              "MAT_range": 7.72809362411499
+            }
+          },
+          {
+            "sp": "693",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 64,
+              "plots": 46,
+              "blocks": 16,
+              "MAT_range": 5.609714508056641
+            },
+            "validation": {
+              "n": 52,
+              "plots": 36,
+              "blocks": 12,
+              "MAT_range": 6.717155933380127
+            }
+          }
+        ],
+        "stages": {
+          "early": {
+            "status": "evaluated",
+            "species": 4,
+            "stems_direction": 1315,
+            "stems_validation": 915,
+            "warm_direction_species": 3,
+            "growth_direction_agrees": 3,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.08684084064905441,
+                "conditional_ci95": [
+                  -0.09777745537965236,
+                  0.3665484156185785
+                ],
+                "valid_bootstraps": 497,
+                "species": 4,
+                "resolved_validation_stems": 720
+              },
+              "survival": {
+                "estimate": -0.10902204956354349,
+                "conditional_ci95": [
+                  -0.23816627748170324,
+                  -0.025239792514821852
+                ],
+                "valid_bootstraps": 499,
+                "species": 4,
+                "resolved_validation_stems": 906,
+                "mean_all_eligible_bounds": [
+                  -0.107238836769696,
+                  -0.08175629278688684
+                ]
+              },
+              "joint_success": {
+                "estimate": 0.006098248767228854,
+                "conditional_ci95": [
+                  -0.12387690241044284,
+                  0.22552403699225948
+                ],
+                "valid_bootstraps": 499,
+                "species": 4,
+                "resolved_validation_stems": 906,
+                "mean_all_eligible_bounds": [
+                  -0.008636049535907908,
+                  0.016846494446901224
+                ]
+              },
+              "retention": {
+                "estimate": -0.10902204956354349,
+                "conditional_ci95": [
+                  -0.23816627748170324,
+                  -0.025239792514821852
+                ],
+                "valid_bootstraps": 499,
+                "species": 4,
+                "resolved_validation_stems": 906
+              },
+              "joint_retention": {
+                "estimate": 0.006098248767228854,
+                "conditional_ci95": [
+                  -0.12387690241044284,
+                  0.22552403699225948
+                ],
+                "valid_bootstraps": 499,
+                "species": 4,
+                "resolved_validation_stems": 906
+              },
+              "growth_annual": {
+                "estimate": -0.004947052394592825,
+                "conditional_ci95": [
+                  -0.01714230441132909,
+                  0.01188861504374075
+                ],
+                "valid_bootstraps": 497,
+                "species": 4,
+                "resolved_validation_stems": 720
+              },
+              "survivor_ba_ratio": {
+                "estimate": -0.33708366810019585,
+                "conditional_ci95": [
+                  -0.8288239747157821,
+                  0.22550649308183784
+                ],
+                "valid_bootstraps": 497,
+                "species": 4,
+                "resolved_validation_stems": 720
+              },
+              "joint_live_ba_ratio": {
+                "estimate": -0.3847639407071354,
+                "conditional_ci95": [
+                  -0.8098583877466836,
+                  0.06369033911767907
+                ],
+                "valid_bootstraps": 499,
+                "species": 4,
+                "resolved_validation_stems": 906
+              }
+            }
+          },
+          "late": {
+            "status": "evaluated",
+            "species": 1,
+            "stems_direction": 204,
+            "stems_validation": 142,
+            "warm_direction_species": 1,
+            "growth_direction_agrees": 1,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.03305799361107231,
+                "conditional_ci95": [
+                  -0.13046251549545926,
+                  0.1807930035767681
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 123
+              },
+              "survival": {
+                "estimate": -0.047241087804176116,
+                "conditional_ci95": [
+                  -0.14535958813568967,
+                  0.07752655177146564
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 142,
+                "mean_all_eligible_bounds": [
+                  -0.047241087804114304,
+                  -0.047241087804114304
+                ]
+              },
+              "joint_success": {
+                "estimate": 0.027504238907257988,
+                "conditional_ci95": [
+                  -0.12314732735131849,
+                  0.175904507826017
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 142,
+                "mean_all_eligible_bounds": [
+                  0.027504238907252447,
+                  0.027504238907252447
+                ]
+              },
+              "retention": {
+                "estimate": -0.047241087804176116,
+                "conditional_ci95": [
+                  -0.14535958813568967,
+                  0.07752655177146564
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 142
+              },
+              "joint_retention": {
+                "estimate": 0.027504238907257988,
+                "conditional_ci95": [
+                  -0.12314732735131849,
+                  0.175904507826017
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 142
+              },
+              "growth_annual": {
+                "estimate": 0.002122958076451377,
+                "conditional_ci95": [
+                  -0.005005065884024029,
+                  0.00693439898512354
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 123
+              },
+              "survivor_ba_ratio": {
+                "estimate": 0.03731783661907743,
+                "conditional_ci95": [
+                  -0.05695642221873576,
+                  0.10717287300953633
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 123
+              },
+              "joint_live_ba_ratio": {
+                "estimate": -0.01651935153044225,
+                "conditional_ci95": [
+                  -0.17055471437219738,
+                  0.15228658012746543
+                ],
+                "valid_bootstraps": 500,
+                "species": 1,
+                "resolved_validation_stems": 142
+              }
+            }
+          },
+          "adult": {
+            "status": "evaluated",
+            "species": 4,
+            "stems_direction": 6557,
+            "stems_validation": 3617,
+            "warm_direction_species": 2,
+            "growth_direction_agrees": 3,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.023524565918444283,
+                "conditional_ci95": [
+                  -0.025708441206308493,
+                  0.09262845471152324
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 3429
+              },
+              "survival": {
+                "estimate": 0.015541302795193316,
+                "conditional_ci95": [
+                  -0.009707119108416738,
+                  0.036208098860154865
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 3612,
+                "mean_all_eligible_bounds": [
+                  0.012972760707777111,
+                  0.020457611072419786
+                ]
+              },
+              "joint_success": {
+                "estimate": 0.023929796094688288,
+                "conditional_ci95": [
+                  -0.02659383273104944,
+                  0.09519568246503136
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 3612,
+                "mean_all_eligible_bounds": [
+                  0.018494348263470607,
+                  0.025979198628113286
+                ]
+              },
+              "retention": {
+                "estimate": 0.015541302795193316,
+                "conditional_ci95": [
+                  -0.009707119108416738,
+                  0.036208098860154865
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 3612
+              },
+              "joint_retention": {
+                "estimate": 0.023929796094688288,
+                "conditional_ci95": [
+                  -0.02659383273104944,
+                  0.09519568246503136
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 3612
+              },
+              "growth_annual": {
+                "estimate": 0.0009155322875549412,
+                "conditional_ci95": [
+                  -0.0006866638797122749,
+                  0.002594970503677156
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 3428
+              },
+              "survivor_ba_ratio": {
+                "estimate": 0.012108828572778268,
+                "conditional_ci95": [
+                  -0.009024795654614916,
+                  0.03789334479176994
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 3428
+              },
+              "joint_live_ba_ratio": {
+                "estimate": 0.029603887491431797,
+                "conditional_ci95": [
+                  -0.00831656619572346,
+                  0.06453219861375249
+                ],
+                "valid_bootstraps": 500,
+                "species": 4,
+                "resolved_validation_stems": 3611
+              }
+            }
+          }
+        },
+        "adult_minus_early": {
+          "growth_success": {
+            "estimate": -0.06331627473061013,
+            "conditional_ci95": [
+              -0.34217230026850814,
+              0.11187439614796173
+            ],
+            "valid_bootstraps": 497
+          },
+          "survival": {
+            "estimate": 0.1245633523587368,
+            "conditional_ci95": [
+              0.037033334797796316,
+              0.2689432109866939
+            ],
+            "valid_bootstraps": 499
+          },
+          "joint_success": {
+            "estimate": 0.017831547327459445,
+            "conditional_ci95": [
+              -0.17921842401785418,
+              0.1497731283796355
+            ],
+            "valid_bootstraps": 499
+          }
+        },
+        "same_thermal_direction_species": 3,
+        "status": "evaluated"
+      }
+    },
+    "central_hardwoods": {
+      "job_id": 141928665552,
+      "artifact_id": 15389169321,
+      "artifact_sha256": "sha256:33704a9e3e82a53f7779480715cdbaff39849bad2bdf9c17d4f7bf5041b9102b",
+      "summary": {
+        "schema": "284b.growth_survival_direction.v1",
+        "region": "central_hardwoods",
+        "source_hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "OH",
+            "design_visits": 5007,
+            "complete_area_visits": 1756,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 326,
+            "evaluation_plots": 135,
+            "baseline_trees": 3803,
+            "known_primary": 3782,
+            "measured_survivor": 3261,
+            "known_shrunk": 0,
+            "explicit_dead": 521,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 21
+          },
+          {
+            "state": "IN",
+            "design_visits": 4721,
+            "complete_area_visits": 1655,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 405,
+            "evaluation_plots": 90,
+            "baseline_trees": 2156,
+            "known_primary": 2146,
+            "measured_survivor": 1871,
+            "known_shrunk": 1,
+            "explicit_dead": 274,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 10
+          },
+          {
+            "state": "IL",
+            "design_visits": 3330,
+            "complete_area_visits": 1218,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 226,
+            "evaluation_plots": 109,
+            "baseline_trees": 2782,
+            "known_primary": 2761,
+            "measured_survivor": 2362,
+            "known_shrunk": 2,
+            "explicit_dead": 397,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 21
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "baseline_stems": 8741,
+        "baseline_plots": 334,
+        "baseline_species": 90,
+        "direction_blocks": 21,
+        "validation_blocks": 29,
+        "paired_species": 0,
+        "paired_species_codes": [],
+        "support_failures": [],
+        "stages": {
+          "early": {
+            "status": "unresolved_no_paired_species"
+          },
+          "late": {
+            "status": "unresolved_no_paired_species"
+          },
+          "adult": {
+            "status": "unresolved_no_paired_species"
+          }
+        },
+        "adult_minus_early": {},
+        "status": "unresolved_paired_species"
+      }
+    },
+    "great_lakes": {
+      "job_id": 141928665500,
+      "artifact_id": 15389817199,
+      "artifact_sha256": "sha256:a7c9596a88aeafd981764e578543457c96d4892aec4f6029e17e1c8c9570906d",
+      "summary": {
+        "schema": "284b.growth_survival_direction.v1",
+        "region": "great_lakes",
+        "source_hashes_verified": 13,
+        "state_audits": [
+          {
+            "state": "MI",
+            "design_visits": 17821,
+            "complete_area_visits": 9126,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 2114,
+            "evaluation_plots": 684,
+            "baseline_trees": 28104,
+            "known_primary": 27997,
+            "measured_survivor": 24637,
+            "known_shrunk": 1,
+            "explicit_dead": 3359,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 107
+          },
+          {
+            "state": "WI",
+            "design_visits": 21396,
+            "complete_area_visits": 8755,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 1531,
+            "evaluation_plots": 694,
+            "baseline_trees": 23891,
+            "known_primary": 23713,
+            "measured_survivor": 20468,
+            "known_shrunk": 0,
+            "explicit_dead": 3245,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 178
+          },
+          {
+            "state": "MN",
+            "design_visits": 26119,
+            "complete_area_visits": 12020,
+            "invalid_visit_exclusions": 0,
+            "ambiguous_link_rows": 0,
+            "reference_plots_unused_for_direction": 1752,
+            "evaluation_plots": 1222,
+            "baseline_trees": 42349,
+            "known_primary": 42058,
+            "measured_survivor": 37820,
+            "known_shrunk": 8,
+            "explicit_dead": 4230,
+            "explicit_removed": 0,
+            "unresolved_excluding_removed": 291
+          }
+        ],
+        "new_confirmatory_endpoints": 0,
+        "baseline_stems": 94344,
+        "baseline_plots": 2586,
+        "baseline_species": 77,
+        "direction_blocks": 38,
+        "validation_blocks": 44,
+        "paired_species": 14,
+        "paired_species_codes": [
+          "105",
+          "12",
+          "241",
+          "316",
+          "318",
+          "375",
+          "543",
+          "701",
+          "71",
+          "743",
+          "746",
+          "762",
+          "95",
+          "972"
+        ],
+        "support_failures": [
+          {
+            "sp": "105",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 98,
+              "plots": 32,
+              "blocks": 9,
+              "MAT_range": 4.3519792556762695
+            },
+            "validation": {
+              "n": 61,
+              "plots": 26,
+              "blocks": 12,
+              "MAT_range": 5.598947763442993
+            }
+          },
+          {
+            "sp": "318",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 96,
+              "plots": 59,
+              "blocks": 19,
+              "MAT_range": 6.215291500091553
+            },
+            "validation": {
+              "n": 209,
+              "plots": 152,
+              "blocks": 26,
+              "MAT_range": 6.19812536239624
+            }
+          },
+          {
+            "sp": "375",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 99,
+              "plots": 58,
+              "blocks": 17,
+              "MAT_range": 5.023510456085205
+            },
+            "validation": {
+              "n": 110,
+              "plots": 72,
+              "blocks": 20,
+              "MAT_range": 4.947177171707153
+            }
+          },
+          {
+            "sp": "701",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 53,
+              "plots": 33,
+              "blocks": 19,
+              "MAT_range": 6.0279271602630615
+            },
+            "validation": {
+              "n": 55,
+              "plots": 45,
+              "blocks": 20,
+              "MAT_range": 4.042510509490967
+            }
+          },
+          {
+            "sp": "741",
+            "stage": "early",
+            "status": "primary_outcome_support_failed",
+            "direction": {
+              "n": 225,
+              "plots": 48,
+              "blocks": 14,
+              "MAT_range": 3.7659687995910645
+            },
+            "validation": {
+              "n": 123,
+              "plots": 31,
+              "blocks": 8,
+              "MAT_range": 3.0103330612182617
+            },
+            "direction_estimable": [
+              "growth_success",
+              "survival",
+              "joint_success"
+            ],
+            "validation_estimable": [
+              "survival",
+              "joint_success"
+            ]
+          },
+          {
+            "sp": "741",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 57,
+              "plots": 33,
+              "blocks": 11,
+              "MAT_range": 3.6708855628967285
+            },
+            "validation": {
+              "n": 35,
+              "plots": 19,
+              "blocks": 6,
+              "MAT_range": 2.9645204544067383
+            }
+          },
+          {
+            "sp": "743",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 80,
+              "plots": 32,
+              "blocks": 15,
+              "MAT_range": 3.5778019428253174
+            },
+            "validation": {
+              "n": 65,
+              "plots": 31,
+              "blocks": 13,
+              "MAT_range": 5.263780832290649
+            }
+          },
+          {
+            "sp": "762",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 8,
+              "plots": 8,
+              "blocks": 6,
+              "MAT_range": 3.4171252250671387
+            },
+            "validation": {
+              "n": 27,
+              "plots": 24,
+              "blocks": 15,
+              "MAT_range": 5.0189478397369385
+            }
+          },
+          {
+            "sp": "972",
+            "stage": "late",
+            "status": "baseline_support_failed",
+            "direction": {
+              "n": 44,
+              "plots": 34,
+              "blocks": 16,
+              "MAT_range": 5.491999864578247
+            },
+            "validation": {
+              "n": 43,
+              "plots": 39,
+              "blocks": 20,
+              "MAT_range": 5.648615121841431
+            }
+          }
+        ],
+        "stages": {
+          "early": {
+            "status": "evaluated",
+            "species": 14,
+            "stems_direction": 6377,
+            "stems_validation": 8533,
+            "warm_direction_species": 5,
+            "growth_direction_agrees": 4,
+            "outcomes": {
+              "growth_success": {
+                "estimate": -0.08071563161347152,
+                "conditional_ci95": [
+                  -0.46920739490602265,
+                  0.042034850359261716
+                ],
+                "valid_bootstraps": 427,
+                "species": 14,
+                "resolved_validation_stems": 6926
+              },
+              "survival": {
+                "estimate": -0.0054825993913118634,
+                "conditional_ci95": [
+                  -0.07870215217290119,
+                  0.07957927494186186
+                ],
+                "valid_bootstraps": 490,
+                "species": 14,
+                "resolved_validation_stems": 8498,
+                "mean_all_eligible_bounds": [
+                  -0.010704456466376844,
+                  0.001191874066975573
+                ]
+              },
+              "joint_success": {
+                "estimate": -0.08037521447267719,
+                "conditional_ci95": [
+                  -0.17662103755322883,
+                  -0.00428477992866034
+                ],
+                "valid_bootstraps": 490,
+                "species": 14,
+                "resolved_validation_stems": 8498,
+                "mean_all_eligible_bounds": [
+                  -0.08920612176554144,
+                  -0.07730979123218899
+                ]
+              },
+              "retention": {
+                "estimate": -0.0054825993913118634,
+                "conditional_ci95": [
+                  -0.07870215217290119,
+                  0.07957927494186186
+                ],
+                "valid_bootstraps": 490,
+                "species": 14,
+                "resolved_validation_stems": 8498
+              },
+              "joint_retention": {
+                "estimate": -0.08037521447267719,
+                "conditional_ci95": [
+                  -0.17662103755322883,
+                  -0.00428477992866034
+                ],
+                "valid_bootstraps": 490,
+                "species": 14,
+                "resolved_validation_stems": 8498
+              },
+              "growth_annual": {
+                "estimate": -0.002470269373415636,
+                "conditional_ci95": [
+                  -0.026045649562122755,
+                  0.004897065417496658
+                ],
+                "valid_bootstraps": 427,
+                "species": 14,
+                "resolved_validation_stems": 6925
+              },
+              "survivor_ba_ratio": {
+                "estimate": -0.04948170577931086,
+                "conditional_ci95": [
+                  -0.8411240389881364,
+                  0.310989892106905
+                ],
+                "valid_bootstraps": 427,
+                "species": 14,
+                "resolved_validation_stems": 6925
+              },
+              "joint_live_ba_ratio": {
+                "estimate": -0.07289902235276162,
+                "conditional_ci95": [
+                  -0.31820691281222474,
+                  0.18183026282275153
+                ],
+                "valid_bootstraps": 490,
+                "species": 14,
+                "resolved_validation_stems": 8497
+              }
+            }
+          },
+          "late": {
+            "status": "evaluated",
+            "species": 7,
+            "stems_direction": 1642,
+            "stems_validation": 2147,
+            "warm_direction_species": 3,
+            "growth_direction_agrees": 3,
+            "outcomes": {
+              "growth_success": {
+                "estimate": -0.06668111223998471,
+                "conditional_ci95": [
+                  -0.23097364756469368,
+                  0.08198644803252612
+                ],
+                "valid_bootstraps": 499,
+                "species": 7,
+                "resolved_validation_stems": 1886
+              },
+              "survival": {
+                "estimate": -0.02178397690589026,
+                "conditional_ci95": [
+                  -0.07485023396711313,
+                  0.06152980496849717
+                ],
+                "valid_bootstraps": 499,
+                "species": 7,
+                "resolved_validation_stems": 2143,
+                "mean_all_eligible_bounds": [
+                  -0.022395192868565086,
+                  -0.017623681891162056
+                ]
+              },
+              "joint_success": {
+                "estimate": -0.07436211393670003,
+                "conditional_ci95": [
+                  -0.23090035546527388,
+                  0.07482169437711608
+                ],
+                "valid_bootstraps": 499,
+                "species": 7,
+                "resolved_validation_stems": 2143,
+                "mean_all_eligible_bounds": [
+                  -0.07599532198075366,
+                  -0.07122381100335065
+                ]
+              },
+              "retention": {
+                "estimate": -0.02178397690589026,
+                "conditional_ci95": [
+                  -0.07485023396711313,
+                  0.06152980496849717
+                ],
+                "valid_bootstraps": 499,
+                "species": 7,
+                "resolved_validation_stems": 2143
+              },
+              "joint_retention": {
+                "estimate": -0.07436211393670003,
+                "conditional_ci95": [
+                  -0.23090035546527388,
+                  0.07482169437711608
+                ],
+                "valid_bootstraps": 499,
+                "species": 7,
+                "resolved_validation_stems": 2143
+              },
+              "growth_annual": {
+                "estimate": -0.003749252852045296,
+                "conditional_ci95": [
+                  -0.009424253205342055,
+                  0.0008729407706850734
+                ],
+                "valid_bootstraps": 499,
+                "species": 7,
+                "resolved_validation_stems": 1886
+              },
+              "survivor_ba_ratio": {
+                "estimate": -0.05669517743970256,
+                "conditional_ci95": [
+                  -0.13383659749531945,
+                  0.008246775451203506
+                ],
+                "valid_bootstraps": 499,
+                "species": 7,
+                "resolved_validation_stems": 1886
+              },
+              "joint_live_ba_ratio": {
+                "estimate": -0.08717370592189837,
+                "conditional_ci95": [
+                  -0.18925125558939485,
+                  0.0392625151985966
+                ],
+                "valid_bootstraps": 499,
+                "species": 7,
+                "resolved_validation_stems": 2143
+              }
+            }
+          },
+          "adult": {
+            "status": "evaluated",
+            "species": 14,
+            "stems_direction": 21923,
+            "stems_validation": 29791,
+            "warm_direction_species": 9,
+            "growth_direction_agrees": 10,
+            "outcomes": {
+              "growth_success": {
+                "estimate": 0.03293234625151027,
+                "conditional_ci95": [
+                  -0.004922890238401951,
+                  0.0603736211382065
+                ],
+                "valid_bootstraps": 500,
+                "species": 14,
+                "resolved_validation_stems": 27068
+              },
+              "survival": {
+                "estimate": -0.020893185331440363,
+                "conditional_ci95": [
+                  -0.0466617978162477,
+                  0.003200442529728716
+                ],
+                "valid_bootstraps": 500,
+                "species": 14,
+                "resolved_validation_stems": 29694,
+                "mean_all_eligible_bounds": [
+                  -0.025064704788162997,
+                  -0.016050148771497942
+                ]
+              },
+              "joint_success": {
+                "estimate": 0.028169043313695904,
+                "conditional_ci95": [
+                  -0.003764544253616496,
+                  0.05438473950944171
+                ],
+                "valid_bootstraps": 500,
+                "species": 14,
+                "resolved_validation_stems": 29694,
+                "mean_all_eligible_bounds": [
+                  0.025246817191633637,
+                  0.03426137320829869
+                ]
+              },
+              "retention": {
+                "estimate": -0.020893185331440363,
+                "conditional_ci95": [
+                  -0.0466617978162477,
+                  0.003200442529728716
+                ],
+                "valid_bootstraps": 500,
+                "species": 14,
+                "resolved_validation_stems": 29694
+              },
+              "joint_retention": {
+                "estimate": 0.028169043313695904,
+                "conditional_ci95": [
+                  -0.003764544253616496,
+                  0.05438473950944171
+                ],
+                "valid_bootstraps": 500,
+                "species": 14,
+                "resolved_validation_stems": 29694
+              },
+              "growth_annual": {
+                "estimate": 0.0013325354696507345,
+                "conditional_ci95": [
+                  0.00022811470163472706,
+                  0.002270572315917998
+                ],
+                "valid_bootstraps": 500,
+                "species": 14,
+                "resolved_validation_stems": 27065
+              },
+              "survivor_ba_ratio": {
+                "estimate": 0.02148239929723503,
+                "conditional_ci95": [
+                  0.004049416619406329,
+                  0.037968437541264534
+                ],
+                "valid_bootstraps": 500,
+                "species": 14,
+                "resolved_validation_stems": 27065
+              },
+              "joint_live_ba_ratio": {
+                "estimate": -0.005333071940637985,
+                "conditional_ci95": [
+                  -0.043934647892551075,
+                  0.02781077998224933
+                ],
+                "valid_bootstraps": 500,
+                "species": 14,
+                "resolved_validation_stems": 29691
+              }
+            }
+          }
+        },
+        "adult_minus_early": {
+          "growth_success": {
+            "estimate": 0.11364797786498179,
+            "conditional_ci95": [
+              -0.00759969981802377,
+              0.48977812696572476
+            ],
+            "valid_bootstraps": 427
+          },
+          "survival": {
+            "estimate": -0.015410585940128495,
+            "conditional_ci95": [
+              -0.10118717706605344,
+              0.06796456454040346
+            ],
+            "valid_bootstraps": 490
+          },
+          "joint_success": {
+            "estimate": 0.1085442577863731,
+            "conditional_ci95": [
+              0.03292847731077981,
+              0.19738194046842922
+            ],
+            "valid_bootstraps": 490
+          }
+        },
+        "same_thermal_direction_species": 8,
+        "status": "evaluated"
+      }
+    }
+  },
+  "disposition": "growth_survival_discordance_not_geographically_established"
+}

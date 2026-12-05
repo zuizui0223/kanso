@@ -1,0 +1,6 @@
+# Outcome-blind quiet reference repair, 2026-12-04
+Run 47276907666 (job 144852762986) stopped before any NDVI regression as required: the reconstructed forest grid exactly reproduced 1316 valid, 126 forest-rich, 105 stable cells, but climate eligibility gave 522 cells/1574 events, 43 forest-rich/131 events, 36 stable/105 events, versus the prior receipt 504/1493, 39/113, 33/91.
+
+The original protocol states that quiet complete years have t..t-3 nonextreme **in the observed NDVI period**. The reconstructed script allowed t=1982–1984, whose antecedent windows extend outside 1982–2015. Correct this one calendar-bound error: quiet t=1985–2015, entire four-year window inside observed NDVI years. Preserve the >=10 quiet-year requirement, threshold <=, complete two-season focal window, source files, group/area weights, and all other gates. The choice follows the calendar definition, not regression sign (no focal outcome fits have occurred). First compare counts with the previous receipt and additionally verify regional and stable forest counts. If they disagree, stop before fitting rather than searching cutoffs. Identical counts do not certify exact equivalence of rows to the earlier unavailable local executable.
+
+Original invited M1/M2 manuscript/HOLD and sealed ledger unchanged. New confirmatory endpoints 0.

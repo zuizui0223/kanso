@@ -1,0 +1,13 @@
+{
+  "run_id": 47309470965,
+  "job_id": 144963483269,
+  "artifact_id": 15827804738,
+  "head_sha": "3a6af944554d957745b1e3f52291c9d195ba43ee",
+  "schema": "284b.lowlat_joint_quality.v1",
+  "cells": 473,
+  "target_sha256": "414a99c8e93e01600fcd32785fdab972f6f762eded7f03f7e7b444168d8d654e",
+  "viirs_gate": true,
+  "avhrr_gate": false,
+  "joint_gate": false,
+  "new_confirmatory_endpoints": 0
+}

@@ -1,0 +1,452 @@
+{
+  "run_id": 47304991687,
+  "job_id": 144945609498,
+  "artifact_id": 15824609068,
+  "head_sha": "2dc1aff212e9e11024fe7faf457714aaf26a6ee0",
+  "raw_artifacts": [
+    15825013030,
+    15824673263
+  ],
+  "previous_native_run": 47304822752,
+  "reporting_note": "North America sector label NA restored using frozen longitude boundaries; all primary, sensitivity, model, forest and daily summaries agree to floating-point tolerance 1e-12.",
+  "max_numeric_difference": 1.6653345369377348e-16,
+  "schema": "284b.viirs_native_support.v2",
+  "target_sha256": "41a9c333667d168a1c3cc95c6387e70c72918824d1d0866e4f31e002c60fa2e9",
+  "planned_samples": 52416,
+  "cells": 182,
+  "eligible_cells": 182,
+  "groups": {
+    "middle": {
+      "cells": 94,
+      "eligible": 94,
+      "pass_secondary": 0,
+      "means": {
+        "clear_fraction": 0.3031564819587979,
+        "clear_coastal_fraction": 0.3029740524742653,
+        "strict_fraction": 0.30012713207668684,
+        "absolute_clear": 0.291334219858156,
+        "absolute_strict": 0.2884899527186761,
+        "absolute_qa_valid": 1,
+        "absolute_land": 0.9693779550827423,
+        "absolute_coastal": 0.020168439716312058,
+        "absolute_water": 0.010453605200945626,
+        "absolute_unknown_class": 0,
+        "absolute_numeric": 0.9683436761229313,
+        "cloud_state_cloudy_fraction": 0.45823348649005696,
+        "cloud_flag_fraction": 0.6277091449389587,
+        "shadow_fraction": 0.1906828210061257,
+        "snow_fraction": 0.007738796661102088,
+        "cirrus_fraction": 0.3300416890810095,
+        "cloud_disagreement_fraction": 0.1694756584489017
+      }
+    },
+    "rich": {
+      "cells": 29,
+      "eligible": 29,
+      "pass_secondary": 0,
+      "means": {
+        "clear_fraction": 0.22139748109325658,
+        "clear_coastal_fraction": 0.22221248259868653,
+        "strict_fraction": 0.21753597268359293,
+        "absolute_clear": 0.20761494252873564,
+        "absolute_strict": 0.20414272030651343,
+        "absolute_qa_valid": 1,
+        "absolute_land": 0.9306752873563218,
+        "absolute_coastal": 0.04789272030651341,
+        "absolute_water": 0.021431992337164755,
+        "absolute_unknown_class": 0,
+        "absolute_numeric": 0.9291187739463601,
+        "cloud_state_cloudy_fraction": 0.5615721662850067,
+        "cloud_flag_fraction": 0.7138305017364792,
+        "shadow_fraction": 0.17313125548365277,
+        "snow_fraction": 0.008528407566391817,
+        "cirrus_fraction": 0.35161986037237936,
+        "cloud_disagreement_fraction": 0.1522583354514724
+      }
+    },
+    "sparse": {
+      "cells": 59,
+      "eligible": 59,
+      "pass_secondary": 1,
+      "means": {
+        "clear_fraction": 0.4182249763518485,
+        "clear_coastal_fraction": 0.41758869179002756,
+        "strict_fraction": 0.4072712801669182,
+        "absolute_clear": 0.4000706214689265,
+        "absolute_strict": 0.3900070621468927,
+        "absolute_qa_valid": 1,
+        "absolute_land": 0.9599811676082863,
+        "absolute_coastal": 0.03001412429378531,
+        "absolute_water": 0.010004708097928436,
+        "absolute_unknown_class": 0,
+        "absolute_numeric": 0.9548022598870057,
+        "cloud_state_cloudy_fraction": 0.3894450534896976,
+        "cloud_flag_fraction": 0.5222839357515571,
+        "shadow_fraction": 0.14613672348336845,
+        "snow_fraction": 0.015750347478993666,
+        "cirrus_fraction": 0.284412874056216,
+        "cloud_disagreement_fraction": 0.13283888226185947
+      }
+    }
+  },
+  "sectors": {
+    "EA": {
+      "cells": 72,
+      "eligible": 72,
+      "pass_secondary": 0,
+      "means": {
+        "clear_fraction": 0.37601775226860024,
+        "clear_coastal_fraction": 0.376209425528067,
+        "strict_fraction": 0.36474611695165293,
+        "absolute_clear": 0.361448688271605,
+        "absolute_strict": 0.35083912037037035,
+        "absolute_qa_valid": 1,
+        "absolute_land": 0.9656153549382717,
+        "absolute_coastal": 0.028308256172839504,
+        "absolute_water": 0.006076388888888889,
+        "absolute_unknown_class": 0,
+        "absolute_numeric": 0.9601658950617283,
+        "cloud_state_cloudy_fraction": 0.4179810437726328,
+        "cloud_flag_fraction": 0.5570016332670201,
+        "shadow_fraction": 0.1614850369467262,
+        "snow_fraction": 0.017855978000205577,
+        "cirrus_fraction": 0.308737389134109,
+        "cloud_disagreement_fraction": 0.1390205894943873
+      }
+    },
+    "NA": {
+      "cells": 56,
+      "eligible": 56,
+      "pass_secondary": 0,
+      "means": {
+        "clear_fraction": 0.28240829445011556,
+        "clear_coastal_fraction": 0.2813104352264458,
+        "strict_fraction": 0.27906913060818983,
+        "absolute_clear": 0.2643849206349206,
+        "absolute_strict": 0.2615947420634921,
+        "absolute_qa_valid": 1,
+        "absolute_land": 0.9368799603174603,
+        "absolute_coastal": 0.04544890873015873,
+        "absolute_water": 0.017671130952380956,
+        "absolute_unknown_class": 0,
+        "absolute_numeric": 0.9361979166666666,
+        "cloud_state_cloudy_fraction": 0.5133201726653407,
+        "cloud_flag_fraction": 0.66441658654362,
+        "shadow_fraction": 0.15435659321447665,
+        "snow_fraction": 0.00803232632922239,
+        "cirrus_fraction": 0.3550763770719073,
+        "cloud_disagreement_fraction": 0.1510964138782794
+      }
+    },
+    "WE": {
+      "cells": 54,
+      "eligible": 54,
+      "pass_secondary": 1,
+      "means": {
+        "clear_fraction": 0.3093401334823114,
+        "clear_coastal_fraction": 0.30964801357134597,
+        "strict_fraction": 0.30851680404265347,
+        "absolute_clear": 0.2996399176954732,
+        "absolute_strict": 0.29886831275720166,
+        "absolute_qa_valid": 1,
+        "absolute_land": 0.9770447530864197,
+        "absolute_coastal": 0.00874485596707819,
+        "absolute_water": 0.014210390946502057,
+        "absolute_unknown_class": 0,
+        "absolute_numeric": 0.9767232510288066,
+        "cloud_state_cloudy_fraction": 0.4351154423580385,
+        "cloud_flag_fraction": 0.6149824063387724,
+        "shadow_fraction": 0.20918826646195374,
+        "snow_fraction": 0.0031222317847838846,
+        "cirrus_fraction": 0.2942200955564443,
+        "cloud_disagreement_fraction": 0.17986696398073396
+      }
+    }
+  },
+  "primary": {
+    "rich": 29,
+    "sparse": 59,
+    "blocks": 75,
+    "rich_blocks": 24,
+    "sparse_blocks": 51,
+    "status": "estimated",
+    "estimate": -0.19682749525859194,
+    "lo": -0.2522659269993454,
+    "hi": -0.13603686273905047,
+    "rich_mean": 0.22139748109325658,
+    "sparse_mean": 0.4182249763518485
+  },
+  "absolute_clear_contrast": {
+    "rich": 29,
+    "sparse": 59,
+    "blocks": 75,
+    "rich_blocks": 24,
+    "sparse_blocks": 51,
+    "status": "estimated",
+    "estimate": -0.1924556789401909,
+    "lo": -0.24545258231330708,
+    "hi": -0.1336281658698092,
+    "rich_mean": 0.20761494252873564,
+    "sparse_mean": 0.4000706214689265
+  },
+  "ten_degree": {
+    "rich": 29,
+    "sparse": 59,
+    "blocks": 41,
+    "rich_blocks": 16,
+    "sparse_blocks": 31,
+    "status": "estimated",
+    "estimate": -0.19682749525859194,
+    "lo": -0.26078000583768307,
+    "hi": -0.1267277485160266,
+    "rich_mean": 0.22139748109325658,
+    "sparse_mean": 0.4182249763518485
+  },
+  "coastal_contrast": {
+    "rich": 29,
+    "sparse": 59,
+    "blocks": 75,
+    "rich_blocks": 24,
+    "sparse_blocks": 51,
+    "status": "estimated",
+    "estimate": -0.19537620919134102,
+    "lo": -0.2506914445608503,
+    "hi": -0.13400853258524417,
+    "rich_mean": 0.22221248259868653,
+    "sparse_mean": 0.41758869179002756
+  },
+  "strict_contrast": {
+    "rich": 29,
+    "sparse": 59,
+    "blocks": 75,
+    "rich_blocks": 24,
+    "sparse_blocks": 51,
+    "status": "estimated",
+    "estimate": -0.1897353074833253,
+    "lo": -0.24429022830147196,
+    "hi": -0.12925584920848765,
+    "rich_mean": 0.21753597268359293,
+    "sparse_mean": 0.4072712801669182
+  },
+  "daily_groups": {
+    "20140515": {
+      "middle": {
+        "cells": 94,
+        "clear_fraction": 0.2726773794294887
+      },
+      "rich": {
+        "cells": 29,
+        "clear_fraction": 0.2760734064077648
+      },
+      "sparse": {
+        "cells": 59,
+        "clear_fraction": 0.5230335203665144
+      }
+    },
+    "20140615": {
+      "middle": {
+        "cells": 94,
+        "clear_fraction": 0.22673805820592213
+      },
+      "rich": {
+        "cells": 29,
+        "clear_fraction": 0.28977971022963545
+      },
+      "sparse": {
+        "cells": 59,
+        "clear_fraction": 0.35875861336460213
+      }
+    },
+    "20140715": {
+      "middle": {
+        "cells": 94,
+        "clear_fraction": 0.343623402561407
+      },
+      "rich": {
+        "cells": 29,
+        "clear_fraction": 0.144893004223633
+      },
+      "sparse": {
+        "cells": 59,
+        "clear_fraction": 0.4541824022880852
+      }
+    },
+    "20140815": {
+      "middle": {
+        "cells": 94,
+        "clear_fraction": 0.3758879853768834
+      },
+      "rich": {
+        "cells": 29,
+        "clear_fraction": 0.15190274866140208
+      },
+      "sparse": {
+        "cells": 59,
+        "clear_fraction": 0.4754410831524873
+      }
+    },
+    "20150515": {
+      "middle": {
+        "cells": 94,
+        "clear_fraction": 0.20782967910718672
+      },
+      "rich": {
+        "cells": 29,
+        "clear_fraction": 0.1565026722730685
+      },
+      "sparse": {
+        "cells": 59,
+        "clear_fraction": 0.33118315168954127
+      }
+    },
+    "20150615": {
+      "middle": {
+        "cells": 94,
+        "clear_fraction": 0.30126166772837176
+      },
+      "rich": {
+        "cells": 29,
+        "clear_fraction": 0.20608415230104418
+      },
+      "sparse": {
+        "cells": 59,
+        "clear_fraction": 0.41283561687511133
+      }
+    },
+    "20150715": {
+      "middle": {
+        "cells": 94,
+        "clear_fraction": 0.3298349283893602
+      },
+      "rich": {
+        "cells": 29,
+        "clear_fraction": 0.2780228569332475
+      },
+      "sparse": {
+        "cells": 59,
+        "clear_fraction": 0.38425497397586966
+      }
+    },
+    "20150815": {
+      "middle": {
+        "cells": 94,
+        "clear_fraction": 0.3674778276438913
+      },
+      "rich": {
+        "cells": 29,
+        "clear_fraction": 0.2692418999091728
+      },
+      "sparse": {
+        "cells": 59,
+        "clear_fraction": 0.40462986093684655
+      }
+    }
+  },
+  "previous_avhrr_membership_groups": {
+    "False": {
+      "cells": 92,
+      "eligible": 92,
+      "pass_secondary": 0,
+      "means": {
+        "clear_fraction": 0.313422195916571,
+        "clear_coastal_fraction": 0.3131304927548531,
+        "strict_fraction": 0.3042747857967339,
+        "absolute_clear": 0.2961201690821256,
+        "absolute_strict": 0.2877415458937198,
+        "absolute_qa_valid": 1,
+        "absolute_land": 0.9480676328502416,
+        "absolute_coastal": 0.036156400966183576,
+        "absolute_water": 0.01577596618357488,
+        "absolute_unknown_class": 0,
+        "absolute_numeric": 0.9442934782608695,
+        "cloud_state_cloudy_fraction": 0.4668330362470162,
+        "cloud_flag_fraction": 0.6210982055473655,
+        "shadow_fraction": 0.1733759766018888,
+        "snow_fraction": 0.013848855214909875,
+        "cirrus_fraction": 0.32103968786119713,
+        "cloud_disagreement_fraction": 0.1542651693003493
+      }
+    },
+    "True": {
+      "cells": 90,
+      "eligible": 90,
+      "pass_secondary": 1,
+      "means": {
+        "clear_fraction": 0.3417518648473997,
+        "clear_coastal_fraction": 0.3417050045567554,
+        "strict_fraction": 0.33951354288423785,
+        "absolute_clear": 0.33074845679012344,
+        "absolute_strict": 0.3286265432098766,
+        "absolute_qa_valid": 1,
+        "absolute_land": 0.9725308641975308,
+        "absolute_coastal": 0.019212962962962963,
+        "absolute_water": 0.008256172839506174,
+        "absolute_unknown_class": 0,
+        "absolute_numeric": 0.9714120370370368,
+        "cloud_state_cloudy_fraction": 0.4376462152610803,
+        "cloud_flag_fraction": 0.5931051274844917,
+        "shadow_fraction": 0.1735163157971857,
+        "snow_fraction": 0.006999405856198629,
+        "cirrus_fraction": 0.3162844778944501,
+        "cloud_disagreement_fraction": 0.15545891222341143
+      }
+    }
+  },
+  "environment_models": {
+    "status": "estimated",
+    "cells": 182,
+    "blocks": 128,
+    "slopes": {
+      "intercept": {
+        "estimate": 0.3274313728603875,
+        "lo": 0.31056149455396503,
+        "hi": 0.3448376863375834
+      },
+      "lat": {
+        "estimate": 0.008570470250588345,
+        "lo": -0.021597175319019737,
+        "hi": 0.03482615723466027
+      },
+      "summer_mean": {
+        "estimate": -0.022259280488188003,
+        "lo": -0.0595630878025846,
+        "hi": 0.009761318653456611
+      },
+      "summer_cv": {
+        "estimate": 0.0925854015833826,
+        "lo": 0.061537197047821623,
+        "hi": 0.11873238508697434
+      },
+      "forest": {
+        "estimate": -0.019997023956013642,
+        "lo": -0.03857672337787625,
+        "hi": -0.0009254245467860244
+      },
+      "sector_WE": {
+        "estimate": -0.010420537742302362,
+        "lo": -0.03185357070663442,
+        "hi": 0.01451632388939936
+      },
+      "sector_EA": {
+        "estimate": 0.03575675467607623,
+        "lo": 0.012721740950505564,
+        "hi": 0.06379120781558544
+      }
+    },
+    "oof_mse": 0.012072201145699304,
+    "baseline_mse": 0.02658277279314841,
+    "relative_mse_reduction": 0.5458637351476419,
+    "oof_r2": 0.5411535450224699,
+    "fold_counts": [
+      37,
+      37,
+      36,
+      36,
+      36
+    ]
+  },
+  "secondary_fixed_pass": 1,
+  "new_confirmatory_endpoints": 0,
+  "scope": "eight daily snapshots; native file QA; same AVHRR-conditioned geography; no drought outcome or causal claim",
+  "recurrent_selection_gate": true
+}

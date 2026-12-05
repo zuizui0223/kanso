@@ -1,0 +1,37 @@
+{
+  "run_id": 47570392848,
+  "job_id": 145831646218,
+  "artifact_id": 15954355688,
+  "doi": "10.6073/pasta/97b5d9a9babaeb989bd08deb52239108",
+  "attempts": [
+    {
+      "tag": "datacite",
+      "url": "https://api.datacite.org/dois/10.6073/pasta/97b5d9a9babaeb989bd08deb52239108",
+      "status": 200,
+      "bytes": 6781,
+      "final_url": "https://api.datacite.org/dois/10.6073/pasta/97b5d9a9babaeb989bd08deb52239108"
+    },
+    {
+      "tag": "doi",
+      "url": "https://doi.org/10.6073/pasta/97b5d9a9babaeb989bd08deb52239108",
+      "status": 200,
+      "bytes": 16621,
+      "final_url": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-knz.128.6"
+    },
+    {
+      "tag": "revisions",
+      "url": "https://pasta.lternet.edu/package/eml/knb-lter-knz/128",
+      "status": 403,
+      "bytes": 165,
+      "final_url": "https://pasta.lternet.edu/package/eml/knb-lter-knz/128"
+    }
+  ],
+  "candidate_revisions": [],
+  "status": "blocked_or_identity_unresolved",
+  "datacite_title": [
+    {
+      "title": "CEE01 The Climate Extremes Experiment (CEE): Assessing ecosystem resistance and resilience to repeated climate extremes at Konza Prairie"
+    }
+  ],
+  "datacite_url": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-knz.128.6"
+}

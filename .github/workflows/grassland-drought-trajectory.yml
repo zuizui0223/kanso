@@ -1,0 +1,33 @@
+name: Sustained drought ecological trajectory
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/grassland-drought-trajectory.yml'
+      - 'scripts/analyze_grassland_drought_trajectory.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas scipy pyreadr
+      - name: Retrieve exact source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/grassland_schema
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15925823309/zip > source.zip
+          unzip -q source.zip -d build/grassland_schema
+      - run: python scripts/analyze_grassland_drought_trajectory.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grassland-drought-trajectory
+          path: build/grassland_trajectory/
+          retention-days: 30

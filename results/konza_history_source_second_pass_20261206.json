@@ -1,0 +1,43 @@
+{
+  "run_id": 47570487392,
+  "job_id": 145831936695,
+  "artifact_id": 15954176725,
+  "doi": "10.6073/pasta/97b5d9a9babaeb989bd08deb52239108",
+  "attempts": [
+    {
+      "tag": "datacite",
+      "url": "https://api.datacite.org/dois/10.6073/pasta/97b5d9a9babaeb989bd08deb52239108",
+      "status": 200,
+      "bytes": 6781,
+      "final_url": "https://api.datacite.org/dois/10.6073/pasta/97b5d9a9babaeb989bd08deb52239108"
+    },
+    {
+      "tag": "doi",
+      "url": "https://doi.org/10.6073/pasta/97b5d9a9babaeb989bd08deb52239108",
+      "status": 200,
+      "bytes": 16621,
+      "final_url": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-knz.128.6"
+    },
+    {
+      "tag": "eml",
+      "url": "https://pasta.edirepository.org/package/metadata/eml/knb-lter-knz/128/6",
+      "error": "HTTPSConnectionPool(host='pasta.edirepository.org', port=443): Max retries exceeded with url: /package/metadata/eml/knb-lter-knz/128/6 (Caused by NameResolutionError(\"HTTPSConnection(host='pasta.edirepository.org', port=443): Failed to resolve 'pasta.edirepository.org' ([Errno -2] Name or service not known)\"))"
+    },
+    {
+      "tag": "entities",
+      "url": "https://pasta.edirepository.org/package/data/eml/knb-lter-knz/128/6",
+      "error": "HTTPSConnectionPool(host='pasta.edirepository.org', port=443): Max retries exceeded with url: /package/data/eml/knb-lter-knz/128/6 (Caused by NameResolutionError(\"HTTPSConnection(host='pasta.edirepository.org', port=443): Failed to resolve 'pasta.edirepository.org' ([Errno -2] Name or service not known)\"))"
+    }
+  ],
+  "candidate_revisions": [
+    "6"
+  ],
+  "status": "blocked_or_identity_unresolved",
+  "package_id": "knb-lter-knz.128.6",
+  "datacite_title": [
+    {
+      "title": "CEE01 The Climate Extremes Experiment (CEE): Assessing ecosystem resistance and resilience to repeated climate extremes at Konza Prairie"
+    }
+  ],
+  "datacite_url": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-knz.128.6"
+}

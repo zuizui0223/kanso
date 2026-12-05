@@ -1,0 +1,1188 @@
+{
+  "run_id": 47531210149,
+  "job_id": 145708592969,
+  "artifact_id": 15937975194,
+  "source": "20508062",
+  "files": {
+    "READ ME.md": {
+      "bytes": 3331,
+      "md5": "d0f2d4d7838d6b8c1cca7e5cbe13b24f",
+      "sha256": "a0b946dd46e0bd91aaff72f90ed96c7bc9c510aae32d39723b154c569cc88262",
+      "url": "https://zenodo.org/records/20508062/files/READ%20ME.md?download=1"
+    },
+    "Baseline.csv": {
+      "bytes": 55760,
+      "md5": "78a860552a5f2220231339de25de8bbd",
+      "sha256": "2bee5c61800c49a3615cb50537566ec30d129061a0c2e89f51aaf86e76492056",
+      "url": "https://zenodo.org/records/20508062/files/Baseline.csv?download=1"
+    },
+    "Final_data_Home_23_24_JGCBC.csv": {
+      "bytes": 469161,
+      "md5": "a56691d33009858ad0cd6304ea7826a8",
+      "sha256": "471f3ffb51da4fa49f040b8a6f4240b7d5dc61909b92fde1664a37820aec1bdb",
+      "url": "https://zenodo.org/records/20508062/files/Final_data_Home_23_24_JGCBC.csv?download=1"
+    },
+    "plant paper section 1 - Annotated.R": {
+      "bytes": 37126,
+      "md5": "83096a49df4c98ffc9afaaa8ba69de44",
+      "sha256": "18bf27e2eb39a71d054f9b0088549d3f21272aa46f92be0e407f0ebbee7888fe",
+      "url": "https://zenodo.org/records/20508062/files/plant%20paper%20section%201%20-%20Annotated.R?download=1"
+    }
+  },
+  "schema": {
+    "Baseline.csv": {
+      "rows": 360,
+      "cols": {
+        "Plot": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 40,
+          "levels": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "A8",
+            "B1",
+            "B2",
+            "B3",
+            "B4",
+            "B5",
+            "B6",
+            "B7",
+            "B8",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8"
+          ]
+        },
+        "Column": {
+          "dtype": "int64",
+          "nonmissing": 360,
+          "n_unique": 8
+        },
+        "Row": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 5
+        },
+        "Origin": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 2
+        },
+        "Kind_of_growth": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 3
+        },
+        "Family": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 4
+        },
+        "Species": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 9,
+          "levels": [
+            "Bromus erectus",
+            "Centaurea jacea",
+            "Holcus lanatus",
+            "Lotus corniculatus",
+            "Prunella vulgaris",
+            "Salvia pratensis",
+            "Solidago canadensis",
+            "Taraxacum officinale",
+            "Trifolium pratense"
+          ]
+        },
+        "Abbreviation_sp": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 9
+        },
+        "ID": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 360
+        },
+        "Number_ID": {
+          "dtype": "int64",
+          "nonmissing": 360,
+          "n_unique": 360
+        },
+        "Harvest_date": {
+          "dtype": "str",
+          "nonmissing": 360,
+          "n_unique": 6,
+          "levels": [
+            "16.11.22",
+            "17.11.22",
+            "18.11.22",
+            "19.11.22",
+            "21.11.22",
+            "22.11.22"
+          ]
+        },
+        "Dry_W_Gross_g": {
+          "dtype": "float64",
+          "nonmissing": 324,
+          "n_unique": 316
+        },
+        "Dry_W_net": {
+          "dtype": "float64",
+          "nonmissing": 324,
+          "n_unique": 316
+        },
+        "Leaves_fresh_W_1(g)": {
+          "dtype": "float64",
+          "nonmissing": 322,
+          "n_unique": 153
+        },
+        "Leaves_fresh_W_2(g)": {
+          "dtype": "float64",
+          "nonmissing": 322,
+          "n_unique": 130
+        },
+        "Leaves_dry_W_1(g)": {
+          "dtype": "float64",
+          "nonmissing": 321,
+          "n_unique": 291
+        },
+        "Leaves_dry_W_2(g)": {
+          "dtype": "float64",
+          "nonmissing": 321,
+          "n_unique": 289
+        },
+        "Water_loss_1(%)": {
+          "dtype": "float64",
+          "nonmissing": 320,
+          "n_unique": 283
+        },
+        "Dry_matter_content_1": {
+          "dtype": "float64",
+          "nonmissing": 320,
+          "n_unique": 283
+        },
+        "Water_loss2(%)": {
+          "dtype": "float64",
+          "nonmissing": 320,
+          "n_unique": 271
+        },
+        "Dry_matter_content2": {
+          "dtype": "float64",
+          "nonmissing": 320,
+          "n_unique": 271
+        },
+        "Leaf_area1": {
+          "dtype": "float64",
+          "nonmissing": 323,
+          "n_unique": 323
+        },
+        "Leaf_area2": {
+          "dtype": "float64",
+          "nonmissing": 323,
+          "n_unique": 323
+        },
+        "SLA": {
+          "dtype": "float64",
+          "nonmissing": 320,
+          "n_unique": 320
+        },
+        "LDMC": {
+          "dtype": "float64",
+          "nonmissing": 320,
+          "n_unique": 306
+        }
+      }
+    },
+    "Final_data_Home_23_24_JGCBC.csv": {
+      "rows": 2160,
+      "cols": {
+        "Plot": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 40,
+          "levels": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "A8",
+            "B1",
+            "B2",
+            "B3",
+            "B4",
+            "B5",
+            "B6",
+            "B7",
+            "B8",
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8"
+          ]
+        },
+        "Column": {
+          "dtype": "int64",
+          "nonmissing": 2160,
+          "n_unique": 8
+        },
+        "Row": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 5
+        },
+        "Quadrant": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 4
+        },
+        "Year": {
+          "dtype": "int64",
+          "nonmissing": 2160,
+          "n_unique": 2,
+          "levels": [
+            "23",
+            "24"
+          ]
+        },
+        "Season": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 3,
+          "levels": [
+            "Early",
+            "End",
+            "Peak"
+          ]
+        },
+        "Harvest_date": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 6,
+          "levels": [
+            "03.11.23",
+            "21.10.24",
+            "23.05.2023",
+            "23.05.24",
+            "23.07.24",
+            "25.07.23"
+          ]
+        },
+        "Origin": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 2
+        },
+        "Kind_of_growth": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 3
+        },
+        "Family": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 4
+        },
+        "Species": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 9,
+          "levels": [
+            "Bromus erectus",
+            "Centaurea jacea",
+            "Holcus lanatus",
+            "Lotus corniculatus",
+            "Prunella vulgaris",
+            "Salvia pratensis",
+            "Solidago canadensis",
+            "Taraxacum officinale",
+            "Trifolium pratense"
+          ]
+        },
+        "Abbreviation_sp": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 9
+        },
+        "ID_Plants": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 360
+        },
+        "Temp_Treatment": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 4,
+          "levels": [
+            "Ambient",
+            "Ambient+2C",
+            "Ambient+2C+Periodic HW",
+            "Ambient+Periodic HW"
+          ]
+        },
+        "Drought_Treatment": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 2,
+          "levels": [
+            "Control",
+            "Drought"
+          ]
+        },
+        "Dry_W_net": {
+          "dtype": "float64",
+          "nonmissing": 2040,
+          "n_unique": 1484
+        },
+        "Leaves_fresh_g": {
+          "dtype": "float64",
+          "nonmissing": 2005,
+          "n_unique": 332
+        },
+        "Leaves_dry_g": {
+          "dtype": "float64",
+          "nonmissing": 2005,
+          "n_unique": 1228
+        },
+        "Water_loss_percentage": {
+          "dtype": "float64",
+          "nonmissing": 2003,
+          "n_unique": 1657
+        },
+        "Dry_matter_content": {
+          "dtype": "float64",
+          "nonmissing": 2003,
+          "n_unique": 1658
+        },
+        "Leaf_area": {
+          "dtype": "str",
+          "nonmissing": 2002,
+          "n_unique": 1993
+        },
+        "Ldmc": {
+          "dtype": "float64",
+          "nonmissing": 2003,
+          "n_unique": 1588
+        },
+        "Sla": {
+          "dtype": "float64",
+          "nonmissing": 2001,
+          "n_unique": 1927
+        },
+        "Chlorophyl": {
+          "dtype": "float64",
+          "nonmissing": 2084,
+          "n_unique": 391
+        },
+        "Flavonoids": {
+          "dtype": "float64",
+          "nonmissing": 1749,
+          "n_unique": 220
+        },
+        "Anthocians": {
+          "dtype": "float64",
+          "nonmissing": 1750,
+          "n_unique": 52
+        },
+        "Stomatal_C": {
+          "dtype": "float64",
+          "nonmissing": 2013,
+          "n_unique": 1563
+        },
+        "Spad_corrected": {
+          "dtype": "float64",
+          "nonmissing": 2084,
+          "n_unique": 492
+        },
+        "Chlorophyll_corrected": {
+          "dtype": "float64",
+          "nonmissing": 2084,
+          "n_unique": 491
+        },
+        "Position_x": {
+          "dtype": "float64",
+          "nonmissing": 2160,
+          "n_unique": 44
+        },
+        "Instrument": {
+          "dtype": "str",
+          "nonmissing": 2160,
+          "n_unique": 2
+        }
+      }
+    }
+  },
+  "readme": "This file contains information about the data and script concerting the article \"Convergent post-drought recovery of biomass and functional traits under constant and periodic warming in slow- and fast-growing plants\"\n\nJournal: Global Change Biology Communications DOI: 10.1002/gcb4.70030.\n\n\n\n**Data files**\n\n\n\nFinal\\_data\\_Home\\_23\\_24\\_JGCBC: \t\t\tData file containing all experimental data.\n\nBaseline:                                       Data file containing the data baseline before the start of the experimentation.\n\nLeaf\\_traits:\t\t\t\t\tData file containing leaf traits, and specifically has an extra time point at the end of drought where the stomatal conductance was measured.\n\n\n\n**Column details:**\n\n\n\nPlot\t\t\tID of the mesocosm consisting in the combination for the row and column id.\n\nColumn\t\t\tID of the vertical orientation of the mesocosms (plot), used as block.\n\nRow\t\t\tID of the horizontal disposition of the mesocosms (plot).\n\nQuadrant\t\tQuadrant within the mesocosm where data was collected for a given harvest.\n\nYear\t\t\tYear of the data collection.\n\nSeason\t\t\tRepresents season at which sampling was carried out(e.g. Early= early growing season).\n\nHarvest:Date\t\tDate of the data collection.\n\nOrigin\t\t\tPlant's native status (i.e. native or non-native).\n\nKind\\_of\\_growth\t\tPlant species growth strategy.\n\nFamily\t\t\tPlant family name.\n\nSpecies\t\t\tPlant species name.\n\nAbbeviation\\_sp\t\tPlat species abbreviation (e.g. *Holcus lanatus* = Hl).\n\nID\\_Plants\t\tCombined plant species (abbreviated) and plot names.\n\nTem\\_treamtent\t\tTemperature regimes of the plots.\n\nDrought\\_treamtnet\tWater control or drought plots.\n\nDry\\_W\\_net\t\tPlant species specific dry biomass of the aerial tissues (g).\n\nLeaves\\_fresh\\_g\t\tWater saturated leaves weight (g).\n\nLeaves\\_dry\\_g\t\tOven dried leaves weight (g).\n\nWater\\_loss\\_percentage\tPercentage of water lost desiccating the leaves (g/g).\n\nDry\\_matter\\_content\tRatio of fresh and dry weight of the leaves (g/g).\n\nLeaf\\_area\t\tArea of collected leaves (mm^2).\n\nLdmc\t\t\tLeaf dry matter content\t(mg/g).\n\nSla\t\t\tSpecific leaf area (mm^2/g).\n\nChlorophyll\t\tChlorophyll concentration (in leaves) without corrections (nm/nm).\n\nFlavonoids\t\tConcertation of flavonoids in the leaves (nm/nm).\n\nAnthocians\t\tConcentration of Anthocyanosides in leaves (nm/nm).\n\nStomatal\\_C\t\tStomatal conductance of the leaves (mmol / (s/m)).\n\nSpad\\_corrected\t\tSPAD (Chlorophyll) concentration in the leaves corrected to be comparable with the Chlorophyll content (nm/nm).\n\nChlorophyll\\_corrected\tChlorophyll concentration in the leaves corrected to be comparable with the SPAD (nm/nm).\n\nPosition\\_x\t\tCoordinates for raw data.\n\n\n\n\n\n**Scripts**\n\n\n\nplant paper section 1 - Annotated:\t\t Data analyses, the annotation correspond of manipulations, analyses and plotting of the results, this script has to be run to allow the correct functioning of the tables and supplementary material scripts.\n\nPlant paper section 2 Supplementary figures:\t Supplementary information and analyses, this script has to be run after the section 1.\n\nPlant paper section 3  - Downloading the tables: This script transforms and writes the analysis results into word office documents containing the results as tables, this script has to be run after the section 1.\n\n",
+  "source_lines": [
+    {
+      "line": 3,
+      "text": "#### Script of the publication Tartini et al., 2026 - Convergent post-drought "
+    },
+    {
+      "line": 4,
+      "text": "#### recovery of biomass and functional traits under constant and periodic "
+    },
+    {
+      "line": 13,
+      "text": "###   Final_data_Home_23_24.csv : General database containing data on plant biomasses, "
+    },
+    {
+      "line": 21,
+      "text": "## for plotting"
+    },
+    {
+      "line": 24,
+      "text": "library(ggpubr)         # Publication-ready plots"
+    },
+    {
+      "line": 25,
+      "text": "library(ggplot2)        # Plotting framework"
+    },
+    {
+      "line": 27,
+      "text": "library(gridExtra)      # Arrange multiple plots"
+    },
+    {
+      "line": 28,
+      "text": "library(ggbeeswarm)     # Beeswarm plots"
+    },
+    {
+      "line": 30,
+      "text": "library(patchwork)      # Combine multiple ggplots"
+    },
+    {
+      "line": 31,
+      "text": "library(cowplot)        # Plot arrangement and annotation"
+    },
+    {
+      "line": 67,
+      "text": "Plant_traits = read.csv(\"Final_data_Home_23_24_JGCBC.csv\",sep=\",\",h=T, fileEncoding=\"latin1\")"
+    },
+    {
+      "line": 94,
+      "text": "Drought_levels = c(\"Drought\", \"Control\")"
+    },
+    {
+      "line": 95,
+      "text": "Plant_traits$Drought_Treatment = factor(Plant_traits$Drought_Treatment, levels = Drought_levels)"
+    },
+    {
+      "line": 103,
+      "text": "season_levels = c(\"Early\", \"Peak\", \"End\")"
+    },
+    {
+      "line": 104,
+      "text": "Plant_traits$Season = factor(Plant_traits$Season, levels = season_levels)"
+    },
+    {
+      "line": 109,
+      "text": "Species_levels = c(\"Holcus lanatus\", \"Bromus erectus\", \"Trifolium pratense\", \"Lotus corniculatus\", "
+    },
+    {
+      "line": 112,
+      "text": "Plant_traits$Species = factor(Plant_traits$Species, levels = Species_levels)"
+    },
+    {
+      "line": 113,
+      "text": "levels(Plant_traits$Species)"
+    },
+    {
+      "line": 119,
+      "text": "##  Manipulation of variables (xx_forced) to enable proper visualization of drought effects in the early season period (when drought was not applied yet)"
+    },
+    {
+      "line": 123,
+      "text": "b1 = Plant_traits$Drought_Treatment # create a vector of three drought treatments"
+    },
+    {
+      "line": 125,
+      "text": "b = b1[1:length] # Take the first 360 element of the drought vector (40 plots from a1 to E8)"
+    },
+    {
+      "line": 127,
+      "text": "e = as.factor(c(rep(\"Drought\", length))) # Create a \"fake\" vector of drought"
+    },
+    {
+      "line": 130,
+      "text": "Drought_forced = as.factor(c(e, b1[-(c(1:360))])) "
+    },
+    {
+      "line": 133,
+      "text": "Plant_traits$Drought_forced = Drought_forced"
+    },
+    {
+      "line": 137,
+      "text": "##  Creating a new factor that combines Year and Season "
+    },
+    {
+      "line": 138,
+      "text": "Season_year_levels = c(\"23_Early\", \"23_Peak\", \"23_End\", \"24_Early\", \"24_Peak\", \"24_End\")"
+    },
+    {
+      "line": 139,
+      "text": "Plant_traits$Season_Year = as.factor(paste(Plant_traits$Year, Plant_traits$Season, sep = \"_\"))"
+    },
+    {
+      "line": 140,
+      "text": "Plant_traits$Season_Year = factor(Plant_traits$Season_Year, levels = Season_year_levels)"
+    },
+    {
+      "line": 145,
+      "text": "##  We exclude the first sampling point (early season in year 2023) because no experimental treatments were applied yet. This sampling point serves as a temporal baseline."
+    },
+    {
+      "line": 146,
+      "text": "Plant_traits = subset(Plant_traits, Plant_traits$Season_Year != \"23_Early\")"
+    },
+    {
+      "line": 160,
+      "text": "  dplyr::mutate(Season = dplyr::recode(Season, "
+    },
+    {
+      "line": 166,
+      "text": "## Prunella vulgaris failed to establish on the first year (2023), which means that fewer data points are available for this species. For this reason, we run separate analysis for Prunella vulgaris. "
+    },
+    {
+      "line": 167,
+      "text": "Plant_traits_prunella = droplevels(subset(Plant_traits, Plant_traits$Species == \"Prunella vulgaris\"))"
+    },
+    {
+      "line": 168,
+      "text": "#### Creating a dataframe for Prunella without the group \"Ambient +2°\" +HW Control Season1\" to allow for stomatal conductance models"
+    },
+    {
+      "line": 169,
+      "text": "Plant_traits_prunella$All_Combinations = as.factor(paste(Plant_traits_prunella$Temp_Treatment,Plant_traits_prunella$Drought_Treatment, Plant_traits_prunella$Season, sep = \" \"))"
+    },
+    {
+      "line": 173,
+      "text": "#### Dataset without prunella used for all the models with the species effects"
+    },
+    {
+      "line": 174,
+      "text": "Plant_traits_wo_Prunella = droplevels(subset(Plant_traits, Plant_traits$Species != \"Prunella vulgaris\"))"
+    },
+    {
+      "line": 182,
+      "text": "GlmmTMB_biomass_strategies=glmmTMB(as.integer(Dry_W_net*1000)~Drought_Treatment*Temp_Treatment * Kind_of_growth * Season + (1|Plot) + (1|Year) + (1|Species),"
+    },
+    {
+      "line": 184,
+      "text": "                                   ziformula=~Drought_Treatment*Kind_of_growth,"
+    },
+    {
+      "line": 188,
+      "text": "GlmmTMB_biomass_Species=glmmTMB(as.integer(Dry_W_net*1000)~Drought_Treatment*Temp_Treatment*Species*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 191,
+      "text": "                                ziformula=~Species,"
+    },
+    {
+      "line": 194,
+      "text": "GlmmTMB_biomass_prunella=glmmTMB(Dry_W_net~Drought_Treatment*Temp_Treatment*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 196,
+      "text": "                                 ziformula=~Season,"
+    },
+    {
+      "line": 200,
+      "text": "GlmmTMB_Stomatal_strategies=glmmTMB(log(Stomatal_C)~Drought_Treatment*Temp_Treatment * Kind_of_growth * Season + (1|Plot) + (1|Year) + (1|Species),"
+    },
+    {
+      "line": 204,
+      "text": "GlmmTMB_Stomatal_Species=glmmTMB(log(Stomatal_C)~Drought_Treatment*Temp_Treatment*Species*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 208,
+      "text": "GlmmTMB_Stomatal_prunella=glmmTMB(as.integer(Stomatal_C*100)~Drought_Treatment*Temp_Treatment*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 213,
+      "text": "GlmmTMB_LDMC_strategies=glmmTMB(Ldmc~Drought_Treatment*Temp_Treatment * Kind_of_growth * Season + (1|Plot) + (1|Year) + (1|Species),"
+    },
+    {
+      "line": 217,
+      "text": "GlmmTMB_LDMC_Species=glmmTMB(Ldmc~Drought_Treatment*Temp_Treatment*Species*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 221,
+      "text": "GlmmTMB_LDMC_prunella=glmmTMB(as.integer(Ldmc*1000)~Drought_Treatment*Temp_Treatment*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 229,
+      "text": "GlmmTMB_Sla_strategies=glmmTMB(Sla~Drought_Treatment*Temp_Treatment * Kind_of_growth * Season + (1|Plot) + (1|Year) + (1|Species),"
+    },
+    {
+      "line": 233,
+      "text": "GlmmTMB_Sla_Species=glmmTMB(Sla~Drought_Treatment*Temp_Treatment*Species*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 237,
+      "text": "GlmmTMB_Sla_prunella=glmmTMB(as.integer(Sla*1000)~Drought_Treatment*Temp_Treatment*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 243,
+      "text": "GlmmTMB_Chloro_strategies=glmmTMB(as.integer(Chlorophyll_corrected*1000)~Drought_Treatment*Temp_Treatment * Kind_of_growth * Season + (1|Plot) + (1|Year) + (1|Species),"
+    },
+    {
+      "line": 249,
+      "text": "GlmmTMB_Chloro_Species=glmmTMB(as.integer(Chlorophyll_corrected*1000)~Drought_Treatment*Temp_Treatment*Species*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 254,
+      "text": "GlmmTMB_Chloro_prunella=glmmTMB(as.integer(Chlorophyll_corrected*1000)~Drought_Treatment*Temp_Treatment*Season+(1|Plot)+(1|Year),"
+    },
+    {
+      "line": 262,
+      "text": "Biomass_strategies  = simulateResiduals(fittedModel = GlmmTMB_biomass_strategies, plot = F)"
+    },
+    {
+      "line": 263,
+      "text": "stomatal_strategies = simulateResiduals(fittedModel = GlmmTMB_Stomatal_strategies, plot = F)"
+    },
+    {
+      "line": 264,
+      "text": "LDMC_strategies     = simulateResiduals(fittedModel = GlmmTMB_LDMC_strategies, plot = F)"
+    },
+    {
+      "line": 265,
+      "text": "Sla_strategies      = simulateResiduals(fittedModel = GlmmTMB_Sla_strategies, plot = F)"
+    },
+    {
+      "line": 266,
+      "text": "Chloro_strategies   = simulateResiduals(fittedModel = GlmmTMB_Chloro_strategies, plot = F)"
+    },
+    {
+      "line": 268,
+      "text": "plot(Biomass_strategies)"
+    },
+    {
+      "line": 269,
+      "text": "plot(stomatal_strategies)"
+    },
+    {
+      "line": 270,
+      "text": "plot(LDMC_strategies)"
+    },
+    {
+      "line": 271,
+      "text": "plot(Sla_strategies)"
+    },
+    {
+      "line": 272,
+      "text": "plot(Chloro_strategies)"
+    },
+    {
+      "line": 274,
+      "text": "summary(GlmmTMB_biomass_strategies)"
+    },
+    {
+      "line": 282,
+      "text": "##### Testing the fitting of the models from all the species except Prunella"
+    },
+    {
+      "line": 283,
+      "text": "Biomass_Species  = simulateResiduals(fittedModel = GlmmTMB_biomass_Species, plot = F)"
+    },
+    {
+      "line": 284,
+      "text": "stomatal_Species = simulateResiduals(fittedModel = GlmmTMB_Stomatal_Species, plot = F)"
+    },
+    {
+      "line": 285,
+      "text": "LDMC_Species     = simulateResiduals(fittedModel = GlmmTMB_Sla_Species, plot = F)"
+    },
+    {
+      "line": 286,
+      "text": "Sla_Species      = simulateResiduals(fittedModel = GlmmTMB_Sla_Species, plot = F)"
+    },
+    {
+      "line": 287,
+      "text": "Chloro_Species   = simulateResiduals(fittedModel = GlmmTMB_Chloro_Species, plot = F)"
+    },
+    {
+      "line": 289,
+      "text": "### plotting it"
+    },
+    {
+      "line": 290,
+      "text": "plot(Biomass_Species)"
+    },
+    {
+      "line": 291,
+      "text": "plot(stomatal_Species)"
+    },
+    {
+      "line": 292,
+      "text": "plot(LDMC_Species)"
+    },
+    {
+      "line": 293,
+      "text": "plot(Sla_Species)"
+    },
+    {
+      "line": 294,
+      "text": "plot(Chloro_Species)"
+    },
+    {
+      "line": 299,
+      "text": "Biomass_Prunella<- simulateResiduals(fittedModel = GlmmTMB_biomass_prunella, plot = F)"
+    },
+    {
+      "line": 305,
+      "text": "LDMC_prunella= simulateResiduals(fittedModel = GlmmTMB_LDMC_prunella, plot = F)"
+    },
+    {
+      "line": 306,
+      "text": "Sla_prunella= simulateResiduals(fittedModel = GlmmTMB_Sla_prunella, plot = F)"
+    },
+    {
+      "line": 307,
+      "text": "Chloro_prunella= simulateResiduals(fittedModel = GlmmTMB_Chloro_prunella, plot = F)"
+    },
+    {
+      "line": 309,
+      "text": "### plotting it"
+    },
+    {
+      "line": 310,
+      "text": "plot(Biomass_Prunella)### only one that works"
+    },
+    {
+      "line": 312,
+      "text": "plot(fitted_vals, residuals_vals, xlab = \"Fitted values\", ylab = \"Pearson residuals\",main = \"Residuals vs Fitted\")"
+    },
+    {
+      "line": 316,
+      "text": "plot(LDMC_prunella)# only one which fits, it is a bit meh"
+    },
+    {
+      "line": 317,
+      "text": "plot(Sla_prunella)# good"
+    },
+    {
+      "line": 318,
+      "text": "plot(Chloro_prunella)# good"
+    },
+    {
+      "line": 324,
+      "text": "Biomass_strategies= emmeans(GlmmTMB_biomass_strategies, ~ Drought_Treatment | Temp_Treatment * Kind_of_growth*Season, data=Plant_traits)"
+    },
+    {
+      "line": 325,
+      "text": "Biomass_Species= emmeans(GlmmTMB_biomass_Species, ~ Drought_Treatment | Temp_Treatment * Species*Season, data=Plant_traits_wo_Prunella)"
+    },
+    {
+      "line": 326,
+      "text": "Biomass_prunella= emmeans(GlmmTMB_biomass_prunella, ~ Drought_Treatment | Temp_Treatment *Season, data=Plant_traits_prunella)"
+    },
+    {
+      "line": 328,
+      "text": "LDMC_strategies= emmeans(GlmmTMB_LDMC_strategies, ~ Drought_Treatment | Temp_Treatment * Kind_of_growth*Season, data=Plant_traits)"
+    },
+    {
+      "line": 329,
+      "text": "LDMC_Species= emmeans(GlmmTMB_LDMC_Species, ~ Drought_Treatment | Temp_Treatment * Species*Season, data=Plant_traits_wo_Prunella)"
+    },
+    {
+      "line": 330,
+      "text": "LDMC_prunella= emmeans(GlmmTMB_LDMC_prunella, ~ Drought_Treatment | Temp_Treatment *Season, data=Plant_traits_prunella)"
+    },
+    {
+      "line": 332,
+      "text": "SLA_strategies= emmeans(GlmmTMB_Sla_strategies, ~ Drought_Treatment | Temp_Treatment * Kind_of_growth*Season, data=Plant_traits)"
+    },
+    {
+      "line": 333,
+      "text": "SLA_Species= emmeans(GlmmTMB_Sla_Species, ~ Drought_Treatment | Temp_Treatment * Species*Season, data=Plant_traits_wo_Prunella)"
+    },
+    {
+      "line": 334,
+      "text": "SLA_prunella= emmeans(GlmmTMB_Sla_prunella, ~ Drought_Treatment | Temp_Treatment *Season, data=Plant_traits_prunella)"
+    },
+    {
+      "line": 336,
+      "text": "Chloro_strategies= emmeans(GlmmTMB_Chloro_strategies, ~ Drought_Treatment | Temp_Treatment * Kind_of_growth*Season, data=Plant_traits)"
+    },
+    {
+      "line": 337,
+      "text": "Chloro_Species= emmeans(GlmmTMB_Chloro_Species, ~ Drought_Treatment | Temp_Treatment * Species*Season, data=Plant_traits_wo_Prunella)"
+    },
+    {
+      "line": 338,
+      "text": "Chloro_prunella= emmeans(GlmmTMB_Chloro_prunella, ~ Drought_Treatment | Temp_Treatment *Season, data=Plant_traits_prunella)"
+    },
+    {
+      "line": 340,
+      "text": "Stomata_strategies= emmeans(GlmmTMB_Stomatal_strategies, ~ Drought_Treatment | Temp_Treatment * Kind_of_growth*Season, data=Plant_traits)"
+    },
+    {
+      "line": 341,
+      "text": "Stomata_Species= emmeans(GlmmTMB_Stomatal_Species, ~ Drought_Treatment | Temp_Treatment * Species*Season, data=Plant_traits_wo_Prunella)"
+    },
+    {
+      "line": 347,
+      "text": "                            ~ Drought_Treatment|Temp_Treatment * Season ,"
+    },
+    {
+      "line": 367,
+      "text": "# Calculate SLA % change of drought vs control for each group"
+    },
+    {
+      "line": 369,
+      "text": "  filter(Drought_Treatment == \"Control\") %>%"
+    },
+    {
+      "line": 370,
+      "text": "  dplyr::select(-Drought_Treatment) %>%"
+    },
+    {
+      "line": 373,
+      "text": "drought_vals_sla <- SLA_strategies_data %>%"
+    },
+    {
+      "line": 374,
+      "text": "  filter(Drought_Treatment == \"Drought\") %>%"
+    },
+    {
+      "line": 375,
+      "text": "  dplyr::select(-Drought_Treatment) %>%"
+    },
+    {
+      "line": 376,
+      "text": "  rename(emmean_drought = emmean)"
+    },
+    {
+      "line": 378,
+      "text": "percent_change_SLA <- left_join(drought_vals_sla, control_vals_sla,"
+    },
+    {
+      "line": 379,
+      "text": "                            by = c(\"Temp_Treatment\", \"Kind_of_growth\", \"Season\")) %>%"
+    },
+    {
+      "line": 380,
+      "text": "  mutate(Percent_Change = ((emmean_drought - emmean_control) / emmean_control) * 100)"
+    },
+    {
+      "line": 382,
+      "text": "# Calculate LDMC % change of drought vs control for each group"
+    },
+    {
+      "line": 384,
+      "text": "  filter(Drought_Treatment == \"Control\") %>%"
+    },
+    {
+      "line": 385,
+      "text": "  dplyr::select(-Drought_Treatment) %>%"
+    },
+    {
+      "line": 388,
+      "text": "drought_vals_ldmc <- LDMC_strategies_data %>%"
+    },
+    {
+      "line": 389,
+      "text": "  filter(Drought_Treatment == \"Drought\") %>%"
+    },
+    {
+      "line": 390,
+      "text": "  dplyr::select(-Drought_Treatment) %>%"
+    },
+    {
+      "line": 391,
+      "text": "  rename(emmean_drought = emmean)"
+    },
+    {
+      "line": 393,
+      "text": "percent_change_LDMC <- left_join(drought_vals_ldmc, control_vals_ldmc,"
+    },
+    {
+      "line": 394,
+      "text": "                                by = c(\"Temp_Treatment\", \"Kind_of_growth\", \"Season\")) %>%"
+    },
+    {
+      "line": 395,
+      "text": "  mutate(Percent_Change = ((emmean_drought - emmean_control) / emmean_control) * 100)"
+    },
+    {
+      "line": 401,
+      "text": "# Calculate Chlorophyll % change of drought vs control for each group"
+    },
+    {
+      "line": 403,
+      "text": "  filter(Drought_Treatment == \"Control\") %>%"
+    },
+    {
+      "line": 404,
+      "text": "  dplyr::select(-Drought_Treatment) %>%"
+    },
+    {
+      "line": 407,
+      "text": "drought_vals_chloro <- Chloro_strategies_data %>%"
+    },
+    {
+      "line": 408,
+      "text": "  filter(Drought_Treatment == \"Drought\") %>%"
+    },
+    {
+      "line": 409,
+      "text": "  dplyr::select(-Drought_Treatment) %>%"
+    },
+    {
+      "line": 410,
+      "text": "  rename(emmean_drought = emmean)"
+    },
+    {
+      "line": 412,
+      "text": "percent_change_chloro <- left_join(drought_vals_chloro, control_vals_chloro,"
+    },
+    {
+      "line": 413,
+      "text": "                                 by = c(\"Temp_Treatment\", \"Kind_of_growth\", \"Season\")) %>%"
+    },
+    {
+      "line": 414,
+      "text": "  mutate(Percent_Change = ((emmean_drought - emmean_control) / emmean_control) * 100)"
+    },
+    {
+      "line": 423,
+      "text": "effect_Biomass_strategies <- eff_size(Biomass_strategies, sigma(GlmmTMB_biomass_strategies), edf = df.residual(GlmmTMB_biomass_strategies)) "
+    },
+    {
+      "line": 424,
+      "text": "effect_Biomass_Species <- eff_size(Biomass_Species, sigma(GlmmTMB_biomass_Species), edf = df.residual(GlmmTMB_biomass_Species)) "
+    },
+    {
+      "line": 425,
+      "text": "effect_Biomass_prunella <- eff_size(Biomass_prunella, sigma(GlmmTMB_biomass_prunella), edf = df.residual(GlmmTMB_biomass_prunella)) "
+    },
+    {
+      "line": 429,
+      "text": "effect_LDMC_Species <- eff_size(LDMC_Species, sigma(GlmmTMB_LDMC_Species), edf = df.residual(GlmmTMB_LDMC_Species)) "
+    },
+    {
+      "line": 434,
+      "text": "effect_SLA_Species <- eff_size(SLA_Species, sigma(GlmmTMB_Sla_Species), edf = df.residual(GlmmTMB_Sla_Species)) "
+    },
+    {
+      "line": 439,
+      "text": "effect_Chloro_Species <- eff_size(Chloro_Species, sigma(GlmmTMB_Chloro_Species), edf = df.residual(GlmmTMB_Chloro_Species)) "
+    },
+    {
+      "line": 444,
+      "text": "effect_Stomata_Species <- eff_size(Stomata_Species, sigma(GlmmTMB_Stomatal_Species), edf = df.residual(GlmmTMB_Stomatal_Species)) "
+    },
+    {
+      "line": 450,
+      "text": "Post_hoc_Biomass_temperature=emmeans(effect_Biomass_strategies, pairwise ~  Kind_of_growth | Temp_Treatment*Season )"
+    },
+    {
+      "line": 451,
+      "text": "Post_hoc_Biomass_general=emmeans(effect_Biomass_strategies, pairwise ~  Season | Kind_of_growth*Temp_Treatment )"
+    },
+    {
+      "line": 453,
+      "text": "Post_hoc_SLA_temperature=emmeans(effect_SLA_strategies, pairwise ~  Kind_of_growth | Temp_Treatment*Season )"
+    },
+    {
+      "line": 454,
+      "text": "Post_hoc_SLA_general=emmeans(effect_SLA_strategies, pairwise ~  Season | Kind_of_growth*Temp_Treatment )"
+    },
+    {
+      "line": 456,
+      "text": "Post_hoc_LDMC_temperature=emmeans(effect_LDMC_strategies, pairwise ~  Kind_of_growth | Temp_Treatment*Season )"
+    },
+    {
+      "line": 457,
+      "text": "Post_hoc_LDMC_general=emmeans(effect_LDMC_strategies, pairwise ~  Season | Kind_of_growth*Temp_Treatment )"
+    },
+    {
+      "line": 459,
+      "text": "Post_hoc_Chloro_temperature=emmeans(effect_Chloro_strategies, pairwise ~  Kind_of_growth | Temp_Treatment*Season )"
+    },
+    {
+      "line": 460,
+      "text": "Post_hoc_Chloro_general=emmeans(effect_Chloro_strategies, pairwise ~  Season | Kind_of_growth*Temp_Treatment )"
+    },
+    {
+      "line": 462,
+      "text": "Post_hoc_stomata_temperature=emmeans(effect_Stomata_strategies, pairwise ~  Kind_of_growth | Temp_Treatment*Season )"
+    },
+    {
+      "line": 463,
+      "text": "Post_hoc_stomata_general=emmeans(effect_Stomata_strategies, pairwise ~  Season | Kind_of_growth*Temp_Treatment )"
+    },
+    {
+      "line": 466,
+      "text": "#######        2.4 Creating the data frames for plotting   ######"
+    },
+    {
+      "line": 467,
+      "text": "Effect_Biomass_strategies=data.frame(effect_Biomass_strategies)"
+    },
+    {
+      "line": 468,
+      "text": "Effect_Biomass_Species =data.frame(effect_Biomass_Species)"
+    },
+    {
+      "line": 469,
+      "text": "Effect_Biomass_prunella =data.frame(effect_Biomass_prunella)"
+    },
+    {
+      "line": 472,
+      "text": "Effect_LDMC_Species =data.frame(effect_LDMC_Species)"
+    },
+    {
+      "line": 477,
+      "text": "Effect_SLA_Species =data.frame(effect_SLA_Species)"
+    },
+    {
+      "line": 482,
+      "text": "Effect_Chloro_Species =data.frame(effect_Chloro_Species)"
+    },
+    {
+      "line": 487,
+      "text": "Effect_Stomata_Species =data.frame(effect_Stomata_Species)"
+    },
+    {
+      "line": 495,
+      "text": "Effect_Biomass_strategies$Trait=\"Biomass\""
+    },
+    {
+      "line": 501,
+      "text": "Effect_Biomass_Species$Trait=\"Biomass\""
+    },
+    {
+      "line": 502,
+      "text": "Effect_LDMC_Species$Trait=\"LDMC\""
+    },
+    {
+      "line": 503,
+      "text": "Effect_SLA_Species$Trait=\"SLA\""
+    },
+    {
+      "line": 504,
+      "text": "Effect_Chloro_Species$Trait=\"Chlorophyll\""
+    },
+    {
+      "line": 505,
+      "text": "Effect_Stomata_Species$Trait=\"Stomatal conductance\""
+    },
+    {
+      "line": 507,
+      "text": "Effect_Biomass_prunella$Trait=\"Biomass\""
+    },
+    {
+      "line": 513,
+      "text": "Effect_Biomass_prunella$Species=\"Prunella vulgaris\""
+    },
+    {
+      "line": 514,
+      "text": "Effect_LDMC_prunella$Species=\"Prunella vulgaris\""
+    },
+    {
+      "line": 515,
+      "text": "Effect_SLA_prunella$Species=\"Prunella vulgaris\""
+    },
+    {
+      "line": 516,
+      "text": "Effect_Chloro_prunella$Species=\"Prunella vulgaris\""
+    },
+    {
+      "line": 517,
+      "text": "Effect_Stomata_prunella$Species=\"Prunella vulgaris\""
+    },
+    {
+      "line": 528,
+      "text": "Effect_LDMC_Species<- Effect_LDMC_Species %>%"
+    },
+    {
+      "line": 530,
+      "text": "Effect_SLA_Species<- Effect_SLA_Species %>%"
+    },
+    {
+      "line": 532,
+      "text": "Effect_Stomata_Species<- Effect_Stomata_Species %>%"
+    },
+    {
+      "line": 534,
+      "text": "Effect_Biomass_prunella<- Effect_Biomass_prunella %>%"
+    },
+    {
+      "line": 539,
+      "text": "Strategies_unified=rbind(Effect_Biomass_strategies,Effect_SLA_strategies,Effect_LDMC_strategies,Effect_Chloro_strategies,Effect_Stomata_strategies) "
+    },
+    {
+      "line": 544,
+      "text": "Prunella_unified=rbind(Effect_Biomass_prunella,Effect_SLA_prunella,Effect_LDMC_prunella,Effect_Chloro_prunella,Effect_Stomata_prunella)"
+    },
+    {
+      "line": 546,
+      "text": "Species_unified=rbind(Effect_Biomass_Species,Effect_SLA_Species,Effect_LDMC_Species,Effect_Chloro_Species,Effect_Stomata_Species,Prunella_unified)"
+    },
+    {
+      "line": 548,
+      "text": "Species_unified <- Species_unified %>%"
+    },
+    {
+      "line": 556,
+      "text": "Strategies_unified_no_solidago=subset(Strategies_unified_no_solidago,Strategies_unified_no_solidago$Season!=\"Early\")"
+    },
+    {
+      "line": 557,
+      "text": "Strategies_unified_only_solidago=subset(Strategies_unified_only_solidago,Strategies_unified_only_solidago$Season!=\"Early\")"
+    }
+  ]
+}

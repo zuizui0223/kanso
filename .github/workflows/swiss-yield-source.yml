@@ -1,0 +1,26 @@
+name: Swiss harvest and soil legacy sources
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/capture_swiss_yield_sources.py
+      - .github/workflows/swiss-yield-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests pandas openpyxl
+      - run: python scripts/capture_swiss_yield_sources.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: swiss-yield-sources
+          path: build/swiss_sources/
+          retention-days: 30

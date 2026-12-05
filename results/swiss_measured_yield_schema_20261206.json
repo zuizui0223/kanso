@@ -1,0 +1,907 @@
+{
+  "run_id": 47575016816,
+  "job_id": 145846242092,
+  "artifact_id": 15955563119,
+  "head_sha": "63222a66a066d35b33a91508538e3dccc98062fa",
+  "figshare": {
+    "01.supporting_data_transplantation.xlsx": {
+      "metadata": [
+        [
+          "Publication reference",
+          "Schärer M, Lüscher A, Kahmen A. 2023. Post‐drought compensatory growth in perennial grasslands is determined by legacy effects of the soil and not by plants. New Phytologist 240: 2265–2275.",
+          "",
+          ""
+        ],
+        [
+          "Publication date",
+          "2023-10-03 00:00:00",
+          "",
+          ""
+        ],
+        [
+          "Location of recording",
+          "Pots, greenhouse",
+          "",
+          ""
+        ],
+        [
+          "Date of recording",
+          "23.09.2020 - 19.11.2020 (DD:MM:YYYY)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "regrowth",
+          "regrowth after drought",
+          "levels: 1, 2",
+          "factor"
+        ],
+        [
+          "block",
+          "block ID in the field consisting of 1 control and 1 drought-stressed plot",
+          "",
+          "factor"
+        ],
+        [
+          "pot",
+          "pot ID",
+          "levels: 1:64",
+          "factor"
+        ],
+        [
+          "N-fertilization",
+          "prior N-fertilization treatment during drought stress in the field",
+          "levels: \"yes\", \"no\"",
+          "factor"
+        ],
+        [
+          "soil_treatment",
+          "prior soil treatment",
+          "levels: \"Ctr\", \"DRW\"",
+          "factor"
+        ],
+        [
+          "plant_treatment",
+          "prior plant treatment",
+          "levels: \"Ctr\", \"DRW\"",
+          "factor"
+        ],
+        [
+          "replicate",
+          "replicate ID of pots treated with the same factorial treatment combination",
+          "levels: 1:8",
+          "factor"
+        ],
+        [
+          "SLA",
+          "specific leaf area",
+          "(cm / g leaf dry matter)",
+          "numeric variable"
+        ],
+        [
+          "aboveground_productivity",
+          "plant aboveground productivity (dry matter mass)",
+          "(g leaf dry matter per pot). Pot area was 16 x 16 cm",
+          "numeric variable"
+        ],
+        [
+          "leaf_N_content",
+          "leaf nitrogen content",
+          "(mg N per mg sample dry matter)",
+          "numeric variable"
+        ],
+        [
+          "leaf_bulk_d15N",
+          "leaf bulk ∂15N ratios",
+          "(‰ Air-N2), analytical precision: 0.03)",
+          "numeric variable"
+        ],
+        [
+          "Leaf_bulk_d13C",
+          "leaf bulk ∂13C ratios",
+          "(‰ VPDB), Analytical precision: 0.17",
+          "numeric variable"
+        ],
+        [
+          "leaf_bulk_d18O",
+          "leaf bulk ∂18O ratios",
+          "(‰ timba), analytical precision = 0.19",
+          "numeric variable"
+        ]
+      ],
+      "design_levels": {
+        "regrowth": [
+          "1",
+          "2"
+        ],
+        "box": [
+          "11",
+          "12",
+          "13",
+          "14",
+          "24",
+          "27",
+          "28",
+          "31",
+          "35",
+          "36",
+          "37",
+          "41",
+          "44",
+          "45",
+          "46",
+          "47"
+        ],
+        "pot": [
+          "1",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "2",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "3",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "4",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "5",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "6",
+          "60",
+          "61",
+          "62",
+          "63",
+          "64",
+          "7",
+          "8",
+          "9"
+        ],
+        "N-fertilization": [
+          "no",
+          "yes"
+        ],
+        "soil_treatment": [
+          "Ctr",
+          "DRW"
+        ],
+        "plant_treatment": [
+          "Ctr",
+          "DRW"
+        ],
+        "replicate": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "regrowth_support": [
+        {
+          "regrowth": 1,
+          "N-fertilization": "no",
+          "soil_treatment": "Ctr",
+          "plant_treatment": "Ctr",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 1,
+          "N-fertilization": "no",
+          "soil_treatment": "Ctr",
+          "plant_treatment": "DRW",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 1,
+          "N-fertilization": "no",
+          "soil_treatment": "DRW",
+          "plant_treatment": "Ctr",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 1,
+          "N-fertilization": "no",
+          "soil_treatment": "DRW",
+          "plant_treatment": "DRW",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 1,
+          "N-fertilization": "yes",
+          "soil_treatment": "Ctr",
+          "plant_treatment": "Ctr",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 1,
+          "N-fertilization": "yes",
+          "soil_treatment": "Ctr",
+          "plant_treatment": "DRW",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 1,
+          "N-fertilization": "yes",
+          "soil_treatment": "DRW",
+          "plant_treatment": "Ctr",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 1,
+          "N-fertilization": "yes",
+          "soil_treatment": "DRW",
+          "plant_treatment": "DRW",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 2,
+          "N-fertilization": "no",
+          "soil_treatment": "Ctr",
+          "plant_treatment": "Ctr",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 2,
+          "N-fertilization": "no",
+          "soil_treatment": "Ctr",
+          "plant_treatment": "DRW",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 2,
+          "N-fertilization": "no",
+          "soil_treatment": "DRW",
+          "plant_treatment": "Ctr",
+          "size": 8,
+          "count": 7
+        },
+        {
+          "regrowth": 2,
+          "N-fertilization": "no",
+          "soil_treatment": "DRW",
+          "plant_treatment": "DRW",
+          "size": 8,
+          "count": 5
+        },
+        {
+          "regrowth": 2,
+          "N-fertilization": "yes",
+          "soil_treatment": "Ctr",
+          "plant_treatment": "Ctr",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 2,
+          "N-fertilization": "yes",
+          "soil_treatment": "Ctr",
+          "plant_treatment": "DRW",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 2,
+          "N-fertilization": "yes",
+          "soil_treatment": "DRW",
+          "plant_treatment": "Ctr",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 2,
+          "N-fertilization": "yes",
+          "soil_treatment": "DRW",
+          "plant_treatment": "DRW",
+          "size": 8,
+          "count": 8
+        }
+      ]
+    },
+    "02.supporting_data_field.xlsx": {
+      "metadata": [
+        [
+          "Publication reference",
+          "Schärer M, Lüscher A, Kahmen A. 2023. Post‐drought compensatory growth in perennial grasslands is determined by legacy effects of the soil and not by plants. New Phytologist 240: 2265–2275.",
+          "",
+          ""
+        ],
+        [
+          "Publication date",
+          "2023-10-03 00:00:00",
+          "",
+          ""
+        ],
+        [
+          "Location of recording",
+          "Field site (perennial grassland)",
+          "",
+          ""
+        ],
+        [
+          "Site location",
+          "Switzerland, 47° 26' 16'' N, 8° 31' 39'' E, 487 m a.s.l.",
+          "",
+          ""
+        ],
+        [
+          "Soil texture",
+          "moderate-profound clay soil with a top-soil layer consisting of 21% clay, 39% silt, and 38% sand. The soil had a pH of 6.6 and contained 2.2% humus, 59 mg kg_x0003_1 phosphorus, 21 mg kg_x0003_1 potassium, and 142 mg kg_x0003_1 magnesium",
+          "",
+          ""
+        ],
+        [
+          "Date of recording",
+          "07.07.2020 - 10.11.2020 (DD:MM:YYYY)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "regrowth",
+          "regrowth before (3,4) and after drought (5,6)",
+          "levels: 3:6",
+          "factor"
+        ],
+        [
+          "replicate",
+          "replicate ID in the field",
+          "levels: 1:4",
+          "factor"
+        ],
+        [
+          "block",
+          "block ID in the field consisting of 1 control and 1 drought-stressed plot",
+          "",
+          "factor"
+        ],
+        [
+          "plot",
+          "plot ID",
+          "",
+          "factor"
+        ],
+        [
+          "N-fertilization",
+          "prior N-fertilization treatment during drought stress in the field",
+          "levels: \"yes\", \"no\"",
+          "factor"
+        ],
+        [
+          "drought_treatment",
+          "drought treatment",
+          "levels: \"control\", \"drought\"",
+          ""
+        ],
+        [
+          "aboveground_productivity",
+          "plant aboveground productivity (dry matter mass)",
+          "(g /m2)",
+          "numeric variable"
+        ],
+        [
+          "N_availability",
+          "plant nitrogen availability in the soil ",
+          "(µg N / 10 cm2 / 28 days)",
+          "numeric variable"
+        ]
+      ],
+      "design_levels": {
+        "regrowth": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "replicate": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "block": [
+          "11",
+          "12",
+          "13",
+          "14",
+          "24",
+          "27",
+          "28",
+          "31",
+          "35",
+          "36",
+          "37",
+          "41",
+          "44",
+          "45",
+          "46",
+          "47"
+        ],
+        "plot": [
+          "102",
+          "103",
+          "104",
+          "105",
+          "108",
+          "109",
+          "110",
+          "111",
+          "211",
+          "212",
+          "219",
+          "221",
+          "222",
+          "224",
+          "301",
+          "302",
+          "314",
+          "315",
+          "316",
+          "318",
+          "319",
+          "320",
+          "401",
+          "402",
+          "410",
+          "412",
+          "413",
+          "415",
+          "416",
+          "417",
+          "420",
+          "421"
+        ],
+        "N-fertilization": [
+          "no",
+          "yes"
+        ],
+        "drought_treatment": [
+          "control",
+          "drought"
+        ]
+      },
+      "regrowth_support": [
+        {
+          "regrowth": 3,
+          "N-fertilization": "no",
+          "drought_treatment": "control",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 3,
+          "N-fertilization": "no",
+          "drought_treatment": "drought",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 3,
+          "N-fertilization": "yes",
+          "drought_treatment": "control",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 3,
+          "N-fertilization": "yes",
+          "drought_treatment": "drought",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 4,
+          "N-fertilization": "no",
+          "drought_treatment": "control",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 4,
+          "N-fertilization": "no",
+          "drought_treatment": "drought",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 4,
+          "N-fertilization": "yes",
+          "drought_treatment": "control",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 4,
+          "N-fertilization": "yes",
+          "drought_treatment": "drought",
+          "size": 8,
+          "count": 8
+        },
+        {
+          "regrowth": 5,
+          "N-fertilization": "no",
+          "drought_treatment": "control",
+          "size": 4,
+          "count": 4
+        },
+        {
+          "regrowth": 5,
+          "N-fertilization": "no",
+          "drought_treatment": "drought",
+          "size": 4,
+          "count": 4
+        },
+        {
+          "regrowth": 5,
+          "N-fertilization": "yes",
+          "drought_treatment": "control",
+          "size": 4,
+          "count": 4
+        },
+        {
+          "regrowth": 5,
+          "N-fertilization": "yes",
+          "drought_treatment": "drought",
+          "size": 4,
+          "count": 4
+        },
+        {
+          "regrowth": 6,
+          "N-fertilization": "no",
+          "drought_treatment": "control",
+          "size": 4,
+          "count": 4
+        },
+        {
+          "regrowth": 6,
+          "N-fertilization": "no",
+          "drought_treatment": "drought",
+          "size": 4,
+          "count": 4
+        },
+        {
+          "regrowth": 6,
+          "N-fertilization": "yes",
+          "drought_treatment": "control",
+          "size": 4,
+          "count": 4
+        },
+        {
+          "regrowth": 6,
+          "N-fertilization": "yes",
+          "drought_treatment": "drought",
+          "size": 4,
+          "count": 4
+        }
+      ]
+    },
+    "03.supporting_data_field_SWP.xlsx": {
+      "metadata": [
+        [
+          "Publication reference",
+          "Schärer M, Lüscher A, Kahmen A. 2023. Post‐drought compensatory growth in perennial grasslands is determined by legacy effects of the soil and not by plants. New Phytologist 240: 2265–2275.",
+          "",
+          ""
+        ],
+        [
+          "Publication date",
+          "2023-10-03 00:00:00",
+          "",
+          ""
+        ],
+        [
+          "Location of recording",
+          "Field site (perennial grassland)",
+          "",
+          ""
+        ],
+        [
+          "Site location",
+          "Switzerland, 47° 26' 16'' N, 8° 31' 39'' E, 487 m a.s.l.",
+          "",
+          ""
+        ],
+        [
+          "Soil depth of recording",
+          "15 cm",
+          "",
+          ""
+        ],
+        [
+          "Soil texture",
+          "moderate-profound clay soil with a top-soil layer consisting of 21% clay, 39% silt, and 38% sand. The soil had a pH of 6.6 and contained 2.2% humus, 59 mg kg_x0003_1 phosphorus, 21 mg kg_x0003_1 potassium, and 142 mg kg_x0003_1 magnesium",
+          "",
+          ""
+        ],
+        [
+          "Date of recording",
+          "01.01.2020 - 12.08.2020 (DD:MM:YYYY)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "date",
+          "date",
+          "DD:MM:YY",
+          "date"
+        ],
+        [
+          "plot",
+          "plot ID",
+          "",
+          "factor"
+        ],
+        [
+          "N-fertilization",
+          "prior N-fertilization treatment during drought stress ",
+          "levels: \"yes\", \"no\"",
+          "factor"
+        ],
+        [
+          "drought_treatment",
+          "drought treatment",
+          "levels: \"control\", \"drought\"",
+          "factor"
+        ],
+        [
+          "mn_daily_SWP",
+          "Mean daily soil water potential",
+          "(MPa (megapascal))",
+          "numeric variable"
+        ]
+      ],
+      "design_levels": {
+        "plot": [
+          "103",
+          "105",
+          "108",
+          "111",
+          "112",
+          "210",
+          "211",
+          "220",
+          "221",
+          "222",
+          "223",
+          "302",
+          "315",
+          "316",
+          "319",
+          "321",
+          "402",
+          "403",
+          "408",
+          "411",
+          "413",
+          "416",
+          "421"
+        ],
+        "N-fertilization": [
+          "no",
+          "yes"
+        ],
+        "drought_treatment": [
+          "K",
+          "T"
+        ]
+      },
+      "regrowth_support": []
+    }
+  },
+  "eth": {
+    "item_uuid": "e5016f6d-4da8-418a-9107-e9ef3c31d78e",
+    "item_name": "Dataset: Yield at harvest and species levels from grassland diversity experiments with experimental drought",
+    "files": [
+      {
+        "file": "DMYHarvest_Zuerich_2012-2013.csv",
+        "size": 111312,
+        "sha256": "e1cd2dd348b3bedd2c50d84671a3dcb7c812ac76f1f5671653227b6f87aed5ae",
+        "checksum": {
+          "checkSumAlgorithm": "MD5",
+          "value": "bd323fe498b43fed2449b717e905580b"
+        },
+        "rows": 840,
+        "columns": [
+          "site",
+          "year",
+          "site_year",
+          "harvest",
+          "rep",
+          "stand_no",
+          "stand",
+          "plot_no",
+          "pair",
+          "block",
+          "drought",
+          "Lp",
+          "Ci",
+          "Tr",
+          "Tp",
+          "shannon",
+          "simpson",
+          "richness",
+          "DMY_Lp",
+          "DMY_Ci",
+          "DMY_Tr",
+          "DMY_Tp",
+          "DMY_Us",
+          "DMY"
+        ]
+      },
+      {
+        "file": "DMYHarvest_Taenikon_2011.csv",
+        "size": 43059,
+        "sha256": "1a02780560ef9c3890dbcae89795ad6294fe12e2105d1c0c74c9816b8baeaaa2",
+        "checksum": {
+          "checkSumAlgorithm": "MD5",
+          "value": "2fca6cbb0f63358ac4bd6b375641f76c"
+        },
+        "rows": 330,
+        "columns": [
+          "site",
+          "year",
+          "site_year",
+          "harvest",
+          "rep",
+          "stand_no",
+          "stand",
+          "plot_no",
+          "block",
+          "drought",
+          "Lp",
+          "Ci",
+          "Tr",
+          "Tp",
+          "shannon",
+          "simpson",
+          "richness",
+          "DMY_Lp",
+          "DMY_Ci",
+          "DMY_Tr",
+          "DMY_Tp",
+          "DMY_Us",
+          "DMY_Dd",
+          "DMY"
+        ]
+      },
+      {
+        "file": "README_for_Alou_et_al_2026_Grassland_diversity_drought_exp.txt",
+        "size": 5336,
+        "sha256": "14bb4eb586ec71def06221c5e44edcc0d3de00c8591d4959e6e92fc83eb7ca9a",
+        "checksum": {
+          "checkSumAlgorithm": "MD5",
+          "value": "68dc350bcc6de74185ab3e7a7f546805"
+        }
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "url": "https://www.research-collection.ethz.ch/server/api/core/items/e5016f6d-4da8-418a-9107-e9ef3c31d78e",
+      "status": 200,
+      "bytes": 12416
+    },
+    {
+      "url": "https://www.research-collection.ethz.ch/server/api/core/items/e5016f6d-4da8-418a-9107-e9ef3c31d78e/bundles?size=100",
+      "status": 200,
+      "bytes": 4432
+    },
+    {
+      "url": "https://www.research-collection.ethz.ch/server/api/core/bundles/f06d9270-e2dd-4531-b323-c383e0957007/bitstreams?size=100",
+      "status": 200,
+      "bytes": 8501
+    },
+    {
+      "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/63e1d31b-d5c8-4af8-b5e0-cfd9627de025/content",
+      "status": 200,
+      "bytes": 111312
+    },
+    {
+      "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/06b2f109-8a75-4c44-86ee-c44ea2f0251b/content",
+      "status": 200,
+      "bytes": 43059
+    },
+    {
+      "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/d89f2815-0d97-436e-a14a-78b3614c367b/content",
+      "status": 200,
+      "bytes": 5336
+    }
+  ]
+}

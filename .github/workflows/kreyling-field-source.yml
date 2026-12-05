@@ -1,0 +1,26 @@
+name: Kreyling five-site field recovery source
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/capture_kreyling_field_recovery.py
+      - .github/workflows/kreyling-field-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests pandas
+      - run: python scripts/capture_kreyling_field_recovery.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kreyling-field-source
+          path: build/kreyling_source/
+          retention-days: 30

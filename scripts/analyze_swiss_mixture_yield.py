@@ -69,7 +69,7 @@ def site_summary(mm,expected,stands,comps,mode):
     return result,raw
 totals={};totalraw={};spp={};sppraw={};stored={};identity={};support=[]
 for sy in SY:
-    g=D[sy];hs=sorted(g.harvest.unique());src="Zuerich" if sy.startswith("Zuerich") else sy
+    g=D[sy];hs=sorted(map(int,g.harvest.unique()));src="Zuerich" if sy.startswith("Zuerich") else sy
     stands=sorted(g.stand.unique());prop=g.groupby("stand")[S].first()
     mm={};meta={}
     for stand in stands:
@@ -145,5 +145,5 @@ if same:
         a,e=[.5*totalraw[SY[0]][k][i]+.25*(totalraw[SY[1]][k][i]+totalraw[SY[2]][k][i]) for i in [0,1]]
         pool[k]=pack(total_metrics(a,e))
 result={"schema":"kanso.swiss_mixture_yield.v1","source_head":receipt["eth"]["item_uuid"],"site_years":SY,"total_rows":sum(len(g) for g in D.values()),"common_stands":common,"identity":identity,"zurich_same_physical_pairs_across_years":bool(same),"seasonal_total_yield":totals,"equal_site_pool":pool,"species_yield":spp,"scope":"whole seasonal harvested yield kg/ha; subplot species values on common observed cuts, not estimated recovery phase; two sites; no individual mechanism","new_confirmatory_endpoints":0}
-(OUT/"summary.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
-print("MIXTURE_JSON",json.dumps(result,allow_nan=False),flush=True)
+(OUT/"summary.json").write_text(json.dumps(result,indent=2,allow_nan=False,default=lambda x:x.item() if isinstance(x,np.generic) else (_ for _ in ()).throw(TypeError(type(x).__name__)))+"\n")
+print("MIXTURE_JSON",json.dumps(result,allow_nan=False,default=lambda x:x.item() if isinstance(x,np.generic) else (_ for _ in ()).throw(TypeError(type(x).__name__))),flush=True)

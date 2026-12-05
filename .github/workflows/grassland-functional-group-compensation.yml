@@ -1,0 +1,44 @@
+name: Functional group compensation under sustained drought
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/analyze_grassland_functional_group_compensation.py
+      - .github/workflows/grassland-functional-group-compensation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas pyreadr
+      - name: Retrieve exact source and previous complete cohorts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/source build/prior build/species
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15925823309/zip > source.zip
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15926727286/zip > prior.zip
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15926708816/zip > species.zip
+          unzip -tq source.zip
+          unzip -tq prior.zip
+          unzip -tq species.zip
+          unzip -q source.zip -d build/source
+          unzip -q prior.zip -d build/prior
+          unzip -q species.zip -d build/species
+      - run: python scripts/analyze_grassland_functional_group_compensation.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grassland-functional-compensation
+          path: build/functional/
+          retention-days: 30

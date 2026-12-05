@@ -1,0 +1,26 @@
+name: Konza repeated drought biomass source
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/capture_konza_history_recovery.py
+      - .github/workflows/konza-history-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests pandas
+      - run: python scripts/capture_konza_history_recovery.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: konza-history-source
+          path: build/konza_source/
+          retention-days: 30

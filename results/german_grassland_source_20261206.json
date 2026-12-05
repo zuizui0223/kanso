@@ -1,0 +1,709 @@
+{
+  "run_id": 47570746578,
+  "job_id": 145832744329,
+  "artifact_id": 15953881780,
+  "head_sha": "f77995a8620a2bc1391cc30483ec940bcd5f3611",
+  "source_repo": "ManueleBazzichetto/ResistRecoverDrought",
+  "source_head": "fd93a6ea08313e664207637d079832620ac8ccbc",
+  "files": {
+    "Data/biomass.csv": {
+      "bytes": 54438,
+      "git_blob": "cc0d1d998564093ed1c72c29ea498efd6465d6f8",
+      "sha256": "2293f70a80e8226bcfea0a8ebaa692411d8a9a753ae4b9c73625b01b0f56fb5b",
+      "file": "biomass.csv"
+    },
+    "Data/plots.csv": {
+      "bytes": 21967229,
+      "git_blob": "a648c1ddb70e8a8e5a50b6cc70ab5cd79f69c875",
+      "sha256": "0dfeececa0e3866f81e63d3085c22d18fa9d8341accab8c44d9da2793949b0d5",
+      "file": "plots.csv"
+    },
+    "Data/rich+lui.RData": {
+      "bytes": 22234,
+      "git_blob": "04a684099a8ce374ba955e1b8bf39b76b70e4241",
+      "sha256": "6ccb710ee613838a4cf8dc2415baa6ae8aa422f8b5ecbd79f95e267d53d12ddb",
+      "file": "rich+lui.RData"
+    },
+    "Data/fundata.RData": {
+      "bytes": 419812,
+      "git_blob": "99830b7572a74b9f4c01f05c6c91e4faf5ce69b5",
+      "sha256": "97cddd72f5aa54d2f49f2d6d1a58177d288455c3afe27541d742e1fd340891c1",
+      "file": "fundata.RData"
+    },
+    "README.md": {
+      "bytes": 2411,
+      "git_blob": "8903ef4ed10841cdc10dd735b9127582877be014",
+      "sha256": "c683e37fa2c7c291060354b64f000681f49498fdb15d3790788bd0c6402dec0c",
+      "file": "README.md"
+    },
+    "Data_prep.R": {
+      "bytes": 25886,
+      "git_blob": "67479f6fcfead4ba12bc5d59ad48797540f4ab9b",
+      "sha256": "8d85c17a83a11b3b977e7cdbf446d34e304974b73b4555fa37d6c020d3ef190e",
+      "file": "Data_prep.R"
+    },
+    "SPEI_data.R": {
+      "bytes": 16821,
+      "git_blob": "035e9e4d467882d4969d6b58c8d4aa547f2ad4d4",
+      "sha256": "e44e9ae574832443c272c92c19d16dc3044559299ba5680e773aafca87c10086",
+      "file": "SPEI_data.R"
+    }
+  },
+  "schema": {
+    "biomass.csv": {
+      "rows": 1800,
+      "columns": {
+        "EP_PlotID": {
+          "dtype": "str",
+          "nonmissing": 1800,
+          "distinct": 150
+        },
+        "Useful_EP_PlotID": {
+          "dtype": "str",
+          "nonmissing": 1800,
+          "distinct": 150
+        },
+        "Year": {
+          "dtype": "int64",
+          "nonmissing": 1800,
+          "distinct": 12,
+          "levels": [
+            "2009",
+            "2010",
+            "2011",
+            "2012",
+            "2013",
+            "2014",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2019",
+            "2020"
+          ]
+        },
+        "day_of_year": {
+          "dtype": "float64",
+          "nonmissing": 1789,
+          "distinct": 51
+        },
+        "biomass": {
+          "dtype": "float64",
+          "nonmissing": 1787,
+          "distinct": 1408
+        }
+      }
+    },
+    "plots.csv": {
+      "rows": 602550,
+      "columns": {
+        "plotID": {
+          "dtype": "str",
+          "nonmissing": 602550,
+          "distinct": 150
+        },
+        "datetime": {
+          "dtype": "str",
+          "nonmissing": 602550,
+          "distinct": 4017
+        },
+        "year": {
+          "dtype": "int64",
+          "nonmissing": 602550,
+          "distinct": 11,
+          "levels": [
+            "2009",
+            "2010",
+            "2011",
+            "2012",
+            "2013",
+            "2014",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2019"
+          ]
+        },
+        "month": {
+          "dtype": "int64",
+          "nonmissing": 602550,
+          "distinct": 12,
+          "levels": [
+            "1",
+            "10",
+            "11",
+            "12",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        "day": {
+          "dtype": "int64",
+          "nonmissing": 602550,
+          "distinct": 31
+        },
+        "SM_10": {
+          "dtype": "float64",
+          "nonmissing": 553825,
+          "distinct": 299542
+        }
+      }
+    },
+    "rich+lui.RData": {
+      "richness_plot_year": {
+        "rows": 1933,
+        "columns": {
+          "Useful_EP_PlotID": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 150
+          },
+          "Year": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 13,
+            "levels": [
+              "2008",
+              "2009",
+              "2010",
+              "2011",
+              "2012",
+              "2013",
+              "2014",
+              "2015",
+              "2016",
+              "2017",
+              "2018",
+              "2019",
+              "2020"
+            ]
+          },
+          "sp_rich": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 66
+          }
+        }
+      },
+      "lui_separate": {
+        "rows": 2100,
+        "columns": {
+          "PlotID": {
+            "dtype": "str",
+            "nonmissing": 2100,
+            "distinct": 150
+          },
+          "Year": {
+            "dtype": "str",
+            "nonmissing": 2100,
+            "distinct": 14,
+            "levels": [
+              "2006",
+              "2007",
+              "2008",
+              "2009",
+              "2010",
+              "2011",
+              "2012",
+              "2013",
+              "2014",
+              "2015",
+              "2016",
+              "2017",
+              "2018",
+              "2019"
+            ]
+          },
+          "Exploratory": {
+            "dtype": "str",
+            "nonmissing": 2100,
+            "distinct": 1,
+            "levels": [
+              "global(ALB, HAI, SCH)"
+            ]
+          },
+          "G_std": {
+            "dtype": "float64",
+            "nonmissing": 2100,
+            "distinct": 412
+          },
+          "M_std": {
+            "dtype": "float64",
+            "nonmissing": 2100,
+            "distinct": 39
+          },
+          "F_std": {
+            "dtype": "float64",
+            "nonmissing": 2100,
+            "distinct": 375
+          },
+          "LUI": {
+            "dtype": "float64",
+            "nonmissing": 2100,
+            "distinct": 308
+          }
+        }
+      }
+    },
+    "fundata.RData": {
+      "dcpl_gr": {
+        "rows": 1933,
+        "columns": {
+          "Useful_EP_PlotID": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 150
+          },
+          "Year": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 13,
+            "levels": [
+              "2008",
+              "2009",
+              "2010",
+              "2011",
+              "2012",
+              "2013",
+              "2014",
+              "2015",
+              "2016",
+              "2017",
+              "2018",
+              "2019",
+              "2020"
+            ]
+          },
+          "Exploratory": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 3,
+            "levels": [
+              "A",
+              "H",
+              "S"
+            ]
+          },
+          "Rao_Pdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Mpd_Pdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Rao_Fdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Mpd_Fdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Rao_dcPdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Mpd_dcPdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Rao_dcFdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Mpd_dcFdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Rao_jointFPdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Mpd_jointFPdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Rao_PFdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Mpd_PFdist": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          }
+        }
+      },
+      "dcpl_gr_pld": {
+        "rows": 150,
+        "columns": {
+          "Useful_EP_PlotID": {
+            "dtype": "str",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Exploratory": {
+            "dtype": "str",
+            "nonmissing": 150,
+            "distinct": 3,
+            "levels": [
+              "A",
+              "H",
+              "S"
+            ]
+          },
+          "Rao_Pdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Mpd_Pdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Rao_Fdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Mpd_Fdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Rao_dcPdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Mpd_dcPdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Rao_dcFdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Mpd_dcFdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Rao_jointFPdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Mpd_jointFPdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Rao_PFdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Mpd_PFdist": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          }
+        }
+      },
+      "cwm_gr": {
+        "rows": 1933,
+        "columns": {
+          "Useful_EP_PlotID": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 150
+          },
+          "Year": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 13,
+            "levels": [
+              "2008",
+              "2009",
+              "2010",
+              "2011",
+              "2012",
+              "2013",
+              "2014",
+              "2015",
+              "2016",
+              "2017",
+              "2018",
+              "2019",
+              "2020"
+            ]
+          },
+          "Hab": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 1
+          },
+          "Exploratory": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 3,
+            "levels": [
+              "A",
+              "H",
+              "S"
+            ]
+          },
+          "LDMC": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Myco_intensity": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "SLA": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "LeafP": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "clonal_0": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1896
+          },
+          "clonal_1": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1910
+          },
+          "Height_cmlog": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "LeafN_log": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Seed_mass_log": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "SSD_log": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          }
+        }
+      },
+      "cwm_pooled_gr": {
+        "rows": 150,
+        "columns": {
+          "Useful_EP_PlotID": {
+            "dtype": "str",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Hab": {
+            "dtype": "str",
+            "nonmissing": 150,
+            "distinct": 1
+          },
+          "Exploratory": {
+            "dtype": "str",
+            "nonmissing": 150,
+            "distinct": 3,
+            "levels": [
+              "A",
+              "H",
+              "S"
+            ]
+          },
+          "LDMC": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Myco_intensity": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "SLA": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "LeafP": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "clonal_0": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "clonal_1": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Height_cmlog": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "LeafN_log": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Seed_mass_log": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "SSD_log": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          }
+        }
+      },
+      "comb_raophylo_gr": {
+        "rows": 1933,
+        "columns": {
+          "Useful_EP_PlotID": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 150
+          },
+          "Year": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 13,
+            "levels": [
+              "2008",
+              "2009",
+              "2010",
+              "2011",
+              "2012",
+              "2013",
+              "2014",
+              "2015",
+              "2016",
+              "2017",
+              "2018",
+              "2019",
+              "2020"
+            ]
+          },
+          "rao_FP": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "mpd_FP": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "rao_PF": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "phylompd_PF": {
+            "dtype": "float64",
+            "nonmissing": 1933,
+            "distinct": 1933
+          },
+          "Exploratory": {
+            "dtype": "str",
+            "nonmissing": 1933,
+            "distinct": 3,
+            "levels": [
+              "A",
+              "H",
+              "S"
+            ]
+          }
+        }
+      },
+      "comb_raophylo_gr_pld": {
+        "rows": 150,
+        "columns": {
+          "Useful_EP_PlotID": {
+            "dtype": "str",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "rao_FP": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "mpd_FP": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "rao_PF": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "phylompd_PF": {
+            "dtype": "float64",
+            "nonmissing": 150,
+            "distinct": 150
+          },
+          "Exploratory": {
+            "dtype": "str",
+            "nonmissing": 150,
+            "distinct": 3,
+            "levels": [
+              "A",
+              "H",
+              "S"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "status": "captured_pinned_source"
+}

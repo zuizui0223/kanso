@@ -1,0 +1,41 @@
+name: Grassland cover compensation
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/analyze_grassland_cover_compensation.py
+      - .github/workflows/grassland-cover-compensation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas scipy pyreadr
+      - name: Retrieve exact source and completed 87-block cohort
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/grassland_schema build/prior_composition
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15925823309/zip > source.zip
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15926727286/zip > prior.zip
+          unzip -tq source.zip
+          unzip -tq prior.zip
+          unzip -q source.zip -d build/grassland_schema
+          unzip -q prior.zip -d build/prior_composition
+      - run: python scripts/analyze_grassland_cover_compensation.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grassland-cover-compensation
+          path: build/grassland_compensation/
+          retention-days: 30

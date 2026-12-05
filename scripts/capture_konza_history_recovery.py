@@ -14,14 +14,12 @@ def digest(b):return hashlib.sha256(b).hexdigest()
 r=get("https://api.datacite.org/dois/"+DOI,"datacite")
 dc=r.json()["data"]["attributes"] if ok(r) else {}
 resolve=get("https://doi.org/"+DOI,"doi")
-revs=get(BASE+"/package/eml/"+scope+"/"+identifier,"revisions")
-rr=sorted(set(re.findall(r"(?m)^\s*(\d+)\s*$",revs.text)),key=int) if ok(revs) else []
-# Only accept revision whose public PASTA DOI exactly matches the nominated article data DOI.
-candidate=[]
-for rev in rr:
-    uri=f"{BASE}/package/doi/eml/{scope}/{identifier}/{rev}"
-    a=get(uri,"revision_doi")
-    if ok(a) and DOI.lower() in a.text.lower():candidate.append(rev)
+# DOI and DataCite resolve exact article-cited package revision; use current official EDI host.
+BASE="https://pasta.edirepository.org"
+pinned="knb-lter-knz.128.6"
+candidate=["6"] if ok(resolve) and ("packageid="+pinned) in resolve.url and pinned in str(dc.get("url","")) else []
+if ok(resolve):
+    (OUT/"doi_landing.html").write_bytes(resolve.content)
 rec={"doi":DOI,"datacite":dc,"attempts":attempts,"candidate_revisions":candidate,"status":"blocked_or_identity_unresolved"}
 if len(candidate)==1:
     rev=candidate[0];pkg=f"{scope}/{identifier}/{rev}";rec["package_id"]=pkg.replace("/",".")

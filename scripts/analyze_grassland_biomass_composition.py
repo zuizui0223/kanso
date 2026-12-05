@@ -38,10 +38,11 @@ def group_frame(key,val,prefix):
     d=frame(key,1516,val,True)
     labels=sorted(d.dom_nondom.astype(str).unique())
     print("GROUP_LABELS",key,labels,flush=True)
+    req(labels==['Ordinate','Subordinate'],'native dominance labels changed')
     mp={}
     for x in labels:
         t=re.sub("[^a-z]","",x.lower())
-        if t in {"dom","dominant","dominants","dominantspecies","domspecies"}:mp[x]="dominant"
+        if t in {"dom","dominant","dominants","dominantspecies","domspecies","ordinate"}:mp[x]="dominant"
         elif t in {"sub","subordinate","subordinates","subordinatespecies","subspecies","nondom","nondominant","nondominants","nondominantspecies","nondomspecies","non dominant"}:mp[x]="subordinate"
         else:raise ValueError("unrecognized source dominance label "+repr(x))
     req(set(mp.values())=={"dominant","subordinate"} and len(mp)==2,"dominance groups ambiguous")
@@ -133,6 +134,16 @@ cover=frame("com_cover",758,"comcover")
 rich=frame("com_rich",758,"rich")
 # If source semantics are not resolvable, preserve biomass panel and fail closed for composition.
 try:
+    rank=objs["species_rank"].copy()
+    req(set(["dom","Frequency","Relative_cover"]).issubset(rank.columns),"species rank schema")
+    audit={}
+    for g,z in rank.groupby("dom",observed=True):
+        audit[str(g)]={"n":len(z),"frequency_median":float(z.Frequency.median()),"relative_cover_median":float(z.Relative_cover.median())}
+    code=(SRC.parent/"all.R").read_text(encoding="utf-8",errors="replace")
+    req(hashlib.sha256((SRC.parent/"all.R").read_bytes()).hexdigest()=="1aaa4d90182aff087ea2496880899f2084b49b297d2845ae1f7015878af4eb8a","source R hash")
+    label_lines=[line.strip() for line in code.splitlines() if "Ordinate" in line or "Subordinate" in line]
+    req(label_lines,"source R label references missing")
+    print("NATIVE_DOMINANCE_AUDIT",json.dumps({"rank_groups":audit,"source_label_lines":label_lines[:20]},allow_nan=False),flush=True)
     gc,gcl=group_frame("dom_sub_species_cover","cover","cover")
     gr,grl=group_frame("dom_sub_species_rich","rich","rich")
     m=bio
@@ -149,7 +160,7 @@ try:
         er=d[prefix+"_dominant"]+d[prefix+"_subordinate"]-d[total]
         dif[prefix]={"n":len(er),"max_abs":float(abs(er).max()),"mean":float(er.mean()),"n_equal_1e_8":int((abs(er)<1e-8).sum())}
     C=evaluate(b,support,calcB,MET_B,"B")
-    C.update({"join_counts":join,"group_labels":{"cover":gcl,"richness":grl},"group_vs_total_discrepancies":dif})
+    C.update({"join_counts":join,"group_labels":{"cover":gcl,"richness":grl},"group_vs_total_discrepancies":dif,"rank_label_audit":audit,"source_label_lines":label_lines[:20]})
     m.to_csv(OUT/"matched_measurements.csv",index=False)
 except ValueError as e:
     C={"status":"unresolved_source_or_support","reason":str(e)}

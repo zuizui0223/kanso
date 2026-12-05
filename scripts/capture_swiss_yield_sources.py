@@ -38,7 +38,7 @@ def save(path,n,raw,sha=None,md5=None,size=None):
 fig=obj(get("https://api.figshare.com/v2/articles/23584764","figshare_metadata"))
 figfiles=[]
 for f in fig.get("files",[]):
-    r=get(f["downloadUrl"],"figshare_file")
+    r=get(f.get("downloadUrl") or f.get("download_url") or ("https://api.figshare.com/v2/file/download/"+str(f["id"])),"figshare_file")
     if ok(r):
         figfiles.append(save(root/"figshare",f["name"],r.content,md5=f.get("computed_md5") or f.get("supplied_md5"),size=f.get("size")))
 # ETH institutional data DOI and official DSpace API.

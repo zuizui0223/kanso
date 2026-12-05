@@ -1,0 +1,40 @@
+name: German grassland biomass restoration after moisture returns
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/analyze_german_grassland_restoration.py
+      - .github/workflows/german-grassland-restoration.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas pyreadr
+      - name: Retrieve exact source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/german_source
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15953881780/zip" > source.zip
+          unzip -tq source.zip
+          unzip -q source.zip -d build/german_source
+      - run: python scripts/analyze_german_grassland_restoration.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: german-grassland-restoration
+          path: build/german_restoration/
+          if-no-files-found: warn
+          retention-days: 30

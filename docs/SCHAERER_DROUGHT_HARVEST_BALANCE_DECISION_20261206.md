@@ -1,0 +1,21 @@
+# Schärer measured field harvest debt and reciprocal transplant — completed decision
+2026-12-06. Source Schärer, Lüscher & Kahmen 2023, New Phytologist DOI 10.1111/nph.19291, Figshare 23584764 v1. Source protocol d45aaf67f25f8962d86f5ce9331109738efc4161, schema lock e5213c38fefdccfdc32b75de6682faaccc00131a. Acquisition initial run 47574777675 failed due to a Figshare URL-key mismatch, corrected without changing sources (47574858934/artifact 15956165816), verified three MD5 and SHA256. ETH files separately verified by public DOI-resolved DSpace item in 47575016816/artifact 15955563119. Full source receipts results/swiss_yield_source_preflight_20261206.json and results/swiss_measured_yield_schema_20261206.json. Analysis run 47575270558, job 145847046210, artifact 15955723179, execution bb9c2492e111cae56c1d2f3c342e6027f269bf52, full receipt results/schaerer_field_transplant_balance_v1_20261206.json. Original paper already identifies soil-driven compensation and negative intrinsic plant legacy. New descriptive question is the harvest mass budget, not rediscovery of that mechanism.
+
+## Field harvest deficit
+32 original plots, 16 paired blocks (8/N treatment), four harvests (two drought-period regrowths 3/4, two after release 5/6). Recovery measured in half the original blocks; fixed common cohort 8 blocks, 4 per N arm, 64 arm-harvest measurements. Source defines harvested dry matter g/m²; not full annual ANPP or carbon budget. Equal N strata, whole paired block bootstrap 5000 draws conditional on one experiment.
+| Panel | Drought loss | Recovery surplus | Remaining signed D-C | Offset fraction |
+|---|---:|---:|---:|---:|
+| No N | 78.300 | 23.053 | -55.247 [-66.023,-41.830] | .2944 [.2227,.4211] |
+| N | 153.590 | 81.367 | -72.223 [-99.647,-33.780] | .5298 [.4157,.7406] |
+| Equal N | 115.945 [102.137,126.623] | 52.210 [45.060,60.353] | -63.735 [-79.392,-43.193] | .4503 [.3672,.5843] |
+All 8 common blocks have negative net over the four harvests (offset .2204–.8909). Recovery surplus +31.062 [+28.737,+34.810] then +21.148 [+16.008,+26.770] g/m²; second minus first -9.913 [-13.977,-5.133]. N vs no N offset difference +.2353 [.0582,.4669]; absolute remaining loss difference unresolved (signed net difference -16.977 [-48.190,24.113]). Acute full 16-block cohort losses 76.160 and 155.937 g/m², consistent with common cohort; do not combine different cohorts in cumulative estimates. Conditional ranges from 4 blocks/stratum, not universal or independent geographical inference. Recovery surplus does not erase prior harvest deficit.
+
+## Reciprocal transplant (separate units)
+64 pots in 16 field-derived boxes, 128 rows/124 measured. Complete-box analysis retains 13 boxes (no N 5, N 8); excludes no-N boxes 12,14,46 with missing second-regrowth values; first-regrowth full16 sensitivity preserved. Equal N strata. Source biomass is grams dry matter per pot, not field g/m². Across two harvested regrowths:
+| History contrast | First | Second | Sum [95% conditional range] |
+|---|---:|---:|---:|
+| Soil DRW minus Ctr, averaged over plant history | +.48245 | +.70800 | +1.19045 [1.03278,1.34012] |
+| Plant DRW minus Ctr, averaged over soil history | -.22890 | -.17932 | -.40822 [-.68925,-.14830] |
+| Both DRW minus both Ctr | +.25356 | +.52868 | +.78224 [.49217,1.06183] |
+| Soil × plant difference of differences | -.08211 | +.05021 | -.03190 [-.52139,.44248] |
+The averaged marginal contrasts sum exactly to both-vs-neither for each draw; algebraic decomposition, not mediation. Soil effect change +.22555 [-.03941,.48282] overall, no established temporal attenuation. In N stratum +.51384 [.17835,.87910]; no N -.06274 [-.43884,.29065]. N stratum and complete-case differences warrant caution; no general nutrient interaction inferred from separate intervals. Two regrowths have different temperatures/season, and one experiment; do not interpret pot contrast as field loss offset. Supports known finding: positive soil-history effects can mask persistent negative plant-history effects; distinct from interspecific functional compensation. Field and transplant results not independent geographically, not species replacement. All results including nulls saved in kanso; no new sealed endpoints.

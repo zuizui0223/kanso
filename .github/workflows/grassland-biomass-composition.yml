@@ -1,0 +1,40 @@
+name: Grassland biomass and composition
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/grassland-biomass-composition.yml'
+      - 'scripts/analyze_grassland_biomass_composition.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas scipy pyreadr
+      - name: Retrieve exact pinned source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/grassland_schema
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15925823309/zip > source.zip
+          unzip -tq source.zip
+          unzip -q source.zip -d build/grassland_schema
+      - run: python scripts/analyze_grassland_biomass_composition.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grassland-biomass-composition
+          path: build/grassland_biomass_composition/
+          if-no-files-found: warn
+          retention-days: 30

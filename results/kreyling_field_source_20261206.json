@@ -1,0 +1,1160 @@
+{
+  "run_id": 47570195639,
+  "job_id": 145831026047,
+  "artifact_id": 15954505009,
+  "head_sha": "11d90613c5b09dcc844012ae677a2ceb407fe6bc",
+  "doi": "10.5061/dryad.hb8r0",
+  "file": "biomass_1.2.txt",
+  "public_file_id": 74979,
+  "metadata": {
+    "dataset": {
+      "_links": {
+        "self": {
+          "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0"
+        },
+        "stash:versions": {
+          "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0/versions"
+        },
+        "stash:version": {
+          "href": "/api/v2/versions/21829"
+        },
+        "stash:download": {
+          "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0/download"
+        },
+        "curies": [
+          {
+            "name": "stash",
+            "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+            "templated": "true"
+          }
+        ]
+      },
+      "identifier": "doi:10.5061/dryad.hb8r0",
+      "id": 21765,
+      "storageSize": 1387085,
+      "relatedPublicationISSN": "1461-023X",
+      "title": "Data from: Species richness effects on grassland recovery from drought depend on community productivity in a multisite experiment",
+      "authors": [
+        {
+          "firstName": "Juergen",
+          "lastName": "Kreyling",
+          "affiliation": "University of Bayreuth",
+          "affiliationROR": "https://ror.org/0234wmv40",
+          "affiliations": [
+            {
+              "organization": "University of Bayreuth",
+              "identifier": "https://ror.org/0234wmv40"
+            }
+          ]
+        },
+        {
+          "firstName": "Jürgen",
+          "lastName": "Dengler",
+          "affiliation": "University of Bayreuth",
+          "affiliationROR": "https://ror.org/0234wmv40",
+          "affiliations": [
+            {
+              "organization": "University of Bayreuth",
+              "identifier": "https://ror.org/0234wmv40"
+            }
+          ]
+        },
+        {
+          "firstName": "Julia",
+          "lastName": "Walter",
+          "affiliation": "University of Hohenheim",
+          "affiliationROR": "https://ror.org/00b1c9541",
+          "affiliations": [
+            {
+              "organization": "University of Hohenheim",
+              "identifier": "https://ror.org/00b1c9541"
+            }
+          ]
+        },
+        {
+          "firstName": "Nikolay",
+          "lastName": "Velev",
+          "affiliation": "Institute of Biodiversity and Ecosystem Research",
+          "affiliationROR": "https://ror.org/03eywck07",
+          "affiliations": [
+            {
+              "organization": "Institute of Biodiversity and Ecosystem Research",
+              "identifier": "https://ror.org/03eywck07"
+            }
+          ]
+        },
+        {
+          "firstName": "Emin",
+          "lastName": "Ugurlu",
+          "affiliation": "Bursa Technical University",
+          "affiliationROR": "https://ror.org/03rdpn141",
+          "affiliations": [
+            {
+              "organization": "Bursa Technical University",
+              "identifier": "https://ror.org/03rdpn141"
+            }
+          ]
+        },
+        {
+          "firstName": "Desislava",
+          "lastName": "Sopotlieva",
+          "affiliation": "Institute of Biodiversity and Ecosystem Research",
+          "affiliationROR": "https://ror.org/03eywck07",
+          "affiliations": [
+            {
+              "organization": "Institute of Biodiversity and Ecosystem Research",
+              "identifier": "https://ror.org/03eywck07"
+            }
+          ]
+        },
+        {
+          "firstName": "Johannes",
+          "lastName": "Ransijn",
+          "affiliation": "University of Bayreuth",
+          "affiliationROR": "https://ror.org/0234wmv40",
+          "affiliations": [
+            {
+              "organization": "University of Bayreuth",
+              "identifier": "https://ror.org/0234wmv40"
+            }
+          ]
+        },
+        {
+          "firstName": "Catherine",
+          "lastName": "Picon-Cochard",
+          "affiliation": "Institut National de la Recherche Agronomique",
+          "affiliationROR": "https://ror.org/01x3gbx83",
+          "affiliations": [
+            {
+              "organization": "Institut National de la Recherche Agronomique",
+              "identifier": "https://ror.org/01x3gbx83"
+            }
+          ]
+        },
+        {
+          "firstName": "Ivan",
+          "lastName": "Nijs",
+          "affiliation": "University of Antwerp",
+          "affiliationROR": "https://ror.org/008x57b05",
+          "affiliations": [
+            {
+              "organization": "University of Antwerp",
+              "identifier": "https://ror.org/008x57b05"
+            }
+          ]
+        },
+        {
+          "firstName": "Pauline",
+          "lastName": "Hernandez",
+          "affiliation": "Institut National de la Recherche Agronomique",
+          "affiliationROR": "https://ror.org/01x3gbx83",
+          "affiliations": [
+            {
+              "organization": "Institut National de la Recherche Agronomique",
+              "identifier": "https://ror.org/01x3gbx83"
+            }
+          ]
+        },
+        {
+          "firstName": "Behlül",
+          "lastName": "Güler",
+          "affiliation": "University of Antwerp",
+          "affiliationROR": "https://ror.org/008x57b05",
+          "affiliations": [
+            {
+              "organization": "University of Antwerp",
+              "identifier": "https://ror.org/008x57b05"
+            }
+          ]
+        },
+        {
+          "firstName": "Philipp",
+          "lastName": "von Gillhaussen",
+          "affiliation": "University of Bayreuth",
+          "affiliationROR": "https://ror.org/0234wmv40",
+          "affiliations": [
+            {
+              "organization": "University of Bayreuth",
+              "identifier": "https://ror.org/0234wmv40"
+            }
+          ]
+        },
+        {
+          "firstName": "Hans J.",
+          "lastName": "De Boeck",
+          "affiliation": "University of Antwerp",
+          "affiliationROR": "https://ror.org/008x57b05",
+          "affiliations": [
+            {
+              "organization": "University of Antwerp",
+              "identifier": "https://ror.org/008x57b05"
+            }
+          ]
+        },
+        {
+          "firstName": "Juliette M. G.",
+          "lastName": "Bloor",
+          "affiliation": "Institut National de la Recherche Agronomique",
+          "affiliationROR": "https://ror.org/01x3gbx83",
+          "affiliations": [
+            {
+              "organization": "Institut National de la Recherche Agronomique",
+              "identifier": "https://ror.org/01x3gbx83"
+            }
+          ]
+        },
+        {
+          "firstName": "Sigi",
+          "lastName": "Berwaers",
+          "affiliation": "University of Antwerp",
+          "affiliationROR": "https://ror.org/008x57b05",
+          "affiliations": [
+            {
+              "organization": "University of Antwerp",
+              "identifier": "https://ror.org/008x57b05"
+            }
+          ]
+        },
+        {
+          "firstName": "Carl",
+          "lastName": "Beierkuhnlein",
+          "affiliation": "University of Bayreuth",
+          "affiliationROR": "https://ror.org/0234wmv40",
+          "affiliations": [
+            {
+              "organization": "University of Bayreuth",
+              "identifier": "https://ror.org/0234wmv40"
+            }
+          ]
+        },
+        {
+          "firstName": "Mohammed A. S.",
+          "lastName": "Arfin Khan",
+          "affiliation": "Universität Innsbruck",
+          "affiliationROR": "https://ror.org/054pv6659",
+          "affiliations": [
+            {
+              "organization": "Universität Innsbruck",
+              "identifier": "https://ror.org/054pv6659"
+            }
+          ]
+        },
+        {
+          "firstName": "Iva",
+          "lastName": "Apostolova",
+          "affiliation": "Institute of Biodiversity and Ecosystem Research",
+          "affiliationROR": "https://ror.org/03eywck07",
+          "affiliations": [
+            {
+              "organization": "Institute of Biodiversity and Ecosystem Research",
+              "identifier": "https://ror.org/03eywck07"
+            }
+          ]
+        },
+        {
+          "firstName": "Yasin",
+          "lastName": "Altan",
+          "affiliation": "University of Bayreuth",
+          "affiliationROR": "https://ror.org/0234wmv40",
+          "affiliations": [
+            {
+              "organization": "University of Bayreuth",
+              "identifier": "https://ror.org/0234wmv40"
+            }
+          ]
+        },
+        {
+          "firstName": "Michaela",
+          "lastName": "Zeiter",
+          "affiliation": "Bern University of Applied Sciences",
+          "affiliationROR": "https://ror.org/02bnkt322",
+          "affiliations": [
+            {
+              "organization": "University of Bern",
+              "identifier": "https://ror.org/02k7v4d05"
+            },
+            {
+              "organization": "Bern University of Applied Sciences",
+              "identifier": "https://ror.org/02bnkt322"
+            }
+          ]
+        },
+        {
+          "firstName": "Camilla",
+          "lastName": "Wellstein",
+          "affiliation": "Università di Camerino",
+          "affiliationROR": "https://ror.org/0005w8d69",
+          "affiliations": [
+            {
+              "organization": "Università di Camerino",
+              "identifier": "https://ror.org/0005w8d69"
+            }
+          ]
+        },
+        {
+          "firstName": "Marcelo",
+          "lastName": "Sternberg",
+          "affiliation": "Tel Aviv University",
+          "affiliationROR": "https://ror.org/04mhzgx49",
+          "affiliations": [
+            {
+              "organization": "Tel Aviv University",
+              "identifier": "https://ror.org/04mhzgx49"
+            }
+          ]
+        },
+        {
+          "firstName": "Andreas",
+          "lastName": "Stampfli",
+          "affiliation": "Bern University of Applied Sciences",
+          "affiliationROR": "https://ror.org/02bnkt322",
+          "affiliations": [
+            {
+              "organization": "Bern University of Applied Sciences",
+              "identifier": "https://ror.org/02bnkt322"
+            }
+          ]
+        },
+        {
+          "firstName": "Giandiego",
+          "lastName": "Campetella",
+          "affiliation": "Università di Camerino",
+          "affiliationROR": "https://ror.org/0005w8d69",
+          "affiliations": [
+            {
+              "organization": "Università di Camerino",
+              "identifier": "https://ror.org/0005w8d69"
+            }
+          ]
+        },
+        {
+          "firstName": "Sándor",
+          "lastName": "Bartha",
+          "affiliation": "Institute of Ecology and Botany",
+          "affiliationROR": "https://ror.org/00mneww03",
+          "affiliations": [
+            {
+              "organization": "Institute of Ecology and Botany",
+              "identifier": "https://ror.org/00mneww03"
+            },
+            {
+              "organization": "The University of Western Australia",
+              "identifier": "https://ror.org/047272k79"
+            }
+          ]
+        },
+        {
+          "firstName": "Michael",
+          "lastName": "Bahn",
+          "affiliation": "Universität Innsbruck",
+          "affiliationROR": "https://ror.org/054pv6659",
+          "affiliations": [
+            {
+              "organization": "Universität Innsbruck",
+              "identifier": "https://ror.org/054pv6659"
+            }
+          ]
+        },
+        {
+          "firstName": "Anke",
+          "lastName": "Jentsch",
+          "affiliation": "University of Bayreuth",
+          "affiliationROR": "https://ror.org/0234wmv40",
+          "affiliations": [
+            {
+              "organization": "University of Bayreuth",
+              "identifier": "https://ror.org/0234wmv40"
+            }
+          ]
+        },
+        {
+          "firstName": "Mohammed A.S.",
+          "lastName": "Arfin Khan",
+          "affiliation": "University of Bayreuth",
+          "affiliationROR": "https://ror.org/0234wmv40",
+          "affiliations": [
+            {
+              "organization": "Shahjalal University of Science and Technology",
+              "identifier": "https://ror.org/05hm0vv72"
+            },
+            {
+              "organization": "University of Bayreuth",
+              "identifier": "https://ror.org/0234wmv40"
+            }
+          ]
+        },
+        {
+          "firstName": "Juliette M.G.",
+          "lastName": "Bloor",
+          "affiliation": "Institut National de la Recherche Agronomique",
+          "affiliationROR": "https://ror.org/01x3gbx83",
+          "affiliations": [
+            {
+              "organization": "Institut National de la Recherche Agronomique",
+              "identifier": "https://ror.org/01x3gbx83"
+            }
+          ]
+        }
+      ],
+      "abstract": "Biodiversity can buffer ecosystem functioning against extreme climatic events, but few experiments have explicitly tested this. Here, we present the first multisite biodiversity × drought manipulation experiment to examine drought resistance and recovery at five temperate and Mediterranean grassland sites. Aboveground biomass production declined by 30% due to experimental drought (standardised local extremity by rainfall exclusion for 72–98 consecutive days). Species richness did not affect resistance but promoted recovery. Recovery was only positively affected by species richness in low-productive communities, with most diverse communities even showing overcompensation. This positive diversity effect could be linked to asynchrony of species responses. Our results suggest that a more context-dependent view considering the nature of the climatic disturbance as well as the productivity of the studied system will help identify under which circumstances biodiversity promotes drought resistance or recovery. Stability of biomass production can generally be expected to decrease with biodiversity loss and climate change.",
+      "keywords": [
+        "2014-2016",
+        "diversity-stability"
+      ],
+      "usageNotes": "<div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">biomass_1.2</h4><div class=\"o-metadata__file-description\">biomass per mesocosm and harvest and species (or community if no species-specific values available)</div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">NDVI</h4><div class=\"o-metadata__file-description\">NDVI data per mesocosm and date</div><div class=\"o-metadata__file-name\"></div></div>",
+      "locations": [
+        {
+          "place": "Europe"
+        }
+      ],
+      "relatedWorks": [
+        {
+          "relationship": "primary_article",
+          "identifierType": "DOI",
+          "identifier": "https://doi.org/10.1111/ele.12848"
+        }
+      ],
+      "versionNumber": 1,
+      "versionStatus": "submitted",
+      "curationStatus": "Published",
+      "versionChanges": "none",
+      "publicationDate": "2018-09-05",
+      "lastModificationDate": "2020-06-24",
+      "visibility": "public",
+      "sharingLink": "http://datadryad.org/dataset/doi:10.5061/dryad.hb8r0",
+      "changedFields": [
+        "none"
+      ],
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "metrics": {
+        "views": 595,
+        "downloads": 137,
+        "citations": 1
+      }
+    },
+    "versions": {
+      "_links": {
+        "self": {
+          "href": "/api/v2/datasets/doi:10.5061%2Fdryad.hb8r0/versions"
+        },
+        "first": {
+          "href": "/api/v2/datasets/doi:10.5061%2Fdryad.hb8r0/versions"
+        },
+        "last": {
+          "href": "/api/v2/datasets/doi:10.5061%2Fdryad.hb8r0/versions?page=1"
+        }
+      },
+      "count": 1,
+      "total": 1,
+      "_embedded": {
+        "stash:versions": [
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/versions/21829"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/21829/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/versions/21829/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "title": "Data from: Species richness effects on grassland recovery from drought depend on community productivity in a multisite experiment",
+            "authors": [
+              {
+                "firstName": "Juergen",
+                "lastName": "Kreyling",
+                "email": null,
+                "affiliation": "University of Bayreuth",
+                "affiliationROR": "https://ror.org/0234wmv40",
+                "affiliations": [
+                  {
+                    "organization": "University of Bayreuth",
+                    "identifier": "https://ror.org/0234wmv40"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Jürgen",
+                "lastName": "Dengler",
+                "email": null,
+                "affiliation": "University of Bayreuth",
+                "affiliationROR": "https://ror.org/0234wmv40",
+                "affiliations": [
+                  {
+                    "organization": "University of Bayreuth",
+                    "identifier": "https://ror.org/0234wmv40"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Julia",
+                "lastName": "Walter",
+                "email": null,
+                "affiliation": "University of Hohenheim",
+                "affiliationROR": "https://ror.org/00b1c9541",
+                "affiliations": [
+                  {
+                    "organization": "University of Hohenheim",
+                    "identifier": "https://ror.org/00b1c9541"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Nikolay",
+                "lastName": "Velev",
+                "email": null,
+                "affiliation": "Institute of Biodiversity and Ecosystem Research",
+                "affiliationROR": "https://ror.org/03eywck07",
+                "affiliations": [
+                  {
+                    "organization": "Institute of Biodiversity and Ecosystem Research",
+                    "identifier": "https://ror.org/03eywck07"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Emin",
+                "lastName": "Ugurlu",
+                "email": null,
+                "affiliation": "Bursa Technical University",
+                "affiliationROR": "https://ror.org/03rdpn141",
+                "affiliations": [
+                  {
+                    "organization": "Bursa Technical University",
+                    "identifier": "https://ror.org/03rdpn141"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Desislava",
+                "lastName": "Sopotlieva",
+                "email": null,
+                "affiliation": "Institute of Biodiversity and Ecosystem Research",
+                "affiliationROR": "https://ror.org/03eywck07",
+                "affiliations": [
+                  {
+                    "organization": "Institute of Biodiversity and Ecosystem Research",
+                    "identifier": "https://ror.org/03eywck07"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Johannes",
+                "lastName": "Ransijn",
+                "email": null,
+                "affiliation": "University of Bayreuth",
+                "affiliationROR": "https://ror.org/0234wmv40",
+                "affiliations": [
+                  {
+                    "organization": "University of Bayreuth",
+                    "identifier": "https://ror.org/0234wmv40"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Catherine",
+                "lastName": "Picon-Cochard",
+                "email": null,
+                "affiliation": "Institut National de la Recherche Agronomique",
+                "affiliationROR": "https://ror.org/01x3gbx83",
+                "affiliations": [
+                  {
+                    "organization": "Institut National de la Recherche Agronomique",
+                    "identifier": "https://ror.org/01x3gbx83"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Ivan",
+                "lastName": "Nijs",
+                "email": null,
+                "affiliation": "University of Antwerp",
+                "affiliationROR": "https://ror.org/008x57b05",
+                "affiliations": [
+                  {
+                    "organization": "University of Antwerp",
+                    "identifier": "https://ror.org/008x57b05"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Pauline",
+                "lastName": "Hernandez",
+                "email": null,
+                "affiliation": "Institut National de la Recherche Agronomique",
+                "affiliationROR": "https://ror.org/01x3gbx83",
+                "affiliations": [
+                  {
+                    "organization": "Institut National de la Recherche Agronomique",
+                    "identifier": "https://ror.org/01x3gbx83"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Behlül",
+                "lastName": "Güler",
+                "email": null,
+                "affiliation": "University of Antwerp",
+                "affiliationROR": "https://ror.org/008x57b05",
+                "affiliations": [
+                  {
+                    "organization": "University of Antwerp",
+                    "identifier": "https://ror.org/008x57b05"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Philipp",
+                "lastName": "von Gillhaussen",
+                "email": null,
+                "affiliation": "University of Bayreuth",
+                "affiliationROR": "https://ror.org/0234wmv40",
+                "affiliations": [
+                  {
+                    "organization": "University of Bayreuth",
+                    "identifier": "https://ror.org/0234wmv40"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Hans J.",
+                "lastName": "De Boeck",
+                "email": null,
+                "affiliation": "University of Antwerp",
+                "affiliationROR": "https://ror.org/008x57b05",
+                "affiliations": [
+                  {
+                    "organization": "University of Antwerp",
+                    "identifier": "https://ror.org/008x57b05"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Juliette M. G.",
+                "lastName": "Bloor",
+                "email": null,
+                "affiliation": "Institut National de la Recherche Agronomique",
+                "affiliationROR": "https://ror.org/01x3gbx83",
+                "affiliations": [
+                  {
+                    "organization": "Institut National de la Recherche Agronomique",
+                    "identifier": "https://ror.org/01x3gbx83"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Sigi",
+                "lastName": "Berwaers",
+                "email": null,
+                "affiliation": "University of Antwerp",
+                "affiliationROR": "https://ror.org/008x57b05",
+                "affiliations": [
+                  {
+                    "organization": "University of Antwerp",
+                    "identifier": "https://ror.org/008x57b05"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Carl",
+                "lastName": "Beierkuhnlein",
+                "email": null,
+                "affiliation": "University of Bayreuth",
+                "affiliationROR": "https://ror.org/0234wmv40",
+                "affiliations": [
+                  {
+                    "organization": "University of Bayreuth",
+                    "identifier": "https://ror.org/0234wmv40"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Mohammed A. S.",
+                "lastName": "Arfin Khan",
+                "email": null,
+                "affiliation": "Universität Innsbruck",
+                "affiliationROR": "https://ror.org/054pv6659",
+                "affiliations": [
+                  {
+                    "organization": "Universität Innsbruck",
+                    "identifier": "https://ror.org/054pv6659"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Iva",
+                "lastName": "Apostolova",
+                "email": null,
+                "affiliation": "Institute of Biodiversity and Ecosystem Research",
+                "affiliationROR": "https://ror.org/03eywck07",
+                "affiliations": [
+                  {
+                    "organization": "Institute of Biodiversity and Ecosystem Research",
+                    "identifier": "https://ror.org/03eywck07"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Yasin",
+                "lastName": "Altan",
+                "email": null,
+                "affiliation": "University of Bayreuth",
+                "affiliationROR": "https://ror.org/0234wmv40",
+                "affiliations": [
+                  {
+                    "organization": "University of Bayreuth",
+                    "identifier": "https://ror.org/0234wmv40"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Michaela",
+                "lastName": "Zeiter",
+                "email": null,
+                "affiliation": "Bern University of Applied Sciences",
+                "affiliationROR": "https://ror.org/02bnkt322",
+                "affiliations": [
+                  {
+                    "organization": "University of Bern",
+                    "identifier": "https://ror.org/02k7v4d05"
+                  },
+                  {
+                    "organization": "Bern University of Applied Sciences",
+                    "identifier": "https://ror.org/02bnkt322"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Camilla",
+                "lastName": "Wellstein",
+                "email": null,
+                "affiliation": "Università di Camerino",
+                "affiliationROR": "https://ror.org/0005w8d69",
+                "affiliations": [
+                  {
+                    "organization": "Università di Camerino",
+                    "identifier": "https://ror.org/0005w8d69"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Marcelo",
+                "lastName": "Sternberg",
+                "email": null,
+                "affiliation": "Tel Aviv University",
+                "affiliationROR": "https://ror.org/04mhzgx49",
+                "affiliations": [
+                  {
+                    "organization": "Tel Aviv University",
+                    "identifier": "https://ror.org/04mhzgx49"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Andreas",
+                "lastName": "Stampfli",
+                "email": null,
+                "affiliation": "Bern University of Applied Sciences",
+                "affiliationROR": "https://ror.org/02bnkt322",
+                "affiliations": [
+                  {
+                    "organization": "Bern University of Applied Sciences",
+                    "identifier": "https://ror.org/02bnkt322"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Giandiego",
+                "lastName": "Campetella",
+                "email": null,
+                "affiliation": "Università di Camerino",
+                "affiliationROR": "https://ror.org/0005w8d69",
+                "affiliations": [
+                  {
+                    "organization": "Università di Camerino",
+                    "identifier": "https://ror.org/0005w8d69"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Sándor",
+                "lastName": "Bartha",
+                "email": null,
+                "affiliation": "Institute of Ecology and Botany",
+                "affiliationROR": "https://ror.org/00mneww03",
+                "affiliations": [
+                  {
+                    "organization": "Institute of Ecology and Botany",
+                    "identifier": "https://ror.org/00mneww03"
+                  },
+                  {
+                    "organization": "The University of Western Australia",
+                    "identifier": "https://ror.org/047272k79"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Michael",
+                "lastName": "Bahn",
+                "email": null,
+                "affiliation": "Universität Innsbruck",
+                "affiliationROR": "https://ror.org/054pv6659",
+                "affiliations": [
+                  {
+                    "organization": "Universität Innsbruck",
+                    "identifier": "https://ror.org/054pv6659"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Anke",
+                "lastName": "Jentsch",
+                "email": null,
+                "affiliation": "University of Bayreuth",
+                "affiliationROR": "https://ror.org/0234wmv40",
+                "affiliations": [
+                  {
+                    "organization": "University of Bayreuth",
+                    "identifier": "https://ror.org/0234wmv40"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Mohammed A.S.",
+                "lastName": "Arfin Khan",
+                "email": null,
+                "affiliation": "University of Bayreuth",
+                "affiliationROR": "https://ror.org/0234wmv40",
+                "affiliations": [
+                  {
+                    "organization": "Shahjalal University of Science and Technology",
+                    "identifier": "https://ror.org/05hm0vv72"
+                  },
+                  {
+                    "organization": "University of Bayreuth",
+                    "identifier": "https://ror.org/0234wmv40"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              },
+              {
+                "firstName": "Juliette M.G.",
+                "lastName": "Bloor",
+                "email": null,
+                "affiliation": "Institut National de la Recherche Agronomique",
+                "affiliationROR": "https://ror.org/01x3gbx83",
+                "affiliations": [
+                  {
+                    "organization": "Institut National de la Recherche Agronomique",
+                    "identifier": "https://ror.org/01x3gbx83"
+                  }
+                ],
+                "orcid": null,
+                "order": null,
+                "roles": []
+              }
+            ],
+            "abstract": "Biodiversity can buffer ecosystem functioning against extreme climatic events, but few experiments have explicitly tested this. Here, we present the first multisite biodiversity × drought manipulation experiment to examine drought resistance and recovery at five temperate and Mediterranean grassland sites. Aboveground biomass production declined by 30% due to experimental drought (standardised local extremity by rainfall exclusion for 72–98 consecutive days). Species richness did not affect resistance but promoted recovery. Recovery was only positively affected by species richness in low-productive communities, with most diverse communities even showing overcompensation. This positive diversity effect could be linked to asynchrony of species responses. Our results suggest that a more context-dependent view considering the nature of the climatic disturbance as well as the productivity of the studied system will help identify under which circumstances biodiversity promotes drought resistance or recovery. Stability of biomass production can generally be expected to decrease with biodiversity loss and climate change.",
+            "keywords": [
+              "2014-2016",
+              "diversity-stability"
+            ],
+            "usageNotes": "<div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">biomass_1.2</h4><div class=\"o-metadata__file-description\">biomass per mesocosm and harvest and species (or community if no species-specific values available)</div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\"><h4 class=\"o-heading__level3-file-title\">NDVI</h4><div class=\"o-metadata__file-description\">NDVI data per mesocosm and date</div><div class=\"o-metadata__file-name\"></div></div>",
+            "locations": [
+              {
+                "place": "Europe"
+              }
+            ],
+            "relatedWorks": [
+              {
+                "relationship": "primary_article",
+                "identifierType": "DOI",
+                "identifier": "https://doi.org/10.1111/ele.12848"
+              }
+            ],
+            "versionNumber": 1,
+            "versionStatus": "submitted",
+            "curationStatus": "Published",
+            "versionChanges": "none",
+            "publicationDate": "2018-09-05",
+            "lastModificationDate": "2020-06-24",
+            "visibility": "public",
+            "sharingLink": "http://datadryad.org/dataset/doi:10.5061/dryad.hb8r0"
+          }
+        ]
+      }
+    },
+    "files": {
+      "_links": {
+        "self": {
+          "href": "/api/v2/versions/21829/files"
+        },
+        "first": {
+          "href": "/api/v2/versions/21829/files"
+        },
+        "last": {
+          "href": "/api/v2/versions/21829/files?page=1"
+        }
+      },
+      "count": 2,
+      "total": 2,
+      "_embedded": {
+        "stash:files": [
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/files/74979"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0"
+              },
+              "stash:version": {
+                "href": "/api/v2/versions/21829"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/21829/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/files/74979/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "path": "biomass_1.2.txt",
+            "size": 726023,
+            "mimeType": "text/plain",
+            "status": "created",
+            "digest": "876998419118b153346a02e7deecb4b5",
+            "digestType": "md5",
+            "description": "biomass per mesocosm and harvest and species (or community if no species-specific values available)"
+          },
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/files/74980"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0"
+              },
+              "stash:version": {
+                "href": "/api/v2/versions/21829"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/21829/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/files/74980/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "path": "NDVI.txt",
+            "size": 661062,
+            "mimeType": "text/plain",
+            "status": "created",
+            "digest": "d09d845e2fe409f1d387452574881814",
+            "digestType": "md5",
+            "description": "NDVI data per mesocosm and date"
+          }
+        ]
+      }
+    }
+  },
+  "file_metadata": {
+    "_links": {
+      "self": {
+        "href": "/api/v2/files/74979"
+      },
+      "stash:dataset": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0"
+      },
+      "stash:version": {
+        "href": "/api/v2/versions/21829"
+      },
+      "stash:files": {
+        "href": "/api/v2/versions/21829/files"
+      },
+      "stash:download": {
+        "href": "/api/v2/files/74979/download"
+      },
+      "curies": [
+        {
+          "name": "stash",
+          "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+          "templated": "true"
+        }
+      ]
+    },
+    "path": "biomass_1.2.txt",
+    "size": 726023,
+    "mimeType": "text/plain",
+    "status": "created",
+    "digest": "876998419118b153346a02e7deecb4b5",
+    "digestType": "md5",
+    "description": "biomass per mesocosm and harvest and species (or community if no species-specific values available)"
+  },
+  "attempts": [
+    {
+      "tag": "dataset",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 10509,
+      "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0"
+    },
+    {
+      "tag": "versions",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0/versions",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 11954,
+      "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0/versions"
+    },
+    {
+      "tag": "files",
+      "url": "https://datadryad.org/api/v2/versions/21829/files",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1522,
+      "final_url": "https://datadryad.org/api/v2/versions/21829/files"
+    },
+    {
+      "tag": "biomass_download",
+      "url": "https://datadryad.org/api/v2/files/74979/download",
+      "status": 401,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 56,
+      "final_url": "https://datadryad.org/api/v2/files/74979/download"
+    },
+    {
+      "tag": "biomass_download",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0/download",
+      "status": 401,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 56,
+      "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.hb8r0/download"
+    },
+    {
+      "tag": "biomass_download",
+      "url": "https://datadryad.org/downloads/file_stream/74979",
+      "status": 403,
+      "content_type": "text/html",
+      "bytes": 118,
+      "final_url": "https://datadryad.org/downloads/file_stream/74979"
+    },
+    {
+      "tag": "biomass_download",
+      "url": "https://datadryad.org/stash/downloads/file_stream/74979",
+      "status": 403,
+      "content_type": "text/html",
+      "bytes": 118,
+      "final_url": "https://datadryad.org/downloads/file_stream/74979"
+    }
+  ],
+  "status": "blocked_no_verified_bytes"
+}

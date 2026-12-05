@@ -1,0 +1,32 @@
+name: Drought cover and production trajectories
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/grassland-cover-trajectory.yml'
+      - 'scripts/analyze_grassland_cover_trajectory.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas pyreadr
+      - name: Retrieve frozen raw data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/grassland_schema
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15925823309/zip > source.zip
+          unzip -q source.zip -d build/grassland_schema
+      - run: python scripts/analyze_grassland_cover_trajectory.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grassland-cover-trajectory
+          path: build/grassland_cover/
+          retention-days: 30

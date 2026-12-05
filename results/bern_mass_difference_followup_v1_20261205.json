@@ -1,0 +1,902 @@
+{
+  "run_id": 47531713539,
+  "job_id": 145710159748,
+  "artifact_id": 15938066103,
+  "head_sha": "9b4108940c0e7bab596485b71155d1850a4b250b",
+  "source_artifact": 15937975194,
+  "schema": "kanso.bern_mass_difference_followup.v1",
+  "plots": 40,
+  "species": [
+    "Bromus erectus",
+    "Centaurea jacea",
+    "Holcus lanatus",
+    "Lotus corniculatus",
+    "Salvia pratensis",
+    "Taraxacum officinale",
+    "Trifolium pratense"
+  ],
+  "post_records": 1120,
+  "baseline_records": 280,
+  "ratio_primary_status": "unresolved_bootstrap",
+  "main": {
+    "raw_g": {
+      "phases": {
+        "one_month": {
+          "net": {
+            "estimate": 1.885806071428571,
+            "lo": -1.0925187410714288,
+            "hi": 4.8020944910714265,
+            "valid_draws": 5000
+          },
+          "absolute_magnitude": {
+            "estimate": 4.190750357142858,
+            "lo": 3.0268507589285716,
+            "hi": 7.808330767857138,
+            "valid_draws": 5000
+          },
+          "gross_positive": {
+            "estimate": 3.0382782142857145,
+            "lo": 1.8644502767857143,
+            "hi": 5.603073187499998,
+            "valid_draws": 5000
+          },
+          "gross_negative": {
+            "estimate": 1.152472142857143,
+            "lo": 0.09326183928571428,
+            "hi": 4.008683267857141,
+            "valid_draws": 5000
+          },
+          "positive": 4,
+          "negative": 3
+        },
+        "four_month": {
+          "net": {
+            "estimate": -1.495317857142857,
+            "lo": -4.205122410714286,
+            "hi": 1.3281557142857114,
+            "valid_draws": 5000
+          },
+          "absolute_magnitude": {
+            "estimate": 2.422117857142857,
+            "lo": 2.232369107142856,
+            "hi": 6.379921696428568,
+            "valid_draws": 5000
+          },
+          "gross_positive": {
+            "estimate": 0.4634000000000001,
+            "lo": 0.07320964285714307,
+            "hi": 3.1347449999999952,
+            "valid_draws": 5000
+          },
+          "gross_negative": {
+            "estimate": 1.9587178571428574,
+            "lo": 1.2293842857142858,
+            "hi": 4.881424642857138,
+            "valid_draws": 5000
+          },
+          "positive": 3,
+          "negative": 4
+        }
+      },
+      "species": {
+        "one_month": {
+          "Bromus erectus": {
+            "estimate": 6.25755,
+            "lo": 1.3886612499999995,
+            "hi": 11.403312499999997,
+            "valid_draws": 5000
+          },
+          "Centaurea jacea": {
+            "estimate": -1.827337499999999,
+            "lo": -19.7910915625,
+            "hi": 14.575336250000001,
+            "valid_draws": 5000
+          },
+          "Holcus lanatus": {
+            "estimate": -2.8478150000000007,
+            "lo": -7.600559625,
+            "hi": 1.5931637499999973,
+            "valid_draws": 5000
+          },
+          "Lotus corniculatus": {
+            "estimate": -3.3921525000000026,
+            "lo": -12.764731062500001,
+            "hi": 6.5491545625,
+            "valid_draws": 5000
+          },
+          "Salvia pratensis": {
+            "estimate": 5.315262499999999,
+            "lo": -1.5260134375000023,
+            "hi": 11.863031562499994,
+            "valid_draws": 5000
+          },
+          "Taraxacum officinale": {
+            "estimate": 6.103385,
+            "lo": 1.585360312499999,
+            "hi": 11.081218874999994,
+            "valid_draws": 5000
+          },
+          "Trifolium pratense": {
+            "estimate": 3.5917499999999998,
+            "lo": -0.54809625,
+            "hi": 8.114119999999998,
+            "valid_draws": 5000
+          }
+        },
+        "four_month": {
+          "Bromus erectus": {
+            "estimate": 1.7541499999999997,
+            "lo": -5.451328750000001,
+            "hi": 9.063256249999993,
+            "valid_draws": 5000
+          },
+          "Centaurea jacea": {
+            "estimate": 1.0371250000000014,
+            "lo": -12.444099999999999,
+            "hi": 15.104959374999996,
+            "valid_draws": 5000
+          },
+          "Holcus lanatus": {
+            "estimate": -2.207324999999999,
+            "lo": -7.625890624999999,
+            "hi": 2.8564568749999997,
+            "valid_draws": 5000
+          },
+          "Lotus corniculatus": {
+            "estimate": -3.684000000000003,
+            "lo": -16.0846525,
+            "hi": 8.814611874999988,
+            "valid_draws": 5000
+          },
+          "Salvia pratensis": {
+            "estimate": 0.4525249999999996,
+            "lo": -6.52883875,
+            "hi": 7.272989375,
+            "valid_draws": 5000
+          },
+          "Taraxacum officinale": {
+            "estimate": -2.240249999999999,
+            "lo": -5.5324712499999995,
+            "hi": 0.9450137499999993,
+            "valid_draws": 5000
+          },
+          "Trifolium pratense": {
+            "estimate": -5.57945,
+            "lo": -8.983794375,
+            "hi": -2.3197250000000005,
+            "valid_draws": 5000
+          }
+        }
+      },
+      "four_minus_one": {
+        "net": {
+          "estimate": -3.381123928571428,
+          "lo": -6.5754714910714265,
+          "hi": -0.12314369642857392,
+          "valid_draws": 5000
+        },
+        "absolute_magnitude": {
+          "estimate": -1.7686325000000007,
+          "lo": -4.022834026785714,
+          "hi": 1.6902416339285662,
+          "valid_draws": 5000
+        },
+        "gross_positive": {
+          "estimate": -2.5748782142857145,
+          "lo": -4.317397026785716,
+          "hi": -0.08134978571428736,
+          "valid_draws": 5000
+        },
+        "gross_negative": {
+          "estimate": 0.8062457142857145,
+          "lo": -1.2360564999999997,
+          "hi": 3.3000552321428556,
+          "valid_draws": 5000
+        }
+      }
+    },
+    "baseline_scaled": {
+      "phases": {
+        "one_month": {
+          "net": {
+            "estimate": 0.05656725345891857,
+            "lo": -0.0874021989023303,
+            "hi": 0.20415348542398076,
+            "valid_draws": 5000
+          },
+          "absolute_magnitude": {
+            "estimate": 0.1703186855519818,
+            "lo": 0.09895902209014186,
+            "hi": 0.35556596702213533,
+            "valid_draws": 5000
+          },
+          "gross_positive": {
+            "estimate": 0.1134429695054502,
+            "lo": 0.05511161310174196,
+            "hi": 0.2325953559958635,
+            "valid_draws": 5000
+          },
+          "gross_negative": {
+            "estimate": 0.05687571604653161,
+            "lo": 0.0006159556695188143,
+            "hi": 0.20299263628935119,
+            "valid_draws": 5000
+          },
+          "positive": 4,
+          "negative": 3
+        },
+        "four_month": {
+          "net": {
+            "estimate": -0.06119757071807443,
+            "lo": -0.2522392060108765,
+            "hi": 0.1362931859388188,
+            "valid_draws": 5000
+          },
+          "absolute_magnitude": {
+            "estimate": 0.11175981533528409,
+            "lo": 0.07216445788666423,
+            "hi": 0.3474450140631628,
+            "valid_draws": 5000
+          },
+          "gross_positive": {
+            "estimate": 0.02528112230860483,
+            "lo": 0.0010332465100939912,
+            "hi": 0.18467696714053974,
+            "valid_draws": 5000
+          },
+          "gross_negative": {
+            "estimate": 0.08647869302667928,
+            "lo": 0.03064851018121007,
+            "hi": 0.2888350651511667,
+            "valid_draws": 5000
+          },
+          "positive": 3,
+          "negative": 4
+        }
+      },
+      "species": {
+        "one_month": {
+          "Bromus erectus": {
+            "estimate": 0.5261153324715452,
+            "lo": 0.11141692649643214,
+            "hi": 1.0302011669381204,
+            "valid_draws": 5000
+          },
+          "Centaurea jacea": {
+            "estimate": -0.04267535818960985,
+            "lo": -0.4585585861291371,
+            "hi": 0.35267272887362444,
+            "valid_draws": 5000
+          },
+          "Holcus lanatus": {
+            "estimate": -0.011099909573514396,
+            "lo": -0.030466194502327945,
+            "hi": 0.006014099563690149,
+            "valid_draws": 5000
+          },
+          "Lotus corniculatus": {
+            "estimate": -0.344354744562597,
+            "lo": -1.3022507226607225,
+            "hi": 0.6671868787077487,
+            "valid_draws": 5000
+          },
+          "Salvia pratensis": {
+            "estimate": 0.06182424868055656,
+            "lo": -0.017200661098761495,
+            "hi": 0.14687731474790233,
+            "valid_draws": 5000
+          },
+          "Taraxacum officinale": {
+            "estimate": 0.08217308035368683,
+            "lo": 0.022375481448440506,
+            "hi": 0.1453011408214451,
+            "valid_draws": 5000
+          },
+          "Trifolium pratense": {
+            "estimate": 0.12398812503236274,
+            "lo": -0.01887477755832586,
+            "hi": 0.29279039448972916,
+            "valid_draws": 5000
+          }
+        },
+        "four_month": {
+          "Bromus erectus": {
+            "estimate": 0.14748347363664066,
+            "lo": -0.491809872875204,
+            "hi": 0.750502320426992,
+            "valid_draws": 5000
+          },
+          "Centaurea jacea": {
+            "estimate": 0.024220857319679153,
+            "lo": -0.291851660376775,
+            "hi": 0.3522147008489247,
+            "valid_draws": 5000
+          },
+          "Holcus lanatus": {
+            "estimate": -0.008603475962925137,
+            "lo": -0.02998818840127434,
+            "hi": 0.011052282463268219,
+            "valid_draws": 5000
+          },
+          "Lotus corniculatus": {
+            "estimate": -0.3739816765220925,
+            "lo": -1.6462566449316758,
+            "hi": 0.9200623900805255,
+            "valid_draws": 5000
+          },
+          "Salvia pratensis": {
+            "estimate": 0.005263525203913981,
+            "lo": -0.08025498987026498,
+            "hi": 0.08547317271406747,
+            "valid_draws": 5000
+          },
+          "Taraxacum officinale": {
+            "estimate": -0.030161663283955843,
+            "lo": -0.076356030354663,
+            "hi": 0.012386185913801966,
+            "valid_draws": 5000
+          },
+          "Trifolium pratense": {
+            "estimate": -0.19260403541778137,
+            "lo": -0.30328518370216156,
+            "hi": -0.08390068402420903,
+            "valid_draws": 5000
+          }
+        }
+      },
+      "four_minus_one": {
+        "net": {
+          "estimate": -0.117764824176993,
+          "lo": -0.33973750002539144,
+          "hi": 0.09251984241647827,
+          "valid_draws": 5000
+        },
+        "absolute_magnitude": {
+          "estimate": -0.0585588702166977,
+          "lo": -0.20333410106698802,
+          "hi": 0.16035533893733092,
+          "valid_draws": 5000
+        },
+        "gross_positive": {
+          "estimate": -0.08816184719684537,
+          "lo": -0.18851853487851128,
+          "hi": 0.053727902724088436,
+          "valid_draws": 5000
+        },
+        "gross_negative": {
+          "estimate": 0.029602976980147667,
+          "lo": -0.10597418922266376,
+          "hi": 0.21888743743687034,
+          "valid_draws": 5000
+        }
+      }
+    },
+    "family_fast_minus_slow": {
+      "one_month": {
+        "estimate": 0.018658688697732295,
+        "lo": -0.3228380410407425,
+        "hi": 0.3631532435860177,
+        "valid_draws": 5000
+      },
+      "four_month": {
+        "estimate": -0.009697276366296545,
+        "lo": -0.4735885615501921,
+        "hi": 0.44611270399417985,
+        "valid_draws": 5000
+      }
+    }
+  },
+  "column_sensitivity": {
+    "raw_g": {
+      "phases": {
+        "one_month": {
+          "net": {
+            "estimate": 1.885806071428571,
+            "lo": -1.4436904451649635,
+            "hi": 4.714361908568457,
+            "valid_draws": 5000
+          },
+          "absolute_magnitude": {
+            "estimate": 4.190750357142858,
+            "lo": 3.083179361337032,
+            "hi": 7.666393388598629,
+            "valid_draws": 5000
+          },
+          "gross_positive": {
+            "estimate": 3.0382782142857145,
+            "lo": 1.7990585124124903,
+            "hi": 5.184249832027932,
+            "valid_draws": 5000
+          },
+          "gross_negative": {
+            "estimate": 1.152472142857143,
+            "lo": 0.0846277788166942,
+            "hi": 4.311264048262423,
+            "valid_draws": 5000
+          },
+          "positive": 4,
+          "negative": 3
+        },
+        "four_month": {
+          "net": {
+            "estimate": -1.495317857142857,
+            "lo": -4.014864669243709,
+            "hi": 0.913805143636625,
+            "valid_draws": 5000
+          },
+          "absolute_magnitude": {
+            "estimate": 2.422117857142857,
+            "lo": 2.0169882661387755,
+            "hi": 6.806844288778505,
+            "valid_draws": 5000
+          },
+          "gross_positive": {
+            "estimate": 0.4634000000000001,
+            "lo": 0.024449157916714558,
+            "hi": 2.4521717763853714,
+            "valid_draws": 5000
+          },
+          "gross_negative": {
+            "estimate": 1.9587178571428574,
+            "lo": 1.1102237246518956,
+            "hi": 5.129341835783299,
+            "valid_draws": 5000
+          },
+          "positive": 3,
+          "negative": 4
+        }
+      },
+      "species": {
+        "one_month": {
+          "Bromus erectus": {
+            "estimate": 6.25755,
+            "lo": 2.4550760982195152,
+            "hi": 10.169538183642656,
+            "valid_draws": 5000
+          },
+          "Centaurea jacea": {
+            "estimate": -1.827337499999999,
+            "lo": -24.070650449725242,
+            "hi": 11.249760241521072,
+            "valid_draws": 5000
+          },
+          "Holcus lanatus": {
+            "estimate": -2.8478150000000007,
+            "lo": -6.7594614716304156,
+            "hi": 0.6419323848549479,
+            "valid_draws": 5000
+          },
+          "Lotus corniculatus": {
+            "estimate": -3.3921525000000026,
+            "lo": -8.639267792817556,
+            "hi": 1.310461794322969,
+            "valid_draws": 5000
+          },
+          "Salvia pratensis": {
+            "estimate": 5.315262499999999,
+            "lo": -1.776718172816707,
+            "hi": 12.571225038467803,
+            "valid_draws": 5000
+          },
+          "Taraxacum officinale": {
+            "estimate": 6.103385,
+            "lo": 1.9283379634700155,
+            "hi": 11.42415810509371,
+            "valid_draws": 5000
+          },
+          "Trifolium pratense": {
+            "estimate": 3.5917499999999998,
+            "lo": 0.7424156247925371,
+            "hi": 7.182305024725691,
+            "valid_draws": 5000
+          }
+        },
+        "four_month": {
+          "Bromus erectus": {
+            "estimate": 1.7541499999999997,
+            "lo": -4.621417376062608,
+            "hi": 8.267009855873358,
+            "valid_draws": 5000
+          },
+          "Centaurea jacea": {
+            "estimate": 1.0371250000000014,
+            "lo": -8.957507077088211,
+            "hi": 10.89540241780491,
+            "valid_draws": 5000
+          },
+          "Holcus lanatus": {
+            "estimate": -2.207324999999999,
+            "lo": -7.9252424796635275,
+            "hi": 1.7287102149523823,
+            "valid_draws": 5000
+          },
+          "Lotus corniculatus": {
+            "estimate": -3.684000000000003,
+            "lo": -18.891204898002545,
+            "hi": 9.839787662302072,
+            "valid_draws": 5000
+          },
+          "Salvia pratensis": {
+            "estimate": 0.4525249999999996,
+            "lo": -5.356827891870975,
+            "hi": 6.333261951960116,
+            "valid_draws": 5000
+          },
+          "Taraxacum officinale": {
+            "estimate": -2.240249999999999,
+            "lo": -5.149658914809816,
+            "hi": 0.18795258466393117,
+            "valid_draws": 5000
+          },
+          "Trifolium pratense": {
+            "estimate": -5.57945,
+            "lo": -8.31360476355311,
+            "hi": -3.4554140914618796,
+            "valid_draws": 5000
+          }
+        }
+      },
+      "four_minus_one": {
+        "net": {
+          "estimate": -3.381123928571428,
+          "lo": -6.655272687586226,
+          "hi": -0.32049706164581276,
+          "valid_draws": 5000
+        },
+        "absolute_magnitude": {
+          "estimate": -1.7686325000000007,
+          "lo": -3.588417942630663,
+          "hi": 1.2972279434049885,
+          "valid_draws": 5000
+        },
+        "gross_positive": {
+          "estimate": -2.5748782142857145,
+          "lo": -3.7140760617367543,
+          "hi": -0.5103201362217531,
+          "valid_draws": 5000
+        },
+        "gross_negative": {
+          "estimate": 0.8062457142857145,
+          "lo": -1.0902885807188847,
+          "hi": 3.689505640179973,
+          "valid_draws": 5000
+        }
+      }
+    },
+    "baseline_scaled": {
+      "phases": {
+        "one_month": {
+          "net": {
+            "estimate": 0.05656725345891857,
+            "lo": -0.053618551831939865,
+            "hi": 0.18512471622494617,
+            "valid_draws": 5000
+          },
+          "absolute_magnitude": {
+            "estimate": 0.1703186855519818,
+            "lo": 0.11856860033214918,
+            "hi": 0.27964845567660507,
+            "valid_draws": 5000
+          },
+          "gross_positive": {
+            "estimate": 0.1134429695054502,
+            "lo": 0.0688098933343869,
+            "hi": 0.20256038414235705,
+            "valid_draws": 5000
+          },
+          "gross_negative": {
+            "estimate": 0.05687571604653161,
+            "lo": 0.0007460224707204063,
+            "hi": 0.1482895457601544,
+            "valid_draws": 5000
+          },
+          "positive": 4,
+          "negative": 3
+        },
+        "four_month": {
+          "net": {
+            "estimate": -0.06119757071807443,
+            "lo": -0.2568251457398395,
+            "hi": 0.1385299605304229,
+            "valid_draws": 5000
+          },
+          "absolute_magnitude": {
+            "estimate": 0.11175981533528409,
+            "lo": 0.06606300209904306,
+            "hi": 0.3829224038662218,
+            "valid_draws": 5000
+          },
+          "gross_positive": {
+            "estimate": 0.02528112230860483,
+            "lo": 0.00036329051629985443,
+            "hi": 0.1803204616839322,
+            "valid_draws": 5000
+          },
+          "gross_negative": {
+            "estimate": 0.08647869302667928,
+            "lo": 0.026261140294468563,
+            "hi": 0.30707588014197956,
+            "valid_draws": 5000
+          },
+          "positive": 3,
+          "negative": 4
+        }
+      },
+      "species": {
+        "one_month": {
+          "Bromus erectus": {
+            "estimate": 0.5261153324715452,
+            "lo": 0.19319431322414213,
+            "hi": 0.9160173386829698,
+            "valid_draws": 5000
+          },
+          "Centaurea jacea": {
+            "estimate": -0.04267535818960985,
+            "lo": -0.4944543314275008,
+            "hi": 0.3086840037334032,
+            "valid_draws": 5000
+          },
+          "Holcus lanatus": {
+            "estimate": -0.011099909573514396,
+            "lo": -0.028097821932336665,
+            "hi": 0.002363420549103519,
+            "valid_draws": 5000
+          },
+          "Lotus corniculatus": {
+            "estimate": -0.344354744562597,
+            "lo": -0.8223908795897437,
+            "hi": 0.13673677309026114,
+            "valid_draws": 5000
+          },
+          "Salvia pratensis": {
+            "estimate": 0.06182424868055656,
+            "lo": -0.01957596420012363,
+            "hi": 0.16835558158527075,
+            "valid_draws": 5000
+          },
+          "Taraxacum officinale": {
+            "estimate": 0.08217308035368683,
+            "lo": 0.026119320980402528,
+            "hi": 0.15414127898483712,
+            "valid_draws": 5000
+          },
+          "Trifolium pratense": {
+            "estimate": 0.12398812503236274,
+            "lo": 0.025736572608333536,
+            "hi": 0.23781764813917017,
+            "valid_draws": 5000
+          }
+        },
+        "four_month": {
+          "Bromus erectus": {
+            "estimate": 0.14748347363664066,
+            "lo": -0.348364171169445,
+            "hi": 0.7398135040098486,
+            "valid_draws": 5000
+          },
+          "Centaurea jacea": {
+            "estimate": 0.024220857319679153,
+            "lo": -0.21002549592095018,
+            "hi": 0.2971525981936585,
+            "valid_draws": 5000
+          },
+          "Holcus lanatus": {
+            "estimate": -0.008603475962925137,
+            "lo": -0.031065465085597425,
+            "hi": 0.006709003714179421,
+            "valid_draws": 5000
+          },
+          "Lotus corniculatus": {
+            "estimate": -0.3739816765220925,
+            "lo": -1.8425915545133595,
+            "hi": 1.0355330132174063,
+            "valid_draws": 5000
+          },
+          "Salvia pratensis": {
+            "estimate": 0.005263525203913981,
+            "lo": -0.06408937356268532,
+            "hi": 0.07957952653711192,
+            "valid_draws": 5000
+          },
+          "Taraxacum officinale": {
+            "estimate": -0.030161663283955843,
+            "lo": -0.07058128920968645,
+            "hi": 0.0025180824551443476,
+            "valid_draws": 5000
+          },
+          "Trifolium pratense": {
+            "estimate": -0.19260403541778137,
+            "lo": -0.3025462963302548,
+            "hi": -0.1170930361332699,
+            "valid_draws": 5000
+          }
+        }
+      },
+      "four_minus_one": {
+        "net": {
+          "estimate": -0.117764824176993,
+          "lo": -0.34322121678913486,
+          "hi": 0.06774513392314047,
+          "valid_draws": 5000
+        },
+        "absolute_magnitude": {
+          "estimate": -0.0585588702166977,
+          "lo": -0.12447721959214267,
+          "hi": 0.16178769349687383,
+          "valid_draws": 5000
+        },
+        "gross_positive": {
+          "estimate": -0.08816184719684537,
+          "lo": -0.12712579486151576,
+          "hi": 0.06308212883782326,
+          "valid_draws": 5000
+        },
+        "gross_negative": {
+          "estimate": 0.029602976980147667,
+          "lo": -0.05080716059416757,
+          "hi": 0.24311568777107725,
+          "valid_draws": 5000
+        }
+      }
+    },
+    "family_fast_minus_slow": {
+      "one_month": {
+        "estimate": 0.018658688697732295,
+        "lo": -0.24160029476251468,
+        "hi": 0.2531750268493667,
+        "valid_draws": 5000
+      },
+      "four_month": {
+        "estimate": -0.009697276366296545,
+        "lo": -0.45033269471329884,
+        "hi": 0.4167040400298918,
+        "valid_draws": 5000
+      }
+    }
+  },
+  "baseline_mean_g": {
+    "Bromus erectus": 11.893875000000001,
+    "Centaurea jacea": 42.8195,
+    "Holcus lanatus": 256.562,
+    "Lotus corniculatus": 9.85075,
+    "Salvia pratensis": 85.97375,
+    "Taraxacum officinale": 74.27475,
+    "Trifolium pratense": 28.9685
+  },
+  "baseline_relationship": {
+    "one_month": {
+      "raw_signed": {
+        "pearson": -0.07497576805440576,
+        "spearman": 0.03571428571428572
+      },
+      "raw_absolute": {
+        "pearson": -0.1528889487214948,
+        "spearman": -0.1785714285714286
+      },
+      "scaled_signed": {
+        "pearson": -0.07960390358574376,
+        "spearman": -0.03571428571428572
+      },
+      "scaled_absolute": {
+        "pearson": -0.8335593254365429,
+        "spearman": -0.8571428571428573
+      }
+    },
+    "four_month": {
+      "raw_signed": {
+        "pearson": 0.01738038092371369,
+        "spearman": 0.14285714285714288
+      },
+      "raw_absolute": {
+        "pearson": -0.34310359305351895,
+        "spearman": -0.42857142857142866
+      },
+      "scaled_signed": {
+        "pearson": 0.3411458344977319,
+        "spearman": 0.21428571428571433
+      },
+      "scaled_absolute": {
+        "pearson": -0.8093893775144582,
+        "spearman": -0.8928571428571429
+      }
+    }
+  },
+  "independent_halves": [
+    {
+      "classification_half": 0,
+      "effects": {
+        "raw_g": {
+          "one_month": {
+            "gain_class": 4,
+            "loss_class": 3,
+            "heldout_gain_mean_contribution": 4.242967857142856,
+            "heldout_loss_mean_contribution": -1.2848437500000003,
+            "heldout_abs": 5.58785625,
+            "gain_sign_agreement": 1,
+            "loss_sign_agreement": 0.6666666666666666
+          },
+          "four_month": {
+            "gain_class": 1,
+            "loss_class": 6,
+            "heldout_gain_mean_contribution": -1.2175892857142858,
+            "heldout_loss_mean_contribution": 0.9881339285714292,
+            "heldout_abs": 5.692312500000001,
+            "gain_sign_agreement": 0,
+            "loss_sign_agreement": 0.5
+          },
+          "heldout_abs_four_minus_one": 0.10445625000000103
+        },
+        "baseline_scaled": {
+          "one_month": {
+            "gain_class": 4,
+            "loss_class": 3,
+            "heldout_gain_mean_contribution": 0.17899648852843,
+            "heldout_loss_mean_contribution": -0.10698223807770553,
+            "heldout_abs": 0.2873809999362104,
+            "gain_sign_agreement": 1,
+            "loss_sign_agreement": 0.6666666666666666
+          },
+          "four_month": {
+            "gain_class": 1,
+            "loss_class": 6,
+            "heldout_gain_mean_contribution": -0.1023711183877656,
+            "heldout_loss_mean_contribution": 0.04200474429540286,
+            "heldout_abs": 0.21348270119157325,
+            "gain_sign_agreement": 0,
+            "loss_sign_agreement": 0.5
+          },
+          "heldout_abs_four_minus_one": -0.07389829874463716
+        }
+      }
+    },
+    {
+      "classification_half": 1,
+      "effects": {
+        "raw_g": {
+          "one_month": {
+            "gain_class": 5,
+            "loss_class": 2,
+            "heldout_gain_mean_contribution": 1.7800565476190484,
+            "heldout_loss_mean_contribution": -0.6091291666666667,
+            "heldout_abs": 3.2993761904761896,
+            "gain_sign_agreement": 0.8,
+            "loss_sign_agreement": 1
+          },
+          "four_month": {
+            "gain_class": 3,
+            "loss_class": 4,
+            "heldout_gain_mean_contribution": -2.3434166666666663,
+            "heldout_loss_mean_contribution": 0.00419047619047611,
+            "heldout_abs": 4.797988095238095,
+            "gain_sign_agreement": 0,
+            "loss_sign_agreement": 0.75
+          },
+          "heldout_abs_four_minus_one": 1.4986119047619053
+        },
+        "baseline_scaled": {
+          "one_month": {
+            "gain_class": 5,
+            "loss_class": 2,
+            "heldout_gain_mean_contribution": 0.059112399477817275,
+            "heldout_loss_mean_contribution": -0.012843144013435922,
+            "heldout_abs": 0.09321199151587924,
+            "gain_sign_agreement": 0.8,
+            "loss_sign_agreement": 1
+          },
+          "four_month": {
+            "gain_class": 3,
+            "loss_class": 4,
+            "heldout_gain_mean_contribution": -0.13306194093747467,
+            "heldout_loss_mean_contribution": 0.07131023913559255,
+            "heldout_abs": 0.2684767518601604,
+            "gain_sign_agreement": 0,
+            "loss_sign_agreement": 0.75
+          },
+          "heldout_abs_four_minus_one": 0.17526476034428118
+        }
+      }
+    }
+  ],
+  "scope": "measured species sample dry mass, equal species means, no community total or acute drought loss",
+  "new_confirmatory_endpoints": 0
+}

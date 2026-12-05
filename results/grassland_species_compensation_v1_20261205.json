@@ -1,0 +1,5552 @@
+{
+  "run_id": 47506801745,
+  "job_id": 145632820063,
+  "artifact_id": 15926708816,
+  "source_artifact": 15925823309,
+  "prior_composition_artifact": 15926727286,
+  "head_sha": "f67b4a25e309bed7a8a149dcffbc5b028809494f",
+  "schema": "kanso.grassland_species_compensation.v1",
+  "source_sha256": "b6b7834a3474f5788b578f934f4fc116b26d93eb8f9d34c46df8a45e3792585b",
+  "primary_all12_status": "unresolved_complete_species_grid",
+  "secondary_status": "estimated",
+  "eligible_sites": [
+    "ERG",
+    "MUR",
+    "TAR",
+    "URA",
+    "XLL",
+    "XLS",
+    "CHY",
+    "HYS",
+    "KNZ",
+    "SGS"
+  ],
+  "country_counts": {
+    "CN": 6,
+    "US": 4
+  },
+  "complete_blocks": 70,
+  "support": [
+    {
+      "site": "ERG",
+      "species": 68,
+      "dominant_species": 1,
+      "prior_blocks": 4,
+      "complete_blocks": 4,
+      "excluded": []
+    },
+    {
+      "site": "MUR",
+      "species": 59,
+      "dominant_species": 2,
+      "prior_blocks": 6,
+      "complete_blocks": 6,
+      "excluded": []
+    },
+    {
+      "site": "TAR",
+      "species": 60,
+      "dominant_species": 1,
+      "prior_blocks": 6,
+      "complete_blocks": 6,
+      "excluded": []
+    },
+    {
+      "site": "URA",
+      "species": 33,
+      "dominant_species": 1,
+      "prior_blocks": 6,
+      "complete_blocks": 6,
+      "excluded": []
+    },
+    {
+      "site": "XLL",
+      "species": 33,
+      "dominant_species": 1,
+      "prior_blocks": 6,
+      "complete_blocks": 6,
+      "excluded": []
+    },
+    {
+      "site": "XLS",
+      "species": 36,
+      "dominant_species": 1,
+      "prior_blocks": 6,
+      "complete_blocks": 6,
+      "excluded": []
+    },
+    {
+      "site": "CHY",
+      "species": 87,
+      "dominant_species": 3,
+      "prior_blocks": 9,
+      "complete_blocks": 9,
+      "excluded": []
+    },
+    {
+      "site": "HYS",
+      "species": 125,
+      "dominant_species": 1,
+      "prior_blocks": 9,
+      "complete_blocks": 9,
+      "excluded": []
+    },
+    {
+      "site": "KNZ",
+      "species": 85,
+      "dominant_species": 2,
+      "prior_blocks": 10,
+      "complete_blocks": 10,
+      "excluded": []
+    },
+    {
+      "site": "SBK",
+      "species": 50,
+      "dominant_species": 1,
+      "prior_blocks": 10,
+      "complete_blocks": 0,
+      "excluded": [
+        {
+          "block": 1,
+          "explicit_rows": 38,
+          "expected_rows": 200
+        },
+        {
+          "block": 2,
+          "explicit_rows": 47,
+          "expected_rows": 200
+        },
+        {
+          "block": 3,
+          "explicit_rows": 60,
+          "expected_rows": 200
+        },
+        {
+          "block": 4,
+          "explicit_rows": 39,
+          "expected_rows": 200
+        },
+        {
+          "block": 5,
+          "explicit_rows": 40,
+          "expected_rows": 200
+        },
+        {
+          "block": 6,
+          "explicit_rows": 39,
+          "expected_rows": 200
+        },
+        {
+          "block": 7,
+          "explicit_rows": 35,
+          "expected_rows": 200
+        },
+        {
+          "block": 8,
+          "explicit_rows": 45,
+          "expected_rows": 200
+        },
+        {
+          "block": 9,
+          "explicit_rows": 44,
+          "expected_rows": 200
+        },
+        {
+          "block": 10,
+          "explicit_rows": 50,
+          "expected_rows": 200
+        }
+      ]
+    },
+    {
+      "site": "SBL",
+      "species": 50,
+      "dominant_species": 1,
+      "prior_blocks": 7,
+      "complete_blocks": 0,
+      "excluded": [
+        {
+          "block": 1,
+          "explicit_rows": 46,
+          "expected_rows": 200
+        },
+        {
+          "block": 2,
+          "explicit_rows": 54,
+          "expected_rows": 200
+        },
+        {
+          "block": 4,
+          "explicit_rows": 48,
+          "expected_rows": 200
+        },
+        {
+          "block": 6,
+          "explicit_rows": 46,
+          "expected_rows": 200
+        },
+        {
+          "block": 8,
+          "explicit_rows": 51,
+          "expected_rows": 200
+        },
+        {
+          "block": 9,
+          "explicit_rows": 49,
+          "expected_rows": 200
+        },
+        {
+          "block": 10,
+          "explicit_rows": 50,
+          "expected_rows": 200
+        }
+      ]
+    },
+    {
+      "site": "SGS",
+      "species": 67,
+      "dominant_species": 1,
+      "prior_blocks": 8,
+      "complete_blocks": 8,
+      "excluded": []
+    }
+  ],
+  "aggregation_audit": {
+    "merge": {
+      "both": 22236,
+      "left_only": 0,
+      "right_only": 0
+    },
+    "Control": {
+      "n": 22236,
+      "n_equal_1e_8": 22236,
+      "max_abs": 3.552713678800501e-15,
+      "mean": -1.2341844481900112e-19
+    },
+    "Drought": {
+      "n": 22236,
+      "n_equal_1e_8": 22236,
+      "max_abs": 1.7763568394002505e-15,
+      "mean": -1.3800709790443298e-19
+    },
+    "source_group": {
+      "n": 1516,
+      "n_equal_1e_8": 1365,
+      "max_abs": 15.583333333333329,
+      "mean": 0.3311807387862797
+    }
+  },
+  "sites": [
+    {
+      "site": "ERG",
+      "blocks": 4,
+      "species": 68,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.1747375748947953,
+            "lo": -0.20547069913537705,
+            "hi": -0.15751459287356773,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.09413557829620904,
+            "lo": 0.07494350813890764,
+            "hi": 0.16723263048738332,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.26887315319100435,
+            "lo": 0.26523268753937995,
+            "hi": 0.3296418345848414,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.10501585613047841,
+            "lo": -0.18627232605927993,
+            "hi": -0.023449319213313162,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.06972171876431689,
+            "lo": -0.16868381240544636,
+            "hi": 0.028757733185712207,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.09413557829620903,
+            "lo": 0.07494350813890764,
+            "hi": 0.1672326304873833,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.10501585613047841,
+            "lo": 0.023449319213313162,
+            "hi": 0.18627232605927993,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.16385729706052593,
+            "lo": 0.13455797732836314,
+            "hi": 0.26489262371615313,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.028757733185712207,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.1747375748947953,
+            "lo": 0.15839867141554798,
+            "hi": 0.20547069913537708,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 20,
+            "lo": 12,
+            "hi": 24,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 29,
+            "lo": 19,
+            "hi": 31,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.3708628817468663,
+            "lo": -0.5434506500501892,
+            "hi": -0.18657027009866908,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.35011148260434993,
+            "lo": 0.28255758682753057,
+            "hi": 0.5159277237943302,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.15438543016078646,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9999999999999999,
+            "lo": 0.9999999999999997,
+            "hi": 1.0000000000000004,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.4565675946229383,
+            "lo": -0.4890782012168847,
+            "hi": -0.41216274451023005,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.019718276289446085,
+            "lo": 0.018117721065553004,
+            "hi": 0.10798504741957267,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.47628587091238433,
+            "lo": 0.4694545729668517,
+            "hi": 0.5632368703108251,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.2540965535322719,
+            "lo": -0.3802778074784856,
+            "hi": -0.1489018356683775,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.20247104109066644,
+            "lo": -0.2829829526312243,
+            "hi": -0.0959243146428117,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.019718276289446078,
+            "lo": 0.018117721065553004,
+            "hi": 0.10798504741957267,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.2540965535322719,
+            "lo": 0.1489018356683775,
+            "hi": 0.3802778074784856,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.2221893173801125,
+            "lo": 0.1783828147302312,
+            "hi": 0.33477597447634905,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.45656759462293833,
+            "lo": 0.41216274451023005,
+            "hi": 0.4890782012168848,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 11,
+            "lo": 8,
+            "hi": 14,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 28,
+            "lo": 17,
+            "hi": 28,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.9358279779064191,
+            "lo": -1.1398154674901777,
+            "hi": -0.6715667407116278,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.04140008657337094,
+            "lo": 0.03686837768115203,
+            "hi": 0.19214726931345066,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9999999999999997,
+            "lo": 0.9999999999999997,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.28183001972814303,
+            "lo": -0.3313575809365383,
+            "hi": -0.206692045374853,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.08355879024295917,
+            "lo": 0.08355879024295917,
+            "hi": 0.18216826117279028,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.3653888099711021,
+            "lo": 0.3372643660591287,
+            "hi": 0.4619295213709175,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.14908069740179347,
+            "lo": -0.2290107725882504,
+            "hi": -0.06964901111959933,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.13274932232634956,
+            "lo": -0.25507104595192875,
+            "hi": -0.06195363525617309,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.08355879024295915,
+            "lo": 0.08355879024295915,
+            "hi": 0.18216826117279025,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.14908069740179347,
+            "lo": 0.06964901111959933,
+            "hi": 0.2290107725882504,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.2163081125693087,
+            "lo": 0.16665392429340664,
+            "hi": 0.3650859184242284,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.28183001972814303,
+            "lo": 0.206692045374853,
+            "hi": 0.3313575809365383,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 27,
+            "lo": 18,
+            "hi": 27,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 29,
+            "lo": 22,
+            "hi": 32,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.5649650961595528,
+            "lo": -0.8473593713575982,
+            "hi": -0.36082388294076784,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.22868459012077483,
+            "lo": 0.20787177428350048,
+            "hi": 0.4039790824004328,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9999999999999997,
+            "lo": 0.9999999999999997,
+            "hi": 1.0000000000000004,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.30871139603097897,
+          "lo": -0.44985374070871714,
+          "hi": -0.14361683703563052,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": 0,
+          "lo": -0.15438543016078646,
+          "hi": 0,
+          "valid_draws": 5000
+        }
+      }
+    },
+    {
+      "site": "MUR",
+      "blocks": 6,
+      "species": 59,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.4677522981120886,
+            "lo": -0.5013099331142368,
+            "hi": -0.4206537175421165,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.03789590364167808,
+            "lo": 0.020658162150844595,
+            "hi": 0.08476441742882002,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.5056482017537667,
+            "lo": 0.47691954271506176,
+            "hi": 0.5550548427579489,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.2224226549372344,
+            "lo": -0.26648206751054854,
+            "hi": -0.184666417146171,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.24532964317485428,
+            "lo": -0.28832053214437214,
+            "hi": -0.19622990187801362,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.03789590364167809,
+            "lo": 0.020658162150844595,
+            "hi": 0.08476441742882,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.2224226549372344,
+            "lo": 0.184666417146171,
+            "hi": 0.26648206751054854,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.28322554681653234,
+            "lo": 0.2357571555972165,
+            "hi": 0.33532992770562386,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.4677522981120887,
+            "lo": 0.42065371754211645,
+            "hi": 0.5013099331142368,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 8,
+            "lo": 6,
+            "hi": 12,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 15,
+            "lo": 13,
+            "hi": 19,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.7730667620781918,
+            "lo": -0.9069878572552612,
+            "hi": -0.6502353160325489,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.07494519610717826,
+            "lo": 0.04073387466530639,
+            "hi": 0.15660499657388371,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1.0000000000000002,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.5865369073108381,
+            "lo": -0.6436475716742989,
+            "hi": -0.5246802377949917,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.01700262850975682,
+            "lo": 0.0156371822859816,
+            "hi": 0.06351973635815275,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.6035395358205949,
+            "lo": 0.5804997891128502,
+            "hi": 0.6801068912777037,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.11276232253828997,
+            "lo": -0.15080638690523954,
+            "hi": -0.07894183866687444,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.473774584772548,
+            "lo": -0.5453537497547437,
+            "hi": -0.3974297420139556,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.017002628509756822,
+            "lo": 0.0156371822859816,
+            "hi": 0.06351973635815275,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.11276232253828997,
+            "lo": 0.07894183866687444,
+            "hi": 0.15080638690523954,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.49077721328230495,
+            "lo": 0.44137380105832047,
+            "hi": 0.5822721987957034,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.586536907310838,
+            "lo": 0.5246802377949917,
+            "hi": 0.643647571674299,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 7,
+            "lo": 6,
+            "hi": 14,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 35,
+            "lo": 28,
+            "hi": 38,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -1.3168683390007332,
+            "lo": -1.3956210380018659,
+            "hi": -1.2513869700505333,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.028171523985813803,
+            "lo": 0.025933827926748452,
+            "hi": 0.10768764334630153,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1.0000000000000002,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.1187846091987495,
+            "lo": -0.19035961191586898,
+            "hi": -0.04688564320906833,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.23023222132875443,
+            "lo": 0.17300605018199947,
+            "hi": 0.3715223339903875,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.34901683052750393,
+            "lo": 0.33528255596753886,
+            "hi": 0.4309401603338143,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": 0.10966033239894442,
+            "lo": 0.05348592972341254,
+            "hi": 0.15941792362707302,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.2284449415976939,
+            "lo": -0.2653673461942192,
+            "hi": -0.18993984856330884,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.10966033239894442,
+            "lo": 0.06373796051846117,
+            "hi": 0.15941792362707302,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.12057188892981001,
+            "lo": 0.09296954548250923,
+            "hi": 0.22352903004744132,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.01737260355484478,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.3490168305275039,
+            "lo": 0.32488371955360995,
+            "hi": 0.4309401603338143,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.10966033239894442,
+            "lo": 0.05348592972341254,
+            "hi": 0.15941792362707302,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.2284449415976939,
+            "lo": 0.18993984856330884,
+            "hi": 0.2653673461942191,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 15,
+            "lo": 13,
+            "hi": 19,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 28,
+            "lo": 23,
+            "hi": 32,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.5438015769225414,
+            "lo": -0.6617347392113715,
+            "hi": -0.41013120649769674,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.6596593665147366,
+            "lo": 0.4928204605133807,
+            "hi": 0.8865441789749587,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.4800295932665616,
+            "lo": 0.23297964524899417,
+            "hi": 0.772734694178566,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.5236968493547319,
+            "lo": 0.46989310468034806,
+            "hi": 0.675078472949796,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.046773672121364455,
+          "lo": -0.12384839719116811,
+          "hi": 0.05995594596238832,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0,
+          "valid_draws": 5000
+        }
+      }
+    },
+    {
+      "site": "TAR",
+      "blocks": 6,
+      "species": 60,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.05634206071633262,
+            "lo": -0.0900318435967604,
+            "hi": -0.029379905766593564,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.09722205512578352,
+            "lo": 0.08415528192862243,
+            "hi": 0.2145781404192468,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.15356411584211616,
+            "lo": 0.13888611295578646,
+            "hi": 0.260530198248476,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": 0.02410092374608771,
+            "lo": -0.025383522130852407,
+            "hi": 0.058091584531882706,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.08044298446242033,
+            "lo": -0.13202793328480225,
+            "hi": -0.014200512015013649,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.02410092374608771,
+            "lo": 0,
+            "hi": 0.058091584531882706,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.07312113137969582,
+            "lo": 0.05753141042003459,
+            "hi": 0.17589912686314904,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.025383522130852407,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.15356411584211613,
+            "lo": 0.13681611930826587,
+            "hi": 0.260530198248476,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.02410092374608771,
+            "lo": 0,
+            "hi": 0.058091584531882706,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.08044298446242033,
+            "lo": 0.03263356357639359,
+            "hi": 0.13202793328480225,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 26,
+            "lo": 16,
+            "hi": 27,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 20,
+            "lo": 17,
+            "hi": 26,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.046204345313019625,
+            "lo": -0.24292524767376356,
+            "hi": 0.1312477193905885,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.6331039943325067,
+            "lo": 0.5324618329792802,
+            "hi": 0.8506432904106637,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.2996025558617442,
+            "lo": 0,
+            "hi": 0.5604649959077518,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.7521043582661721,
+            "lo": 0.556968466217734,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.22180276027749854,
+            "lo": -0.25713063953617527,
+            "hi": -0.18328079532198227,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.07329280350386912,
+            "lo": 0.052974609611386045,
+            "hi": 0.18368659873108653,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.2950955637813677,
+            "lo": 0.26973114891143557,
+            "hi": 0.3845900046274872,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.20035913024293378,
+            "lo": -0.2799487800974093,
+            "hi": -0.11648862154948167,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.021443630034564762,
+            "lo": -0.1222756188678095,
+            "hi": 0.08163088614377333,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.0732928035038691,
+            "lo": 0.052974609611386045,
+            "hi": 0.1836865987310865,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.20035913024293378,
+            "lo": 0.11648862154948167,
+            "hi": 0.2799487800974093,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.09473643353843388,
+            "lo": 0.08663317755708447,
+            "hi": 0.19210372733509945,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.08163088614377333,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.22180276027749854,
+            "lo": 0.19757953679593052,
+            "hi": 0.2799487800974093,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 19,
+            "lo": 13,
+            "hi": 23,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 17,
+            "lo": 12,
+            "hi": 23,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.21291992130015475,
+            "lo": -0.3269750264854663,
+            "hi": -0.0806697588992265,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.24836972323369375,
+            "lo": 0.18420096308982678,
+            "hi": 0.48640189698180614,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.29522844953094735,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9999999999999998,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.16546069956116596,
+            "lo": -0.21952420855706267,
+            "hi": -0.10787541451271895,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.13079584512313955,
+            "lo": 0.0900441662921963,
+            "hi": 0.3351682877376379,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.29625654468430546,
+            "lo": 0.28747169129732414,
+            "hi": 0.4717297770486422,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.2244600539890215,
+            "lo": -0.33018290565483555,
+            "hi": -0.09804545943798013,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": 0.05899935442785556,
+            "lo": -0.09539545360519165,
+            "hi": 0.20593466762625218,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.13079584512313955,
+            "lo": 0.0900441662921963,
+            "hi": 0.33516828773763785,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.2244600539890215,
+            "lo": 0.09804545943798013,
+            "hi": 0.33018290565483555,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.07179649069528397,
+            "lo": 0.05838450815800483,
+            "hi": 0.20779513278927367,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.05899935442785556,
+            "lo": 0,
+            "hi": 0.20593466762625218,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.2244600539890215,
+            "lo": 0.16635333283975137,
+            "hi": 0.33018290565483555,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 22,
+            "lo": 17,
+            "hi": 29,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 27,
+            "lo": 17,
+            "hi": 30,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.16671557598713513,
+            "lo": -0.36766755488366804,
+            "hi": 0.0301650323876117,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.441495209034174,
+            "lo": 0.2960060039598212,
+            "hi": 0.7364623547066196,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.26285013025409526,
+            "lo": 0,
+            "hi": 0.6419902875883456,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999997,
+            "hi": 1.0000000000000004,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.384734271098813,
+          "lo": -0.6187146780628396,
+          "hi": -0.13746752608634183,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": -0.2996025558617442,
+          "lo": -0.517587796326471,
+          "hi": 0,
+          "valid_draws": 5000
+        }
+      }
+    },
+    {
+      "site": "URA",
+      "blocks": 6,
+      "species": 33,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.2509885330170028,
+            "lo": -0.30678007745317126,
+            "hi": -0.18935952759482175,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.23556741795175956,
+            "lo": 0.18415712862384875,
+            "hi": 0.29862859608302394,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.48655595096876236,
+            "lo": 0.4190126195682745,
+            "hi": 0.5651286040744883,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.19721233689205223,
+            "lo": -0.27690329660871066,
+            "hi": -0.11191830454966264,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.053776196124950576,
+            "lo": -0.15205477454354546,
+            "hi": 0.0608274682889975,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.23556741795175956,
+            "lo": 0.18415712862384875,
+            "hi": 0.2986285960830239,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.19721233689205223,
+            "lo": 0.11191830454966264,
+            "hi": 0.27690329660871066,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.28934361407671016,
+            "lo": 0.21299493303251457,
+            "hi": 0.36372048952411307,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.0608274682889975,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.2509885330170028,
+            "lo": 0.20449348355716374,
+            "hi": 0.30856449015635556,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 10,
+            "lo": 6,
+            "hi": 10,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 13,
+            "lo": 9,
+            "hi": 14,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.6394142307801767,
+            "lo": -1.0600633963714121,
+            "hi": -0.2881943900842795,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.48415278342137336,
+            "lo": 0.4011238447319779,
+            "hi": 0.5912430208639435,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.231508206608366,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.31108855247090667,
+            "lo": -0.34097452451579124,
+            "hi": -0.2740882248860973,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.1366244427770667,
+            "lo": 0.10463005615512852,
+            "hi": 0.1905167771375818,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.4477129952479734,
+            "lo": 0.38887562980641743,
+            "hi": 0.5283435472242249,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.14860749437260007,
+            "lo": -0.24327386788865984,
+            "hi": -0.04767779470534983,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.16248105809830665,
+            "lo": -0.2652468602564955,
+            "hi": -0.0716007656443611,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.1366244427770667,
+            "lo": 0.10463005615512855,
+            "hi": 0.1905167771375818,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.14860749437260007,
+            "lo": 0.04767779470534983,
+            "hi": 0.24327386788865984,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.29910550087537335,
+            "lo": 0.19923621362984367,
+            "hi": 0.42240896358543417,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.3110885524709067,
+            "lo": 0.2740882248860973,
+            "hi": 0.34097452451579136,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 5,
+            "lo": 3,
+            "hi": 8,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 16,
+            "lo": 11,
+            "hi": 17,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.9130625048708093,
+            "lo": -1.2720039268757963,
+            "hi": -0.6961514917192495,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.3051607709117198,
+            "lo": 0.26315500137752323,
+            "hi": 0.37146550016928054,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.060100019453903836,
+            "lo": -0.11058263273869845,
+            "hi": -0.013703455798296932,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.3881094849029626,
+            "lo": 0.2999452627395758,
+            "hi": 0.5136284571488509,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.44820950435686646,
+            "lo": 0.3440848368387211,
+            "hi": 0.6015266957356723,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": 0.04860484251945216,
+            "lo": -0.0024722503398052487,
+            "hi": 0.1069900829487298,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.1087048619733561,
+            "lo": -0.1971470077212917,
+            "hi": -0.026321390566153312,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.04860484251945216,
+            "lo": 0,
+            "hi": 0.1069900829487298,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.33950464238351036,
+            "lo": 0.25218851346196985,
+            "hi": 0.46469208025820546,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.0024722503398052487,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.44820950435686646,
+            "lo": 0.34408483683872104,
+            "hi": 0.6015266957356722,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.04860484251945216,
+            "lo": 0,
+            "hi": 0.1069900829487298,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.1087048619733561,
+            "lo": 0.026321390566153312,
+            "hi": 0.1971470077212917,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 12,
+            "lo": 10,
+            "hi": 14,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 15,
+            "lo": 11,
+            "hi": 16,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.27364827409063264,
+            "lo": -0.5247096616191202,
+            "hi": 0.05610312988167632,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.8659108767893241,
+            "lo": 0.7753124411005838,
+            "hi": 0.9636793061674835,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.44712666606729473,
+            "lo": 0,
+            "hi": 0.6673637176585502,
+            "valid_draws": 4997
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.8747651257953546,
+            "lo": 0.7391490449001054,
+            "hi": 1,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.17899201250965358,
+          "lo": -0.30678199235568965,
+          "hi": -0.060202271925801354,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": 0,
+          "lo": -0.231508206608366,
+          "hi": 0,
+          "valid_draws": 5000
+        }
+      }
+    },
+    {
+      "site": "XLL",
+      "blocks": 6,
+      "species": 33,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.16668170778004593,
+            "lo": -0.221953659733566,
+            "hi": -0.10603050753181481,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.05497226117870588,
+            "lo": 0.034557173065152644,
+            "hi": 0.14296194489152517,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.22165396895875183,
+            "lo": 0.20051625763941944,
+            "hi": 0.30437583957888853,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.002303997747442839,
+            "lo": -0.03364419405051415,
+            "hi": 0.03300639658848612,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.1643777100326031,
+            "lo": -0.2233028569892565,
+            "hi": -0.08953473599287137,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.03300639658848612,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.05497226117870588,
+            "lo": 0.02955047379993385,
+            "hi": 0.14038854799501027,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.002303997747442839,
+            "lo": 0,
+            "hi": 0.03364419405051357,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.21934997121130895,
+            "lo": 0.1939886571416422,
+            "hi": 0.29209879849792275,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.03300639658848612,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.16668170778004593,
+            "lo": 0.10603050753181434,
+            "hi": 0.2275735485870142,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 10,
+            "lo": 6,
+            "hi": 13,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 15,
+            "lo": 10,
+            "hi": 15,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.5327972305038575,
+            "lo": -0.632080969619871,
+            "hi": -0.44302523937839616,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.24800936990636882,
+            "lo": 0.1410084227086971,
+            "hi": 0.5403686988016582,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.16585375457990198,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.5430552760707709,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.42281686494237614,
+            "lo": -0.4544540095046309,
+            "hi": -0.38958454236282536,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.06794234735425851,
+            "lo": 0.0447278383980074,
+            "hi": 0.13384942061418476,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.49075921229663466,
+            "lo": 0.45569125227339125,
+            "hi": 0.5627354473840972,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.2091645533485581,
+            "lo": -0.2437549989243694,
+            "hi": -0.16939644823377115,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.21365231159381803,
+            "lo": -0.27122345149599547,
+            "hi": -0.15205183585313178,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.06794234735425853,
+            "lo": 0.04472783839800739,
+            "hi": 0.13384942061418476,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.2091645533485581,
+            "lo": 0.16939644823377115,
+            "hi": 0.2437549989243694,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.28159465894807656,
+            "lo": 0.22525543451415195,
+            "hi": 0.3699517606208199,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.42281686494237614,
+            "lo": 0.38958454236282514,
+            "hi": 0.4544540095046309,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 12,
+            "lo": 7,
+            "hi": 13,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 12,
+            "lo": 10,
+            "hi": 14,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -1.0010274768359537,
+            "lo": -1.129341176770306,
+            "hi": -0.8931666960180777,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.13844334584429852,
+            "lo": 0.09507617892189771,
+            "hi": 0.2428895241500153,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1.0000000000000002,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.2561351571623302,
+            "lo": -0.3176531678549758,
+            "hi": -0.18191098386432947,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.1385282555074356,
+            "lo": 0.0888439969954025,
+            "hi": 0.24537755821574075,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.3946634126697658,
+            "lo": 0.31701726427413107,
+            "hi": 0.5157228911747893,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.20686055560111527,
+            "lo": -0.24377893989959595,
+            "hi": -0.17891893774191156,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.04927460156121486,
+            "lo": -0.11772885862370476,
+            "hi": 0.027576227461864836,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.1385282555074356,
+            "lo": 0.08884399699540249,
+            "hi": 0.24537755821574075,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.20686055560111527,
+            "lo": 0.17891893774191148,
+            "hi": 0.24377893989959595,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.18780285706865052,
+            "lo": 0.1282139254124878,
+            "hi": 0.2879334517123597,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.027576227461864836,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.25613515716233015,
+            "lo": 0.20053483489642449,
+            "hi": 0.3176531678549758,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 15,
+            "lo": 10,
+            "hi": 16,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 13,
+            "lo": 8,
+            "hi": 16,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.4682302463320962,
+            "lo": -0.551064400805707,
+            "hi": -0.3895628112611057,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.3510035413983231,
+            "lo": 0.24793114028442673,
+            "hi": 0.5189557429348265,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.12609468150522313,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.1095660240620703,
+          "lo": -0.30676915074853717,
+          "hi": -0.01647443636914013,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": 0,
+          "lo": -0.16585375457990198,
+          "hi": 0,
+          "valid_draws": 5000
+        }
+      }
+    },
+    {
+      "site": "XLS",
+      "blocks": 6,
+      "species": 36,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.26180505284104244,
+            "lo": -0.3189874619280538,
+            "hi": -0.19615449485579356,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.036998728467709754,
+            "lo": 0.03306631595727722,
+            "hi": 0.11704155402052883,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.29880378130875224,
+            "lo": 0.27863216736577917,
+            "hi": 0.3786237171068631,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.05842987759386587,
+            "lo": -0.08643092323313303,
+            "hi": -0.02534615237096795,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.20337517524717663,
+            "lo": -0.2828963363498567,
+            "hi": -0.12053435174598867,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.03699872846770976,
+            "lo": 0.03306631595727722,
+            "hi": 0.11704155402052883,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.05842987759386587,
+            "lo": 0.02534615237096795,
+            "hi": 0.08643092323313303,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.24037390371488637,
+            "lo": 0.1991911209786405,
+            "hi": 0.34579355508562276,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.2618050528410425,
+            "lo": 0.19615449485579356,
+            "hi": 0.3189874619280537,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 12,
+            "lo": 8,
+            "hi": 16,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 15,
+            "lo": 9,
+            "hi": 17,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.702152724304418,
+            "lo": -0.9812733201902691,
+            "hi": -0.43580431266248965,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.12382282548653285,
+            "lo": 0.10011754390947562,
+            "hi": 0.35589139640012757,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1.0000000000000002,
+            "lo": 0.9999999999999997,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.40257052700395646,
+            "lo": -0.420114648322935,
+            "hi": -0.384352101025356,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.039374559983175086,
+            "lo": 0.01971734683186934,
+            "hi": 0.1043070546679352,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.4419450869871316,
+            "lo": 0.4208175868033484,
+            "hi": 0.505390943106287,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.1273085004661359,
+            "lo": -0.18294422596217752,
+            "hi": -0.07122931520294674,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.27526202653782056,
+            "lo": -0.3234676111046354,
+            "hi": -0.22088914767541584,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.03937455998317508,
+            "lo": 0.019717346831869337,
+            "hi": 0.1043070546679352,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.1273085004661359,
+            "lo": 0.07122931520294674,
+            "hi": 0.18294422596217752,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.3146365865209957,
+            "lo": 0.3090870587825928,
+            "hi": 0.3650156128869468,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.40257052700395646,
+            "lo": 0.384352101025356,
+            "hi": 0.420114648322935,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 11,
+            "lo": 5,
+            "hi": 12,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 16,
+            "lo": 13,
+            "hi": 20,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -1.1477632987530892,
+            "lo": -1.2949210935914528,
+            "hi": -1.0161533210879394,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.08909378369064568,
+            "lo": 0.04675159854956236,
+            "hi": 0.20648123342000896,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9999999999999998,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.14076547416291402,
+            "lo": -0.20960823442971727,
+            "hi": -0.07386431900816741,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.08604689271672625,
+            "lo": 0.07031365599264269,
+            "hi": 0.18290068273560267,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.22681236687964026,
+            "lo": 0.20778534082817926,
+            "hi": 0.3480308835902677,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.06887862287227003,
+            "lo": -0.12249794028398828,
+            "hi": -0.01723532373838777,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.07188685129064395,
+            "lo": -0.15270685905885917,
+            "hi": -0.015477150021540922,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.08604689271672625,
+            "lo": 0.07031365599264268,
+            "hi": 0.18290068273560267,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.06887862287227003,
+            "lo": 0.01723532373838777,
+            "hi": 0.12249794028398828,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.15793374400737023,
+            "lo": 0.14564421864056484,
+            "hi": 0.26446306605693337,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.140765474162914,
+            "lo": 0.07386431900816723,
+            "hi": 0.20960823442971732,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 9,
+            "lo": 6,
+            "hi": 14,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 22,
+            "lo": 14,
+            "hi": 23,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.44561057444867125,
+            "lo": -0.7270529748316739,
+            "hi": -0.1351491699564702,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.37937478410243697,
+            "lo": 0.28559951528082705,
+            "hi": 0.6875873403280628,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.03472904179588718,
+          "lo": -0.1781753615698576,
+          "hi": -0.012322517572293079,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0,
+          "valid_draws": 5000
+        }
+      }
+    },
+    {
+      "site": "CHY",
+      "blocks": 9,
+      "species": 87,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": 0.04220529366712836,
+            "lo": -0.05509266609279587,
+            "hi": 0.13685970509822504,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.23395717287904721,
+            "lo": 0.15531972945249065,
+            "hi": 0.4057083917039878,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.19175187921191883,
+            "lo": 0.1667553042413664,
+            "hi": 0.30477410072613426,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.0866840521493328,
+            "lo": -0.20512428494022694,
+            "hi": 0.027850021958324582,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": 0.12888934581646114,
+            "lo": -0.04082039064479419,
+            "hi": 0.3157674940409157,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.01494001686073859,
+            "lo": 0,
+            "hi": 0.08625364300516584,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.21901715601830862,
+            "lo": 0.11258347140881746,
+            "hi": 0.40244283531706354,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.10162406901007139,
+            "lo": 0.04472336170593802,
+            "hi": 0.205914534226958,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.09012781020184749,
+            "lo": 0.06525107984084956,
+            "hi": 0.1704427845815697,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.12888934581646114,
+            "lo": 0,
+            "hi": 0.3157674940409157,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.0866840521493328,
+            "lo": 0,
+            "hi": 0.2051242849402269,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 29,
+            "lo": 24,
+            "hi": 34,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 32,
+            "lo": 20,
+            "hi": 33,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.07810673765095413,
+            "lo": -0.18637011972026646,
+            "hi": 0.043001615731977014,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 1.2201036769005236,
+            "lo": 0.749677738134583,
+            "hi": 1.592052882800961,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 1.4868864874293166,
+            "lo": 0,
+            "hi": 4.809569370440594,
+            "valid_draws": 4843
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9361420867037815,
+            "lo": 0.6174328181486143,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.07787971537872168,
+            "lo": -0.14105091375618015,
+            "hi": -0.003696178077385264,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.19437009121012677,
+            "lo": 0.15712414584490775,
+            "hi": 0.30622940574934665,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.2722498065888485,
+            "lo": 0.24603424787872177,
+            "hi": 0.3550101278958296,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.10787139545879966,
+            "lo": -0.19234549553430402,
+            "hi": -0.02613931382127549,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": 0.029991680080077868,
+            "lo": -0.06333080633927436,
+            "hi": 0.15136242980606707,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.04416796498754571,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.19437009121012677,
+            "lo": 0.14405160508065573,
+            "hi": 0.3060610668539731,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.10787139545879966,
+            "lo": 0.05442310998602238,
+            "hi": 0.19234549553430402,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.16437841113004883,
+            "lo": 0.11889829189643168,
+            "hi": 0.23635814052167317,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.029991680080077868,
+            "lo": 0,
+            "hi": 0.15136242980606707,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.10787139545879966,
+            "lo": 0.05561723771359292,
+            "hi": 0.19234549553430402,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 39,
+            "lo": 28,
+            "hi": 39,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 31,
+            "lo": 25,
+            "hi": 35,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.12149077765272195,
+            "lo": -0.3040780267597911,
+            "hi": 0.047771010595819355,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.7139402361584204,
+            "lo": 0.5510376735223634,
+            "hi": 0.9879526115981779,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.27803181698463214,
+            "lo": 0,
+            "hi": 0.974254318281571,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.7825353484846147,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.12008500904585007,
+            "lo": -0.24074756805734845,
+            "hi": -0.0072256521145398515,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.059582215501125496,
+            "lo": 0.05300301658116537,
+            "hi": 0.15572587783828623,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.17966722454697556,
+            "lo": 0.12277222585289164,
+            "hi": 0.3324091672661088,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.021187343309466866,
+            "lo": -0.11653889671100517,
+            "hi": 0.07552844358467069,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.09889766573638324,
+            "lo": -0.21627008714250823,
+            "hi": 0.01427952314421394,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.007319644693112012,
+            "lo": 0,
+            "hi": 0.08245282558547246,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.05226257080801349,
+            "lo": 0.04707893221850121,
+            "hi": 0.1312207851563489,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.02850698800257888,
+            "lo": 0,
+            "hi": 0.11913684831369264,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.15116023654439667,
+            "lo": 0.09418250045935388,
+            "hi": 0.2773109806338699,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.07659214766328952,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.12008500904585011,
+            "lo": 0.0283043439033142,
+            "hi": 0.24536055815578678,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 37,
+            "lo": 27,
+            "hi": 41,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 38,
+            "lo": 29,
+            "hi": 41,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.04338404000176782,
+            "lo": -0.23881205070509254,
+            "hi": 0.1724945575069326,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.3316254016354953,
+            "lo": 0.22149689367329345,
+            "hi": 0.948686524967812,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.7764165812750357,
+            "valid_draws": 4983
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.8771505115822062,
+            "lo": 0.4174227491607844,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.5061634407421032,
+          "lo": -0.907479098882896,
+          "hi": 0.009156140078984354,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": -1.2088546704446845,
+          "lo": -4.792233330716215,
+          "hi": 0,
+          "valid_draws": 4843
+        }
+      }
+    },
+    {
+      "site": "HYS",
+      "blocks": 9,
+      "species": 125,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.17675218044964114,
+            "lo": -0.21296140864624385,
+            "hi": -0.13344923331465772,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.1481464677457283,
+            "lo": 0.0979145305128317,
+            "hi": 0.2579835351883223,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.3248986481953694,
+            "lo": 0.2752826116947627,
+            "hi": 0.4262480211260291,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.05954193433123341,
+            "lo": -0.10974485778091396,
+            "hi": -0.01356755704670396,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.11721024611840773,
+            "lo": -0.1735525562876905,
+            "hi": -0.053873020898995816,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.14814646774572815,
+            "lo": 0.0979145305128317,
+            "hi": 0.25797085125537134,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.05954193433123341,
+            "lo": 0.013567557046703897,
+            "hi": 0.10974485778091389,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.265356713864136,
+            "lo": 0.17566720004452535,
+            "hi": 0.39990511314894045,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.17675218044964114,
+            "lo": 0.13371586735393853,
+            "hi": 0.21296140864624388,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 41,
+            "lo": 27,
+            "hi": 43,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 38,
+            "lo": 28,
+            "hi": 41,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.2765539849080949,
+            "lo": -0.4580737520587072,
+            "hi": -0.07727069462799034,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.45597748272761124,
+            "lo": 0.33648611744737245,
+            "hi": 0.6353897403560311,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9999999999999991,
+            "lo": 0.9999999999999993,
+            "hi": 1.0000000000000007,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.0965570083824018,
+            "lo": -0.1610307672915865,
+            "hi": -0.03917104436893058,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.3793703219057591,
+            "lo": 0.28597896244341164,
+            "hi": 0.5305996088226939,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.4759273302881609,
+            "lo": 0.4154179968659749,
+            "hi": 0.5926777828423362,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.09634657899212065,
+            "lo": -0.1336089880901832,
+            "hi": -0.060137938025027905,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.00021042939028108543,
+            "lo": -0.08541639920789242,
+            "hi": 0.07408721591568915,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.37937032190575914,
+            "lo": 0.28597896244341153,
+            "hi": 0.530599608822694,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.09634657899212065,
+            "lo": 0.0601379380250279,
+            "hi": 0.1336089880901832,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.37958075129604024,
+            "lo": 0.31221793714012225,
+            "hi": 0.4984051096730024,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.07408721591568915,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.09655700838240174,
+            "lo": 0.07701283263304687,
+            "hi": 0.16126536012195714,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 62,
+            "lo": 41,
+            "hi": 66,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 35,
+            "lo": 26,
+            "hi": 38,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.474865908855603,
+            "lo": -0.6153758201863055,
+            "hi": -0.3021116538293715,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.7971181685995229,
+            "lo": 0.6501976937289762,
+            "hi": 0.9257550457599167,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.6321530349034299,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1.0000000000000002,
+            "lo": 0.9999999999999993,
+            "hi": 1.0000000000000007,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": 0.08019517206723936,
+            "lo": 0.00889552059774882,
+            "hi": 0.14200048259921955,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.3164536430279491,
+            "lo": 0.256803124812732,
+            "hi": 0.4275744203713232,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.23625847096070968,
+            "lo": 0.18509033001462896,
+            "hi": 0.33259177917041616,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.03680464466088724,
+            "lo": -0.07863947623678176,
+            "hi": 0.0017054349031104272,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": 0.11699981672812663,
+            "lo": 0.02992129668509264,
+            "hi": 0.20095067426599944,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.0017054349031104272,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.31645364302794904,
+            "lo": 0.2555967143667004,
+            "hi": 0.42757442037132304,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.03680464466088724,
+            "lo": 0,
+            "hi": 0.07863947623678176,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.19945382629982247,
+            "lo": 0.16634146897818639,
+            "hi": 0.2822016294573483,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.11699981672812663,
+            "lo": 0.03076209558646644,
+            "hi": 0.20095067426599944,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.03680464466088724,
+            "lo": 0,
+            "hi": 0.07863947623678176,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 66,
+            "lo": 47,
+            "hi": 69,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 42,
+            "lo": 30,
+            "hi": 46,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.19831192394750807,
+            "lo": -0.4187155498523927,
+            "hi": 0.056189201590501274,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 1.3394382929049602,
+            "lo": 1.0331633604445496,
+            "hi": 1.6612010630585072,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 3.1789416201717557,
+            "lo": 1.2699143395332408,
+            "hi": 16.269549756720135,
+            "valid_draws": 4854
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9999999999999998,
+            "lo": 0.9938031050774342,
+            "hi": 1.0000000000000004,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": 0.34114068587191165,
+          "lo": 0.10337780157334468,
+          "hi": 0.47517422730180414,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0.6320954373864591,
+          "valid_draws": 5000
+        }
+      }
+    },
+    {
+      "site": "KNZ",
+      "blocks": 10,
+      "species": 85,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.042305823191345515,
+            "lo": -0.1215042551746669,
+            "hi": 0.04025131854282203,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.17815605427742784,
+            "lo": 0.11416393504312751,
+            "hi": 0.28827587590349507,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.22046187746877333,
+            "lo": 0.1382441307179725,
+            "hi": 0.3543191000804496,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": 0.07342056888544887,
+            "lo": -0.02826757168239704,
+            "hi": 0.18392129396142667,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.11572639207679442,
+            "lo": -0.2245653131433948,
+            "hi": -0.014462303737539348,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.11685012877655596,
+            "lo": 0.02610959964589785,
+            "hi": 0.22342672340198858,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.06130592550087187,
+            "lo": 0.03141884483594267,
+            "hi": 0.13870899994251285,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.043429559891107083,
+            "lo": 0,
+            "hi": 0.1210215950352912,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.17703231757766624,
+            "lo": 0.11774767779005008,
+            "hi": 0.2828131206444394,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.07342056888544887,
+            "lo": 0,
+            "hi": 0.18392129396142667,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.11572639207679442,
+            "lo": 0.020799578343711406,
+            "hi": 0.2245653131433948,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 26,
+            "lo": 14,
+            "hi": 30,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 34,
+            "lo": 22,
+            "hi": 34,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.2898507826122949,
+            "lo": -0.5420269287801422,
+            "hi": -0.06572411153179963,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.808103679071055,
+            "lo": 0.5678807126339197,
+            "hi": 1.2144641036682542,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.6344323673093343,
+            "lo": 0,
+            "hi": 1.7251089166800484,
+            "valid_draws": 4966
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.34411362414552116,
+            "lo": 0.15047120079738902,
+            "hi": 0.8179466935908986,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.11441104320966228,
+            "lo": -0.19054189527528068,
+            "hi": -0.030006302740227697,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.18731713750278978,
+            "lo": 0.12194593186194103,
+            "hi": 0.28800387885280876,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.30172818071245205,
+            "lo": 0.2262578254302796,
+            "hi": 0.40236456199941545,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": 0.026561007597541014,
+            "lo": -0.05687902463970962,
+            "hi": 0.12014647102053842,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.14097205080720326,
+            "lo": -0.23430763019922882,
+            "hi": -0.044431336328330996,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.11915400369766035,
+            "lo": 0.03224159936735097,
+            "hi": 0.21088883381635967,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.06816313380512944,
+            "lo": 0.03930196506897986,
+            "hi": 0.13352450287931936,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.09259299610011934,
+            "lo": 0.020620511544365675,
+            "hi": 0.15678858542731638,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.20913518461233271,
+            "lo": 0.13840664868172808,
+            "hi": 0.2996901072514112,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.026561007597541014,
+            "lo": 0,
+            "hi": 0.12014647102053842,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.14097205080720326,
+            "lo": 0.06035519706493114,
+            "hi": 0.23498186282510136,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 28,
+            "lo": 15,
+            "hi": 30,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 31,
+            "lo": 21,
+            "hi": 34,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.3791133885670611,
+            "lo": -0.5153200656055933,
+            "hi": -0.2498202559785837,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.6208141946187772,
+            "lo": 0.4152808598957632,
+            "hi": 0.8818111029903409,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.18841328792092613,
+            "lo": 0,
+            "hi": 0.6972943352382542,
+            "valid_draws": 4997
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.36389160497455425,
+            "lo": 0.19421510129563832,
+            "hi": 0.7795574935762516,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.07210522001831675,
+            "lo": -0.1306822800984686,
+            "hi": -0.008449212739848258,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.04052930303347885,
+            "lo": 0.030290989929948095,
+            "hi": 0.11868171301168946,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.11263452305179558,
+            "lo": 0.08105747820120272,
+            "hi": 0.20981218371793964,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.04685956128790786,
+            "lo": -0.0892432642655222,
+            "hi": -0.0014619915672226505,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.02524565873040887,
+            "lo": -0.07351291824996047,
+            "hi": 0.026564380348532174,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.0023038749211043985,
+            "lo": 0,
+            "hi": 0.06087047494826774,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.03822542811237446,
+            "lo": 0.02682374836394849,
+            "hi": 0.09310540377632058,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.04916343620901226,
+            "lo": 0.015753571191053025,
+            "hi": 0.1144059160949104,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.06347108684278333,
+            "lo": 0.0447038488445324,
+            "hi": 0.11494185243869166,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.027312238511700056,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.07210522001831673,
+            "lo": 0.0196743868073652,
+            "hi": 0.13068228009846852,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 36,
+            "lo": 23,
+            "hi": 38,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 35,
+            "lo": 23,
+            "hi": 38,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.0892626059547662,
+            "lo": -0.31155237705411404,
+            "hi": 0.14892489165910627,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.35983020068226534,
+            "lo": 0.2394678150118884,
+            "hi": 0.9106673410995959,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.6306911836692382,
+            "valid_draws": 4990
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9431553284002616,
+            "lo": 0.4049927305012567,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.18728948445227778,
+          "lo": -0.49066927408820915,
+          "hi": 0.005634146902779858,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": -0.4460190793884081,
+          "lo": -1.5435652799918715,
+          "hi": 0,
+          "valid_draws": 4964
+        }
+      }
+    },
+    {
+      "site": "SGS",
+      "blocks": 8,
+      "species": 67,
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.19273844823325922,
+            "lo": -0.33736740003034027,
+            "hi": -0.02547305582307095,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.1498737748126184,
+            "lo": 0.06893740339490523,
+            "hi": 0.3049797268307488,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.3426122230458776,
+            "lo": 0.2811038160303804,
+            "hi": 0.43679255342005446,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.14268820525492135,
+            "lo": -0.21952291936791815,
+            "hi": -0.04279592100885713,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.05005024297833785,
+            "lo": -0.1935986328554469,
+            "hi": 0.09579698183540587,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.1498737748126184,
+            "lo": 0.06893740339490523,
+            "hi": 0.3049797268307488,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.14268820525492135,
+            "lo": 0.042795921008857075,
+            "hi": 0.21952291936791812,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.19992401779095628,
+            "lo": 0.13960606323941638,
+            "hi": 0.2877743594426241,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.09579698183540587,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.1927384482332592,
+            "lo": 0.0785861805689306,
+            "hi": 0.33736740003034027,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 20,
+            "lo": 15,
+            "hi": 24,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 29,
+            "lo": 21,
+            "hi": 32,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.3822094867519421,
+            "lo": -0.5886891085947799,
+            "hi": -0.19899491319328144,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.4374443313207466,
+            "lo": 0.18645354292457567,
+            "hi": 0.9194305249722152,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.7537486481659349,
+            "valid_draws": 4999
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.2698814829866066,
+            "lo": -0.33732413605735045,
+            "hi": -0.1831049563480857,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.136672781738174,
+            "lo": 0.11744066787678481,
+            "hi": 0.20404759147605803,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.40655426472478057,
+            "lo": 0.3443189000408937,
+            "hi": 0.4917449064070133,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.22994703361731267,
+            "lo": -0.3142146254892601,
+            "hi": -0.13373217013934457,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.039934449369293926,
+            "lo": -0.09104086216101824,
+            "hi": 0.027555281113148616,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.136672781738174,
+            "lo": 0.11744066787678484,
+            "hi": 0.204047591476058,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.22994703361731267,
+            "lo": 0.13373217013934455,
+            "hi": 0.3142146254892601,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.17660723110746787,
+            "lo": 0.13540798316071384,
+            "hi": 0.2611921873705901,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.027555281113148616,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.2698814829866066,
+            "lo": 0.18347850087523823,
+            "hi": 0.3392544698708957,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 23,
+            "lo": 15,
+            "hi": 24,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 23,
+            "lo": 19,
+            "hi": 26.024999999999636,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.44762480097523394,
+            "lo": -0.5853500848659154,
+            "hi": -0.2870615452067488,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.33617352859573485,
+            "lo": 0.28181541057530285,
+            "hi": 0.5062117089727999,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.09820314444857933,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.07714303475334737,
+            "lo": -0.20724412664512848,
+            "hi": 0.04105676382436625,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.16834924652267866,
+            "lo": 0.1368016539307563,
+            "hi": 0.29190418338995955,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.24549228127602601,
+            "lo": 0.18188282300334638,
+            "hi": 0.3933972661875666,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.08725882836239132,
+            "lo": -0.18562702587264793,
+            "hi": -0.010380911331660747,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": 0.010115793609043966,
+            "lo": -0.12487831358913888,
+            "hi": 0.12885456386511984,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.16834924652267866,
+            "lo": 0.13626068595668203,
+            "hi": 0.29190418338995955,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.08725882836239132,
+            "lo": 0.010380911331660747,
+            "hi": 0.18562702587264793,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.1582334529136347,
+            "lo": 0.1222133416154265,
+            "hi": 0.29483994808938163,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.010115793609043966,
+            "lo": 0,
+            "hi": 0.12885456386511984,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.08725882836239132,
+            "lo": 0.028792603161389946,
+            "hi": 0.2111230172667894,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 31,
+            "lo": 24,
+            "hi": 33,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 25,
+            "lo": 19,
+            "hi": 29,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.06541531422329183,
+            "lo": -0.21166217175753776,
+            "hi": 0.09664571599535283,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.6857618726243802,
+            "lo": 0.44796407707072694,
+            "hi": 1.1864512793763753,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.11592859770053808,
+            "lo": 0,
+            "hi": 1.7535963709468148,
+            "valid_draws": 4994
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999997,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.10127080272501177,
+          "lo": -0.46651550993916585,
+          "hi": 0.13510744022381777,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": 0,
+          "lo": -0.7311092641322965,
+          "hi": 0.03738520967309668,
+          "valid_draws": 4999
+        }
+      }
+    }
+  ],
+  "pools": {
+    "CN": {
+      "sites": [
+        "ERG",
+        "MUR",
+        "TAR",
+        "URA",
+        "XLL",
+        "XLS"
+      ],
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.22971787122688467,
+            "lo": -0.3398189563219064,
+            "hi": -0.13139330190501486,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.09279865744364098,
+            "lo": 0.05975445814219537,
+            "hi": 0.178768727256378,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.3225165286705256,
+            "lo": 0.24431332027433109,
+            "hi": 0.4465998950531578,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.09354729992583101,
+            "lo": -0.1781209175755214,
+            "hi": -0.017197957686525087,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.13617057130105362,
+            "lo": -0.20658286618411295,
+            "hi": -0.05883633890065332,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.004016820624347952,
+            "lo": 0,
+            "hi": 0.020116869918699175,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.08878183681929303,
+            "lo": 0.055457854347053366,
+            "hi": 0.1742062763201283,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.09756412055017895,
+            "lo": 0.029756256005611846,
+            "hi": 0.17865963308240382,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.22495240812034667,
+            "lo": 0.1922696950089835,
+            "hi": 0.29334188936961625,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.004016820624347952,
+            "lo": 0,
+            "hi": 0.023840826644563867,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.2337346918512326,
+            "lo": 0.142820470490516,
+            "hi": 0.3419799615278425,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 14.333333333333334,
+            "lo": 9,
+            "hi": 18.5,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 17.833333333333332,
+            "lo": 12.666666666666666,
+            "hi": 22,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.510749695787755,
+            "lo": -0.7538047832910942,
+            "hi": -0.27449426988367875,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.2877330282146303,
+            "lo": 0.16499877084765352,
+            "hi": 0.5215163157210607,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.017185384816151197,
+            "lo": 0,
+            "hi": 0.1225501034429918,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9567146687786139,
+            "lo": 0.810412180427298,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.40023053443808565,
+            "lo": -0.4928010020672054,
+            "hi": -0.3093947021149175,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.05899250973626205,
+            "lo": 0.04085499758125701,
+            "hi": 0.12095658112532191,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.45922304417434784,
+            "lo": 0.39801002065699886,
+            "hi": 0.5512852826315423,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.1753830924167983,
+            "lo": -0.23583638359014464,
+            "hi": -0.11941441038757494,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.2248474420212874,
+            "lo": -0.3457261840691173,
+            "hi": -0.1065365764106827,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.05899250973626205,
+            "lo": 0.04085499758125702,
+            "hi": 0.12086917844144043,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.1753830924167983,
+            "lo": 0.11944075141215608,
+            "hi": 0.23583638359014464,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.2838399517575495,
+            "lo": 0.20356445289447436,
+            "hi": 0.4045297458336025,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.018590821656750894,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.40023053443808565,
+            "lo": 0.31295503297725485,
+            "hi": 0.4935478804282332,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 10.833333333333334,
+            "lo": 7,
+            "hi": 14.5,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 20.666666666666668,
+            "lo": 14,
+            "hi": 26.5,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.9212449197778598,
+            "lo": -1.1877189588556987,
+            "hi": -0.6080645808453488,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.12846156238158,
+            "lo": 0.0808550354711217,
+            "hi": 0.2656251472689294,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0.05016717418466688,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 1,
+            "lo": 0.9999999999999998,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.1705126632112011,
+            "lo": -0.24018452013302574,
+            "hi": -0.09988133149325269,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.17621191497032962,
+            "lo": 0.12178342715386213,
+            "hi": 0.3144636324004543,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.3467245781815307,
+            "lo": 0.30798834684985543,
+            "hi": 0.45279971444689704,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.08183579249096727,
+            "lo": -0.1862105141073439,
+            "hi": 0.028777307238614852,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.0886768707202338,
+            "lo": -0.17097396896450737,
+            "hi": 0.003820738287840925,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.026377529153066098,
+            "lo": 0,
+            "hi": 0.07222383615431177,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.14983438581726352,
+            "lo": 0.11168447144202513,
+            "hi": 0.27424822547788097,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.10821332164403337,
+            "lo": 0.03186258683534025,
+            "hi": 0.191706567269337,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.23851125653749727,
+            "lo": 0.16981980421725126,
+            "hi": 0.38012269767650675,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.03621075489104202,
+            "lo": 0,
+            "hi": 0.09270645770164695,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.20672341810224315,
+            "lo": 0.14321286783708945,
+            "hi": 0.2688663757094304,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 16.666666666666668,
+            "lo": 11.666666666666666,
+            "hi": 21.166666666666668,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 22.333333333333332,
+            "lo": 15.166666666666666,
+            "hi": 26.333333333333332,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.4104952239901049,
+            "lo": -0.5733095137159443,
+            "hi": -0.224493518575592,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.5082187016983617,
+            "lo": 0.35424290237635797,
+            "hi": 0.7433649961602247,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.17516522909432825,
+            "lo": 0,
+            "hi": 0.4357027433355157,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.8503079138688918,
+            "lo": 0.701994102660248,
+            "hi": 1,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.15927146583305032,
+          "lo": -0.30807297908126,
+          "hi": -0.057017920742857525,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": -0.017185384816151197,
+          "lo": -0.10721342515786192,
+          "hi": 0,
+          "valid_draws": 5000
+        }
+      },
+      "site_offset_declined": 6
+    },
+    "US": {
+      "sites": [
+        "CHY",
+        "HYS",
+        "KNZ",
+        "SGS"
+      ],
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.09239778955177938,
+            "lo": -0.20903105740922687,
+            "hi": 0.02824668833494707,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.17753336742870546,
+            "lo": 0.125851614105498,
+            "hi": 0.2929439806761283,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.26993115698048475,
+            "lo": 0.20872549859248796,
+            "hi": 0.3718829729111594,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.05387340571250967,
+            "lo": -0.15030858272691605,
+            "hi": 0.05351051913530402,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.03852438383926972,
+            "lo": -0.1501714778035062,
+            "hi": 0.1226000025222716,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.03294753640932364,
+            "lo": 0,
+            "hi": 0.10951314085865634,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.14458583101938177,
+            "lo": 0.08362806821197667,
+            "hi": 0.27438315875400177,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.0868209421218333,
+            "lo": 0.032149728491561586,
+            "hi": 0.15988907291054505,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.1831102148586515,
+            "lo": 0.12011933503240897,
+            "hi": 0.2930533641053674,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.0505774786754775,
+            "lo": 0,
+            "hi": 0.16383228850147655,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.14297526822725687,
+            "lo": 0.06849303748380785,
+            "hi": 0.22569372750311675,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 29,
+            "lo": 19.5,
+            "hi": 34.5,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 33.25,
+            "lo": 24.25,
+            "hi": 35,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.2566802479808215,
+            "lo": -0.4349048260156974,
+            "hi": -0.10202085404430937,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.6576986866378697,
+            "lo": 0.39721412281462887,
+            "hi": 1.1197870851872382,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.3537498429104915,
+            "lo": 0,
+            "hi": 1.253096544324692,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.8144149638655681,
+            "lo": 0.47487168686676173,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.1396823124893481,
+            "lo": -0.23432540547759997,
+            "hi": -0.056225796757591345,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.2244325830892124,
+            "lo": 0.1527885325051461,
+            "hi": 0.36372266025791816,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.3641148955785605,
+            "lo": 0.28482375794394743,
+            "hi": 0.48049103235814,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.101901000117673,
+            "lo": -0.2087759978511186,
+            "hi": 0.0009252341984447748,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.037781312371675105,
+            "lo": -0.12447684116152496,
+            "hi": 0.052099486353467145,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.02978850092441509,
+            "lo": 0,
+            "hi": 0.10489735491530308,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.1946440821647973,
+            "lo": 0.10144393830585358,
+            "hi": 0.34950564680981805,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.1316895010420881,
+            "lo": 0.07129330047379558,
+            "hi": 0.21471469188594391,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.23242539453647243,
+            "lo": 0.15913743063809396,
+            "hi": 0.3554073579618545,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.01413817191940472,
+            "lo": 0,
+            "hi": 0.07755104211979084,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.1538204844087528,
+            "lo": 0.09107617157433154,
+            "hi": 0.24787684242358585,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 38,
+            "lo": 20.75,
+            "hi": 48.25,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 30,
+            "lo": 23.5,
+            "hi": 33.5,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.355773719012655,
+            "lo": -0.5131266945510871,
+            "hi": -0.16212821691406812,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.6163784723297303,
+            "lo": 0.42131650353518246,
+            "hi": 0.8455295097153434,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.09191345335927327,
+            "lo": 0,
+            "hi": 0.5132182012880837,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.8672719419150734,
+            "lo": 0.525040652423295,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.047284522937568706,
+            "lo": -0.15256348265423147,
+            "hi": 0.05279401525933866,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.14622860202130802,
+            "lo": 0.0722112663064279,
+            "hi": 0.29343842347252247,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.19351312495887668,
+            "lo": 0.1464038200457996,
+            "hi": 0.3057930995369993,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.04802759440516332,
+            "lo": -0.10408910129845418,
+            "hi": 0.004684980620434326,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": 0.0007430714675946224,
+            "lo": -0.1074113888309089,
+            "hi": 0.1043041036067053,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.0024058799035541027,
+            "lo": 0,
+            "hi": 0.03954993927501438,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.1438227221177539,
+            "lo": 0.05567659466410097,
+            "hi": 0.2914707620078388,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.050433474308717426,
+            "lo": 0.017209423155993633,
+            "hi": 0.11057273150764996,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.1430796506501593,
+            "lo": 0.09454008823880418,
+            "hi": 0.24186377397036793,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.031778902584292654,
+            "lo": 0,
+            "hi": 0.11373230272807743,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.07906342552186135,
+            "lo": 0.032406677459259674,
+            "hi": 0.16562382724012736,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 42.5,
+            "lo": 27.75,
+            "hi": 53,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 35,
+            "lo": 25,
+            "hi": 39,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.09909347103183348,
+            "lo": -0.24542942880720373,
+            "hi": 0.05280970572909468,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.7556521143068872,
+            "lo": 0.386515056738563,
+            "hi": 1.2423148110936049,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.4019418887372349,
+            "lo": 0,
+            "hi": 2.167792096769564,
+            "valid_draws": 4998
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9835471318859799,
+            "lo": 0.6693653482092411,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.04132021430813937,
+          "lo": -0.4569298999076808,
+          "hi": 0.24536994615334531,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": -0.26183638955121824,
+          "lo": -1.0176856682880888,
+          "hi": 0.1454118448524016,
+          "valid_draws": 5000
+        }
+      },
+      "site_offset_declined": 3
+    },
+    "all": {
+      "sites": [
+        "ERG",
+        "MUR",
+        "TAR",
+        "URA",
+        "XLL",
+        "XLS",
+        "CHY",
+        "HYS",
+        "KNZ",
+        "SGS"
+      ],
+      "effects": {
+        "early": {
+          "net": {
+            "estimate": -0.17478983855684255,
+            "lo": -0.2638399230430592,
+            "hi": -0.08817721660567879,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.12669254143766678,
+            "lo": 0.09701167593850692,
+            "hi": 0.20655353307971513,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.30148237999450933,
+            "lo": 0.2543731593357655,
+            "hi": 0.39358693846491,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.07767774224050247,
+            "lo": -0.141663965900348,
+            "hi": -0.013624675889699466,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.09711209631634006,
+            "lo": -0.16386976636341988,
+            "hi": -0.014138215771119858,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.015589106938338227,
+            "lo": 0,
+            "hi": 0.05216391311464629,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.11110343449932851,
+            "lo": 0.0806209512061405,
+            "hi": 0.1885107414861588,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.09326684917884069,
+            "lo": 0.04661882394060099,
+            "hi": 0.1488119772753468,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.20821553081566863,
+            "lo": 0.17846832083623854,
+            "hi": 0.2745369038548621,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.02264108384479977,
+            "lo": 0.00033256384536435655,
+            "hi": 0.07435033554128655,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.19743092240164234,
+            "lo": 0.13150833636880402,
+            "hi": 0.2777754302711252,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 20.2,
+            "lo": 13,
+            "hi": 24.8,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 24,
+            "lo": 17,
+            "hi": 27.3,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.40912191666498166,
+            "lo": -0.5907789916792571,
+            "hi": -0.2431540585782531,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.4202319931266767,
+            "lo": 0.28556307236128625,
+            "hi": 0.6781899279627742,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.11467850916858924,
+            "lo": 0.0016788682141829028,
+            "hi": 0.41669838670704595,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.8769532384350489,
+            "lo": 0.6667791901250042,
+            "hi": 1,
+            "valid_draws": 5000
+          }
+        },
+        "late": {
+          "net": {
+            "estimate": -0.2960112456585906,
+            "lo": -0.4001955647096,
+            "hi": -0.19332745776653945,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.1251685390774422,
+            "lo": 0.07915317067586569,
+            "hi": 0.22094740721828482,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.42117978473603285,
+            "lo": 0.37055596751468517,
+            "hi": 0.5045312711942357,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.1459902554971482,
+            "lo": -0.20234659056471993,
+            "hi": -0.08603838419608734,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.1500209901614425,
+            "lo": -0.24981394440079785,
+            "hi": -0.05757370917621217,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.011915400369766035,
+            "lo": 0,
+            "hi": 0.04547917244767822,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.11325313870767614,
+            "lo": 0.06960368246332033,
+            "hi": 0.2090865690124339,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.15790565586691424,
+            "lo": 0.11349771697704568,
+            "hi": 0.20642928552772366,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.26327412886911866,
+            "lo": 0.2104540811384666,
+            "hi": 0.3583171450533969,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.0056552687677618885,
+            "lo": 0,
+            "hi": 0.03636589652538762,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.3016665144263525,
+            "lo": 0.2102002670211064,
+            "hi": 0.4040110567365945,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 21.7,
+            "lo": 11.4,
+            "hi": 29.8,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 24.4,
+            "lo": 18.3,
+            "hi": 28.4,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.695056439471778,
+            "lo": -0.9567503560182709,
+            "hi": -0.44540313902404877,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.2971855336216799,
+            "lo": 0.17207920489969722,
+            "hi": 0.5184636662616514,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.018746756757261968,
+            "lo": 0,
+            "hi": 0.13537566124524614,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.9048051494601695,
+            "lo": 0.6898688525692868,
+            "hi": 1.0000000000000002,
+            "valid_draws": 5000
+          }
+        },
+        "late_minus_early": {
+          "net": {
+            "estimate": -0.12122140710174814,
+            "lo": -0.19045154405121126,
+            "hi": -0.0477855373254822,
+            "valid_draws": 5000
+          },
+          "gains": {
+            "estimate": 0.16421858979072096,
+            "lo": 0.12295269553892073,
+            "hi": 0.27297802535733523,
+            "valid_draws": 5000
+          },
+          "losses": {
+            "estimate": 0.28543999689246913,
+            "lo": 0.24334202739186686,
+            "hi": 0.38551833615839337,
+            "valid_draws": 5000
+          },
+          "dominant_net": {
+            "estimate": -0.0683125132566457,
+            "lo": -0.13732056032289555,
+            "hi": 0.0036457278915827643,
+            "valid_draws": 5000
+          },
+          "subordinate_net": {
+            "estimate": -0.052908893845102424,
+            "lo": -0.12526854686897462,
+            "hi": 0.019718870268487884,
+            "valid_draws": 5000
+          },
+          "dominant_gains": {
+            "estimate": 0.0167888694532613,
+            "lo": 0,
+            "hi": 0.04959808057984229,
+            "valid_draws": 5000
+          },
+          "subordinate_gains": {
+            "estimate": 0.14742972033745966,
+            "lo": 0.10915931495176456,
+            "hi": 0.2474972504445084,
+            "valid_draws": 5000
+          },
+          "dominant_losses": {
+            "estimate": 0.085101382709907,
+            "lo": 0.03655150104572877,
+            "hi": 0.14526815095920032,
+            "valid_draws": 5000
+          },
+          "subordinate_losses": {
+            "estimate": 0.2003386141825621,
+            "lo": 0.15550790354235,
+            "hi": 0.3086341998042038,
+            "valid_draws": 5000
+          },
+          "group_gains": {
+            "estimate": 0.03443801396834227,
+            "lo": 0.0069484135351146805,
+            "hi": 0.0818833738063674,
+            "valid_draws": 5000
+          },
+          "group_losses": {
+            "estimate": 0.15565942107009043,
+            "lo": 0.10127935097457116,
+            "hi": 0.22130189858951457,
+            "valid_draws": 5000
+          },
+          "n_gain_species": {
+            "estimate": 27,
+            "lo": 17.2,
+            "hi": 35.2,
+            "valid_draws": 5000
+          },
+          "n_loss_species": {
+            "estimate": 27.4,
+            "lo": 19.8,
+            "hi": 30.802499999999963,
+            "valid_draws": 5000
+          },
+          "ANPP_log_rr": {
+            "estimate": -0.2859345228067963,
+            "lo": -0.4409909191714324,
+            "hi": -0.1304088106809506,
+            "valid_draws": 5000
+          },
+          "offset_ratio": {
+            "estimate": 0.575317375205078,
+            "lo": 0.42170130063104444,
+            "hi": 0.832009693486101,
+            "valid_draws": 5000
+          },
+          "group_offset_ratio": {
+            "estimate": 0.2212395095111879,
+            "lo": 0.04249180839830455,
+            "hi": 0.5839176296444758,
+            "valid_draws": 5000
+          },
+          "subordinate_share_of_gains": {
+            "estimate": 0.8977651100605789,
+            "lo": 0.7586159595774877,
+            "hi": 0.9999999999999998,
+            "valid_draws": 5000
+          }
+        },
+        "offset_ratio_late_minus_early": {
+          "estimate": -0.12304645950499682,
+          "lo": -0.2996665666889525,
+          "hi": 0.02268306401043335,
+          "valid_draws": 5000
+        },
+        "group_offset_ratio_late_minus_early": {
+          "estimate": -0.09593175241132727,
+          "lo": -0.3260095693291687,
+          "hi": 0.007035086182651549,
+          "valid_draws": 5000
+        }
+      },
+      "site_offset_declined": 9
+    }
+  },
+  "heldout_sign_summary": [
+    {
+      "phase": "early",
+      "classification_half": 0,
+      "mean_heldout_gain_sum": 0.08293251176584535,
+      "mean_heldout_loss_sum": -0.26273671755593025,
+      "mean_gain_sign_agreement": 0.37964190289996746
+    },
+    {
+      "phase": "early",
+      "classification_half": 1,
+      "mean_heldout_gain_sum": 0.027134053619884285,
+      "mean_heldout_loss_sum": -0.19536201354782978,
+      "mean_gain_sign_agreement": 0.35270894919232515
+    },
+    {
+      "phase": "late",
+      "classification_half": 0,
+      "mean_heldout_gain_sum": 0.09851039808926094,
+      "mean_heldout_loss_sum": -0.38582817279638304,
+      "mean_gain_sign_agreement": 0.3882841523134076
+    },
+    {
+      "phase": "late",
+      "classification_half": 1,
+      "mean_heldout_gain_sum": 0.03368113048167228,
+      "mean_heldout_loss_sum": -0.32714320638036487,
+      "mean_gain_sign_agreement": 0.4194089390142022
+    },
+    {
+      "phase": "late_minus_early",
+      "classification_half": 0,
+      "mean_heldout_gain_sum": 0.07268771440279094,
+      "mean_heldout_loss_sum": -0.18668309142756376,
+      "mean_gain_sign_agreement": 0.4698313124783713
+    },
+    {
+      "phase": "late_minus_early",
+      "classification_half": 1,
+      "mean_heldout_gain_sum": 0.05530022191796844,
+      "mean_heldout_loss_sum": -0.1816227590102754,
+      "mean_gain_sign_agreement": 0.47317304737183036
+    }
+  ],
+  "heldout_sign_by_site": {
+    "ERG": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 12,
+          "n_loss_class": 30,
+          "heldout_gain_class_sum": 0.00896216726465434,
+          "heldout_loss_class_sum": -0.18052271843302467,
+          "heldout_zero_class_sum": -0.018420351101069387,
+          "gain_sign_agreement": 0.5,
+          "loss_sign_agreement": 0.5333333333333333
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 12,
+          "n_loss_class": 21,
+          "heldout_gain_class_sum": -0.05073278909815517,
+          "heldout_loss_class_sum": -0.38319752176858296,
+          "heldout_zero_class_sum": 0.0007552870090634442,
+          "gain_sign_agreement": 0.25,
+          "loss_sign_agreement": 0.6190476190476191
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 22,
+          "n_loss_class": 26,
+          "heldout_gain_class_sum": -0.028382639621626786,
+          "heldout_loss_class_sum": -0.2383746958609396,
+          "heldout_zero_class_sum": 0.02356321389433133,
+          "gain_sign_agreement": 0.3181818181818182,
+          "loss_sign_agreement": 0.5769230769230769
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 17,
+          "n_loss_class": 26,
+          "heldout_gain_class_sum": 0.04327815841710956,
+          "heldout_loss_class_sum": -0.20279983351475958,
+          "heldout_zero_class_sum": 0.00024012294294678896,
+          "gain_sign_agreement": 0.35294117647058826,
+          "loss_sign_agreement": 0.6153846153846154
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 10,
+          "n_loss_class": 24,
+          "heldout_gain_class_sum": -0.10379575673674384,
+          "heldout_loss_class_sum": -0.3546063736334494,
+          "heldout_zero_class_sum": -0.021118582328781613,
+          "gain_sign_agreement": 0.3,
+          "loss_sign_agreement": 0.5416666666666666
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 22,
+          "n_loss_class": 27,
+          "heldout_gain_class_sum": -0.1219708620751689,
+          "heldout_loss_class_sum": -0.19644920979232938,
+          "heldout_zero_class_sum": -0.0018190886767732945,
+          "gain_sign_agreement": 0.3181818181818182,
+          "loss_sign_agreement": 0.5555555555555556
+        }
+      ]
+    ],
+    "MUR": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 8,
+          "n_loss_class": 15,
+          "heldout_gain_class_sum": 0.024431019415631295,
+          "heldout_loss_class_sum": -0.4995022607241917,
+          "heldout_zero_class_sum": 0.00038375318211178217,
+          "gain_sign_agreement": 0.375,
+          "loss_sign_agreement": 0.8
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 9,
+          "n_loss_class": 32,
+          "heldout_gain_class_sum": -0.014504239553891988,
+          "heldout_loss_class_sum": -0.598798793063937,
+          "heldout_zero_class_sum": -0.011124054694064623,
+          "gain_sign_agreement": 0.3333333333333333,
+          "loss_sign_agreement": 0.78125
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 17,
+          "n_loss_class": 26,
+          "heldout_gain_class_sum": 0.17469662717839282,
+          "heldout_loss_class_sum": -0.3188358530056139,
+          "heldout_zero_class_sum": -0.005600373358223882,
+          "gain_sign_agreement": 0.6470588235294118,
+          "loss_sign_agreement": 0.6923076923076923
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 8,
+          "n_loss_class": 18,
+          "heldout_gain_class_sum": 0.006430764328741874,
+          "heldout_loss_class_sum": -0.46394078615932455,
+          "heldout_zero_class_sum": 0,
+          "gain_sign_agreement": 0.375,
+          "loss_sign_agreement": 0.6666666666666666
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 7,
+          "n_loss_class": 34,
+          "heldout_gain_class_sum": -0.025012969495746006,
+          "heldout_loss_class_sum": -0.5070190910977381,
+          "heldout_zero_class_sum": -0.014707408175970119,
+          "gain_sign_agreement": 0.42857142857142855,
+          "loss_sign_agreement": 0.7352941176470589
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 17,
+          "n_loss_class": 25,
+          "heldout_gain_class_sum": 0.1590613876631498,
+          "heldout_loss_class_sum": -0.24497583148934252,
+          "heldout_zero_class_sum": -0.0033150031126789794,
+          "gain_sign_agreement": 0.6470588235294118,
+          "loss_sign_agreement": 0.72
+        }
+      ]
+    ],
+    "TAR": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 22,
+          "n_loss_class": 17,
+          "heldout_gain_class_sum": -0.05806527546080707,
+          "heldout_loss_class_sum": -0.030353396309449478,
+          "heldout_zero_class_sum": 0.006043455567040908,
+          "gain_sign_agreement": 0.2727272727272727,
+          "loss_sign_agreement": 0.5294117647058824
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 14,
+          "n_loss_class": 23,
+          "heldout_gain_class_sum": -0.009467652621614489,
+          "heldout_loss_class_sum": -0.17546766779793488,
+          "heldout_zero_class_sum": 0.00837543181374102,
+          "gain_sign_agreement": 0.5,
+          "loss_sign_agreement": 0.21739130434782608
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 18,
+          "n_loss_class": 27,
+          "heldout_gain_class_sum": 0.029402571622041726,
+          "heldout_loss_class_sum": -0.13096069932283516,
+          "heldout_zero_class_sum": 0.007373455298200728,
+          "gain_sign_agreement": 0.6111111111111112,
+          "loss_sign_agreement": 0.2962962962962963
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 18,
+          "n_loss_class": 24,
+          "heldout_gain_class_sum": -0.0065961612260436,
+          "heldout_loss_class_sum": -0.0265272701527424,
+          "heldout_zero_class_sum": 0.003679526196872095,
+          "gain_sign_agreement": 0.3333333333333333,
+          "loss_sign_agreement": 0.375
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 24,
+          "n_loss_class": 12,
+          "heldout_gain_class_sum": -0.024856459330143542,
+          "heldout_loss_class_sum": -0.23727272727272725,
+          "heldout_zero_class_sum": -0.0029186602870813396,
+          "gain_sign_agreement": 0.2916666666666667,
+          "loss_sign_agreement": 0.4166666666666667
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 30,
+          "n_loss_class": 16,
+          "heldout_gain_class_sum": -0.09496293000363625,
+          "heldout_loss_class_sum": -0.13787057641662082,
+          "heldout_zero_class_sum": -0.002770435287781186,
+          "gain_sign_agreement": 0.36666666666666664,
+          "loss_sign_agreement": 0.5
+        }
+      ]
+    ],
+    "URA": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 8,
+          "n_loss_class": 9,
+          "heldout_gain_class_sum": 0.2012510738831615,
+          "heldout_loss_class_sum": -0.44386812714776636,
+          "heldout_zero_class_sum": 0.0009342783505154649,
+          "gain_sign_agreement": 0.625,
+          "loss_sign_agreement": 0.7777777777777778
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 7,
+          "n_loss_class": 11,
+          "heldout_gain_class_sum": 0.09220399953583723,
+          "heldout_loss_class_sum": -0.38598035044288864,
+          "heldout_zero_class_sum": -0.040962364135690245,
+          "gain_sign_agreement": 0.42857142857142855,
+          "loss_sign_agreement": 0.6363636363636364
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 11,
+          "n_loss_class": 12,
+          "heldout_gain_class_sum": 0.20178319019654212,
+          "heldout_loss_class_sum": -0.2882136454764799,
+          "heldout_zero_class_sum": -0.006625484848714439,
+          "gain_sign_agreement": 0.45454545454545453,
+          "loss_sign_agreement": 0.75
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 8,
+          "n_loss_class": 12,
+          "heldout_gain_class_sum": 0.22391699944396704,
+          "heldout_loss_class_sum": -0.48332532982864074,
+          "heldout_zero_class_sum": -0.0018450184501845018,
+          "gain_sign_agreement": 0.625,
+          "loss_sign_agreement": 0.5833333333333334
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 5,
+          "n_loss_class": 13,
+          "heldout_gain_class_sum": 0.08576605997849376,
+          "heldout_loss_class_sum": -0.3595921781034689,
+          "heldout_zero_class_sum": -0.012873869927117766,
+          "gain_sign_agreement": 0.6,
+          "loss_sign_agreement": 0.5384615384615384
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 10,
+          "n_loss_class": 15,
+          "heldout_gain_class_sum": 0.30921102181819815,
+          "heldout_loss_class_sum": -0.34019271638598636,
+          "heldout_zero_class_sum": 0.005535055350553505,
+          "gain_sign_agreement": 0.5,
+          "loss_sign_agreement": 0.6
+        }
+      ]
+    ],
+    "XLL": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 9,
+          "n_loss_class": 12,
+          "heldout_gain_class_sum": -0.013001688688210047,
+          "heldout_loss_class_sum": -0.20918731123310555,
+          "heldout_zero_class_sum": 0.0011173184357541896,
+          "gain_sign_agreement": 0.1111111111111111,
+          "loss_sign_agreement": 0.5833333333333334
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 12,
+          "n_loss_class": 11,
+          "heldout_gain_class_sum": 0.017035217496633753,
+          "heldout_loss_class_sum": -0.44879744446385006,
+          "heldout_zero_class_sum": 0.0016174921266274922,
+          "gain_sign_agreement": 0.5,
+          "loss_sign_agreement": 0.7272727272727273
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 12,
+          "n_loss_class": 13,
+          "heldout_gain_class_sum": 0.02848989309728142,
+          "heldout_loss_class_sum": -0.23862177936105922,
+          "heldout_zero_class_sum": 0.0010588329087503974,
+          "gain_sign_agreement": 0.5,
+          "loss_sign_agreement": 0.46153846153846156
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 7,
+          "n_loss_class": 13,
+          "heldout_gain_class_sum": -0.05081048947535879,
+          "heldout_loss_class_sum": -0.06952136146921549,
+          "heldout_zero_class_sum": 0.007696420497632883,
+          "gain_sign_agreement": 0.14285714285714285,
+          "loss_sign_agreement": 0.5384615384615384
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 9,
+          "n_loss_class": 13,
+          "heldout_gain_class_sum": -0.05415433733486482,
+          "heldout_loss_class_sum": -0.3625480993359276,
+          "heldout_zero_class_sum": 0.0010030090270812437,
+          "gain_sign_agreement": 0.6666666666666666,
+          "loss_sign_agreement": 0.6153846153846154
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 12,
+          "n_loss_class": 11,
+          "heldout_gain_class_sum": -0.029376116650139568,
+          "heldout_loss_class_sum": -0.2686648476952323,
+          "heldout_zero_class_sum": -0.0050230328513979645,
+          "gain_sign_agreement": 0.5,
+          "loss_sign_agreement": 0.5454545454545454
+        }
+      ]
+    ],
+    "XLS": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 9,
+          "n_loss_class": 15,
+          "heldout_gain_class_sum": -0.008705114254624594,
+          "heldout_loss_class_sum": -0.29082624121141376,
+          "heldout_zero_class_sum": 0.0038553279190597324,
+          "gain_sign_agreement": 0.3333333333333333,
+          "loss_sign_agreement": 0.4
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 9,
+          "n_loss_class": 16,
+          "heldout_gain_class_sum": 0.017243558040276004,
+          "heldout_loss_class_sum": -0.4033074209720186,
+          "heldout_zero_class_sum": -0.002208142785244769,
+          "gain_sign_agreement": 0.1111111111111111,
+          "loss_sign_agreement": 0.5625
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 11,
+          "n_loss_class": 18,
+          "heldout_gain_class_sum": 0.03143612415693526,
+          "heldout_loss_class_sum": -0.11915413161966495,
+          "heldout_zero_class_sum": -0.004877970707279078,
+          "gain_sign_agreement": 0.2727272727272727,
+          "loss_sign_agreement": 0.5
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 12,
+          "n_loss_class": 12,
+          "heldout_gain_class_sum": -0.11351301546912235,
+          "heldout_loss_class_sum": -0.12861042954077304,
+          "heldout_zero_class_sum": 0.015046296296296294,
+          "gain_sign_agreement": 0.25,
+          "loss_sign_agreement": 0.5
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 7,
+          "n_loss_class": 16,
+          "heldout_gain_class_sum": -0.05003795519118572,
+          "heldout_loss_class_sum": -0.3712554492810202,
+          "heldout_zero_class_sum": 0.004609386860997246,
+          "gain_sign_agreement": 0.14285714285714285,
+          "loss_sign_agreement": 0.5625
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 10,
+          "n_loss_class": 16,
+          "heldout_gain_class_sum": -0.017040888847387893,
+          "heldout_loss_class_sum": -0.1588416766183495,
+          "heldout_zero_class_sum": -0.013724303431872238,
+          "gain_sign_agreement": 0.3,
+          "loss_sign_agreement": 0.5625
+        }
+      ]
+    ],
+    "CHY": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 25,
+          "n_loss_class": 33,
+          "heldout_gain_class_sum": 0.1808345591524686,
+          "heldout_loss_class_sum": -0.04562548778286336,
+          "heldout_zero_class_sum": 0.0002813731007315701,
+          "gain_sign_agreement": 0.44,
+          "loss_sign_agreement": 0.45454545454545453
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 32,
+          "n_loss_class": 30,
+          "heldout_gain_class_sum": 0.19204964714158487,
+          "heldout_loss_class_sum": -0.23235366753962308,
+          "heldout_zero_class_sum": 0.003251135437673419,
+          "gain_sign_agreement": 0.34375,
+          "loss_sign_agreement": 0.43333333333333335
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 39,
+          "n_loss_class": 31,
+          "heldout_gain_class_sum": -0.08755392656411251,
+          "heldout_loss_class_sum": -0.08734017816020491,
+          "heldout_zero_class_sum": 0.002350775293615796,
+          "gain_sign_agreement": 0.4358974358974359,
+          "loss_sign_agreement": 0.5161290322580645
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 23,
+          "n_loss_class": 24,
+          "heldout_gain_class_sum": -0.015515790004975716,
+          "heldout_loss_class_sum": -0.007241653185501767,
+          "heldout_zero_class_sum": -0.002518535967985058,
+          "gain_sign_agreement": 0.4782608695652174,
+          "loss_sign_agreement": 0.625
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 30,
+          "n_loss_class": 28,
+          "heldout_gain_class_sum": 0.11324450279380455,
+          "heldout_loss_class_sum": -0.21694844073948844,
+          "heldout_zero_class_sum": -0.002815518374421189,
+          "gain_sign_agreement": 0.36666666666666664,
+          "loss_sign_agreement": 0.4642857142857143
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 30,
+          "n_loss_class": 32,
+          "heldout_gain_class_sum": 0.015703377055245722,
+          "heldout_loss_class_sum": -0.09420703422390918,
+          "heldout_zero_class_sum": -0.0027398199929790598,
+          "gain_sign_agreement": 0.5666666666666667,
+          "loss_sign_agreement": 0.5
+        }
+      ]
+    ],
+    "HYS": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 31,
+          "n_loss_class": 36,
+          "heldout_gain_class_sum": 0.14897966815841635,
+          "heldout_loss_class_sum": -0.3342605299809952,
+          "heldout_zero_class_sum": 0.00764101454087617,
+          "gain_sign_agreement": 0.3225806451612903,
+          "loss_sign_agreement": 0.5555555555555556
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 47,
+          "n_loss_class": 34,
+          "heldout_gain_class_sum": 0.3522117399451681,
+          "heldout_loss_class_sum": -0.4673883745188358,
+          "heldout_zero_class_sum": -0.009999907690319483,
+          "gain_sign_agreement": 0.6382978723404256,
+          "loss_sign_agreement": 0.4117647058823529
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 56,
+          "n_loss_class": 37,
+          "heldout_gain_class_sum": 0.28123298686186055,
+          "heldout_loss_class_sum": -0.23026811604912012,
+          "heldout_zero_class_sum": 0.001498434204975065,
+          "gain_sign_agreement": 0.5357142857142857,
+          "loss_sign_agreement": 0.32432432432432434
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 30,
+          "n_loss_class": 32,
+          "heldout_gain_class_sum": 0.07311718025371691,
+          "heldout_loss_class_sum": -0.21714163712565504,
+          "heldout_zero_class_sum": -0.03037868763488581,
+          "gain_sign_agreement": 0.3333333333333333,
+          "loss_sign_agreement": 0.625
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 54,
+          "n_loss_class": 27,
+          "heldout_gain_class_sum": 0.2647806302615583,
+          "heldout_loss_class_sum": -0.33959069147037224,
+          "heldout_zero_class_sum": 0.0030072908191901815,
+          "gain_sign_agreement": 0.5555555555555556,
+          "loss_sign_agreement": 0.5185185185185185
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 52,
+          "n_loss_class": 36,
+          "heldout_gain_class_sum": 0.25320915957193035,
+          "heldout_loss_class_sum": -0.15142869304434475,
+          "heldout_zero_class_sum": 0.0008199075896143985,
+          "gain_sign_agreement": 0.5769230769230769,
+          "loss_sign_agreement": 0.3333333333333333
+        }
+      ]
+    ],
+    "KNZ": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 20,
+          "n_loss_class": 26,
+          "heldout_gain_class_sum": 0.20793506140054263,
+          "heldout_loss_class_sum": -0.2547813249981443,
+          "heldout_zero_class_sum": 0.0024030333270104657,
+          "gain_sign_agreement": 0.35,
+          "loss_sign_agreement": 0.5
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 24,
+          "n_loss_class": 24,
+          "heldout_gain_class_sum": 0.2602966432474629,
+          "heldout_loss_class_sum": -0.3417069997397866,
+          "heldout_zero_class_sum": -0.001993234452250845,
+          "gain_sign_agreement": 0.3333333333333333,
+          "loss_sign_agreement": 0.5
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 26,
+          "n_loss_class": 30,
+          "heldout_gain_class_sum": -0.0038794530449758014,
+          "heldout_loss_class_sum": -0.028764265142486253,
+          "heldout_zero_class_sum": -0.006316642486521263,
+          "gain_sign_agreement": 0.4230769230769231,
+          "loss_sign_agreement": 0.26666666666666666
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 22,
+          "n_loss_class": 27,
+          "heldout_gain_class_sum": 0.09405690746899073,
+          "heldout_loss_class_sum": -0.13090065300046563,
+          "heldout_zero_class_sum": -0.0030144899373398194,
+          "gain_sign_agreement": 0.3181818181818182,
+          "loss_sign_agreement": 0.48148148148148145
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 19,
+          "n_loss_class": 27,
+          "heldout_gain_class_sum": 0.057825112687717055,
+          "heldout_loss_class_sum": -0.20152936923625325,
+          "heldout_zero_class_sum": 0.0013492701170572414,
+          "gain_sign_agreement": 0.42105263157894735,
+          "loss_sign_agreement": 0.4444444444444444
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 29,
+          "n_loss_class": 27,
+          "heldout_gain_class_sum": -0.03475499813839983,
+          "heldout_loss_class_sum": -0.06876580950813789,
+          "heldout_zero_class_sum": 0.00102405668387349,
+          "gain_sign_agreement": 0.3793103448275862,
+          "loss_sign_agreement": 0.2962962962962963
+        }
+      ]
+    ],
+    "SGS": [
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 15,
+          "n_loss_class": 28,
+          "heldout_gain_class_sum": 0.13670364678722047,
+          "heldout_loss_class_sum": -0.3384397777383483,
+          "heldout_zero_class_sum": 0.024006002628405423,
+          "gain_sign_agreement": 0.4666666666666667,
+          "loss_sign_agreement": 0.5
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 18,
+          "n_loss_class": 22,
+          "heldout_gain_class_sum": 0.12876785675930824,
+          "heldout_loss_class_sum": -0.42128348765637286,
+          "heldout_zero_class_sum": 0.005505333375608948,
+          "gain_sign_agreement": 0.4444444444444444,
+          "loss_sign_agreement": 0.5909090909090909
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 30,
+          "n_loss_class": 22,
+          "heldout_gain_class_sum": 0.09965177014557064,
+          "heldout_loss_class_sum": -0.18629755027723371,
+          "heldout_zero_class_sum": -0.022634389067070156,
+          "gain_sign_agreement": 0.5,
+          "loss_sign_agreement": 0.45454545454545453
+        }
+      ],
+      [
+        {
+          "phase": "early",
+          "n_gain_class": 22,
+          "n_loss_class": 22,
+          "heldout_gain_class_sum": 0.016975982461817155,
+          "heldout_loss_class_sum": -0.22361118150121959,
+          "heldout_zero_class_sum": -0.0008149550174719077,
+          "gain_sign_agreement": 0.3181818181818182,
+          "loss_sign_agreement": 0.6363636363636364
+        },
+        {
+          "phase": "late",
+          "n_gain_class": 19,
+          "n_loss_class": 22,
+          "heldout_gain_class_sum": 0.07305247718383312,
+          "heldout_loss_class_sum": -0.3210696436332029,
+          "heldout_zero_class_sum": 0.003395262929161234,
+          "gain_sign_agreement": 0.42105263157894735,
+          "loss_sign_agreement": 0.5909090909090909
+        },
+        {
+          "phase": "late_minus_early",
+          "n_gain_class": 26,
+          "n_loss_class": 24,
+          "heldout_gain_class_sum": 0.11392306878589287,
+          "heldout_loss_class_sum": -0.15483119492850095,
+          "heldout_zero_class_sum": 0.003736376679273825,
+          "gain_sign_agreement": 0.5769230769230769,
+          "loss_sign_agreement": 0.4166666666666667
+        }
+      ]
+    ]
+  },
+  "cross_half_associations": {
+    "early": [
+      {
+        "predictor_half": 0,
+        "relationships": {
+          "net": {
+            "r": 0.6372576137679258,
+            "loo_range": [
+              0.41301525562386754,
+              0.8018390523222694
+            ]
+          },
+          "gains": {
+            "r": -0.05995213872472422,
+            "loo_range": [
+              -0.24635965279256436,
+              0.5597751636248556
+            ]
+          },
+          "losses": {
+            "r": -0.721690842357503,
+            "loo_range": [
+              -0.8054986162555848,
+              -0.5939371154108789
+            ]
+          },
+          "dominant_net": {
+            "r": 0.5500003243451301,
+            "loo_range": [
+              0.3678641209756812,
+              0.6435829671063498
+            ]
+          },
+          "subordinate_net": {
+            "r": 0.5312179328505191,
+            "loo_range": [
+              0.2840624010007158,
+              0.7799627029336024
+            ]
+          }
+        },
+        "partial": {
+          "status": "estimated",
+          "gain_coefficient": -0.037856344780714715,
+          "loss_coefficient": -1.825957874165606
+        }
+      },
+      {
+        "predictor_half": 1,
+        "relationships": {
+          "net": {
+            "r": 0.8344872031386819,
+            "loo_range": [
+              0.7263651997290378,
+              0.9390271633484195
+            ]
+          },
+          "gains": {
+            "r": 0.6059182598266584,
+            "loo_range": [
+              0.3098529850863324,
+              0.6662418554551082
+            ]
+          },
+          "losses": {
+            "r": -0.5377306858910341,
+            "loo_range": [
+              -0.6834403509013286,
+              -0.21562503912504014
+            ]
+          },
+          "dominant_net": {
+            "r": -0.19827922391221622,
+            "loo_range": [
+              -0.5841982403764432,
+              0.09798875712130335
+            ]
+          },
+          "subordinate_net": {
+            "r": 0.8154900356843637,
+            "loo_range": [
+              0.7621543318241755,
+              0.8889941019277393
+            ]
+          }
+        },
+        "partial": {
+          "status": "estimated",
+          "gain_coefficient": 1.7662783337262329,
+          "loss_coefficient": -1.3597124096131457
+        }
+      }
+    ],
+    "late": [
+      {
+        "predictor_half": 0,
+        "relationships": {
+          "net": {
+            "r": 0.6873908687114401,
+            "loo_range": [
+              0.5143495872019874,
+              0.7875550527907074
+            ]
+          },
+          "gains": {
+            "r": -0.10081855406069352,
+            "loo_range": [
+              -0.1998051616494306,
+              0.1755083572793092
+            ]
+          },
+          "losses": {
+            "r": -0.7938666623861808,
+            "loo_range": [
+              -0.8380191935669314,
+              -0.7106504353344211
+            ]
+          },
+          "dominant_net": {
+            "r": 0.1247723208460017,
+            "loo_range": [
+              -0.0018299304199857103,
+              0.35886468558435003
+            ]
+          },
+          "subordinate_net": {
+            "r": 0.6150686709902957,
+            "loo_range": [
+              0.42965737184314673,
+              0.7887046033657682
+            ]
+          }
+        },
+        "partial": {
+          "status": "estimated",
+          "gain_coefficient": 1.0571775325775328,
+          "loss_coefficient": -3.024756768828903
+        }
+      },
+      {
+        "predictor_half": 1,
+        "relationships": {
+          "net": {
+            "r": 0.829761817772519,
+            "loo_range": [
+              0.7164653761127143,
+              0.8986123617721846
+            ]
+          },
+          "gains": {
+            "r": 0.4250038810341308,
+            "loo_range": [
+              0.27397913868187057,
+              0.6226871876095981
+            ]
+          },
+          "losses": {
+            "r": -0.8002150185835437,
+            "loo_range": [
+              -0.8872885839263125,
+              -0.6908341606168726
+            ]
+          },
+          "dominant_net": {
+            "r": -0.36713868982306463,
+            "loo_range": [
+              -0.5475402231567025,
+              -0.282886887763013
+            ]
+          },
+          "subordinate_net": {
+            "r": 0.8863373015210431,
+            "loo_range": [
+              0.8700095486067311,
+              0.9223382257697256
+            ]
+          }
+        },
+        "partial": {
+          "status": "estimated",
+          "gain_coefficient": 1.2670321284008004,
+          "loss_coefficient": -2.4422123379897567
+        }
+      }
+    ],
+    "late_minus_early": [
+      {
+        "predictor_half": 0,
+        "relationships": {
+          "net": {
+            "r": 0.037509006197259685,
+            "loo_range": [
+              -0.5746367148340435,
+              0.3604790666079396
+            ]
+          },
+          "gains": {
+            "r": 0.0019795573415870623,
+            "loo_range": [
+              -0.7204270890939576,
+              0.3993122964470344
+            ]
+          },
+          "losses": {
+            "r": -0.08012533484096651,
+            "loo_range": [
+              -0.3225369703932974,
+              0.09391280816843536
+            ]
+          },
+          "dominant_net": {
+            "r": -0.08519066582292337,
+            "loo_range": [
+              -0.5573045155059364,
+              0.469946466952768
+            ]
+          },
+          "subordinate_net": {
+            "r": 0.2014068438938846,
+            "loo_range": [
+              -0.0430961190665297,
+              0.7340930701795296
+            ]
+          }
+        },
+        "partial": {
+          "status": "estimated",
+          "gain_coefficient": 0.07126755706479988,
+          "loss_coefficient": -0.4195925515625437
+        }
+      },
+      {
+        "predictor_half": 1,
+        "relationships": {
+          "net": {
+            "r": 0.49956070563161864,
+            "loo_range": [
+              0.35201019920878207,
+              0.5971996438271169
+            ]
+          },
+          "gains": {
+            "r": 0.20899788327886296,
+            "loo_range": [
+              0.04453429898720536,
+              0.41161463548092436
+            ]
+          },
+          "losses": {
+            "r": -0.1585308560592273,
+            "loo_range": [
+              -0.4228647942478564,
+              0.008321025688339242
+            ]
+          },
+          "dominant_net": {
+            "r": -0.3662280694310836,
+            "loo_range": [
+              -0.5527132226565338,
+              0.3069938705365913
+            ]
+          },
+          "subordinate_net": {
+            "r": 0.5893516250664913,
+            "loo_range": [
+              0.0913149618092334,
+              0.7205056548836326
+            ]
+          }
+        },
+        "partial": {
+          "status": "estimated",
+          "gain_coefficient": 1.2441391137513491,
+          "loss_coefficient": -1.438994668395981
+        }
+      }
+    ]
+  },
+  "scope": "explicit species-level cover in fixed eligible cohort; not species biomass or causal substitution",
+  "new_confirmatory_endpoints": 0
+}

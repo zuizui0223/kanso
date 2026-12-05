@@ -1,0 +1,26 @@
+name: Bern independent species biomass source
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/capture_bern_species_biomass.py
+      - .github/workflows/bern-species-biomass-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests pandas
+      - run: python scripts/capture_bern_species_biomass.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bern-species-source
+          path: build/bern_source/
+          retention-days: 30

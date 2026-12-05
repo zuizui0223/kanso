@@ -131,8 +131,8 @@ def pool(ss,mode):
     q=pack(p,z,bg,bs)
     for ph,k in zip(PH,range(3)):
         for j,f in enumerate(F):
-            q[ph]["groups"][f]["sites_present"]=sum(pt[s][mode][0][k,j,4]>0 for s in ss)
-            q[ph]["groups"][f]["sites_positive_opportunity"]=sum(pt[s][mode][0][k,j,3]>0 for s in ss)
+            q[ph]["groups"][f]["sites_present"]=int(sum(pt[s][mode][0][k,j,4]>0 for s in ss))
+            q[ph]["groups"][f]["sites_positive_opportunity"]=int(sum(pt[s][mode][0][k,j,3]>0 for s in ss))
     return q
 pools={mode:{g:pool(ss,mode) for g,ss in {"all":SITES,"CN":CN,"US":US}.items()} for mode in ["all","subordinate"]}
 site_results={s:{mode:pack(*pt[s][mode],*boot[s][mode]) for mode in ["all","subordinate"]} for s in SITES}
@@ -144,7 +144,7 @@ for mode in ["all","subordinate"]:
         z=H[(H["mode"]==mode)&H.site.isin(ss)]
         a=z.groupby(["half","phase","group"],observed=True).agg(mean_heldout_gain_sum=("heldout_gain_sum","mean"),selected=("n_selected","sum"),sign_agree=("n_sign_agree","sum")).reset_index()
         a["sign_agreement"]=np.divide(a.sign_agree,a.selected,out=np.full(len(a),np.nan),where=a.selected>0)
-        heldsum[mode][region]=[dict(half=h,group=f,early=float(t.loc[t.phase=="early","mean_heldout_gain_sum"].iloc[0]),late=float(t.loc[t.phase=="late","mean_heldout_gain_sum"].iloc[0]),change=float(t.loc[t.phase=="late","mean_heldout_gain_sum"].iloc[0]-t.loc[t.phase=="early","mean_heldout_gain_sum"].iloc[0])) for (h,f),t in a.groupby(["half","group"])]
+        heldsum[mode][region]=[dict(half=int(h),group=str(f),early=float(t.loc[t.phase=="early","mean_heldout_gain_sum"].iloc[0]),late=float(t.loc[t.phase=="late","mean_heldout_gain_sum"].iloc[0]),change=float(t.loc[t.phase=="late","mean_heldout_gain_sum"].iloc[0]-t.loc[t.phase=="early","mean_heldout_gain_sum"].iloc[0])) for (h,f),t in a.groupby(["half","group"])]
 countries=np.array(["CN" if s in CN else "US" for s in SITES])
 def corr(x,y,c):
     a=np.array([v-x[c==k].mean() for v,k in zip(x,c)]);b=np.array([v-y[c==k].mean() for v,k in zip(y,c)])

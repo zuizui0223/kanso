@@ -1,0 +1,38 @@
+name: Field drought yield debt and factorial transplant
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/analyze_schaerer_harvest_balance.py
+      - .github/workflows/schaerer-harvest-balance.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas openpyxl
+      - name: Retrieve exact verified sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/swiss_sources build/swiss_verified
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15956165816/zip" > fig.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15955563119/zip" > eth.zip
+          unzip -tq fig.zip
+          unzip -tq eth.zip
+          unzip -q fig.zip -d build/swiss_sources
+          unzip -q eth.zip -d build/swiss_verified
+      - run: python scripts/analyze_schaerer_harvest_balance.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: schaerer-field-transplant-balance
+          path: build/schaerer/
+          retention-days: 30

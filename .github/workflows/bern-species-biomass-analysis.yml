@@ -1,0 +1,38 @@
+name: Bern measured species biomass recovery
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/analyze_bern_species_biomass.py
+      - .github/workflows/bern-species-biomass-analysis.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas scipy
+      - name: Retrieve exact verified source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/bern_source
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15937975194/zip" > bern.zip
+          unzip -tq bern.zip
+          unzip -q bern.zip -d build/bern_source
+      - run: python scripts/analyze_bern_species_biomass.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bern-species-recovery
+          path: build/bern_recovery/
+          retention-days: 30

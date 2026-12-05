@@ -1,0 +1,37 @@
+name: Swiss observed species yield and mixture response
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/analyze_swiss_mixture_yield.py
+      - .github/workflows/swiss-mixture-yield.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas
+      - name: Retrieve exact verified ETH source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/swiss_verified
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15955563119/zip" > source.zip
+          unzip -tq source.zip
+          unzip -q source.zip -d build/swiss_verified
+      - run: python scripts/analyze_swiss_mixture_yield.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: swiss-mixture-yield
+          path: build/swiss_mixture/
+          if-no-files-found: warn
+          retention-days: 30

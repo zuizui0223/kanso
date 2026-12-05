@@ -1,0 +1,501 @@
+{
+  "run_id": 47505147674,
+  "job_id": 145627624247,
+  "artifact_id": 15925534143,
+  "source_artifact": 15925823309,
+  "head_sha": "07dccc8504f0e2e092a5adb325dcc75ec37f5011",
+  "schema": "kanso.grassland_drought_trajectory.v1",
+  "source_rows": 764,
+  "complete_blocks": 92,
+  "sites": [
+    {
+      "country": "CN",
+      "site": "ERG",
+      "n_blocks": 6,
+      "early": -0.39791269384915723,
+      "late": -0.8794955241904274,
+      "amplification": -0.4815828303412702,
+      "early_pct": -32.82793295517871,
+      "late_pct": -58.50077875841113,
+      "amplification_pct_ratio": -38.219526259482144,
+      "early_lo": -0.5336393421703143,
+      "early_hi": -0.26665198230300763,
+      "late_lo": -1.0551702660919995,
+      "late_hi": -0.7146629342594695,
+      "amplification_lo": -0.7077470069627657,
+      "amplification_hi": -0.3222271731150219,
+      "available_amplification": -0.4815828303412702,
+      "mean_log_pair_amplification": -0.48508674904797694
+    },
+    {
+      "country": "CN",
+      "site": "MUR",
+      "n_blocks": 6,
+      "early": -0.7730667620781918,
+      "late": -1.3168683390007332,
+      "amplification": -0.5438015769225414,
+      "early_pct": -53.84047075066341,
+      "late_pct": -73.20268095208516,
+      "amplification_pct_ratio": -41.946290432977136,
+      "early_lo": -0.9076939023388563,
+      "early_hi": -0.6495117190565423,
+      "late_lo": -1.3950515510718335,
+      "late_hi": -1.2513869700505333,
+      "amplification_lo": -0.6657906128696379,
+      "amplification_hi": -0.41013120649769697,
+      "available_amplification": -0.5438015769225414,
+      "mean_log_pair_amplification": -0.5217176025947767
+    },
+    {
+      "country": "CN",
+      "site": "TAR",
+      "n_blocks": 6,
+      "early": -0.046204345313019625,
+      "late": -0.21291992130015475,
+      "amplification": -0.16671557598713513,
+      "early_pct": -4.515317621950731,
+      "late_pct": -19.177914409951192,
+      "amplification_pct_ratio": -15.355967494291217,
+      "early_lo": -0.24154492839401148,
+      "early_hi": 0.13673225559024826,
+      "late_lo": -0.3263610773854694,
+      "late_hi": -0.0752835825387074,
+      "amplification_lo": -0.36766755488366804,
+      "amplification_hi": 0.021829489049282558,
+      "available_amplification": -0.16671557598713513,
+      "mean_log_pair_amplification": -0.15667368850648533
+    },
+    {
+      "country": "CN",
+      "site": "URA",
+      "n_blocks": 6,
+      "early": -0.6394142307801767,
+      "late": -0.9130625048708093,
+      "amplification": -0.27364827409063264,
+      "early_pct": -47.239861380367564,
+      "late_pct": -59.87066226640797,
+      "amplification_pct_ratio": -23.94004492122466,
+      "early_lo": -1.0600633963714123,
+      "early_hi": -0.2877414344325442,
+      "late_lo": -1.2746837255779324,
+      "late_hi": -0.6994884955174662,
+      "amplification_lo": -0.532658034466234,
+      "amplification_hi": 0.0563997775358138,
+      "available_amplification": -0.27364827409063264,
+      "mean_log_pair_amplification": -0.2698938574081604
+    },
+    {
+      "country": "CN",
+      "site": "XLL",
+      "n_blocks": 6,
+      "early": -0.5327972305038575,
+      "late": -1.0010274768359537,
+      "amplification": -0.4682302463320962,
+      "early_pct": -41.30391934738274,
+      "late_pct": -63.24983523125215,
+      "amplification_pct_ratio": -37.38906523205965,
+      "early_lo": -0.625617668041565,
+      "early_hi": -0.4472928869804256,
+      "late_lo": -1.1267304183221913,
+      "late_hi": -0.8931666960180777,
+      "amplification_lo": -0.551064400805707,
+      "amplification_hi": -0.38822009423164594,
+      "available_amplification": -0.4682302463320962,
+      "mean_log_pair_amplification": -0.47620224465010175
+    },
+    {
+      "country": "CN",
+      "site": "XLS",
+      "n_blocks": 6,
+      "early": -0.702152724304418,
+      "late": -1.1477632987530892,
+      "amplification": -0.44561057444867125,
+      "early_pct": -50.44825576432548,
+      "late_pct": -68.26542161328541,
+      "amplification_pct_ratio": -35.95668754710062,
+      "early_lo": -0.9889732568889216,
+      "early_hi": -0.4316903678864759,
+      "late_lo": -1.2944567730975187,
+      "late_hi": -1.0148876379817184,
+      "amplification_lo": -0.7270529748316739,
+      "amplification_hi": -0.14016686804747736,
+      "available_amplification": -0.44561057444867125,
+      "mean_log_pair_amplification": -0.4455087812733507
+    },
+    {
+      "country": "US",
+      "site": "CHY",
+      "n_blocks": 9,
+      "early": -0.07810673765095413,
+      "late": -0.12149077765272195,
+      "amplification": -0.04338404000176782,
+      "early_pct": -7.513429671772788,
+      "late_pct": -11.440077938523169,
+      "amplification_pct_ratio": -4.245641559434013,
+      "early_lo": -0.18102204010936793,
+      "early_hi": 0.044150688517702694,
+      "late_lo": -0.3012922799175141,
+      "late_hi": 0.05192644401991501,
+      "amplification_lo": -0.24269789045416154,
+      "amplification_hi": 0.17591149617506438,
+      "available_amplification": -0.0346908756715357,
+      "mean_log_pair_amplification": -0.04229719237257647
+    },
+    {
+      "country": "US",
+      "site": "HYS",
+      "n_blocks": 9,
+      "early": -0.2765539849080949,
+      "late": -0.474865908855603,
+      "amplification": -0.19831192394750807,
+      "early_pct": -24.160732373239608,
+      "late_pct": -37.80315486649433,
+      "amplification_pct_ratio": -17.98859999597478,
+      "early_lo": -0.46421016073830645,
+      "early_hi": -0.07001183941843031,
+      "late_lo": -0.6125872418007187,
+      "late_hi": -0.30278306595047355,
+      "amplification_lo": -0.42392830236926754,
+      "amplification_hi": 0.05402610790284885,
+      "available_amplification": -0.20222190604196055,
+      "mean_log_pair_amplification": -0.17657972648296222
+    },
+    {
+      "country": "US",
+      "site": "KNZ",
+      "n_blocks": 10,
+      "early": -0.2898507826122949,
+      "late": -0.3791133885670611,
+      "amplification": -0.0892626059547662,
+      "early_pct": -25.16247701557972,
+      "late_pct": -31.553200257940606,
+      "amplification_pct_ratio": -8.539463877888249,
+      "early_lo": -0.5292933002808147,
+      "early_hi": -0.061530355552056715,
+      "late_lo": -0.5170216103633558,
+      "late_hi": -0.25213684144349324,
+      "amplification_lo": -0.31439682210285,
+      "amplification_hi": 0.13974568789988573,
+      "available_amplification": -0.0892626059547662,
+      "mean_log_pair_amplification": -0.07839025366044894
+    },
+    {
+      "country": "US",
+      "site": "SBK",
+      "n_blocks": 10,
+      "early": -1.0178380642025555,
+      "late": -2.278963416801668,
+      "amplification": -1.2611253525991124,
+      "early_pct": -63.862463340544906,
+      "late_pct": -89.76097122229022,
+      "amplification_pct_ratio": -71.66650047512071,
+      "early_lo": -1.272930372234655,
+      "early_hi": -0.7789291550904792,
+      "late_lo": -2.4898508521787113,
+      "late_hi": -2.0926088226594173,
+      "amplification_lo": -1.598219788644347,
+      "amplification_hi": -0.9592035011445247,
+      "available_amplification": -1.2611253525991124,
+      "mean_log_pair_amplification": -1.2410068063611923
+    },
+    {
+      "country": "US",
+      "site": "SBL",
+      "n_blocks": 10,
+      "early": -0.2713228140803748,
+      "late": -0.8642800712397607,
+      "amplification": -0.592957257159386,
+      "early_pct": -23.762964720645094,
+      "late_pct": -57.86452111092426,
+      "amplification_pct_ratio": -44.730958208593826,
+      "early_lo": -0.3964844675364945,
+      "early_hi": -0.12519172331798567,
+      "late_lo": -1.1133059704217139,
+      "late_hi": -0.5836300659252525,
+      "amplification_lo": -0.8439720880210484,
+      "amplification_hi": -0.3312885526418669,
+      "available_amplification": -0.592957257159386,
+      "mean_log_pair_amplification": -0.571923348378784
+    },
+    {
+      "country": "US",
+      "site": "SGS",
+      "n_blocks": 8,
+      "early": -0.3822094867519421,
+      "late": -0.44762480097523394,
+      "amplification": -0.06541531422329183,
+      "early_pct": -31.764790549202303,
+      "late_pct": -36.085555457740924,
+      "amplification_pct_ratio": -6.332163326404368,
+      "early_lo": -0.5802240117946151,
+      "early_hi": -0.19976280496461946,
+      "late_lo": -0.5884723151606254,
+      "late_hi": -0.29000892641147774,
+      "amplification_lo": -0.21465972955096418,
+      "amplification_hi": 0.08324906831026165,
+      "available_amplification": -0.04896550618765888,
+      "mean_log_pair_amplification": -0.07928114083988036
+    }
+  ],
+  "support": [
+    {
+      "site": "ERG",
+      "country": "CN",
+      "observed_blocks": 6,
+      "complete_blocks": 6,
+      "excluded_blocks": []
+    },
+    {
+      "site": "MUR",
+      "country": "CN",
+      "observed_blocks": 6,
+      "complete_blocks": 6,
+      "excluded_blocks": []
+    },
+    {
+      "site": "TAR",
+      "country": "CN",
+      "observed_blocks": 6,
+      "complete_blocks": 6,
+      "excluded_blocks": []
+    },
+    {
+      "site": "URA",
+      "country": "CN",
+      "observed_blocks": 6,
+      "complete_blocks": 6,
+      "excluded_blocks": []
+    },
+    {
+      "site": "XLL",
+      "country": "CN",
+      "observed_blocks": 6,
+      "complete_blocks": 6,
+      "excluded_blocks": []
+    },
+    {
+      "site": "XLS",
+      "country": "CN",
+      "observed_blocks": 6,
+      "complete_blocks": 6,
+      "excluded_blocks": []
+    },
+    {
+      "site": "CHY",
+      "country": "US",
+      "observed_blocks": 10,
+      "complete_blocks": 9,
+      "excluded_blocks": [
+        2
+      ]
+    },
+    {
+      "site": "HYS",
+      "country": "US",
+      "observed_blocks": 10,
+      "complete_blocks": 9,
+      "excluded_blocks": [
+        5
+      ]
+    },
+    {
+      "site": "KNZ",
+      "country": "US",
+      "observed_blocks": 10,
+      "complete_blocks": 10,
+      "excluded_blocks": []
+    },
+    {
+      "site": "SBK",
+      "country": "US",
+      "observed_blocks": 10,
+      "complete_blocks": 10,
+      "excluded_blocks": []
+    },
+    {
+      "site": "SBL",
+      "country": "US",
+      "observed_blocks": 10,
+      "complete_blocks": 10,
+      "excluded_blocks": []
+    },
+    {
+      "site": "SGS",
+      "country": "US",
+      "observed_blocks": 10,
+      "complete_blocks": 8,
+      "excluded_blocks": [
+        1,
+        9
+      ]
+    }
+  ],
+  "pools": {
+    "CN": {
+      "n_sites": 6,
+      "point": {
+        "early": -0.5152579978048034,
+        "late": -0.9118561774918613,
+        "amplification": -0.39659817968705774
+      },
+      "ci": {
+        "early": [
+          -0.751014304513949,
+          -0.2820456338994488
+        ],
+        "late": [
+          -1.17284880003733,
+          -0.5955869811489563
+        ],
+        "amplification": [
+          -0.5500215262384849,
+          -0.21838605301975417
+        ]
+      },
+      "n_amplification_negative": 6,
+      "leave_one_out_amplification": {
+        "ERG": -0.3796012495562153,
+        "MUR": -0.3671575002399611,
+        "TAR": -0.44257470042704233,
+        "URA": -0.4211881608063428,
+        "XLL": -0.38227176635805005,
+        "XLS": -0.38679570073473507
+      }
+    },
+    "US": {
+      "n_sites": 6,
+      "point": {
+        "early": -0.3859803117010361,
+        "late": -0.7610563940153415,
+        "amplification": -0.3750760823143054
+      },
+      "ci": {
+        "early": [
+          -0.6828318054809835,
+          -0.16856850453155145
+        ],
+        "late": [
+          -1.398593343486927,
+          -0.2995210165342529
+        ],
+        "amplification": [
+          -0.7770651221761412,
+          -0.05390561457628524
+        ]
+      },
+      "n_amplification_negative": 6,
+      "leave_one_out_amplification": {
+        "CHY": -0.44141449077681294,
+        "HYS": -0.41042891398766485,
+        "KNZ": -0.43223877758621326,
+        "SBK": -0.19786622825734396,
+        "SBL": -0.33149984734528926,
+        "SGS": -0.4370082359325081
+      }
+    },
+    "all": {
+      "n_sites": 12,
+      "point": {
+        "early": -0.45061915475291975,
+        "late": -0.8364562857536013,
+        "amplification": -0.3858371310006816
+      },
+      "ci": {
+        "early": [
+          -0.6418882326214574,
+          -0.27489431795202457
+        ],
+        "late": [
+          -1.1835503543410677,
+          -0.5378026439219885
+        ],
+        "amplification": [
+          -0.6015507678902855,
+          -0.2000629859876193
+        ]
+      },
+      "n_amplification_negative": 12,
+      "leave_one_out_amplification": {
+        "ERG": -0.3771329765151735,
+        "MUR": -0.37147672682596705,
+        "TAR": -0.4057572723655495,
+        "URA": -0.39603611799250427,
+        "XLL": -0.37834684778873484,
+        "XLS": -0.38040318159631886,
+        "CHY": -0.416969230182401,
+        "HYS": -0.40288487709642457,
+        "KNZ": -0.41279845145940114,
+        "SBK": -0.30626547449173336,
+        "SBL": -0.36700802862261755,
+        "SGS": -0.4149663870713534
+      }
+    }
+  },
+  "CN_minus_US": {
+    "early": {
+      "point": -0.12927768610376733,
+      "lo": -0.4691802404483023,
+      "hi": 0.2326019688667386
+    },
+    "late": {
+      "point": -0.1507997834765198,
+      "lo": -0.7095263520112297,
+      "hi": 0.5423706350652389
+    },
+    "amplification": {
+      "point": -0.021522097372752347,
+      "lo": -0.3851243751730852,
+      "hi": 0.42186158456489353
+    }
+  },
+  "independent_halves": [
+    {
+      "early_half": 0,
+      "late_half": 1,
+      "early_vs_amplification": {
+        "pearson": 0.6634773151331198,
+        "spearman": 0.46153846153846156
+      },
+      "within_country_early_vs_amplification": {
+        "pearson": 0.6692460393733457,
+        "spearman": 0.4755244755244756
+      },
+      "early_vs_late": {
+        "pearson": 0.6896064571878979,
+        "spearman": 0.6293706293706295
+      },
+      "within_country_early_vs_late": {
+        "pearson": 0.6927942137021147,
+        "spearman": 0.5454545454545455
+      },
+      "late_prediction_mse": 0.42881196684009243,
+      "country_mean_mse": 0.521512429602455,
+      "relative_mse_gain": 0.17775312245774744
+    },
+    {
+      "early_half": 1,
+      "late_half": 0,
+      "early_vs_amplification": {
+        "pearson": 0.8735649501143865,
+        "spearman": 0.8531468531468532
+      },
+      "within_country_early_vs_amplification": {
+        "pearson": 0.8878218303797919,
+        "spearman": 0.8811188811188813
+      },
+      "early_vs_late": {
+        "pearson": 0.8575109192055699,
+        "spearman": 0.8741258741258742
+      },
+      "within_country_early_vs_late": {
+        "pearson": 0.8754771586265507,
+        "spearman": 0.7972027972027973
+      },
+      "late_prediction_mse": 0.153717595506993,
+      "country_mean_mse": 0.3893754031964154,
+      "relative_mse_gain": 0.6052200672022107
+    }
+  ],
+  "scope": "four sustained drought years; not rewetting; exploratory site-level contrasts on published study",
+  "new_confirmatory_endpoints": 0
+}

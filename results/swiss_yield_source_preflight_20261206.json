@@ -1,0 +1,319 @@
+{
+  "run_id": 47574858934,
+  "job_id": 145845738779,
+  "artifact_id": 15956165816,
+  "head_sha": "7f3d9488650ed5c5b80f63fe7016a98ca6d2a8c3",
+  "failed_initial_run": 47574777675,
+  "schema": "kanso.swiss_sources.v1",
+  "eth": {
+    "doi": "10.3929/ethz-c-000786416",
+    "datacite_title": [
+      {
+        "lang": "",
+        "title": "Dataset: Yield at harvest and species levels from grassland diversity experiments with experimental drought"
+      }
+    ],
+    "datacite_url": "https://www.research-collection.ethz.ch/handle/20.500.11850/786416",
+    "metadata": {
+      "landing": "https://www.research-collection.ethz.ch/entities/researchdata/e5016f6d-4da8-418a-9107-e9ef3c31d78e",
+      "candidate_items": []
+    },
+    "files": []
+  },
+  "figshare": {
+    "doi": "10.6084/m9.figshare.23584764",
+    "title": "Supporting data for: \"Post-drought compensatory growth in perennial grasslands is determined by legacy effects of the soil and not by plants\", DOI: 10.1111/nph.19291",
+    "version": 1,
+    "description": "<p dir=\"ltr\"><b>01.supporting_data_transplantation:</b> Data collected from soil and plant material. Plants (perennial ryegrass) and soil were either previously exposed to a 2-month experimental summer drought or to well-watered control conditions in the field and subsequently transplanted, resulting in the following combinations: stressed plants into stressed soil, stressed plants into control soil, control plants into stressed soil, and control plants into control soil. Plants and soil were rewetted and productivity (aboveground biomass), plant nitrogen availability, leaf nitrogen content, biomass N, specific leaf area, and leaf d13C, d18O and d15N were assessed as indicators for plant recovery.</p><p dir=\"ltr\"><b>02.supporting_data_field:</b> Aboveground productivity and plant nitrogen availability measured in the field</p><p dir=\"ltr\"><b>03.supporting_data_SWP:</b> soil water potential data measured in the field </p><p dir=\"ltr\">Metadata can be found in the files.</p>",
+    "files": [
+      {
+        "file": "01.supporting_data_transplantation.xlsx",
+        "bytes": 22238,
+        "sha256": "cbe500d45a4230e1e3be21cdf5b0f8b026f38439fa658ea0c1415ba9973ff794",
+        "md5": "faa939bd0595f7564680d589984f1aea",
+        "schema": {
+          "Metadata": {
+            "rows": 19,
+            "columns": {
+              "Data owner": {
+                "dtype": "str",
+                "nonmissing": 17,
+                "distinct": 17
+              },
+              "Marie-Louise Schärer, University of Basel, m.l.schaerer@gmail.com": {
+                "dtype": "object",
+                "nonmissing": 17,
+                "distinct": 17
+              },
+              "Unnamed: 2": {
+                "dtype": "str",
+                "nonmissing": 12,
+                "distinct": 11
+              },
+              "Unnamed: 3": {
+                "dtype": "str",
+                "nonmissing": 13,
+                "distinct": 2
+              }
+            }
+          },
+          "Data": {
+            "rows": 128,
+            "columns": {
+              "regrowth": {
+                "dtype": "int64",
+                "nonmissing": 128,
+                "distinct": 2
+              },
+              "box": {
+                "dtype": "int64",
+                "nonmissing": 128,
+                "distinct": 16
+              },
+              "pot": {
+                "dtype": "int64",
+                "nonmissing": 128,
+                "distinct": 64
+              },
+              "N-fertilization": {
+                "dtype": "str",
+                "nonmissing": 128,
+                "distinct": 2
+              },
+              "soil_treatment": {
+                "dtype": "str",
+                "nonmissing": 128,
+                "distinct": 2
+              },
+              "plant_treatment": {
+                "dtype": "str",
+                "nonmissing": 128,
+                "distinct": 2
+              },
+              "replicate": {
+                "dtype": "int64",
+                "nonmissing": 128,
+                "distinct": 4
+              },
+              "SLA": {
+                "dtype": "float64",
+                "nonmissing": 119,
+                "distinct": 119
+              },
+              "aboveground_productivity": {
+                "dtype": "float64",
+                "nonmissing": 124,
+                "distinct": 124
+              },
+              "leaf_N_content": {
+                "dtype": "float64",
+                "nonmissing": 123,
+                "distinct": 30
+              },
+              "leaf_bulk_d15N": {
+                "dtype": "float64",
+                "nonmissing": 123,
+                "distinct": 111
+              },
+              "leaf_bulk_d13C": {
+                "dtype": "float64",
+                "nonmissing": 123,
+                "distinct": 98
+              },
+              "leaf_bulk_d18O": {
+                "dtype": "float64",
+                "nonmissing": 123,
+                "distinct": 95
+              }
+            }
+          }
+        }
+      },
+      {
+        "file": "02.supporting_data_field.xlsx",
+        "bytes": 14615,
+        "sha256": "90bdefa09bc5f6d1f789252a2a4ed8cd4cdbcb97e42ce8e5546e952fd270ed88",
+        "md5": "726c711eb13981758dd58fa3a9823ecc",
+        "schema": {
+          "Metadata": {
+            "rows": 18,
+            "columns": {
+              "Publication reference": {
+                "dtype": "str",
+                "nonmissing": 13,
+                "distinct": 13
+              },
+              "Schärer M, Lüscher A, Kahmen A. 2023. Post‐drought compensatory growth in perennial grasslands is determined by legacy effects of the soil and not by plants. New Phytologist 240: 2265–2275.": {
+                "dtype": "object",
+                "nonmissing": 13,
+                "distinct": 13
+              },
+              "Unnamed: 2": {
+                "dtype": "str",
+                "nonmissing": 6,
+                "distinct": 6
+              },
+              "Unnamed: 3": {
+                "dtype": "str",
+                "nonmissing": 7,
+                "distinct": 2
+              }
+            }
+          },
+          "Data": {
+            "rows": 96,
+            "columns": {
+              "regrowth": {
+                "dtype": "int64",
+                "nonmissing": 96,
+                "distinct": 4
+              },
+              "replicate": {
+                "dtype": "int64",
+                "nonmissing": 96,
+                "distinct": 4
+              },
+              "block": {
+                "dtype": "int64",
+                "nonmissing": 96,
+                "distinct": 16
+              },
+              "plot": {
+                "dtype": "int64",
+                "nonmissing": 96,
+                "distinct": 32
+              },
+              "N-fertilization": {
+                "dtype": "str",
+                "nonmissing": 96,
+                "distinct": 2
+              },
+              "drought_treatment": {
+                "dtype": "str",
+                "nonmissing": 96,
+                "distinct": 2
+              },
+              "aboveground_productivity": {
+                "dtype": "float64",
+                "nonmissing": 96,
+                "distinct": 82
+              },
+              "N_availability": {
+                "dtype": "float64",
+                "nonmissing": 32,
+                "distinct": 32
+              }
+            }
+          }
+        }
+      },
+      {
+        "file": "03.supporting_data_field_SWP.xlsx",
+        "bytes": 122793,
+        "sha256": "de3b45fd8e4bcd71df96befd1ccc530ebab664d4cac0aba37b9a5e54e82b39c7",
+        "md5": "2845b02ff37bb18feb3aaa954cd5ab85",
+        "schema": {
+          "Metadata": {
+            "rows": 12,
+            "columns": {
+              "Publication reference": {
+                "dtype": "str",
+                "nonmissing": 11,
+                "distinct": 11
+              },
+              "Schärer M, Lüscher A, Kahmen A. 2023. Post‐drought compensatory growth in perennial grasslands is determined by legacy effects of the soil and not by plants. New Phytologist 240: 2265–2275.": {
+                "dtype": "object",
+                "nonmissing": 11,
+                "distinct": 11
+              },
+              "Unnamed: 2": {
+                "dtype": "str",
+                "nonmissing": 4,
+                "distinct": 4
+              },
+              "Unnamed: 3": {
+                "dtype": "str",
+                "nonmissing": 5,
+                "distinct": 3
+              }
+            }
+          },
+          "Data": {
+            "rows": 3180,
+            "columns": {
+              "date": {
+                "dtype": "datetime64[us]",
+                "nonmissing": 3180,
+                "distinct": 225
+              },
+              "plot": {
+                "dtype": "int64",
+                "nonmissing": 3180,
+                "distinct": 23
+              },
+              "N-fertilization": {
+                "dtype": "str",
+                "nonmissing": 3180,
+                "distinct": 2
+              },
+              "drought_treatment": {
+                "dtype": "str",
+                "nonmissing": 3180,
+                "distinct": 2
+              },
+              "mn_daily_SWP": {
+                "dtype": "float64",
+                "nonmissing": 2719,
+                "distinct": 2552
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "tag": "figshare_metadata",
+      "url": "https://api.figshare.com/v2/articles/23584764",
+      "status": 200,
+      "bytes": 4621,
+      "final_url": "https://api.figshare.com/v2/articles/23584764"
+    },
+    {
+      "tag": "figshare_file",
+      "url": "https://ndownloader.figshare.com/files/46031208",
+      "status": 200,
+      "bytes": 22238,
+      "final_url": "https://44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com/figshare-com-storage/46031208/01.supporting_data_transplantation.xlsx"
+    },
+    {
+      "tag": "figshare_file",
+      "url": "https://ndownloader.figshare.com/files/46031205",
+      "status": 200,
+      "bytes": 14615,
+      "final_url": "https://44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com/figshare-com-storage/46031205/02.supporting_data_field.xlsx"
+    },
+    {
+      "tag": "figshare_file",
+      "url": "https://ndownloader.figshare.com/files/46031211",
+      "status": 200,
+      "bytes": 122793,
+      "final_url": "https://44c1cec316ec56bca76dfd65d2882b20.r2.cloudflarestorage.com/figshare-com-storage/46031211/03.supporting_data_field_SWP.xlsx"
+    },
+    {
+      "tag": "eth_datacite",
+      "url": "https://api.datacite.org/dois/10.3929/ethz-c-000786416",
+      "status": 200,
+      "bytes": 8388,
+      "final_url": "https://api.datacite.org/dois/10.3929/ethz-c-000786416"
+    },
+    {
+      "tag": "eth_doi",
+      "url": "https://doi.org/10.3929/ethz-c-000786416",
+      "status": 200,
+      "bytes": 803199,
+      "final_url": "https://www.research-collection.ethz.ch/entities/researchdata/e5016f6d-4da8-418a-9107-e9ef3c31d78e"
+    }
+  ]
+}

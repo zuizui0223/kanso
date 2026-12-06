@@ -1,0 +1,61 @@
+{
+  "schema": "kanso.synthesis_render_receipt.v1",
+  "date": "2026-12-06",
+  "source_read_commit": "9c4b475ab845e12a470a06e761f52c2789bc478e",
+  "source_manifest": "results/drought_performance_synthesis_source_values_20261206.json",
+  "source_manifest_sha256": "a242c53340add7311045d3e27ac93111231bfad990a22e38f8f479d349134388",
+  "verification": {
+    "source_blobs": [
+      {
+        "path": "results/swiss_mixture_yield_v1_20261206.json",
+        "git_blob_sha1": "73641c6d2cf0eac4890e077066f0a126c05a2fa1",
+        "matched": true
+      },
+      {
+        "path": "results/swiss_mixture_mass_at_risk_v1_20261206.json",
+        "git_blob_sha1": "6516958c36d56a74a9e188ea393ac50cecb1d9a7",
+        "matched": true
+      },
+      {
+        "path": "results/schaerer_field_transplant_balance_v1_20261206.json",
+        "git_blob_sha1": "a91a7a6c004e0e41f11f09d84fba9bba5182c5aa",
+        "matched": true
+      }
+    ],
+    "exact_endpoint_objects_checked": 58,
+    "derived_deficit_sign_conversion_checked": true,
+    "complete_block_rows_checked": 8,
+    "component_closure_error_kg_per_ha": 1.1368683772161603e-13,
+    "field_budget_closure_error_g_per_m2": 0.0
+  },
+  "displayed_estimates": 16,
+  "new_empirical_fits": 0,
+  "new_statistical_tests": 0,
+  "new_bootstrap_runs": 0,
+  "software": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5"
+  },
+  "outputs": [
+    {
+      "path": "figures/drought_performance_synthesis_20261206.png",
+      "bytes": 795092,
+      "sha256": "8e57f1a0ddede114f1ed4482f16c24f2ba823b3e3b8dbd11f6e21db1f290a0a5"
+    },
+    {
+      "path": "figures/drought_performance_synthesis_20261206.svg",
+      "bytes": 55280,
+      "sha256": "deb84a9e531b117d2caf77ed9089d6b35f9c8094d80b495c4d0a59df2da4fbca"
+    },
+    {
+      "path": "figures/drought_performance_synthesis_20261206.pdf",
+      "bytes": 33215,
+      "sha256": "6c69e1246dfc98d7c902c0a5593982902b04e88d1af7bc384c8ea15457ba5cdc"
+    },
+    {
+      "path": "results/drought_performance_synthesis_20261206_figure_values.csv",
+      "bytes": 2903,
+      "sha256": "9edae9510120aca73287c8caef842e93462e834da27a76824b13cfffe9bd8220"
+    }
+  ]
+}

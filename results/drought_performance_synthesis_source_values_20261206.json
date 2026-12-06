@@ -1,0 +1,1090 @@
+{
+  "schema": "kanso.drought_performance_synthesis.v1",
+  "date": "2026-12-06",
+  "title": "Forage production during and after drought: a reanalysis of Swiss grassland experiments",
+  "source_read_commit": "9c4b475ab845e12a470a06e761f52c2789bc478e",
+  "status": "synthesis_of_archived_exploratory_results",
+  "new_empirical_fits": 0,
+  "new_bootstrap_runs": 0,
+  "new_statistical_tests": 0,
+  "scope": [
+    "A/B/C reuse one Swiss mixture experiment at two sites; D is a separate 2020 pure-ryegrass experiment in the Zurich-Reckenholz region.",
+    "A/B are seasonal whole-plot yields; C uses a different common-cut subset of subplot-derived sown-species yields.",
+    "D is a four-harvest budget on eight complete paired blocks, not annual ANPP or ecosystem carbon balance.",
+    "Archived ranges are conditional on their paired resampling procedures. The original Scharer field design has four higher-level spatial replicates whose mapping is not reconstructed here.",
+    "No cross-study pooled effect, causal mediation model, equivalence test, or new confirmatory endpoint is estimated."
+  ],
+  "display_transformations": {
+    "A": "Divide archived kg DM/ha by 1000, including both interval limits.",
+    "B": "Multiply archived fractional-loss difference by 100, including both interval limits.",
+    "C": "Show additional loss as -estimate with interval [-hi,-lo]. Do not recompute decomposition from pooled masses.",
+    "D": "Use archived loss and recovery excess unchanged; show remaining loss as -net with interval [-net.hi,-net.lo]. Multiply offset ratio by 100 for annotation."
+  },
+  "swiss": {
+    "schema": "kanso.swiss_synthesis_values.v1",
+    "status": "extracted_from_completed_results_no_refit",
+    "empirical_analyses_executed": 0,
+    "source_read_commit": "9c4b475ab845e12a470a06e761f52c2789bc478e",
+    "sources": {
+      "yield": {
+        "path": "results/swiss_mixture_yield_v1_20261206.json",
+        "git_blob_sha1": "73641c6d2cf0eac4890e077066f0a126c05a2fa1",
+        "retrieved_at_commit": "9c4b475ab845e12a470a06e761f52c2789bc478e",
+        "result_generation_commit": "fd8bad251bbac878c4a7bf3d0d8058ee32275e00",
+        "run_id": 47575719640,
+        "job_id": 145848452242,
+        "artifact_id": 15955503719,
+        "url": "https://github.com/zuizui0223/kanso/blob/9c4b475ab845e12a470a06e761f52c2789bc478e/results/swiss_mixture_yield_v1_20261206.json"
+      },
+      "mass_at_risk": {
+        "path": "results/swiss_mixture_mass_at_risk_v1_20261206.json",
+        "git_blob_sha1": "6516958c36d56a74a9e188ea393ac50cecb1d9a7",
+        "retrieved_at_commit": "9c4b475ab845e12a470a06e761f52c2789bc478e",
+        "result_generation_commit": "67c6f098a64e3bdcfae0d03b31f9d0390c2c9318",
+        "run_id": 47604315330,
+        "job_id": 145939342916,
+        "artifact_id": 15967934287,
+        "url": "https://github.com/zuizui0223/kanso/blob/9c4b475ab845e12a470a06e761f52c2789bc478e/results/swiss_mixture_mass_at_risk_v1_20261206.json"
+      }
+    },
+    "supporting_documents": [
+      {
+        "path": "docs/SWISS_MIXTURE_YIELD_DECISION_20261206.md",
+        "git_blob_sha1": "f8a5bc2356ccee05a3ce457dfb6976da860de72d"
+      },
+      {
+        "path": "docs/SWISS_MIXTURE_MASS_AT_RISK_DECISION_20261206.md",
+        "git_blob_sha1": "f930ee51808fd1212944c70bbd7b0d8e1c7086b4"
+      },
+      {
+        "path": "scripts/analyze_swiss_mixture_yield.py",
+        "git_blob_sha1": "ee62c4a1c9ebfb4e1219804537ef55cdb97ff77d"
+      },
+      {
+        "path": "scripts/analyze_swiss_mixture_mass_at_risk.py",
+        "git_blob_sha1": "8f1fd65306022a089b0fff9806f5dd254576e214"
+      }
+    ],
+    "panel_A": {
+      "title": "Seasonal measured whole-plot yield",
+      "native_units": "kg dry matter per ha, summed over all observed seasonal cuts",
+      "suggested_display_units": "t dry matter per ha",
+      "suggested_display_multiplier": 0.001,
+      "groups": [
+        {
+          "category": "monocultures",
+          "label": "Four monocultures, averaged",
+          "control": {
+            "estimate": 10541.520833333334,
+            "lo": 10299.309895833334,
+            "hi": 10774.153124999999,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/monocultures/control"
+          },
+          "drought": {
+            "estimate": 9799.270833333334,
+            "lo": 9604.083333333332,
+            "hi": 9989.523958333331,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/monocultures/drought"
+          },
+          "drought_overyielding": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/monocultures/over_drought"
+          }
+        },
+        {
+          "category": "binary",
+          "label": "Six binary mixtures, averaged",
+          "control": {
+            "estimate": 12608.180555555555,
+            "lo": 12337.594965277778,
+            "hi": 12885.186805555557,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/binary/control"
+          },
+          "drought": {
+            "estimate": 11652.506944444445,
+            "lo": 11414.56892361111,
+            "hi": 11905.216840277777,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/binary/drought"
+          },
+          "drought_overyielding": {
+            "estimate": 1853.2361111111113,
+            "lo": 1543.5329861111104,
+            "hi": 2173.437847222221,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/binary/over_drought"
+          }
+        },
+        {
+          "category": "equal_four",
+          "label": "Equal four-species mixture",
+          "control": {
+            "estimate": 14850.583333333332,
+            "lo": 13648.833333333334,
+            "hi": 15727,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/equal_four/control"
+          },
+          "drought": {
+            "estimate": 13536.333333333334,
+            "lo": 12746.166666666668,
+            "hi": 14279.25,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/equal_four/drought"
+          },
+          "drought_overyielding": {
+            "estimate": 3737.0625,
+            "lo": 2931.313020833333,
+            "hi": 4483.629687499998,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/equal_four/over_drought"
+          }
+        }
+      ],
+      "weighting": "Equal composition weights within a category; site-year masses weighted Taenikon 2011 = 0.5, Zuerich 2012 = 0.25, Zuerich 2013 = 0.25.",
+      "support": {
+        "Taenikon 2011": {
+          "included_stands": [
+            "Bi Ci-Tp",
+            "Bi Ci-Tr",
+            "Bi Lp-Ci",
+            "Bi Lp-Tp",
+            "Bi Lp-Tr",
+            "Bi Tr-Tp",
+            "Equal",
+            "Mono Ci",
+            "Mono Lp",
+            "Mono Tp",
+            "Mono Tr"
+          ],
+          "paired_replicates": 33,
+          "plots": 66,
+          "harvests": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "plot_harvest_rows": 330,
+          "json_pointers": [
+            "/identity/Taenikon 2011/stand_support",
+            "/identity/Taenikon 2011/harvests"
+          ]
+        },
+        "Zuerich 2012": {
+          "included_stands": [
+            "Bi Ci-Tp",
+            "Bi Ci-Tr",
+            "Bi Lp-Ci",
+            "Bi Lp-Tp",
+            "Bi Lp-Tr",
+            "Bi Tr-Tp",
+            "Equal",
+            "Mono Ci",
+            "Mono Lp",
+            "Mono Tp",
+            "Mono Tr"
+          ],
+          "paired_replicates": 27,
+          "plots": 54,
+          "harvests": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "plot_harvest_rows": 324,
+          "json_pointers": [
+            "/identity/Zuerich 2012/stand_support",
+            "/identity/Zuerich 2012/harvests"
+          ]
+        },
+        "Zuerich 2013": {
+          "included_stands": [
+            "Bi Ci-Tp",
+            "Bi Ci-Tr",
+            "Bi Lp-Ci",
+            "Bi Lp-Tp",
+            "Bi Lp-Tr",
+            "Bi Tr-Tp",
+            "Equal",
+            "Mono Ci",
+            "Mono Lp",
+            "Mono Tp",
+            "Mono Tr"
+          ],
+          "paired_replicates": 27,
+          "plots": 54,
+          "harvests": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "plot_harvest_rows": 324,
+          "json_pointers": [
+            "/identity/Zuerich 2013/stand_support",
+            "/identity/Zuerich 2013/harvests"
+          ]
+        }
+      },
+      "included_common_cohort": {
+        "plot_years": 174,
+        "unique_physical_plots": 120,
+        "plot_harvest_rows": 978,
+        "note": "Metadata-only sums for the common 11 categories shown. Do not use the entire source (1,170 rows / 206 plot-years) as the displayed pool sample size; four Zurich-only dominated mixtures are outside the pooled categories."
+      }
+    },
+    "panel_B": {
+      "title": "Difference in fractional seasonal loss relative to the sowing-weighted monoculture reference",
+      "native_units": "fraction",
+      "suggested_display_units": "percentage points",
+      "suggested_display_multiplier": 100,
+      "definition": "(pooled_control - pooled_drought)/pooled_control - (pooled_expected_control - pooled_expected_drought)/pooled_expected_control",
+      "aggregation_order": "First average absolute masses over compositions and then over site-years using 0.5 / 0.25 / 0.25; compute fractional losses from those pooled means. This is not a mean of individual-plot or site-year fractional losses.",
+      "positive_direction": "The mixture loses a larger fraction of its pooled control yield than its weighted monoculture reference.",
+      "groups": [
+        {
+          "category": "binary",
+          "label": "Six binary mixtures, averaged",
+          "fractional_loss_difference": {
+            "estimate": 0.005385858899539311,
+            "lo": -0.03312147852515275,
+            "hi": 0.04275516160956629,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/binary/fractional_loss_difference"
+          },
+          "actual_fractional_loss": {
+            "estimate": 0.0757979001728374,
+            "lo": 0.04359815510225187,
+            "hi": 0.10626498778400964,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/binary/actual_fractional_loss"
+          },
+          "expected_fractional_loss": {
+            "estimate": 0.07041204127329809,
+            "lo": 0.048205463574820646,
+            "hi": 0.09251350059897245,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/binary/expected_fractional_loss"
+          }
+        },
+        {
+          "category": "equal_four",
+          "label": "Equal four-species mixture",
+          "fractional_loss_difference": {
+            "estimate": 0.018086165867835277,
+            "lo": -0.02595265109554484,
+            "hi": 0.062111476866345945,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/equal_four/fractional_loss_difference"
+          },
+          "actual_fractional_loss": {
+            "estimate": 0.08849820714113352,
+            "lo": 0.05095700169144485,
+            "hi": 0.12311019709747523,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/equal_four/actual_fractional_loss"
+          },
+          "expected_fractional_loss": {
+            "estimate": 0.07041204127329824,
+            "lo": 0.048205463574820806,
+            "hi": 0.09251350059897245,
+            "valid_draws": 5000,
+            "source": "yield",
+            "json_pointer": "/equal_site_pool/equal_four/expected_fractional_loss"
+          }
+        }
+      ],
+      "source_scope": "Same full seasonal whole-plot yield and support as panel A; not recovery-stage response.",
+      "inference": "Both archived 95% conditional ranges of the fractional-loss difference include 0. Do not claim equivalence, beneficial resistance, or a harmful effect established by the positive point alone."
+    },
+    "panel_C": {
+      "title": "Four-species net response difference and its algebraic reference components",
+      "category": "equal_four",
+      "native_units": "kg dry matter per ha, sown-species components on common measured cuts",
+      "signed_response": "Drought minus control; negative total_difference means more net loss than the sowing-weighted monoculture reference.",
+      "effects": [
+        {
+          "key": "total_difference",
+          "estimate": -783.2317389799872,
+          "lo": -1363.7250206501158,
+          "hi": -203.79008635668066,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/total_difference"
+        },
+        {
+          "key": "scale",
+          "estimate": -302.6608508590984,
+          "lo": -448.3140426019041,
+          "hi": -142.46271900489126,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/scale"
+        },
+        {
+          "key": "allocation",
+          "estimate": -291.24803485660675,
+          "lo": -638.338243904702,
+          "hi": 32.68061005681978,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/allocation"
+        },
+        {
+          "key": "context",
+          "estimate": -189.32285326428212,
+          "lo": -821.8786866490791,
+          "hi": 365.84985412114145,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/context"
+        }
+      ],
+      "reference_summary": {
+        "actual_control": {
+          "estimate": 12611.169693030048,
+          "lo": 11479.43066730766,
+          "hi": 13416.690777475302,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/actual_control"
+        },
+        "expected_control": {
+          "estimate": 8398.685496040043,
+          "lo": 8136.327563138489,
+          "hi": 8664.585427573027,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/expected_control"
+        },
+        "actual_drought": {
+          "estimate": 11288.2295286432,
+          "lo": 10556.136092326042,
+          "hi": 11975.583987873502,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/actual_drought"
+        },
+        "actual_net": {
+          "estimate": -1322.9401643868478,
+          "lo": -1797.1426276937395,
+          "hi": -841.7262204638032,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/actual_net"
+        },
+        "expected_net": {
+          "estimate": -539.7084254068607,
+          "lo": -862.2612059906509,
+          "hi": -196.96570137074983,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/expected_net"
+        },
+        "reweighted_net": {
+          "estimate": -1133.6173111225658,
+          "lo": -1594.3403436450546,
+          "hi": -648.6066635461772,
+          "valid_draws": 5000,
+          "source": "mass_at_risk",
+          "json_pointer": "/equal_site_pool/equal_four/effects/reweighted_net"
+        }
+      },
+      "equations": {
+        "species_variables": "c,d = mixture control/drought component means; m,n = same-species monoculture control/drought means; p = sowing fraction; e=p*m; r=(n-m)/m; k=sum(c)/sum(e)",
+        "actual_net": "A=sum(d-c)",
+        "expected_net": "E=sum(e*r)",
+        "reweighted_net": "Z=sum(c*r)",
+        "scale": "(k-1)*E",
+        "allocation": "sum((c-k*e)*r)",
+        "context": "A-Z",
+        "closure": "A-E = scale+allocation+context"
+      },
+      "pooling_order": "Calculate each stand/site-year component using its own same-species reference, then average within categories and pool components with 0.5 / 0.25 / 0.25. Do not recompute the decomposition from site-pooled means.",
+      "support": {
+        "Taenikon 2011": {
+          "common_harvests": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "common_11_preprocessing": {
+            "paired_replicates": 33,
+            "plots": 66,
+            "plot_harvest_rows": 330
+          },
+          "equal_four_and_reference_only": {
+            "stands": [
+              "Equal",
+              "Mono Ci",
+              "Mono Lp",
+              "Mono Tp",
+              "Mono Tr"
+            ],
+            "paired_replicates": 15,
+            "plots": 30,
+            "plot_harvest_rows": 150
+          },
+          "json_pointers": [
+            "/site_years/Taenikon 2011/harvests",
+            "/site_years/Taenikon 2011/support"
+          ]
+        },
+        "Zuerich 2012": {
+          "common_harvests": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "common_11_preprocessing": {
+            "paired_replicates": 27,
+            "plots": 54,
+            "plot_harvest_rows": 270
+          },
+          "equal_four_and_reference_only": {
+            "stands": [
+              "Equal",
+              "Mono Ci",
+              "Mono Lp",
+              "Mono Tp",
+              "Mono Tr"
+            ],
+            "paired_replicates": 15,
+            "plots": 30,
+            "plot_harvest_rows": 150
+          },
+          "json_pointers": [
+            "/site_years/Zuerich 2012/harvests",
+            "/site_years/Zuerich 2012/support"
+          ]
+        },
+        "Zuerich 2013": {
+          "common_harvests": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "common_11_preprocessing": {
+            "paired_replicates": 27,
+            "plots": 54,
+            "plot_harvest_rows": 216
+          },
+          "equal_four_and_reference_only": {
+            "stands": [
+              "Equal",
+              "Mono Ci",
+              "Mono Lp",
+              "Mono Tp",
+              "Mono Tr"
+            ],
+            "paired_replicates": 15,
+            "plots": 30,
+            "plot_harvest_rows": 120
+          },
+          "json_pointers": [
+            "/site_years/Zuerich 2013/harvests",
+            "/site_years/Zuerich 2013/support"
+          ]
+        }
+      },
+      "footprint": {
+        "common_11_preprocessing_plot_years": 174,
+        "common_11_preprocessing_plot_harvest_rows": 816,
+        "equal_four_estimator_plot_years": 90,
+        "equal_four_estimator_unique_physical_plots": 60,
+        "equal_four_estimator_plot_harvest_rows": 420,
+        "equal_four_and_each_reference_mono_pairs_per_site_year": 3,
+        "note": "These counts are metadata-only arithmetic. The full common 11-composition cohort determines common-cut eligibility; the displayed equal-four estimate uses Equal plus four monocultures."
+      },
+      "positive_deficit_display_conversion": "If showing additional deficit rather than D-C response, multiply estimate by -1 and transform interval to [-hi, -lo]; label the sign conversion explicitly.",
+      "interpretation": "This is contemporaneous-control yield accounting, not measured pre-drought mass or causal mediation. The pooled context CI spans 0; do not claim that all additional loss is explained by mass, or that a pooled context effect is absent.",
+      "point_reproduction": {
+        "source_previous_point_checks": 192,
+        "archived_max_abs_difference": 5.684341886080802e-14
+      }
+    },
+    "shared_design": {
+      "independent_sites": 2,
+      "site_years": [
+        "Taenikon 2011",
+        "Zuerich 2012",
+        "Zuerich 2013"
+      ],
+      "zurich_same_physical_pairs_across_years": true,
+      "group_stands": {
+        "monocultures": [
+          "Mono Ci",
+          "Mono Lp",
+          "Mono Tp",
+          "Mono Tr"
+        ],
+        "binary": [
+          "Bi Ci-Tp",
+          "Bi Ci-Tr",
+          "Bi Lp-Ci",
+          "Bi Lp-Tp",
+          "Bi Lp-Tr",
+          "Bi Tr-Tp"
+        ],
+        "equal_four": [
+          "Equal"
+        ]
+      },
+      "source_raw_cohort": {
+        "harvest_rows": 1170,
+        "plot_years": 206,
+        "taenikon_physical_plots": 66,
+        "zurich_physical_plots": 70,
+        "note": "The raw source includes 16 additional Zurich plots (four dominated mixtures) outside the displayed common 11 categories."
+      },
+      "resampling": {
+        "draws": 5000,
+        "unit": "Paired control/drought plot replicates within stand; both water arms and all cuts kept together.",
+        "zurich_dependence": "Same pair resampling indices reused across 2012 / 2013; shared monocultures also remain shared across contrasts.",
+        "taenikon_caution": "Matched by stand/rep, not established adjacent physical pairs",
+        "yield_seed": 202612061,
+        "mass_at_risk_seed": 202612062,
+        "interval": "2.5th and 97.5th percentiles; conditional on these compositions, sampled plots and two sites, not geographic generalization."
+      },
+      "critical_scope_difference": "A / B use complete seasonal whole-plot DMY; C uses sown-species subplot-derived DMY only on 5 / 5 / 4 complete cuts. The source's subplot components need not sum to whole-plot DMY. C is not an explanation or decomposition of the exact A / B seasonal total.",
+      "phases": "Source files lack an exact harvest-phase/date key; never label Swiss harvest numbers as drought or recovery phases.",
+      "analysis_status": "Outcome-aware exploratory followups; no new confirmatory endpoints.",
+      "all_panels_dependence": "A, B and C reuse the same Swiss experiment; they are complementary estimands, not independent studies."
+    },
+    "numeric_document_crosscheck": {
+      "status": "matched_published_decision_rounding",
+      "notes": [
+        "All requested point estimates and CIs agree with the decision documents to their displayed precision.",
+        "Retain full machine precision from JSON; round only when plotting or writing.",
+        "No original statistical script was executed and no bootstrap was rerun."
+      ]
+    },
+    "extraction_validation": {
+      "source_endpoint_objects_checked": 25,
+      "all_exact_pointer_matches": true,
+      "C_point_budget_closure_error": 1.1368683772161603e-13,
+      "fit_or_bootstrap_rerun": false
+    }
+  },
+  "schaerer": {
+    "schema": "kanso.synthesis_extraction.schaerer.v1",
+    "status": "extracted_existing_estimates_no_analysis_rerun",
+    "provenance": {
+      "repository": "zuizui0223/kanso",
+      "repository_head": "9c4b475ab845e12a470a06e761f52c2789bc478e",
+      "source_result_file": "results/schaerer_field_transplant_balance_v1_20261206.json",
+      "source_blob_sha": "a91a7a6c004e0e41f11f09d84fba9bba5182c5aa",
+      "source_result_url": "https://github.com/zuizui0223/kanso/blob/9c4b475ab845e12a470a06e761f52c2789bc478e/results/schaerer_field_transplant_balance_v1_20261206.json",
+      "execution_head": "bb9c2492e111cae56c1d2f3c342e6027f269bf52",
+      "run_id": 47575270558,
+      "job_id": 145847046210,
+      "artifact_id": 15955723179,
+      "decision_file": "docs/SCHAERER_DROUGHT_HARVEST_BALANCE_DECISION_20261206.md",
+      "decision_blob_sha": "3f37cad4418ceeb7f608d455ebf43bac02c4bc48",
+      "schema_lock_file": "docs/SCHAERER_DROUGHT_HARVEST_BALANCE_SCHEMA_LOCK_20261206.md",
+      "schema_lock_blob_sha": "8325d08b5f45c39bf8f401e6b8c49f75c90eb5b7",
+      "analysis_script_file": "scripts/analyze_schaerer_harvest_balance.py",
+      "analysis_script_blob_sha": "0e3db6304a4d602cc660092aec99f1513e995aff",
+      "paper_doi": "10.1111/nph.19291",
+      "data_doi": "10.6084/m9.figshare.23584764",
+      "data_version": 1
+    },
+    "design": {
+      "location": "Zurich-Reckenholz, Switzerland",
+      "year": 2020,
+      "vegetation": "Pure perennial ryegrass (Lolium perenne cultivar Allodia) sward",
+      "original_spatial_replicates": 4,
+      "original_paired_blocks": 16,
+      "original_plots": 32,
+      "original_blocks_per_N_stratum": 8,
+      "complete_paired_blocks": 8,
+      "complete_plots": 16,
+      "complete_blocks_per_N_stratum": 4,
+      "complete_arm_harvest_measurements": 64,
+      "original_measured_arm_harvest_rows": 96,
+      "common_support": {
+        "no": {
+          "all_blocks": 8,
+          "complete_blocks": 4,
+          "complete_block_ids": [
+            12,
+            28,
+            35,
+            44
+          ]
+        },
+        "yes": {
+          "all_blocks": 8,
+          "complete_blocks": 4,
+          "complete_block_ids": [
+            13,
+            27,
+            41,
+            45
+          ]
+        }
+      },
+      "common_support_json_pointer": "/field/support",
+      "cut_order": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "cuts_3_4": "Two drought-period regrowths before drought release",
+      "cuts_5_6": "Two regrowths after drought release",
+      "nitrogen": "N yes/no; the original paper pools two fertilizer-dose treatments in N yes",
+      "units": "g harvested aboveground dry matter / m2",
+      "target": "Four nonoverlapping harvested regrowths on the same complete paired-block cohort; not full annual ANPP or ecosystem carbon balance",
+      "scope_caution": "Distinct experiment from 2011–2013 Swiss mixtures, but shares Zurich-Reckenholz region; one experimental context. Pot transplantation is a separate unit, not an independent geographical replication."
+    },
+    "estimand": {
+      "loss_during": "-sum of paired drought-control differences in regrowths3,4",
+      "excess_after": "sum of paired drought-control differences in regrowths5,6",
+      "net": "excess_after-loss_during; signed drought-control sum across4harvests",
+      "offset_ratio": "ratio of pooled recovery excess to pooled drought loss, not average of block ratios",
+      "pooling": "Equal N-stratum weight0.5; equal block weight within each stratum",
+      "bootstrap": {
+        "replicates": 5000,
+        "seed": 20261206,
+        "unit": "Whole control/drought paired block within N stratum, retaining all four harvests together",
+        "range": "Percentile95% conditional bootstrap interval; four complete pairs per stratum at one experimental location",
+        "shared_time_draws": true
+      }
+    },
+    "pooled": {
+      "loss_during": {
+        "estimate": 115.94500000000002,
+        "lo": 102.13650000000001,
+        "hi": 126.62333333333335,
+        "valid_draws": 5000,
+        "json_pointer": "/field/panels/all/loss_during"
+      },
+      "excess_after": {
+        "estimate": 52.209999999999994,
+        "lo": 45.06,
+        "hi": 60.35333333333331,
+        "valid_draws": 5000,
+        "json_pointer": "/field/panels/all/excess_after"
+      },
+      "net": {
+        "estimate": -63.73500000000003,
+        "lo": -79.39150000000001,
+        "hi": -43.19325000000003,
+        "valid_draws": 5000,
+        "json_pointer": "/field/panels/all/net"
+      },
+      "offset_ratio": {
+        "estimate": 0.4502997110699037,
+        "lo": 0.3672122295407804,
+        "hi": 0.5842890733720425,
+        "valid_draws": 5000,
+        "json_pointer": "/field/panels/all/offset_ratio"
+      },
+      "first_recovery_excess": {
+        "estimate": 31.061666666666667,
+        "lo": 28.73666666666668,
+        "hi": 34.81008333333333,
+        "valid_draws": 5000,
+        "json_pointer": "/field/panels/all/first_recovery_excess"
+      },
+      "second_recovery_excess": {
+        "estimate": 21.148333333333326,
+        "lo": 16.008083333333325,
+        "hi": 26.77016666666666,
+        "valid_draws": 5000,
+        "json_pointer": "/field/panels/all/second_recovery_excess"
+      },
+      "second_minus_first_recovery_excess": {
+        "estimate": -9.913333333333341,
+        "lo": -13.97666666666668,
+        "hi": -5.132916666666659,
+        "valid_draws": 5000,
+        "json_pointer": "/field/panels/all/second_minus_first_recovery_excess"
+      },
+      "remaining_positive_deficit": {
+        "estimate": 63.73500000000003,
+        "lo": 43.19325000000003,
+        "hi": 79.39150000000001,
+        "valid_draws": 5000,
+        "source_json_pointer": "/field/panels/all/net",
+        "transformation": "Sign reversal only: estimate=-net.estimate, lo=-net.hi, hi=-net.lo; not a refit"
+      }
+    },
+    "harvest_values": {
+      "harvests": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "control": [
+        {
+          "estimate": 133.20666666666668,
+          "lo": 124.46166666666667,
+          "hi": 142.21049999999997,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": 48.88333333333334,
+          "lo": 38.538375,
+          "hi": 61.675,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": 45.315,
+          "lo": 41.49333333333334,
+          "hi": 49.519999999999996,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": 57.406666666666666,
+          "lo": 51.806666666666665,
+          "hi": 64.04666666666667,
+          "valid_draws": 5000
+        }
+      ],
+      "drought": [
+        {
+          "estimate": 66.145,
+          "lo": 58.39995833333332,
+          "hi": 73.48666666666665,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": 76.37666666666667,
+          "lo": 73.595,
+          "hi": 79.68333333333334,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": 78.55499999999999,
+          "lo": 69.72962499999998,
+          "hi": 87.11049999999999,
+          "valid_draws": 5000
+        }
+      ],
+      "difference": [
+        {
+          "estimate": -67.06166666666668,
+          "lo": -75.89333333333335,
+          "hi": -57.976000000000006,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": -48.88333333333334,
+          "lo": -61.675,
+          "hi": -38.53837500000007,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": 31.061666666666667,
+          "lo": 28.73666666666668,
+          "hi": 34.81008333333333,
+          "valid_draws": 5000
+        },
+        {
+          "estimate": 21.148333333333326,
+          "lo": 16.008083333333325,
+          "hi": 26.77016666666666,
+          "valid_draws": 5000
+        }
+      ],
+      "json_pointers": {
+        "control": "/field/panels/all/control_harvests",
+        "drought": "/field/panels/all/drought_harvests",
+        "difference": "/field/panels/all/harvest_differences"
+      }
+    },
+    "by_N": {
+      "no": {
+        "loss_during": {
+          "estimate": 78.30000000000001,
+          "lo": 70.44,
+          "hi": 88.38333333333335,
+          "valid_draws": 5000,
+          "json_pointer": "/field/panels/no/loss_during"
+        },
+        "excess_after": {
+          "estimate": 23.05333333333334,
+          "lo": 16.586666666666666,
+          "hi": 30.21333333333333,
+          "valid_draws": 5000,
+          "json_pointer": "/field/panels/no/excess_after"
+        },
+        "net": {
+          "estimate": -55.24666666666667,
+          "lo": -66.02333333333335,
+          "hi": -41.83000000000001,
+          "valid_draws": 5000,
+          "json_pointer": "/field/panels/no/net"
+        },
+        "offset_ratio": {
+          "estimate": 0.29442315879097497,
+          "lo": 0.2227195416703964,
+          "hi": 0.4210664680366296,
+          "valid_draws": 5000,
+          "json_pointer": "/field/panels/no/offset_ratio"
+        }
+      },
+      "yes": {
+        "loss_during": {
+          "estimate": 153.59000000000003,
+          "lo": 127.56333333333335,
+          "hi": 171.54666666666665,
+          "valid_draws": 5000,
+          "json_pointer": "/field/panels/yes/loss_during"
+        },
+        "excess_after": {
+          "estimate": 81.36666666666665,
+          "lo": 67.99999999999999,
+          "hi": 96.43333333333332,
+          "valid_draws": 5000,
+          "json_pointer": "/field/panels/yes/excess_after"
+        },
+        "net": {
+          "estimate": -72.22333333333339,
+          "lo": -99.64666666666668,
+          "hi": -33.780000000000044,
+          "valid_draws": 5000,
+          "json_pointer": "/field/panels/yes/net"
+        },
+        "offset_ratio": {
+          "estimate": 0.5297653927121989,
+          "lo": 0.4156563907170072,
+          "hi": 0.7405795617448288,
+          "valid_draws": 5000,
+          "json_pointer": "/field/panels/yes/offset_ratio"
+        }
+      }
+    },
+    "N_yes_minus_no": {
+      "loss_during": {
+        "estimate": 75.29000000000002,
+        "lo": 48.08666666666669,
+        "hi": 96.43999999999997,
+        "valid_draws": 5000
+      },
+      "excess_after": {
+        "estimate": 58.313333333333304,
+        "lo": 43.890999999999984,
+        "hi": 73.90666666666664,
+        "valid_draws": 5000
+      },
+      "net": {
+        "estimate": -16.976666666666716,
+        "lo": -48.189999999999976,
+        "hi": 24.113333333333287,
+        "valid_draws": 5000
+      },
+      "offset_ratio": {
+        "estimate": 0.23534223392122394,
+        "lo": 0.058194015780021646,
+        "hi": 0.46691406545820957,
+        "valid_draws": 5000
+      },
+      "json_pointer": "/field/N_yes_minus_no"
+    },
+    "complete_block_signs": {
+      "n": 8,
+      "negative_net_count": 8,
+      "positive_recovery_excess_count": 8,
+      "json_pointer": "/field/complete_block_rows",
+      "rows": [
+        {
+          "N": "no",
+          "block": 12,
+          "loss_during": 70.85333333333332,
+          "excess_after": 15.96,
+          "net": -54.893333333333324,
+          "offset_ratio": 0.22525404591644715,
+          "first_recovery_excess": 12.800000000000004,
+          "second_recovery_excess": 3.1599999999999966,
+          "second_minus_first_recovery_excess": -9.640000000000008
+        },
+        {
+          "N": "no",
+          "block": 28,
+          "loss_during": 94.22666666666669,
+          "excess_after": 24.49333333333334,
+          "net": -69.73333333333335,
+          "offset_ratio": 0.2599405688410924,
+          "first_recovery_excess": 15.346666666666671,
+          "second_recovery_excess": 9.146666666666668,
+          "second_minus_first_recovery_excess": -6.200000000000003
+        },
+        {
+          "N": "no",
+          "block": 35,
+          "loss_during": 78.09333333333336,
+          "excess_after": 17.21333333333334,
+          "net": -60.880000000000024,
+          "offset_ratio": 0.22042001024415228,
+          "first_recovery_excess": 15.053333333333342,
+          "second_recovery_excess": 2.1599999999999966,
+          "second_minus_first_recovery_excess": -12.893333333333345
+        },
+        {
+          "N": "no",
+          "block": 44,
+          "loss_during": 70.02666666666669,
+          "excess_after": 34.54666666666666,
+          "net": -35.480000000000025,
+          "offset_ratio": 0.49333587204874313,
+          "first_recovery_excess": 13.82666666666666,
+          "second_recovery_excess": 20.72,
+          "second_minus_first_recovery_excess": 6.893333333333338
+        },
+        {
+          "N": "yes",
+          "block": 13,
+          "loss_during": 165.53333333333333,
+          "excess_after": 63.75999999999999,
+          "net": -101.77333333333334,
+          "offset_ratio": 0.38517921868707206,
+          "first_recovery_excess": 42.8,
+          "second_recovery_excess": 20.959999999999994,
+          "second_minus_first_recovery_excess": -21.840000000000003
+        },
+        {
+          "N": "yes",
+          "block": 27,
+          "loss_during": 176.13333333333333,
+          "excess_after": 78.61333333333334,
+          "net": -97.51999999999998,
+          "offset_ratio": 0.44632853898561703,
+          "first_recovery_excess": 44.893333333333345,
+          "second_recovery_excess": 33.72,
+          "second_minus_first_recovery_excess": -11.173333333333346
+        },
+        {
+          "N": "yes",
+          "block": 41,
+          "loss_during": 157.7866666666667,
+          "excess_after": 80.72,
+          "net": -77.06666666666669,
+          "offset_ratio": 0.5115768125739394,
+          "first_recovery_excess": 44.92,
+          "second_recovery_excess": 35.800000000000004,
+          "second_minus_first_recovery_excess": -9.119999999999997
+        },
+        {
+          "N": "yes",
+          "block": 45,
+          "loss_during": 114.9066666666667,
+          "excess_after": 102.3733333333333,
+          "net": -12.533333333333388,
+          "offset_ratio": 0.890925968902297,
+          "first_recovery_excess": 58.853333333333325,
+          "second_recovery_excess": 43.519999999999975,
+          "second_minus_first_recovery_excess": -15.33333333333335
+        }
+      ]
+    },
+    "acute_full16_support_sensitivity": {
+      "no": {
+        "blocks": 8,
+        "loss": {
+          "estimate": 76.16000000000003,
+          "lo": 65.22833333333335,
+          "hi": 88.82000000000001,
+          "valid_draws": 5000
+        }
+      },
+      "yes": {
+        "blocks": 8,
+        "loss": {
+          "estimate": 155.93666666666667,
+          "lo": 139.93833333333333,
+          "hi": 169.34887499999996,
+          "valid_draws": 5000
+        }
+      },
+      "json_pointer": "/field/acute_full16",
+      "usage": "Acute-only support check already stored. Do not combine16-block acute loss with8-block recovery in cumulative main."
+    },
+    "audit": {
+      "cohort_verified_from": "Stored result support and archived executed script, not fresh raw-data fitting or new bootstrap",
+      "same_cohort_selection": "Script pivots all4harvests×2waterarms byN/block, applies a single dropna to that full8-value vector, then uses the resulting complete cohort for all primary pooled means and differences",
+      "arm_harvest_rows": "8 complete paired blocks ×2 water arms ×4 harvests =64; original script asserted96 original measured rows and16totalblocks",
+      "acute_full16_separate": true,
+      "no_result_doc_discrepancy_found": true,
+      "original_drought_harvest4_zeroes": "Stored output reports drought yield exactly0 atcut4 in each N stratum; source script required all measured y nonmissing and nonnegative. This extraction does not impute zeros.",
+      "new_empirical_fit": false,
+      "new_statistical_tests": false
+    },
+    "novelty": {
+      "published": "Original paper already reports positive soil-mediated and negative plant-intrinsic drought legacies and enhanced post-drought growth.",
+      "added_accounting": "Existing kanso result quantifies observed-harvest surplus against prior observed-harvest deficit within fixed common support.",
+      "not_supported": "New causal root/neighbour mechanism, population-wide complete recovery, geographically replicated general effect, or pot-to-field mass equivalence."
+    },
+    "primary_source_urls": [
+      "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.19291",
+      "https://doi.org/10.6084/m9.figshare.23584764"
+    ]
+  },
+  "references": [
+    {
+      "author_year": "Hofer et al. (2016)",
+      "doi": "10.1111/1365-2664.12694"
+    },
+    {
+      "author_year": "Haughey et al. (2018)",
+      "doi": "10.1038/s41598-018-33262-9"
+    },
+    {
+      "author_year": "Alou et al. (2026)",
+      "doi": "10.1016/j.ecolecon.2025.108852"
+    },
+    {
+      "author_year": "Scharer et al. (2023)",
+      "doi": "10.1111/nph.19291"
+    },
+    {
+      "author_year": "Ingrisch and Bahn (2018)",
+      "doi": "10.1016/j.tree.2018.01.013"
+    },
+    {
+      "author_year": "Ovenden et al. (2021)",
+      "doi": "10.1111/1365-2745.13576"
+    }
+  ]
+}

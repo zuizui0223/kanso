@@ -1,0 +1,17 @@
+panel,label,units,estimate,conditional_95_low,conditional_95_high,source_file,json_pointer,display_multiplier
+A,monocultures: control,t DM/ha,10.541520833333335,10.299309895833334,10.774153125,results/swiss_mixture_yield_v1_20261206.json,/equal_site_pool/monocultures/control,0.001
+A,binary: control,t DM/ha,12.608180555555554,12.337594965277779,12.885186805555557,results/swiss_mixture_yield_v1_20261206.json,/equal_site_pool/binary/control,0.001
+A,equal_four: control,t DM/ha,14.850583333333333,13.648833333333334,15.727,results/swiss_mixture_yield_v1_20261206.json,/equal_site_pool/equal_four/control,0.001
+A,monocultures: drought,t DM/ha,9.799270833333335,9.604083333333332,9.989523958333331,results/swiss_mixture_yield_v1_20261206.json,/equal_site_pool/monocultures/drought,0.001
+A,binary: drought,t DM/ha,11.652506944444445,11.41456892361111,11.905216840277777,results/swiss_mixture_yield_v1_20261206.json,/equal_site_pool/binary/drought,0.001
+A,equal_four: drought,t DM/ha,13.536333333333335,12.746166666666667,14.279250000000001,results/swiss_mixture_yield_v1_20261206.json,/equal_site_pool/equal_four/drought,0.001
+B,binary,percentage points,0.5385858899539311,-3.312147852515275,4.275516160956629,results/swiss_mixture_yield_v1_20261206.json,/equal_site_pool/binary/fractional_loss_difference,100
+B,equal_four,percentage points,1.8086165867835278,-2.595265109554484,6.211147686634595,results/swiss_mixture_yield_v1_20261206.json,/equal_site_pool/equal_four/fractional_loss_difference,100
+C,total_difference,kg DM/ha,783.2317389799872,203.79008635668066,1363.7250206501158,results/swiss_mixture_mass_at_risk_v1_20261206.json,/equal_site_pool/equal_four/effects/total_difference,-1
+C,scale,kg DM/ha,302.6608508590984,142.46271900489126,448.3140426019041,results/swiss_mixture_mass_at_risk_v1_20261206.json,/equal_site_pool/equal_four/effects/scale,-1
+C,allocation,kg DM/ha,291.24803485660675,-32.68061005681978,638.338243904702,results/swiss_mixture_mass_at_risk_v1_20261206.json,/equal_site_pool/equal_four/effects/allocation,-1
+C,context,kg DM/ha,189.32285326428212,-365.84985412114145,821.8786866490791,results/swiss_mixture_mass_at_risk_v1_20261206.json,/equal_site_pool/equal_four/effects/context,-1
+D,loss_during,g DM/m2,115.94500000000002,102.13650000000001,126.62333333333335,results/schaerer_field_transplant_balance_v1_20261206.json,/field/panels/all/loss_during,1
+D,excess_after,g DM/m2,52.209999999999994,45.06,60.35333333333331,results/schaerer_field_transplant_balance_v1_20261206.json,/field/panels/all/excess_after,1
+D,net,g DM/m2,63.73500000000003,43.19325000000003,79.39150000000001,results/schaerer_field_transplant_balance_v1_20261206.json,/field/panels/all/net,-1
+D annotation,offset_ratio,% of earlier loss,45.02997110699037,36.721222954078044,58.42890733720425,results/schaerer_field_transplant_balance_v1_20261206.json,/field/panels/all/offset_ratio,100

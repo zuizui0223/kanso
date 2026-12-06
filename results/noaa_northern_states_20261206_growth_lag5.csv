@@ -1,0 +1,17 @@
+panel,cohort,state,raw_events,raw_fraction,weighted_fraction,denominator_events,denominator_chronologies,denominator_climate_cells,denominator_spatial_blocks5,denominator_coordinate_pairs,denominator_countries
+all_north,complete_lag5_8664,annual_negative__cumulative_negative,3647,0.42093721144967683,0.4332382750860951,8664,1987,454,215,1686,38
+all_north,complete_lag5_8664,annual_negative__cumulative_nonnegative,801,0.09245152354570638,0.09248283470583096,8664,1987,454,215,1686,38
+all_north,complete_lag5_8664,annual_nonnegative__cumulative_negative,1125,0.1298476454293629,0.1365383555562371,8664,1987,454,215,1686,38
+all_north,complete_lag5_8664,annual_nonnegative__cumulative_nonnegative,3091,0.35676361957525393,0.3377405346518374,8664,1987,454,215,1686,38
+northamerica,complete_lag5_8664,annual_negative__cumulative_negative,2478,0.41907661085743275,0.4429114352907878,5913,1342,226,92,1145,3
+northamerica,complete_lag5_8664,annual_negative__cumulative_nonnegative,529,0.08946389311686115,0.09123237568437574,5913,1342,226,92,1145,3
+northamerica,complete_lag5_8664,annual_nonnegative__cumulative_negative,795,0.13444951801116184,0.1408517402517948,5913,1342,226,92,1145,3
+northamerica,complete_lag5_8664,annual_nonnegative__cumulative_nonnegative,2111,0.3570099780145442,0.3250044487730416,5913,1342,226,92,1145,3
+europe,complete_lag5_8664,annual_negative__cumulative_negative,765,0.43940264215967834,0.45478638828342005,1741,434,109,48,371,25
+europe,complete_lag5_8664,annual_negative__cumulative_nonnegative,170,0.09764503159103963,0.08399992329431075,1741,434,109,48,371,25
+europe,complete_lag5_8664,annual_nonnegative__cumulative_negative,202,0.11602527283170591,0.13382743088895271,1741,434,109,48,371,25
+europe,complete_lag5_8664,annual_nonnegative__cumulative_nonnegative,604,0.3469270534175761,0.3273862575333163,1741,434,109,48,371,25
+asia,complete_lag5_8664,annual_negative__cumulative_negative,396,0.39919354838709675,0.39919210419210416,992,204,117,76,163,9
+asia,complete_lag5_8664,annual_negative__cumulative_nonnegative,99,0.09979838709677419,0.09991385158051821,992,204,117,76,163,9
+asia,complete_lag5_8664,annual_nonnegative__cumulative_negative,128,0.12903225806451613,0.13374983041649707,992,204,117,76,163,9
+asia,complete_lag5_8664,annual_nonnegative__cumulative_nonnegative,369,0.3719758064516129,0.3671442138108805,992,204,117,76,163,9

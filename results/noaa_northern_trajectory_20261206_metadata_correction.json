@@ -1,0 +1,22 @@
+{
+  "schema": "kanso.noaa_northern_trajectory_metadata_correction.v1",
+  "recorded_utc": "2026-12-06T13:17:06.683412+00:00",
+  "reason": "The NOAA DOI was absent from all 2285 raw chronology headers and was removed from source receipt and rerunnable script. The paper DOI is present in all 2285 headers.",
+  "executed_code_sha256": "513de2e5da4c9aae0c433e0f4f0e906b9cdae9045b068f32a2d7e458b604a4da",
+  "delivered_code_sha256": "a21838db14f119a68b27166985dda30e960950267c1e5d7fbe426d340e11afb3",
+  "code_change": "source_study citation metadata only; no estimator, cohort, weight, bootstrap or output-curve change",
+  "raw_header_check": {
+    "files": 2285,
+    "NOAA_DOI_matches": 0,
+    "paper_DOI": "10.5194/cp-10-437-2014",
+    "paper_DOI_matches": 2285
+  },
+  "numerical_files_byte_identical_to_independently_audited_outputs": [
+    "noaa_northern_trajectory_20261206_annual.csv.gz",
+    "noaa_northern_trajectory_20261206_eventlag.csv.gz",
+    "noaa_northern_trajectory_20261206_curves.csv",
+    "noaa_northern_trajectory_20261206_percell.csv.gz",
+    "noaa_northern_trajectory_20261206.json"
+  ],
+  "numerical_reexecution": false
+}

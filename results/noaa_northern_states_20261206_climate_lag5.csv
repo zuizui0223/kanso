@@ -1,0 +1,17 @@
+panel,cohort,state,raw_events,raw_fraction,weighted_fraction,denominator_events,denominator_chronologies,denominator_climate_cells,denominator_spatial_blocks5,denominator_coordinate_pairs,denominator_countries
+all_north,entry_9483,initial_drought_ongoing,0,0.0,0.0,9483,1995,455,215,1693,38
+all_north,entry_9483,ended_then_recurrence,3154,0.3325951703047559,0.32383168972138004,9483,1995,455,215,1693,38
+all_north,entry_9483,ended_without_recurrence,6273,0.6614995254666245,0.6711087445275777,9483,1995,455,215,1693,38
+all_north,entry_9483,climate_path_unknown,56,0.0059053042286196355,0.0050595657510423405,9483,1995,455,215,1693,38
+northamerica,entry_9483,initial_drought_ongoing,0,0.0,0.0,6409,1347,226,92,1149,3
+northamerica,entry_9483,ended_then_recurrence,2122,0.3310968949914183,0.34210643487367914,6409,1347,226,92,1149,3
+northamerica,entry_9483,ended_without_recurrence,4256,0.6640661569667655,0.653658534831017,6409,1347,226,92,1149,3
+northamerica,entry_9483,climate_path_unknown,31,0.004836948041816196,0.004235030295303963,6409,1347,226,92,1149,3
+europe,entry_9483,initial_drought_ongoing,0,0.0,0.0,1961,437,110,48,374,25
+europe,entry_9483,ended_then_recurrence,670,0.34166241713411527,0.2626708464836807,1961,437,110,48,374,25
+europe,entry_9483,ended_without_recurrence,1279,0.6522182559918409,0.7344310163000002,1961,437,110,48,374,25
+europe,entry_9483,climate_path_unknown,12,0.006119326874043855,0.0028981372163190346,1961,437,110,48,374,25
+asia,entry_9483,initial_drought_ongoing,0,0.0,0.0,1090,204,117,76,163,9
+asia,entry_9483,ended_then_recurrence,358,0.3284403669724771,0.3504816171482837,1090,204,117,76,163,9
+asia,entry_9483,ended_without_recurrence,719,0.6596330275229357,0.6407000407000405,1090,204,117,76,163,9
+asia,entry_9483,climate_path_unknown,13,0.011926605504587157,0.008818342151675485,1090,204,117,76,163,9

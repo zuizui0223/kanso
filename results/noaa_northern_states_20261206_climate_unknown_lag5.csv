@@ -1,0 +1,13 @@
+panel,cohort,state,raw_events,raw_fraction,weighted_fraction,denominator_events,denominator_chronologies,denominator_climate_cells,denominator_spatial_blocks5,denominator_coordinate_pairs,denominator_countries
+all_north,entry_9483,none,9427,0.9940946957713803,0.9949404342489576,9483,1995,455,215,1693,38
+all_north,entry_9483,fixed_period_end,56,0.0059053042286196355,0.0050595657510423405,9483,1995,455,215,1693,38
+all_north,entry_9483,internal_climate_missing,0,0.0,0.0,9483,1995,455,215,1693,38
+northamerica,entry_9483,none,6378,0.9951630519581838,0.995764969704696,6409,1347,226,92,1149,3
+northamerica,entry_9483,fixed_period_end,31,0.004836948041816196,0.004235030295303963,6409,1347,226,92,1149,3
+northamerica,entry_9483,internal_climate_missing,0,0.0,0.0,6409,1347,226,92,1149,3
+europe,entry_9483,none,1949,0.9938806731259562,0.9971018627836808,1961,437,110,48,374,25
+europe,entry_9483,fixed_period_end,12,0.006119326874043855,0.0028981372163190346,1961,437,110,48,374,25
+europe,entry_9483,internal_climate_missing,0,0.0,0.0,1961,437,110,48,374,25
+asia,entry_9483,none,1077,0.9880733944954129,0.9911816578483245,1090,204,117,76,163,9
+asia,entry_9483,fixed_period_end,13,0.011926605504587157,0.008818342151675485,1090,204,117,76,163,9
+asia,entry_9483,internal_climate_missing,0,0.0,0.0,1090,204,117,76,163,9

@@ -2,7 +2,7 @@
 
 ## 研究の軸
 
-**乾燥への抵抗性とその後の回復は、どのような条件で非同調になるのか。**
+**森林の干ばつ応答は、北米・欧州・アジアでいつ現れ、どこまで続くのか。**
 
 284bで蓄積した生態学的解析を分離した研究リポジトリ。観測過程の方法論そのものを主題とせず、森林成長、回復、死亡、更新、植物の応答履歴を中心にする。
 
@@ -11,7 +11,22 @@
 - [移行・再現性の記録](MIGRATION.md)
 - [元ファイル対応表](migration/source_manifest.json)（移行実行後）
 
-## 最新の統合成果（2026-12-06）
+## 最新の主解析：北半球の広域成長軌跡（2026-12-06）
+
+ユーザーの「もっとマクロ」に対応し、研究の中心を北半球の観測年輪ネットワークへ移した。38か国・1,995年輪系列・455気候セル、9,483件の系列×干ばつ開始を追跡し、翌年以降の乾燥を除外せず、年次成長の偏差を北米・欧州・アジアで比較した。5年後まで完全な経路は8,664件。
+
+3地域とも年次偏差の最低の点推定は開始の翌年。全体の年次偏差は開始年−0.0381、翌年−0.0604、5年後−0.0097 RWIで、最後の95%区間は0を含む。補助的な6年間累積は−0.1860 RWI-years［−0.2391, −0.1268］。5年後に年次が基準以上でも累積が基準未満の状態は等セル重み13.65%。アジアでは静穏年基準に変えると5年後の年次も負であり、回復完了や地域の回復速度順位は確定しない。
+
+- [結果と生態学的解釈](docs/NOAA_NORTHERN_TRAJECTORY_RESULTS_20261206.md)
+- [広域比較図 PDF](figures/noaa_northern_trajectory_20261206.pdf)・[SVG](figures/noaa_northern_trajectory_20261206.svg)・[PNG](figures/noaa_northern_trajectory_20261206.png)
+- [新アウトカム計算前の固定仕様](docs/NOAA_NORTHERN_TRAJECTORY_PROTOCOL_20261206.md)
+- [主資料と補助資料の選択](docs/MACRO_DATASET_DECISION_20261206.md)
+- [全推定値 CSV](results/noaa_northern_trajectory_20261206_curves.csv)・[主結果 JSON](results/noaa_northern_trajectory_20261206.json)・[lag5の状態 JSON](results/noaa_northern_states_20261206.json)
+- [主解析コード](scripts/analyze_noaa_northern_trajectory.py)・[状態集計コード](scripts/summarize_noaa_northern_states.py)・[独立検算](results/noaa_northern_trajectory_20261206_independent_audit.json)
+
+対象は1940–2000年の資料を使う北半球観測ネットワーク。全球森林や現代の森林面積を代表しない。年輪指数を炭素量・材積に変換せず、過去の非再現判定も変更しない。
+
+## 補助事例：実験の統合成果（2026-12-06）
 
 スイスの混植収量と、別のライグラス実験の乾燥・回復収穫収支を、観測範囲を分けた4パネル図と英語原稿にまとめた。既存の探索的結果の統合であり、新しい実測解析や独立再現ではない。
 

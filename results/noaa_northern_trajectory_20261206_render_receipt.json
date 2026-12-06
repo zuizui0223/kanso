@@ -1,0 +1,26 @@
+{
+  "schema": "kanso.noaa_northern_trajectory.render.v1",
+  "source": "results/noaa_northern_trajectory_20261206_curves.csv",
+  "source_sha256": "59f15d738815c91c307844c26ce2108fb1fa3ec751e4ebeaeb12adfe786511d5",
+  "script_sha256": "979e681bc85dc761fb9da99e0dfcec48a69133c250d1b5715653cd8b037472f6",
+  "displayed_estimate_rows": 108,
+  "new_fits": 0,
+  "new_bootstraps": 0,
+  "outputs": [
+    {
+      "path": "figures/noaa_northern_trajectory_20261206.png",
+      "bytes": 432013,
+      "sha256": "1d23945cf0c8e81bc70add9910fa80e952fc05ab46c3104c575de579d2debc56"
+    },
+    {
+      "path": "figures/noaa_northern_trajectory_20261206.pdf",
+      "bytes": 31422,
+      "sha256": "01d43b16e7f36419d4e22798a54e7045f49f48478a90a5a4a368a6e36c399165"
+    },
+    {
+      "path": "figures/noaa_northern_trajectory_20261206.svg",
+      "bytes": 172543,
+      "sha256": "cfa15f1ea2a1c0fe69f4a48ce5e1e7bb074c32870026ce59e331e5e6b063916e"
+    }
+  ]
+}

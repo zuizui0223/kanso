@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "53c28793e45e28d91f907e75cfeb32fae0b98f200cb794798d50a86ab7d21dac",
+  "protocol_commit": "f4a33e0d8f43e387aecda0ad72de070a71c7eff9",
+  "code_sha256": "513de2e5da4c9aae0c433e0f4f0e906b9cdae9045b068f32a2d7e458b604a4da",
+  "source_zip_sha256": "62f4d1f05590a8cd5ae7b1e3b6eafe61b6893ec84ccdd24ac0b66380fdf74713",
+  "original_result_zip_sha256": "661aad2f3758be8375a43c01c5c13b7a9f065da5b93795dc05c3f01206d934bd",
+  "original_parser_sha256": "dc318cee48efef8b70690428f5d9a6565ed5cf81faad547970fab11deaba2cf1",
+  "recorded_before_outcome_calculation_utc": "2026-12-06T13:12:52.582324+00:00"
+}

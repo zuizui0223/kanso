@@ -1,0 +1,43 @@
+{
+  "executed_code_sha256": "513de2e5da4c9aae0c433e0f4f0e906b9cdae9045b068f32a2d7e458b604a4da",
+  "files": {
+    "noaa_northern_trajectory_20261206.json": {
+      "bytes": 72253,
+      "sha256": "f727e41ef1f312ead86c372fcc6e4fcf80508a2df2c224ff651405d8bb23c98f"
+    },
+    "noaa_northern_trajectory_20261206_annual.csv.gz": {
+      "bytes": 1550567,
+      "sha256": "84db0df2f2bad2a28a33a2c9a1ceab48a59e9c6837c1171356e7ac95f8b5107b"
+    },
+    "noaa_northern_trajectory_20261206_curves.csv": {
+      "bytes": 22807,
+      "sha256": "59f15d738815c91c307844c26ce2108fb1fa3ec751e4ebeaeb12adfe786511d5"
+    },
+    "noaa_northern_trajectory_20261206_eventlag.csv.gz": {
+      "bytes": 1798103,
+      "sha256": "c9572e4a0fe9d18e596813c9998627bcedd08dd163511745539a3f8b445059c3"
+    },
+    "noaa_northern_trajectory_20261206_percell.csv.gz": {
+      "bytes": 303792,
+      "sha256": "0603a803d69c2c6d72dcb02485e551ce91d9e9a26993b5af7be14a29641d9170"
+    },
+    "noaa_northern_trajectory_20261206_protocol_lock.json": {
+      "bytes": 610,
+      "sha256": "b9a0a4650102ef3c7dd3054fdf433813e85822b52037083d9ae6c9dcb7602a83"
+    },
+    "noaa_northern_trajectory_20261206_source_receipt.json": {
+      "bytes": 1613,
+      "sha256": "7282d7aa0358c14437b2ce86cd18b703cf359abf4ed2f8235ba04da2c38e3706"
+    },
+    "noaa_northern_trajectory_20261206_independent_audit.json": {
+      "bytes": 1505,
+      "sha256": "f23bf22c12bf49457543c7414b82cb1dcee9272773b39a1395e79aadfcb9eb83"
+    },
+    "noaa_northern_trajectory_20261206_metadata_correction.json": {
+      "bytes": 1139,
+      "sha256": "697cf3aa4324caff18d1369afe19175b76debee2d51ef721a1cb3bb6998bb394"
+    }
+  },
+  "delivered_code_sha256": "a21838db14f119a68b27166985dda30e960950267c1e5d7fbe426d340e11afb3",
+  "post_execution_metadata_correction": "noaa_northern_trajectory_20261206_metadata_correction.json"
+}

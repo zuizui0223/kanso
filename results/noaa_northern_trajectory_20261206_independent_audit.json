@@ -1,0 +1,48 @@
+{
+  "schema": "kanso.noaa_northern_trajectory_independent_audit.v1",
+  "status": "passed",
+  "auditor_role": "separate read-only audit agent",
+  "protocol_sha256": "53c28793e45e28d91f907e75cfeb32fae0b98f200cb794798d50a86ab7d21dac",
+  "annual_table_independent_reconstruction": {
+    "B_Q_annual_and_cumulative_max_absolute_error": 3.11e-15,
+    "quiet_year_flags_all_match": true,
+    "quiet_reference_min_years": 12
+  },
+  "hierarchical_curve_means": {
+    "points_checked": 144,
+    "max_absolute_error": 5.55e-17,
+    "method": "independent standard-library averaging: events within chronology, chronologies within climate cell, climate cells"
+  },
+  "cell_values": {
+    "annual_and_cumulative_values_checked": 32656,
+    "max_absolute_error": 4.44e-16
+  },
+  "support": {
+    "continuous_paths_by_lag": [
+      9483,
+      9366,
+      9220,
+      9053,
+      8863,
+      8664
+    ],
+    "regional_event_chronology_coordinate_country_cell_block_counts_match": true
+  },
+  "balanced_lag5_cumulative_identity_max_absolute_error": 5.55e-17,
+  "manifest_files_size_and_sha256_verified": true,
+  "bootstrap_review": {
+    "method": "code review; no bootstrap rerun",
+    "shared_region_block_draws_across_all_lags_and_variants": true,
+    "lag_specific_available_cell_denominators": true,
+    "block_counts": {
+      "all_north": 215,
+      "northamerica": 92,
+      "europe": 48,
+      "asia": 76
+    }
+  },
+  "old_model_refits": 0,
+  "bootstrap_reruns": 0,
+  "file_edits_by_auditor": 0,
+  "issues": []
+}

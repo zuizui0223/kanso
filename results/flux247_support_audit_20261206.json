@@ -1,0 +1,6199 @@
+{
+  "schema": "kanso.flux247_support_audit.v1",
+  "status": "structural_support_and_archived_arithmetic_only_no_new_outcome_estimation",
+  "source": {
+    "paper_doi": "10.1111/ele.70390",
+    "figshare_record": "28826543.v3",
+    "archive_path": "/workspace/scratch/a1110735b745/kanso_work/build/flux247_source/code_direct_indirect_sub3.zip",
+    "bytes": 4253754,
+    "md5": "a73ff3adf1f7e2ee9c7152e376ed9739",
+    "sha256": "d0d7648ed48b3d7bee4054dbb8af65f7d0b23bb4a9b686862e0035c5a74091fa",
+    "source_files": {
+      "Readme.txt": {
+        "sha256": "c086b0096e1a0415571f9106a3d1bfae1f54fe83d8e2f8d5857566713bf9ad98",
+        "bytes": 614
+      },
+      "global_direct_indirect_effects_main3.R": {
+        "sha256": "11dabf025f44e7526473196e3187319897a0f80a299176b748d5a836320a2a97",
+        "bytes": 73645
+      },
+      "data/combsite_all_247_RF_split_q953_disturb_predtt.csv": {
+        "sha256": "888fa866dcb2db6bfc493d69c1d6ce223f660011a51682187cae59ed18190bc3",
+        "bytes": 190092
+      },
+      "data/Combine_flux_all_255_q95.csv": {
+        "sha256": "f7ca27a7dfb74b72557b3e606ec5971e15864a075895d2140e9815c29a476b38",
+        "bytes": 17020
+      },
+      "data/dltC_preGPP_dir_ind_2metrics_4yrs_q95.csv": {
+        "sha256": "51502e7ee4f1d5393e6b8be068cfb0e27b6019fb59b00d92ae552f7c64a64634",
+        "bytes": 28818
+      },
+      "data/dltC_dir_ind_2metrics_4yrs_q953_split.csv": {
+        "sha256": "0354455eebc77309b6a2ddf128b54613f9d0ec420afa72c4b0f23ceb9031a1d8",
+        "bytes": 29565
+      }
+    }
+  },
+  "raw_annual_data": {
+    "rows": 1913,
+    "sites": 247,
+    "year_min": 1991,
+    "year_max": 2021,
+    "duplicate_site_years": 0,
+    "site_series_with_calendar_gaps": 0,
+    "nonfinite_counts": {
+      "GPP_Avg": 119,
+      "pred.y": 277,
+      "pdsi": 0,
+      "cwd": 0,
+      "AI": 0,
+      "LOCATION_LAT": 0,
+      "LOCATION_LONG": 0
+    },
+    "year_count_by_site": {
+      "1": 11,
+      "2": 15,
+      "3": 37,
+      "4": 21,
+      "5": 48,
+      "6": 12,
+      "7": 13,
+      "8": 8,
+      "9": 3,
+      "10": 7,
+      "11": 13,
+      "12": 6,
+      "13": 6,
+      "14": 9,
+      "15": 10,
+      "16": 6,
+      "17": 1,
+      "18": 4,
+      "19": 8,
+      "20": 1,
+      "21": 2,
+      "22": 4,
+      "27": 1,
+      "30": 1
+    },
+    "threshold_table_sites": 255,
+    "annual_sites_missing_threshold": 0
+  },
+  "analysis_unit": {
+    "annual": "site-year GPP",
+    "events": "metric-specific consecutive drought-year runs within a site",
+    "published_metric_events": 233,
+    "distinct_site_onset_years": 194,
+    "metric_overlap_note": "PDSI/CWD share 39 site-onset years; repeated events within sites and alternative definitions are not independent replicates."
+  },
+  "units": {
+    "GPP_Avg": "Interpret as annual GPP, g C m^-2 year^-1, following original Fig2 annual difference and integer-year TIMESTAMP; annual aggregation method is not documented in supplied Readme. Parent to cite article Methods.",
+    "pdsi": "dimensionless drought index",
+    "cwd": "native annual climate-water-deficit units not stated in supplied Readme; threshold comparison uses exactly source values.",
+    "AI": "aridity index in supplied table; source aridity classes retained without recalculation.",
+    "annual_difference": "g C m^-2 year^-1 under annual GPP interpretation",
+    "sum_of_annual_differences": "g C m^-2 for a specified, fully observed sequence of years; no integration across missing years."
+  },
+  "event_reconstruction": {
+    "PDSI": {
+      "definition": "annual pdsi < -3",
+      "provided_events": 131,
+      "provided_sites": 93,
+      "all_threshold_runs": 131,
+      "unmatched_provided_runs": [],
+      "additional_threshold_runs": [],
+      "boundary_mismatches": {
+        "start_year": 0,
+        "n_pre": 0,
+        "n_post": 0,
+        "event_calendar": 0,
+        "pre3_non_drought": 0
+      }
+    },
+    "CWD": {
+      "definition": "annual cwd > site cwd.qt from provided threshold table",
+      "provided_events": 102,
+      "provided_sites": 86,
+      "all_threshold_runs": 103,
+      "unmatched_provided_runs": [],
+      "additional_threshold_runs": [
+        {
+          "site": "US-UMd",
+          "idx_left": 1,
+          "idx_right": 1,
+          "record_years": 1
+        }
+      ],
+      "boundary_mismatches": {
+        "start_year": 0,
+        "n_pre": 0,
+        "n_post": 0,
+        "event_calendar": 0,
+        "pre3_non_drought": 0
+      }
+    }
+  },
+  "new_endpoint_support_definition": {
+    "primary_metric": "PDSI",
+    "sensitivity_metric": "CWD",
+    "baseline": "exactly 3 calendar-consecutive non-drought years immediately before onset, with finite GPP in all 3; same metric defines non-drought.",
+    "drought": "finite GPP in every year from source run onset through cessation; consecutive integer calendar years verified.",
+    "followup": "at most 4 years after drought cessation; no requirement for all 4 to enter cohort; record end, first missing GPP, and new same-metric drought are distinct stop states.",
+    "RF_predictions": "not required or used for eligibility or proposed common baseline endpoint.",
+    "no_relaxation": "No data-dependent change to pre3 rule, no selected outcome sign, no fitted differences."
+  },
+  "support": {
+    "PDSI": {
+      "all_published_events": {
+        "metric_events": 131,
+        "sites": 93,
+        "countries": {
+          "AR": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "AU": {
+            "metric_events": 6,
+            "sites": 3
+          },
+          "BE": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "BR": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "CA": {
+            "metric_events": 14,
+            "sites": 10
+          },
+          "CN": {
+            "metric_events": 5,
+            "sites": 5
+          },
+          "CZ": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "DE": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "DK": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FI": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FR": {
+            "metric_events": 4,
+            "sites": 2
+          },
+          "IT": {
+            "metric_events": 22,
+            "sites": 13
+          },
+          "NL": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "RU": {
+            "metric_events": 3,
+            "sites": 1
+          },
+          "US": {
+            "metric_events": 62,
+            "sites": 45
+          },
+          "ZM": {
+            "metric_events": 2,
+            "sites": 1
+          }
+        },
+        "regions": {
+          "Africa": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "Asia": {
+            "metric_events": 8,
+            "sites": 6
+          },
+          "Europe": {
+            "metric_events": 37,
+            "sites": 26
+          },
+          "North America": {
+            "metric_events": 76,
+            "sites": 55
+          },
+          "Oceania": {
+            "metric_events": 6,
+            "sites": 3
+          },
+          "South America": {
+            "metric_events": 2,
+            "sites": 2
+          }
+        },
+        "IGBP": {
+          "CSH": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "DBF": {
+            "metric_events": 22,
+            "sites": 16
+          },
+          "EBF": {
+            "metric_events": 11,
+            "sites": 7
+          },
+          "ENF": {
+            "metric_events": 34,
+            "sites": 26
+          },
+          "GRA": {
+            "metric_events": 22,
+            "sites": 18
+          },
+          "MF": {
+            "metric_events": 8,
+            "sites": 5
+          },
+          "OSH": {
+            "metric_events": 19,
+            "sites": 12
+          },
+          "SAV": {
+            "metric_events": 3,
+            "sites": 2
+          },
+          "WSA": {
+            "metric_events": 8,
+            "sites": 3
+          }
+        },
+        "aridity_class": {
+          "Arid": {
+            "metric_events": 14,
+            "sites": 10
+          },
+          "Dry sub-humid": {
+            "metric_events": 21,
+            "sites": 15
+          },
+          "Humid": {
+            "metric_events": 54,
+            "sites": 40
+          },
+          "Semi-arid": {
+            "metric_events": 42,
+            "sites": 28
+          }
+        }
+      },
+      "source_n_pre_distribution": {
+        "0": 23,
+        "1": 23,
+        "2": 15,
+        "3": 70
+      },
+      "source_n_post_less_than_4": 82,
+      "eligible_pre3_and_complete_drought_GPP": {
+        "metric_events": 61,
+        "sites": 46,
+        "countries": {
+          "AU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "CA": {
+            "metric_events": 8,
+            "sites": 6
+          },
+          "CZ": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "DE": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "FI": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FR": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "IT": {
+            "metric_events": 12,
+            "sites": 9
+          },
+          "US": {
+            "metric_events": 33,
+            "sites": 24
+          }
+        },
+        "regions": {
+          "Europe": {
+            "metric_events": 19,
+            "sites": 15
+          },
+          "North America": {
+            "metric_events": 41,
+            "sites": 30
+          },
+          "Oceania": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "IGBP": {
+          "CSH": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "DBF": {
+            "metric_events": 8,
+            "sites": 6
+          },
+          "EBF": {
+            "metric_events": 3,
+            "sites": 2
+          },
+          "ENF": {
+            "metric_events": 18,
+            "sites": 14
+          },
+          "GRA": {
+            "metric_events": 14,
+            "sites": 11
+          },
+          "MF": {
+            "metric_events": 3,
+            "sites": 3
+          },
+          "OSH": {
+            "metric_events": 5,
+            "sites": 4
+          },
+          "SAV": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "WSA": {
+            "metric_events": 6,
+            "sites": 3
+          }
+        },
+        "aridity_class": {
+          "Arid": {
+            "metric_events": 5,
+            "sites": 3
+          },
+          "Dry sub-humid": {
+            "metric_events": 8,
+            "sites": 8
+          },
+          "Humid": {
+            "metric_events": 23,
+            "sites": 19
+          },
+          "Semi-arid": {
+            "metric_events": 25,
+            "sites": 16
+          }
+        }
+      },
+      "first_post_year_GPP_observed": {
+        "metric_events": 36,
+        "sites": 26,
+        "countries": {
+          "AU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "CA": {
+            "metric_events": 7,
+            "sites": 6
+          },
+          "CZ": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "DE": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FI": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FR": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "IT": {
+            "metric_events": 9,
+            "sites": 6
+          },
+          "US": {
+            "metric_events": 14,
+            "sites": 9
+          }
+        },
+        "regions": {
+          "Europe": {
+            "metric_events": 14,
+            "sites": 10
+          },
+          "North America": {
+            "metric_events": 21,
+            "sites": 15
+          },
+          "Oceania": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "IGBP": {
+          "DBF": {
+            "metric_events": 5,
+            "sites": 3
+          },
+          "EBF": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "ENF": {
+            "metric_events": 15,
+            "sites": 12
+          },
+          "GRA": {
+            "metric_events": 5,
+            "sites": 3
+          },
+          "MF": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "OSH": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "SAV": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "WSA": {
+            "metric_events": 5,
+            "sites": 3
+          }
+        },
+        "aridity_class": {
+          "Arid": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "Dry sub-humid": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "Humid": {
+            "metric_events": 18,
+            "sites": 15
+          },
+          "Semi-arid": {
+            "metric_events": 14,
+            "sites": 7
+          }
+        }
+      },
+      "first_post_year_status": {
+        "t_plus_1_GPP_observed": 36,
+        "record_ends_at_drought_end": 21,
+        "t_plus_1_GPP_missing": 4
+      },
+      "complete_non_drought_followup_by_horizon": {
+        "1": {
+          "metric_events": 36,
+          "sites": 26,
+          "countries": {
+            "AU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "CA": {
+              "metric_events": 7,
+              "sites": 6
+            },
+            "CZ": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "DE": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FI": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FR": {
+              "metric_events": 2,
+              "sites": 1
+            },
+            "IT": {
+              "metric_events": 9,
+              "sites": 6
+            },
+            "US": {
+              "metric_events": 14,
+              "sites": 9
+            }
+          },
+          "regions": {
+            "Europe": {
+              "metric_events": 14,
+              "sites": 10
+            },
+            "North America": {
+              "metric_events": 21,
+              "sites": 15
+            },
+            "Oceania": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "IGBP": {
+            "DBF": {
+              "metric_events": 5,
+              "sites": 3
+            },
+            "EBF": {
+              "metric_events": 2,
+              "sites": 1
+            },
+            "ENF": {
+              "metric_events": 15,
+              "sites": 12
+            },
+            "GRA": {
+              "metric_events": 5,
+              "sites": 3
+            },
+            "MF": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "OSH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "SAV": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "WSA": {
+              "metric_events": 5,
+              "sites": 3
+            }
+          },
+          "aridity_class": {
+            "Arid": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "Dry sub-humid": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "Humid": {
+              "metric_events": 18,
+              "sites": 15
+            },
+            "Semi-arid": {
+              "metric_events": 14,
+              "sites": 7
+            }
+          }
+        },
+        "2": {
+          "metric_events": 31,
+          "sites": 24,
+          "countries": {
+            "AU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "CA": {
+              "metric_events": 5,
+              "sites": 5
+            },
+            "CZ": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "DE": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FI": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FR": {
+              "metric_events": 2,
+              "sites": 1
+            },
+            "IT": {
+              "metric_events": 7,
+              "sites": 5
+            },
+            "US": {
+              "metric_events": 13,
+              "sites": 9
+            }
+          },
+          "regions": {
+            "Europe": {
+              "metric_events": 12,
+              "sites": 9
+            },
+            "North America": {
+              "metric_events": 18,
+              "sites": 14
+            },
+            "Oceania": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "IGBP": {
+            "DBF": {
+              "metric_events": 5,
+              "sites": 3
+            },
+            "EBF": {
+              "metric_events": 2,
+              "sites": 1
+            },
+            "ENF": {
+              "metric_events": 13,
+              "sites": 11
+            },
+            "GRA": {
+              "metric_events": 4,
+              "sites": 3
+            },
+            "MF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "OSH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "SAV": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "WSA": {
+              "metric_events": 4,
+              "sites": 3
+            }
+          },
+          "aridity_class": {
+            "Arid": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "Dry sub-humid": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "Humid": {
+              "metric_events": 15,
+              "sites": 13
+            },
+            "Semi-arid": {
+              "metric_events": 12,
+              "sites": 7
+            }
+          }
+        },
+        "3": {
+          "metric_events": 26,
+          "sites": 22,
+          "countries": {
+            "AU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "CA": {
+              "metric_events": 5,
+              "sites": 5
+            },
+            "DE": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FI": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FR": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "IT": {
+              "metric_events": 5,
+              "sites": 4
+            },
+            "US": {
+              "metric_events": 12,
+              "sites": 9
+            }
+          },
+          "regions": {
+            "Europe": {
+              "metric_events": 8,
+              "sites": 7
+            },
+            "North America": {
+              "metric_events": 17,
+              "sites": 14
+            },
+            "Oceania": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "IGBP": {
+            "DBF": {
+              "metric_events": 4,
+              "sites": 3
+            },
+            "EBF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "ENF": {
+              "metric_events": 10,
+              "sites": 9
+            },
+            "GRA": {
+              "metric_events": 4,
+              "sites": 3
+            },
+            "MF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "OSH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "SAV": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "WSA": {
+              "metric_events": 4,
+              "sites": 3
+            }
+          },
+          "aridity_class": {
+            "Arid": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "Dry sub-humid": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "Humid": {
+              "metric_events": 12,
+              "sites": 11
+            },
+            "Semi-arid": {
+              "metric_events": 10,
+              "sites": 7
+            }
+          }
+        },
+        "4": {
+          "metric_events": 21,
+          "sites": 19,
+          "countries": {
+            "AU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "CA": {
+              "metric_events": 5,
+              "sites": 5
+            },
+            "DE": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FI": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "IT": {
+              "metric_events": 4,
+              "sites": 3
+            },
+            "US": {
+              "metric_events": 9,
+              "sites": 8
+            }
+          },
+          "regions": {
+            "Europe": {
+              "metric_events": 6,
+              "sites": 5
+            },
+            "North America": {
+              "metric_events": 14,
+              "sites": 13
+            },
+            "Oceania": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "IGBP": {
+            "DBF": {
+              "metric_events": 4,
+              "sites": 3
+            },
+            "ENF": {
+              "metric_events": 9,
+              "sites": 8
+            },
+            "GRA": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "MF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "OSH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "SAV": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "WSA": {
+              "metric_events": 3,
+              "sites": 3
+            }
+          },
+          "aridity_class": {
+            "Arid": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "Dry sub-humid": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "Humid": {
+              "metric_events": 10,
+              "sites": 9
+            },
+            "Semi-arid": {
+              "metric_events": 7,
+              "sites": 6
+            }
+          }
+        }
+      },
+      "full_4_year_complete": {
+        "metric_events": 21,
+        "sites": 19,
+        "countries": {
+          "AU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "CA": {
+            "metric_events": 5,
+            "sites": 5
+          },
+          "DE": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FI": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "IT": {
+            "metric_events": 4,
+            "sites": 3
+          },
+          "US": {
+            "metric_events": 9,
+            "sites": 8
+          }
+        },
+        "regions": {
+          "Europe": {
+            "metric_events": 6,
+            "sites": 5
+          },
+          "North America": {
+            "metric_events": 14,
+            "sites": 13
+          },
+          "Oceania": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "IGBP": {
+          "DBF": {
+            "metric_events": 4,
+            "sites": 3
+          },
+          "ENF": {
+            "metric_events": 9,
+            "sites": 8
+          },
+          "GRA": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "MF": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "OSH": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "SAV": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "WSA": {
+            "metric_events": 3,
+            "sites": 3
+          }
+        },
+        "aridity_class": {
+          "Arid": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "Dry sub-humid": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "Humid": {
+            "metric_events": 10,
+            "sites": 9
+          },
+          "Semi-arid": {
+            "metric_events": 7,
+            "sites": 6
+          }
+        }
+      },
+      "terminal_observation_states_by_horizon": {
+        "full_4_year_followup": 21,
+        "recurrent_drought@2": 3,
+        "record_end@3": 3,
+        "record_end@1": 21,
+        "recurrent_drought@4": 3,
+        "missing_GPP@1": 4,
+        "record_end@2": 2,
+        "recurrent_drought@3": 2,
+        "record_end@4": 2
+      }
+    },
+    "CWD": {
+      "all_published_events": {
+        "metric_events": 102,
+        "sites": 86,
+        "countries": {
+          "AT": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "AU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "BE": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "CA": {
+            "metric_events": 16,
+            "sites": 11
+          },
+          "CH": {
+            "metric_events": 3,
+            "sites": 3
+          },
+          "CN": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "FI": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "GF": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "GL": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "IT": {
+            "metric_events": 10,
+            "sites": 10
+          },
+          "NL": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "RU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "US": {
+            "metric_events": 58,
+            "sites": 48
+          },
+          "ZM": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "regions": {
+          "Africa": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "Asia": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "Europe": {
+            "metric_events": 19,
+            "sites": 19
+          },
+          "North America": {
+            "metric_events": 76,
+            "sites": 60
+          },
+          "Oceania": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "South America": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "IGBP": {
+          "CSH": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "DBF": {
+            "metric_events": 20,
+            "sites": 17
+          },
+          "EBF": {
+            "metric_events": 3,
+            "sites": 3
+          },
+          "ENF": {
+            "metric_events": 30,
+            "sites": 23
+          },
+          "GRA": {
+            "metric_events": 23,
+            "sites": 21
+          },
+          "MF": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "OSH": {
+            "metric_events": 14,
+            "sites": 12
+          },
+          "SAV": {
+            "metric_events": 3,
+            "sites": 2
+          },
+          "WSA": {
+            "metric_events": 3,
+            "sites": 2
+          }
+        },
+        "aridity_class": {
+          "Arid": {
+            "metric_events": 15,
+            "sites": 12
+          },
+          "Dry sub-humid": {
+            "metric_events": 11,
+            "sites": 10
+          },
+          "Humid": {
+            "metric_events": 51,
+            "sites": 43
+          },
+          "Semi-arid": {
+            "metric_events": 25,
+            "sites": 21
+          }
+        }
+      },
+      "source_n_pre_distribution": {
+        "0": 10,
+        "1": 15,
+        "2": 7,
+        "3": 70
+      },
+      "source_n_post_less_than_4": 43,
+      "eligible_pre3_and_complete_drought_GPP": {
+        "metric_events": 63,
+        "sites": 51,
+        "countries": {
+          "AU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "CA": {
+            "metric_events": 10,
+            "sites": 6
+          },
+          "CH": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FI": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "GF": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "GL": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "IT": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "NL": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "RU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "US": {
+            "metric_events": 40,
+            "sites": 33
+          }
+        },
+        "regions": {
+          "Europe": {
+            "metric_events": 9,
+            "sites": 9
+          },
+          "North America": {
+            "metric_events": 52,
+            "sites": 40
+          },
+          "Oceania": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "South America": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "IGBP": {
+          "CSH": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "DBF": {
+            "metric_events": 12,
+            "sites": 9
+          },
+          "EBF": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "ENF": {
+            "metric_events": 23,
+            "sites": 18
+          },
+          "GRA": {
+            "metric_events": 13,
+            "sites": 11
+          },
+          "MF": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "OSH": {
+            "metric_events": 5,
+            "sites": 5
+          },
+          "SAV": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "WSA": {
+            "metric_events": 3,
+            "sites": 2
+          }
+        },
+        "aridity_class": {
+          "Arid": {
+            "metric_events": 9,
+            "sites": 8
+          },
+          "Dry sub-humid": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "Humid": {
+            "metric_events": 35,
+            "sites": 28
+          },
+          "Semi-arid": {
+            "metric_events": 15,
+            "sites": 11
+          }
+        }
+      },
+      "first_post_year_GPP_observed": {
+        "metric_events": 50,
+        "sites": 40,
+        "countries": {
+          "AU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "CA": {
+            "metric_events": 9,
+            "sites": 5
+          },
+          "CH": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FI": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "GF": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "GL": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "IT": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "NL": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "RU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "US": {
+            "metric_events": 28,
+            "sites": 23
+          }
+        },
+        "regions": {
+          "Europe": {
+            "metric_events": 9,
+            "sites": 9
+          },
+          "North America": {
+            "metric_events": 39,
+            "sites": 29
+          },
+          "Oceania": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "South America": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "IGBP": {
+          "CSH": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "DBF": {
+            "metric_events": 12,
+            "sites": 9
+          },
+          "EBF": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "ENF": {
+            "metric_events": 20,
+            "sites": 15
+          },
+          "GRA": {
+            "metric_events": 9,
+            "sites": 8
+          },
+          "MF": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "OSH": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "SAV": {
+            "metric_events": 2,
+            "sites": 1
+          },
+          "WSA": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "aridity_class": {
+          "Arid": {
+            "metric_events": 5,
+            "sites": 4
+          },
+          "Dry sub-humid": {
+            "metric_events": 3,
+            "sites": 3
+          },
+          "Humid": {
+            "metric_events": 32,
+            "sites": 25
+          },
+          "Semi-arid": {
+            "metric_events": 10,
+            "sites": 8
+          }
+        }
+      },
+      "first_post_year_status": {
+        "t_plus_1_GPP_observed": 50,
+        "record_ends_at_drought_end": 12,
+        "t_plus_1_GPP_missing": 1
+      },
+      "complete_non_drought_followup_by_horizon": {
+        "1": {
+          "metric_events": 50,
+          "sites": 40,
+          "countries": {
+            "AU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "CA": {
+              "metric_events": 9,
+              "sites": 5
+            },
+            "CH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FI": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "GF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "GL": {
+              "metric_events": 2,
+              "sites": 1
+            },
+            "IT": {
+              "metric_events": 4,
+              "sites": 4
+            },
+            "NL": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "RU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "US": {
+              "metric_events": 28,
+              "sites": 23
+            }
+          },
+          "regions": {
+            "Europe": {
+              "metric_events": 9,
+              "sites": 9
+            },
+            "North America": {
+              "metric_events": 39,
+              "sites": 29
+            },
+            "Oceania": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "South America": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "IGBP": {
+            "CSH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "DBF": {
+              "metric_events": 12,
+              "sites": 9
+            },
+            "EBF": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "ENF": {
+              "metric_events": 20,
+              "sites": 15
+            },
+            "GRA": {
+              "metric_events": 9,
+              "sites": 8
+            },
+            "MF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "OSH": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "SAV": {
+              "metric_events": 2,
+              "sites": 1
+            },
+            "WSA": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "aridity_class": {
+            "Arid": {
+              "metric_events": 5,
+              "sites": 4
+            },
+            "Dry sub-humid": {
+              "metric_events": 3,
+              "sites": 3
+            },
+            "Humid": {
+              "metric_events": 32,
+              "sites": 25
+            },
+            "Semi-arid": {
+              "metric_events": 10,
+              "sites": 8
+            }
+          }
+        },
+        "2": {
+          "metric_events": 39,
+          "sites": 32,
+          "countries": {
+            "AU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "CA": {
+              "metric_events": 9,
+              "sites": 5
+            },
+            "CH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FI": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "GF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "GL": {
+              "metric_events": 2,
+              "sites": 1
+            },
+            "IT": {
+              "metric_events": 4,
+              "sites": 4
+            },
+            "NL": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "RU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "US": {
+              "metric_events": 17,
+              "sites": 15
+            }
+          },
+          "regions": {
+            "Europe": {
+              "metric_events": 9,
+              "sites": 9
+            },
+            "North America": {
+              "metric_events": 28,
+              "sites": 21
+            },
+            "Oceania": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "South America": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "IGBP": {
+            "CSH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "DBF": {
+              "metric_events": 11,
+              "sites": 8
+            },
+            "EBF": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "ENF": {
+              "metric_events": 17,
+              "sites": 14
+            },
+            "GRA": {
+              "metric_events": 5,
+              "sites": 4
+            },
+            "MF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "SAV": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "WSA": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "aridity_class": {
+            "Arid": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "Dry sub-humid": {
+              "metric_events": 3,
+              "sites": 3
+            },
+            "Humid": {
+              "metric_events": 30,
+              "sites": 23
+            },
+            "Semi-arid": {
+              "metric_events": 5,
+              "sites": 5
+            }
+          }
+        },
+        "3": {
+          "metric_events": 36,
+          "sites": 31,
+          "countries": {
+            "AU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "CA": {
+              "metric_events": 8,
+              "sites": 5
+            },
+            "CH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FI": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "GF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "GL": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "IT": {
+              "metric_events": 3,
+              "sites": 3
+            },
+            "NL": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "RU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "US": {
+              "metric_events": 17,
+              "sites": 15
+            }
+          },
+          "regions": {
+            "Europe": {
+              "metric_events": 8,
+              "sites": 8
+            },
+            "North America": {
+              "metric_events": 26,
+              "sites": 21
+            },
+            "Oceania": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "South America": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "IGBP": {
+            "CSH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "DBF": {
+              "metric_events": 10,
+              "sites": 7
+            },
+            "EBF": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "ENF": {
+              "metric_events": 16,
+              "sites": 14
+            },
+            "GRA": {
+              "metric_events": 4,
+              "sites": 4
+            },
+            "MF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "SAV": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "WSA": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "aridity_class": {
+            "Arid": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "Dry sub-humid": {
+              "metric_events": 3,
+              "sites": 3
+            },
+            "Humid": {
+              "metric_events": 27,
+              "sites": 22
+            },
+            "Semi-arid": {
+              "metric_events": 5,
+              "sites": 5
+            }
+          }
+        },
+        "4": {
+          "metric_events": 36,
+          "sites": 31,
+          "countries": {
+            "AU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "CA": {
+              "metric_events": 8,
+              "sites": 5
+            },
+            "CH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "FI": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "GF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "GL": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "IT": {
+              "metric_events": 3,
+              "sites": 3
+            },
+            "NL": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "RU": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "US": {
+              "metric_events": 17,
+              "sites": 15
+            }
+          },
+          "regions": {
+            "Europe": {
+              "metric_events": 8,
+              "sites": 8
+            },
+            "North America": {
+              "metric_events": 26,
+              "sites": 21
+            },
+            "Oceania": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "South America": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "IGBP": {
+            "CSH": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "DBF": {
+              "metric_events": 10,
+              "sites": 7
+            },
+            "EBF": {
+              "metric_events": 2,
+              "sites": 2
+            },
+            "ENF": {
+              "metric_events": 16,
+              "sites": 14
+            },
+            "GRA": {
+              "metric_events": 4,
+              "sites": 4
+            },
+            "MF": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "SAV": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "WSA": {
+              "metric_events": 1,
+              "sites": 1
+            }
+          },
+          "aridity_class": {
+            "Arid": {
+              "metric_events": 1,
+              "sites": 1
+            },
+            "Dry sub-humid": {
+              "metric_events": 3,
+              "sites": 3
+            },
+            "Humid": {
+              "metric_events": 27,
+              "sites": 22
+            },
+            "Semi-arid": {
+              "metric_events": 5,
+              "sites": 5
+            }
+          }
+        }
+      },
+      "full_4_year_complete": {
+        "metric_events": 36,
+        "sites": 31,
+        "countries": {
+          "AU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "CA": {
+            "metric_events": 8,
+            "sites": 5
+          },
+          "CH": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "FI": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "GF": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "GL": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "IT": {
+            "metric_events": 3,
+            "sites": 3
+          },
+          "NL": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "RU": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "US": {
+            "metric_events": 17,
+            "sites": 15
+          }
+        },
+        "regions": {
+          "Europe": {
+            "metric_events": 8,
+            "sites": 8
+          },
+          "North America": {
+            "metric_events": 26,
+            "sites": 21
+          },
+          "Oceania": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "South America": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "IGBP": {
+          "CSH": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "DBF": {
+            "metric_events": 10,
+            "sites": 7
+          },
+          "EBF": {
+            "metric_events": 2,
+            "sites": 2
+          },
+          "ENF": {
+            "metric_events": 16,
+            "sites": 14
+          },
+          "GRA": {
+            "metric_events": 4,
+            "sites": 4
+          },
+          "MF": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "SAV": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "WSA": {
+            "metric_events": 1,
+            "sites": 1
+          }
+        },
+        "aridity_class": {
+          "Arid": {
+            "metric_events": 1,
+            "sites": 1
+          },
+          "Dry sub-humid": {
+            "metric_events": 3,
+            "sites": 3
+          },
+          "Humid": {
+            "metric_events": 27,
+            "sites": 22
+          },
+          "Semi-arid": {
+            "metric_events": 5,
+            "sites": 5
+          }
+        }
+      },
+      "terminal_observation_states_by_horizon": {
+        "full_4_year_followup": 36,
+        "record_end@1": 12,
+        "record_end@3": 3,
+        "record_end@2": 11,
+        "missing_GPP@1": 1
+      }
+    }
+  },
+  "eligible_event_structure": [
+    {
+      "metric": "PDSI",
+      "site": "AU-How",
+      "country_code": "AU",
+      "region": "Oceania",
+      "IGBP": "WSA",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2009,
+      "drought_years": 3,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 7,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2010
+        },
+        {
+          "lag": 2,
+          "year": 2011
+        },
+        {
+          "lag": 3,
+          "year": 2012
+        },
+        {
+          "lag": 4,
+          "year": 2013
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "CA-Gro",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "MF",
+      "aridity_class": "Humid",
+      "start_year": 2010,
+      "end_year": 2010,
+      "drought_years": 1,
+      "pre_years": [
+        2007,
+        2008,
+        2009
+      ],
+      "idx_left_1based": 8,
+      "idx_right_1based": 8,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "recurrent_drought"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "CA-Oas",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2001,
+      "end_year": 2002,
+      "drought_years": 2,
+      "pre_years": [
+        1998,
+        1999,
+        2000
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 7,
+      "available_non_drought_post_years_in_source": 8,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2003
+        },
+        {
+          "lag": 2,
+          "year": 2004
+        },
+        {
+          "lag": 3,
+          "year": 2005
+        },
+        {
+          "lag": 4,
+          "year": 2006
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "CZ-BK1",
+      "country_code": "CZ",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 2,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 3,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "CZ-BK2",
+      "country_code": "CZ",
+      "region": "Europe",
+      "IGBP": "GRA",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "DE-Hai",
+      "country_code": "DE",
+      "region": "Europe",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "DE-Tha",
+      "country_code": "DE",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2004,
+      "end_year": 2004,
+      "drought_years": 1,
+      "pre_years": [
+        2001,
+        2002,
+        2003
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 10,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2005
+        },
+        {
+          "lag": 2,
+          "year": 2006
+        },
+        {
+          "lag": 3,
+          "year": 2007
+        },
+        {
+          "lag": 4,
+          "year": 2008
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "FI-Hyy",
+      "country_code": "FI",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2003,
+      "end_year": 2003,
+      "drought_years": 1,
+      "pre_years": [
+        2000,
+        2001,
+        2002
+      ],
+      "idx_left_1based": 8,
+      "idx_right_1based": 8,
+      "available_non_drought_post_years_in_source": 11,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2004
+        },
+        {
+          "lag": 2,
+          "year": 2005
+        },
+        {
+          "lag": 3,
+          "year": 2006
+        },
+        {
+          "lag": 4,
+          "year": 2007
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "FR-Pue",
+      "country_code": "FR",
+      "region": "Europe",
+      "IGBP": "EBF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2005,
+      "end_year": 2008,
+      "drought_years": 4,
+      "pre_years": [
+        2002,
+        2003,
+        2004
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 3,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2009
+        },
+        {
+          "lag": 2,
+          "year": 2010
+        },
+        {
+          "lag": 3,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 4,
+        "reason": "recurrent_drought"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "FR-Pue",
+      "country_code": "FR",
+      "region": "Europe",
+      "IGBP": "EBF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 2,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 3,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Col",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2000,
+      "end_year": 2000,
+      "drought_years": 1,
+      "pre_years": [
+        1997,
+        1998,
+        1999
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 6,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2001
+        },
+        {
+          "lag": 2,
+          "year": 2002
+        },
+        {
+          "lag": 3,
+          "year": 2003
+        },
+        {
+          "lag": 4,
+          "year": 2004
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Col",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 12,
+      "idx_right_1based": 12,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Col",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 17,
+      "idx_right_1based": 17,
+      "available_non_drought_post_years_in_source": 2,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 3,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Cpz",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "EBF",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2007,
+      "end_year": 2008,
+      "drought_years": 2,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 12,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "missing_GPP"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Lav",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 7,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-MBo",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-MBo",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 10,
+      "idx_right_1based": 10,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Ren",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2003,
+      "end_year": 2003,
+      "drought_years": 1,
+      "pre_years": [
+        2000,
+        2001,
+        2002
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2004
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "recurrent_drought"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Ro1",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "DBF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2007,
+      "end_year": 2008,
+      "drought_years": 2,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 8,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Ro2",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "DBF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2007,
+      "end_year": 2008,
+      "drought_years": 2,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 7,
+      "available_non_drought_post_years_in_source": 3,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "missing_GPP"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-SRo",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2009,
+      "drought_years": 3,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 2,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2010
+        },
+        {
+          "lag": 2,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 3,
+        "reason": "recurrent_drought"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "IT-Tor",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "GRA",
+      "aridity_class": "Humid",
+      "start_year": 2011,
+      "end_year": 2011,
+      "drought_years": 1,
+      "pre_years": [
+        2008,
+        2009,
+        2010
+      ],
+      "idx_left_1based": 4,
+      "idx_right_1based": 4,
+      "available_non_drought_post_years_in_source": 3,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2012
+        },
+        {
+          "lag": 2,
+          "year": 2013
+        },
+        {
+          "lag": 3,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 4,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Goo",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Humid",
+      "start_year": 2006,
+      "end_year": 2006,
+      "drought_years": 1,
+      "pre_years": [
+        2003,
+        2004,
+        2005
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Me6",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2020,
+      "end_year": 2021,
+      "drought_years": 2,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 12,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-NR1",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2002,
+      "end_year": 2002,
+      "drought_years": 1,
+      "pre_years": [
+        1999,
+        2000,
+        2001
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 9,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2003
+        },
+        {
+          "lag": 2,
+          "year": 2004
+        },
+        {
+          "lag": 3,
+          "year": 2005
+        },
+        {
+          "lag": 4,
+          "year": 2006
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-NR1",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 15,
+      "idx_right_1based": 15,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-PFa",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "MF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 7,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-SRG",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Syv",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "MF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 7,
+      "idx_right_1based": 7,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "missing_GPP"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Ton",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "WSA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2008,
+      "end_year": 2009,
+      "drought_years": 2,
+      "pre_years": [
+        2005,
+        2006,
+        2007
+      ],
+      "idx_left_1based": 8,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 3,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2010
+        },
+        {
+          "lag": 2,
+          "year": 2011
+        },
+        {
+          "lag": 3,
+          "year": 2012
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 4,
+        "reason": "recurrent_drought"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Ton",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "WSA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2013,
+      "end_year": 2015,
+      "drought_years": 3,
+      "pre_years": [
+        2010,
+        2011,
+        2012
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 15,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2016
+        },
+        {
+          "lag": 2,
+          "year": 2017
+        },
+        {
+          "lag": 3,
+          "year": 2018
+        },
+        {
+          "lag": 4,
+          "year": 2019
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Ton",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "WSA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 21,
+      "idx_right_1based": 21,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Var",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2008,
+      "end_year": 2009,
+      "drought_years": 2,
+      "pre_years": [
+        2005,
+        2006,
+        2007
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 10,
+      "available_non_drought_post_years_in_source": 3,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2010
+        },
+        {
+          "lag": 2,
+          "year": 2011
+        },
+        {
+          "lag": 3,
+          "year": 2012
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 4,
+        "reason": "recurrent_drought"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Var",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2013,
+      "end_year": 2015,
+      "drought_years": 3,
+      "pre_years": [
+        2010,
+        2011,
+        2012
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 16,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2016
+        },
+        {
+          "lag": 2,
+          "year": 2017
+        },
+        {
+          "lag": 3,
+          "year": 2018
+        },
+        {
+          "lag": 4,
+          "year": 2019
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Var",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 22,
+      "idx_right_1based": 22,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "CA-Ca1",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2003,
+      "end_year": 2003,
+      "drought_years": 1,
+      "pre_years": [
+        2000,
+        2001,
+        2002
+      ],
+      "idx_left_1based": 8,
+      "idx_right_1based": 8,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2004
+        },
+        {
+          "lag": 2,
+          "year": 2005
+        },
+        {
+          "lag": 3,
+          "year": 2006
+        },
+        {
+          "lag": 4,
+          "year": 2007
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "CA-Ca1",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2009,
+      "end_year": 2009,
+      "drought_years": 1,
+      "pre_years": [
+        2006,
+        2007,
+        2008
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "missing_GPP"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "CA-Ca2",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2003,
+      "end_year": 2003,
+      "drought_years": 1,
+      "pre_years": [
+        2000,
+        2001,
+        2002
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2004
+        },
+        {
+          "lag": 2,
+          "year": 2005
+        },
+        {
+          "lag": 3,
+          "year": 2006
+        },
+        {
+          "lag": 4,
+          "year": 2007
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "CA-Ca2",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2009,
+      "end_year": 2009,
+      "drought_years": 1,
+      "pre_years": [
+        2006,
+        2007,
+        2008
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2010
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "CA-Cbo",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 1999,
+      "end_year": 1999,
+      "drought_years": 1,
+      "pre_years": [
+        1996,
+        1997,
+        1998
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 21,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2000
+        },
+        {
+          "lag": 2,
+          "year": 2001
+        },
+        {
+          "lag": 3,
+          "year": 2002
+        },
+        {
+          "lag": 4,
+          "year": 2003
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "CA-LP1",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2010,
+      "end_year": 2010,
+      "drought_years": 1,
+      "pre_years": [
+        2007,
+        2008,
+        2009
+      ],
+      "idx_left_1based": 4,
+      "idx_right_1based": 4,
+      "available_non_drought_post_years_in_source": 10,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2011
+        },
+        {
+          "lag": 2,
+          "year": 2012
+        },
+        {
+          "lag": 3,
+          "year": 2013
+        },
+        {
+          "lag": 4,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-ICh",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 15,
+      "idx_right_1based": 15,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-ICt",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 15,
+      "idx_right_1based": 15,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Mpj",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "WSA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2011,
+      "end_year": 2013,
+      "drought_years": 3,
+      "pre_years": [
+        2008,
+        2009,
+        2010
+      ],
+      "idx_left_1based": 4,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2014
+        },
+        {
+          "lag": 2,
+          "year": 2015
+        },
+        {
+          "lag": 3,
+          "year": 2016
+        },
+        {
+          "lag": 4,
+          "year": 2017
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Mpj",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "WSA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2018,
+      "end_year": 2018,
+      "drought_years": 1,
+      "pre_years": [
+        2015,
+        2016,
+        2017
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2019
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "recurrent_drought"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-NC1",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2008,
+      "end_year": 2009,
+      "drought_years": 2,
+      "pre_years": [
+        2005,
+        2006,
+        2007
+      ],
+      "idx_left_1based": 4,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 3,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2010
+        },
+        {
+          "lag": 2,
+          "year": 2011
+        },
+        {
+          "lag": 3,
+          "year": 2012
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 4,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Rls",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "CSH",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 8,
+      "idx_right_1based": 8,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Rwe",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "CSH",
+      "aridity_class": "Semi-arid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Ses",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Arid",
+      "start_year": 2011,
+      "end_year": 2011,
+      "drought_years": 1,
+      "pre_years": [
+        2008,
+        2009,
+        2010
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 9,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2012
+        },
+        {
+          "lag": 2,
+          "year": 2013
+        },
+        {
+          "lag": 3,
+          "year": 2014
+        },
+        {
+          "lag": 4,
+          "year": 2015
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Ses",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 15,
+      "idx_right_1based": 15,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Vcm",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2011,
+      "end_year": 2012,
+      "drought_years": 2,
+      "pre_years": [
+        2008,
+        2009,
+        2010
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Vcp",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2011,
+      "end_year": 2013,
+      "drought_years": 3,
+      "pre_years": [
+        2008,
+        2009,
+        2010
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 7,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2014
+        },
+        {
+          "lag": 2,
+          "year": 2015
+        },
+        {
+          "lag": 3,
+          "year": 2016
+        },
+        {
+          "lag": 4,
+          "year": 2017
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Vcp",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2018,
+      "end_year": 2018,
+      "drought_years": 1,
+      "pre_years": [
+        2015,
+        2016,
+        2017
+      ],
+      "idx_left_1based": 12,
+      "idx_right_1based": 12,
+      "available_non_drought_post_years_in_source": 2,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2019
+        },
+        {
+          "lag": 2,
+          "year": 2020
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 3,
+        "reason": "recurrent_drought"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Wjs",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "SAV",
+      "aridity_class": "Arid",
+      "start_year": 2011,
+      "end_year": 2013,
+      "drought_years": 3,
+      "pre_years": [
+        2008,
+        2009,
+        2010
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 7,
+      "available_non_drought_post_years_in_source": 6,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2014
+        },
+        {
+          "lag": 2,
+          "year": 2015
+        },
+        {
+          "lag": 3,
+          "year": 2016
+        },
+        {
+          "lag": 4,
+          "year": 2017
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-Wjs",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "SAV",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2021,
+      "drought_years": 2,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 15,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-xCP",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2020,
+      "end_year": 2021,
+      "drought_years": 2,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-xDC",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-xKA",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-xKZ",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-xNG",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "PDSI",
+      "site": "US-xSR",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "AU-Tum",
+      "country_code": "AU",
+      "region": "Oceania",
+      "IGBP": "EBF",
+      "aridity_class": "Humid",
+      "start_year": 2006,
+      "end_year": 2006,
+      "drought_years": 1,
+      "pre_years": [
+        2003,
+        2004,
+        2005
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 8,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2007
+        },
+        {
+          "lag": 2,
+          "year": 2008
+        },
+        {
+          "lag": 3,
+          "year": 2009
+        },
+        {
+          "lag": 4,
+          "year": 2010
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-Oas",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2001,
+      "end_year": 2001,
+      "drought_years": 1,
+      "pre_years": [
+        1998,
+        1999,
+        2000
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 9,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2002
+        },
+        {
+          "lag": 2,
+          "year": 2003
+        },
+        {
+          "lag": 3,
+          "year": 2004
+        },
+        {
+          "lag": 4,
+          "year": 2005
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-TP1",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-TP1",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-TP2",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-TP3",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-TP3",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-TP4",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-TP4",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 2,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 3,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "CH-Dav",
+      "country_code": "CH",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2003,
+      "end_year": 2003,
+      "drought_years": 1,
+      "pre_years": [
+        2000,
+        2001,
+        2002
+      ],
+      "idx_left_1based": 7,
+      "idx_right_1based": 7,
+      "available_non_drought_post_years_in_source": 11,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2004
+        },
+        {
+          "lag": 2,
+          "year": 2005
+        },
+        {
+          "lag": 3,
+          "year": 2006
+        },
+        {
+          "lag": 4,
+          "year": 2007
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "FI-Hyy",
+      "country_code": "FI",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2006,
+      "end_year": 2006,
+      "drought_years": 1,
+      "pre_years": [
+        2003,
+        2004,
+        2005
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 8,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2007
+        },
+        {
+          "lag": 2,
+          "year": 2008
+        },
+        {
+          "lag": 3,
+          "year": 2009
+        },
+        {
+          "lag": 4,
+          "year": 2010
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "FI-Sod",
+      "country_code": "FI",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2006,
+      "end_year": 2006,
+      "drought_years": 1,
+      "pre_years": [
+        2003,
+        2004,
+        2005
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 8,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2007
+        },
+        {
+          "lag": 2,
+          "year": 2008
+        },
+        {
+          "lag": 3,
+          "year": 2009
+        },
+        {
+          "lag": 4,
+          "year": 2010
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "GF-Guy",
+      "country_code": "GF",
+      "region": "South America",
+      "IGBP": "EBF",
+      "aridity_class": "Humid",
+      "start_year": 2008,
+      "end_year": 2008,
+      "drought_years": 1,
+      "pre_years": [
+        2005,
+        2006,
+        2007
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 6,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2009
+        },
+        {
+          "lag": 2,
+          "year": 2010
+        },
+        {
+          "lag": 3,
+          "year": 2011
+        },
+        {
+          "lag": 4,
+          "year": 2012
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "GL-ZaH",
+      "country_code": "GL",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Humid",
+      "start_year": 2005,
+      "end_year": 2005,
+      "drought_years": 1,
+      "pre_years": [
+        2002,
+        2003,
+        2004
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 6,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2006
+        },
+        {
+          "lag": 2,
+          "year": 2007
+        },
+        {
+          "lag": 3,
+          "year": 2008
+        },
+        {
+          "lag": 4,
+          "year": 2009
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "GL-ZaH",
+      "country_code": "GL",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 2,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 3,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "IT-Col",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 17,
+      "idx_right_1based": 17,
+      "available_non_drought_post_years_in_source": 2,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 3,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "IT-Noe",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "CSH",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 4,
+      "idx_right_1based": 4,
+      "available_non_drought_post_years_in_source": 7,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "IT-Ren",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2003,
+      "end_year": 2003,
+      "drought_years": 1,
+      "pre_years": [
+        2000,
+        2001,
+        2002
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 10,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2004
+        },
+        {
+          "lag": 2,
+          "year": 2005
+        },
+        {
+          "lag": 3,
+          "year": 2006
+        },
+        {
+          "lag": 4,
+          "year": 2007
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "IT-SRo",
+      "country_code": "IT",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2003,
+      "end_year": 2003,
+      "drought_years": 1,
+      "pre_years": [
+        2000,
+        2001,
+        2002
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 9,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2004
+        },
+        {
+          "lag": 2,
+          "year": 2005
+        },
+        {
+          "lag": 3,
+          "year": 2006
+        },
+        {
+          "lag": 4,
+          "year": 2007
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "NL-Loo",
+      "country_code": "NL",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2003,
+      "end_year": 2003,
+      "drought_years": 1,
+      "pre_years": [
+        2000,
+        2001,
+        2002
+      ],
+      "idx_left_1based": 8,
+      "idx_right_1based": 8,
+      "available_non_drought_post_years_in_source": 11,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2004
+        },
+        {
+          "lag": 2,
+          "year": 2005
+        },
+        {
+          "lag": 3,
+          "year": 2006
+        },
+        {
+          "lag": 4,
+          "year": 2007
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "RU-Fyo",
+      "country_code": "RU",
+      "region": "Europe",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2002,
+      "end_year": 2002,
+      "drought_years": 1,
+      "pre_years": [
+        1999,
+        2000,
+        2001
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 12,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2003
+        },
+        {
+          "lag": 2,
+          "year": 2004
+        },
+        {
+          "lag": 3,
+          "year": 2005
+        },
+        {
+          "lag": 4,
+          "year": 2006
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Goo",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Humid",
+      "start_year": 2005,
+      "end_year": 2005,
+      "drought_years": 1,
+      "pre_years": [
+        2002,
+        2003,
+        2004
+      ],
+      "idx_left_1based": 4,
+      "idx_right_1based": 4,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2006
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Ha1",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2010,
+      "end_year": 2010,
+      "drought_years": 1,
+      "pre_years": [
+        2007,
+        2008,
+        2009
+      ],
+      "idx_left_1based": 20,
+      "idx_right_1based": 20,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2011
+        },
+        {
+          "lag": 2,
+          "year": 2012
+        },
+        {
+          "lag": 3,
+          "year": 2013
+        },
+        {
+          "lag": 4,
+          "year": 2014
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Ha1",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2016,
+      "end_year": 2016,
+      "drought_years": 1,
+      "pre_years": [
+        2013,
+        2014,
+        2015
+      ],
+      "idx_left_1based": 26,
+      "idx_right_1based": 26,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2017
+        },
+        {
+          "lag": 2,
+          "year": 2018
+        },
+        {
+          "lag": 3,
+          "year": 2019
+        },
+        {
+          "lag": 4,
+          "year": 2020
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Me2",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2015,
+      "end_year": 2015,
+      "drought_years": 1,
+      "pre_years": [
+        2012,
+        2013,
+        2014
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2016
+        },
+        {
+          "lag": 2,
+          "year": 2017
+        },
+        {
+          "lag": 3,
+          "year": 2018
+        },
+        {
+          "lag": 4,
+          "year": 2019
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Me6",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2015,
+      "end_year": 2015,
+      "drought_years": 1,
+      "pre_years": [
+        2012,
+        2013,
+        2014
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2016
+        },
+        {
+          "lag": 2,
+          "year": 2017
+        },
+        {
+          "lag": 3,
+          "year": 2018
+        },
+        {
+          "lag": 4,
+          "year": 2019
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Me6",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-MMS",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 13,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-NR1",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 15,
+      "idx_right_1based": 15,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Oho",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-PFa",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "MF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 7,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-SRG",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Syv",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "MF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 7,
+      "idx_right_1based": 7,
+      "available_non_drought_post_years_in_source": 14,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "missing_GPP"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Ton",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "WSA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2014,
+      "end_year": 2014,
+      "drought_years": 1,
+      "pre_years": [
+        2011,
+        2012,
+        2013
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 6,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2015
+        },
+        {
+          "lag": 2,
+          "year": 2016
+        },
+        {
+          "lag": 3,
+          "year": 2017
+        },
+        {
+          "lag": 4,
+          "year": 2018
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Ton",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "WSA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 21,
+      "idx_right_1based": 21,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-UMB",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 8,
+      "idx_right_1based": 8,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-UMB",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 9,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Var",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2014,
+      "end_year": 2014,
+      "drought_years": 1,
+      "pre_years": [
+        2011,
+        2012,
+        2013
+      ],
+      "idx_left_1based": 15,
+      "idx_right_1based": 15,
+      "available_non_drought_post_years_in_source": 6,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2015
+        },
+        {
+          "lag": 2,
+          "year": 2016
+        },
+        {
+          "lag": 3,
+          "year": 2017
+        },
+        {
+          "lag": 4,
+          "year": 2018
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Var",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 22,
+      "idx_right_1based": 22,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Whs",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Wkg",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 17,
+      "idx_right_1based": 17,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-Cbo",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2007,
+      "end_year": 2007,
+      "drought_years": 1,
+      "pre_years": [
+        2004,
+        2005,
+        2006
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 4,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2008
+        },
+        {
+          "lag": 2,
+          "year": 2009
+        },
+        {
+          "lag": 3,
+          "year": 2010
+        },
+        {
+          "lag": 4,
+          "year": 2011
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "CA-Cbo",
+      "country_code": "CA",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 19,
+      "idx_right_1based": 19,
+      "available_non_drought_post_years_in_source": 8,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Bar",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2016,
+      "end_year": 2016,
+      "drought_years": 1,
+      "pre_years": [
+        2013,
+        2014,
+        2015
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 5,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2017
+        },
+        {
+          "lag": 2,
+          "year": 2018
+        },
+        {
+          "lag": 3,
+          "year": 2019
+        },
+        {
+          "lag": 4,
+          "year": 2020
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Ho2",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Humid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 22,
+      "idx_right_1based": 22,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Jo1",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Jo2",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 11,
+      "idx_right_1based": 11,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-KFS",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 7,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Kon",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 7,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-MOz",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "DBF",
+      "aridity_class": "Humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 9,
+      "idx_right_1based": 9,
+      "available_non_drought_post_years_in_source": 7,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2013
+        },
+        {
+          "lag": 2,
+          "year": 2014
+        },
+        {
+          "lag": 3,
+          "year": 2015
+        },
+        {
+          "lag": 4,
+          "year": 2016
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Mpj",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "WSA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 13,
+      "idx_right_1based": 13,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Ses",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Sne",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Vcm",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Dry sub-humid",
+      "start_year": 2012,
+      "end_year": 2012,
+      "drought_years": 1,
+      "pre_years": [
+        2009,
+        2010,
+        2011
+      ],
+      "idx_left_1based": 6,
+      "idx_right_1based": 6,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Vcp",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2011,
+      "end_year": 2011,
+      "drought_years": 1,
+      "pre_years": [
+        2008,
+        2009,
+        2010
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 8,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2012
+        },
+        {
+          "lag": 2,
+          "year": 2013
+        },
+        {
+          "lag": 3,
+          "year": 2014
+        },
+        {
+          "lag": 4,
+          "year": 2015
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Vcp",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Wjs",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "SAV",
+      "aridity_class": "Arid",
+      "start_year": 2011,
+      "end_year": 2011,
+      "drought_years": 1,
+      "pre_years": [
+        2008,
+        2009,
+        2010
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 8,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2012
+        },
+        {
+          "lag": 2,
+          "year": 2013
+        },
+        {
+          "lag": 3,
+          "year": 2014
+        },
+        {
+          "lag": 4,
+          "year": 2015
+        }
+      ],
+      "administrative_or_recurrence_stop": null,
+      "full_4_year_followup": true
+    },
+    {
+      "metric": "CWD",
+      "site": "US-Wjs",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "SAV",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 14,
+      "idx_right_1based": 14,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-xCP",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-xDC",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-xNG",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "GRA",
+      "aridity_class": "Semi-arid",
+      "start_year": 2021,
+      "end_year": 2021,
+      "drought_years": 1,
+      "pre_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "idx_left_1based": 5,
+      "idx_right_1based": 5,
+      "available_non_drought_post_years_in_source": 0,
+      "observed_uninterrupted_post": [],
+      "administrative_or_recurrence_stop": {
+        "lag": 1,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-xRM",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "ENF",
+      "aridity_class": "Semi-arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 4,
+      "idx_right_1based": 4,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    },
+    {
+      "metric": "CWD",
+      "site": "US-xSR",
+      "country_code": "US",
+      "region": "North America",
+      "IGBP": "OSH",
+      "aridity_class": "Arid",
+      "start_year": 2020,
+      "end_year": 2020,
+      "drought_years": 1,
+      "pre_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "idx_left_1based": 4,
+      "idx_right_1based": 4,
+      "available_non_drought_post_years_in_source": 1,
+      "observed_uninterrupted_post": [
+        {
+          "lag": 1,
+          "year": 2021
+        }
+      ],
+      "administrative_or_recurrence_stop": {
+        "lag": 2,
+        "reason": "record_end"
+      },
+      "full_4_year_followup": false
+    }
+  ],
+  "archived_arithmetic_validation": {
+    "pre_baseline": {
+      "gpp.pre": {
+        "finite_entries_checked": 180,
+        "max_absolute_error": 3.637978807091713e-12,
+        "mismatches_above_1e-6": 0,
+        "missingness_mismatches": 0
+      },
+      "direct": {
+        "finite_entries_checked": 176,
+        "max_absolute_error": 6.821210263296962e-13,
+        "mismatches_above_1e-6": 0,
+        "missingness_mismatches": 0
+      },
+      "indirect": {
+        "finite_entries_checked": 124,
+        "max_absolute_error": 3.183231456205249e-12,
+        "mismatches_above_1e-6": 0,
+        "missingness_mismatches": 0
+      }
+    },
+    "RF_mixed_baseline": {
+      "gpp.pre": {
+        "finite_entries_checked": 180,
+        "max_absolute_error": 3.637978807091713e-12,
+        "mismatches_above_1e-6": 0,
+        "missingness_mismatches": 0
+      },
+      "direct": {
+        "finite_entries_checked": 176,
+        "max_absolute_error": 6.821210263296962e-13,
+        "mismatches_above_1e-6": 0,
+        "missingness_mismatches": 0
+      },
+      "indirect": {
+        "finite_entries_checked": 153,
+        "max_absolute_error": 4.774847184307873e-12,
+        "mismatches_above_1e-6": 0,
+        "missingness_mismatches": 0
+      }
+    }
+  },
+  "reference_definition": {
+    "pre_direct": "mean(observed GPP in drought run) - mean(observed pre GPP), source skips missing values in averages.",
+    "pre_indirect": "mean(observed GPP in up to 4 following non-drought years) - same pre mean, source skips missing values.",
+    "RF_direct": "same pre-baseline direct as above",
+    "RF_indirect": "mean(observed GPP - RF pred.y) in up to 4 following non-drought years",
+    "mixing_prohibited": "Do not add pre-baseline direct and RF indirect. Direct/indirect exports are means, not duration-weighted cumulative losses.",
+    "proposed_common_reference": "For each eligible event use B=mean(GPP over pre3). Keep annual delta_y=GPP_y-B for drought and post years. Define current-level attainment and cumulative deficit clearing separately; annual sums only over observed contiguous years. Event classification is not performed in this audit."
+  },
+  "code_limitations": [
+    "Public R loads precomputed event CSVs; event extraction, index creation and pre/post window construction are not implemented in the supplied R. Reconstruction was checked against annual CSVs.",
+    "Original bootstrapping resamples numeric outcome vectors after dropping IDs; does not establish site-cluster or spatially representative global inference.",
+    "RF training/test tables omit site/year IDs, so split independence cannot be audited from those two tables. New endpoint avoids refitting RF.",
+    "Annual timing resolves years, not subannual drought onset/cessation. No missing-year interpolation.",
+    "Global network source is 247 sites; eligible primary sample is geographically restricted and is not a global population estimate."
+  ],
+  "new_statistical_fits": 0,
+  "new_bootstrap_runs": 0,
+  "new_outcome_group_comparisons": 0
+}

@@ -1,0 +1,58 @@
+{
+  "recorded_date": "2026-12-06",
+  "date_timezone": "Asia/Tokyo",
+  "doi": "10.5061/dryad.5mkkwh7g4",
+  "version_id": 333693,
+  "fixed_expected_files_receipt": "results/kunzi_root_depth_source_20261206.json",
+  "status": "blocked_raw_data",
+  "analysis_performed": false,
+  "verified_measurement_files": 0,
+  "files": {},
+  "attempts": [
+    {
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.5mkkwh7g4",
+      "status": 200,
+      "bytes": 52336,
+      "method": "ordinary urllib GET",
+      "finding": "Public landing page and embedded README accessible; measurement files not embedded"
+    },
+    {
+      "url": "https://datadryad.org/api/v2/versions/333693/files",
+      "status": 200,
+      "bytes": 2700,
+      "method": "ordinary urllib GET",
+      "finding": "File metadata accessible"
+    },
+    {
+      "url": "https://datadryad.org/downloads/file_stream/3708093",
+      "status": 403,
+      "method": "ordinary urllib GET",
+      "finding": "Biomass file inaccessible; same file link also unavailable via web retrieval"
+    },
+    {
+      "url": "https://datadryad.org/downloads/zip_assembly_info/333693",
+      "status": 403,
+      "method": "ordinary urllib GET",
+      "advertised_in": "Official landing-page full-dataset-download JavaScript",
+      "finding": "Publicly advertised full archive route also inaccessible"
+    },
+    {
+      "url": "https://datadryad.org/data_file/preview_check/3708093.js?resource_id=333693",
+      "status": 422,
+      "method": "ordinary urllib GET",
+      "advertised_in": "Official landing-page data-load attribute",
+      "finding": "No preview data acquired; no further alternate-path attempts"
+    }
+  ],
+  "public_mirror_search": "Publisher and author institutional copies point to Dryad; no independently verified raw-data mirror found in bounded search",
+  "saved_file_search": "Exact dataset identifier, author name and biomass filename searches returned no matching source; this is not proof that an unindexed or differently named copy is absent",
+  "specification": "docs/KUNZI_HARVEST_BALANCE_PROTOCOL_20261206.md",
+  "important_design_corrections": [
+    "79-day treatment has no biomass measurements",
+    "Three independent irrigation plots per measured biomass treatment; species and habitats are nested observations",
+    "h4 is next-summer harvested yield and its regrowth interval partly precedes drought termination in the longer treatments",
+    "Four-harvest sum is not complete ecosystem NPP or two-year carbon balance",
+    "Source-author cohort is 32 species identified by available SLA; root depth is compiled, not measured uptake"
+  ],
+  "next_required_input": "Official dataset ZIP doi_10_5061_dryad_5mkkwh7g4__v20241210.zip or all four original files matching the previously fixed byte counts and SHA256"
+}

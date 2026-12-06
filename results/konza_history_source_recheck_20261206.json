@@ -1,0 +1,86 @@
+{
+  "captured_at_utc": "2026-12-06T11:29:08.266709+00:00",
+  "doi": "10.6073/pasta/97b5d9a9babaeb989bd08deb52239108",
+  "package_id": "knb-lter-knz.128.6",
+  "status": "blocked_data_entities",
+  "analysis_performed": false,
+  "attempts": [
+    {
+      "url": "https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-knz.128.6",
+      "status": 200,
+      "bytes": 16621,
+      "finding": "Generic portal homepage, no source-specific metadata returned despite supplied package ID"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.6073/pasta/97b5d9a9babaeb989bd08deb52239108",
+      "status": 200,
+      "bytes": 6781,
+      "finding": "Confirms citation and exact package revision only"
+    },
+    {
+      "url": "https://pasta.lternet.edu/package/metadata/eml/knb-lter-knz/128/6",
+      "status": 403,
+      "finding": "Exact package metadata unavailable to unauthenticated ordinary request"
+    },
+    {
+      "url": "https://portal.edirepository.org/nis/mapbrowse?scope=knb-lter-knz&identifier=128&revision=6",
+      "status": 200,
+      "bytes": 16621,
+      "finding": "Portal advertised scope/identifier format also returns generic homepage"
+    },
+    {
+      "url": "https://zenodo.org/api/records/22899112",
+      "status": null,
+      "error": "Read timed out after requested 25-second socket timeout",
+      "finding": "Officially cited supplementary traits/mycorrhiza dataset; no file contents acquired"
+    },
+    {
+      "url": "https://cn.dataone.org/cn/v2/resolve/https%3A%2F%2Fpasta.lternet.edu%2Fpackage%2Fmetadata%2Feml%2Fknb-lter-knz%2F128%2F6",
+      "status": 503,
+      "finding": "Official DataONE public resolve request could not provide public replica locations"
+    }
+  ],
+  "primary_links": {
+    "konza_catalog": "https://lter.konza.ksu.edu/data/data-catalog.html",
+    "catalog_embedded_frontend": "https://knzlter.github.io/ezCatalog/public/demo.html",
+    "source_article": "https://onlinelibrary.wiley.com/doi/10.1111/1365-2745.70469"
+  },
+  "notes": [
+    "Official catalog JavaScript expects an API access key for PASTA search; no embedded application key used or stored.",
+    "Data tables or metadata content not acquired; no treatment mapping inferred from literature inconsistencies.",
+    "Current exact PASTA host is pasta.lternet.edu, supported by official EDI documentation. Prior guessed pasta.edirepository.org DNS failure is not evidence of source inaccessibility."
+  ],
+  "local_evidence": {
+    "landing.html": {
+      "bytes": 16621,
+      "sha256": "732ba6e07f5364645393fb7eeec02da61792bf61eded617a9b48aeac3c9174a3"
+    },
+    "datacite.json": {
+      "bytes": 6781,
+      "sha256": "b84156fec8c6b8b51c29444ab3442723e922db56211f523419f78d04fc7be16f"
+    },
+    "scope_landing.html": {
+      "bytes": 16621,
+      "sha256": "732ba6e07f5364645393fb7eeec02da61792bf61eded617a9b48aeac3c9174a3"
+    },
+    "catalog.html": {
+      "bytes": 42833,
+      "sha256": "4f2f21508fc509299df06298e0e6d7b629dacce9cba761257f6552cecab83172"
+    },
+    "catalog_demo.html": {
+      "bytes": 5664,
+      "sha256": "bc46d42adfd1b0d7749b3f8f13a2719d6457ccba2dad3a5a7133d1797569256d"
+    }
+  },
+  "portal_pages_identical": true,
+  "design_gate": {
+    "status": "unresolved",
+    "source_article_2026": "Four blocks, eight 4x4m plots/block, 32 plots reported",
+    "konza_methods_manual_2025": "Four large6x26m shelters, ten2x2m plots/shelter reported",
+    "manual_url": "https://lter.konza.ksu.edu/publications/files/MM.pdf#page=178",
+    "action": "Do not infer history/shelter/plot mapping or independent experimental replicate counts until exact source metadata and assignment information are obtained",
+    "manual_scope_caution": "Although the complete manual is dated November 2025, the CEE01 entry lists data termination in 2013; it corroborates original layout, not absence of later retained-subset or layout changes.",
+    "slette_2023_source": "https://doi.org/10.1111/oik.08899",
+    "historical_assignment": "First drought at whole-shelter scale; second drought on contiguous half-shelters, per Slette et al. CEE design and treatments."
+  }
+}

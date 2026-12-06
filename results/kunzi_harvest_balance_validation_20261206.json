@@ -1,0 +1,63 @@
+{
+  "recorded_at_utc": "2026-12-06T11:33:56.678841+00:00",
+  "status": "implementation_verified_source_blocked",
+  "empirical_analysis_performed": false,
+  "empirical_analyses_executed": 0,
+  "source_csv_parse_executed": false,
+  "unit_test_count": 6,
+  "unit_test_returncode": 0,
+  "unit_test_output": "test_area_equal_habitat_weight_and_row_shuffle (test_kunzi_harvest_balance.HarvestBalanceTests.test_area_equal_habitat_weight_and_row_shuffle) ... ok\ntest_bootstrap_keeps_habitat_harvest_vector_and_shared_control (test_kunzi_harvest_balance.HarvestBalanceTests.test_bootstrap_keeps_habitat_harvest_vector_and_shared_control) ... ok\ntest_nonempty_output_is_untouched_before_source_verification (test_kunzi_harvest_balance.HarvestBalanceTests.test_nonempty_output_is_untouched_before_source_verification) ... ok\ntest_ratio_gate_is_strict_positive_and_95_percent (test_kunzi_harvest_balance.HarvestBalanceTests.test_ratio_gate_is_strict_positive_and_95_percent) ... ok\ntest_signed_budget_preserves_loss_and_negative_surplus (test_kunzi_harvest_balance.HarvestBalanceTests.test_signed_budget_preserves_loss_and_negative_surplus) ... ok\ntest_source_gate_stops_before_parser_for_missing_and_changed_files (test_kunzi_harvest_balance.HarvestBalanceTests.test_source_gate_stops_before_parser_for_missing_and_changed_files) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.027s\n\nOK",
+  "missing_source_run_returncode": 2,
+  "missing_source_receipt": {
+    "analysis": "kunzi_observed_harvest_balance_v1",
+    "protocol": "docs/KUNZI_HARVEST_BALANCE_PROTOCOL_20261206.md",
+    "created_utc": "2026-12-06T11:33:56.629235+00:00",
+    "analysis_performed": false,
+    "empirical_analyses_executed": 0,
+    "status": "blocked_source",
+    "inputs": {
+      "Abundance_data.csv": {
+        "expected_bytes": 96732,
+        "expected_sha256": "77d07969f48651768326b5f16ec0c2232974b7b5cc192dfd09b0859af4c363f5",
+        "status": "unavailable",
+        "error": "[Errno 2] No such file or directory: 'build/kunzi_source/Abundance_data.csv'"
+      },
+      "Biomass_data.csv": {
+        "expected_bytes": 58661,
+        "expected_sha256": "cc2efe49133e2fcf343238943eef4a38edaa126cac96f497eb0d22c0be8bba9c",
+        "status": "unavailable",
+        "error": "[Errno 2] No such file or directory: 'build/kunzi_source/Biomass_data.csv'"
+      },
+      "Species_traits_data.csv": {
+        "expected_bytes": 2900,
+        "expected_sha256": "7c207b729f2476694a3f961bbf56cd151ed42df6af9e6928d3c53d196eccaf39",
+        "status": "unavailable",
+        "error": "[Errno 2] No such file or directory: 'build/kunzi_source/Species_traits_data.csv'"
+      },
+      "README.md": {
+        "expected_bytes": 8813,
+        "expected_sha256": "ab1db5004f1f110323f63999a7e379424ccce3723a56feb45e2fc3079218ee7b",
+        "status": "unavailable",
+        "error": "[Errno 2] No such file or directory: 'build/kunzi_source/README.md'"
+      }
+    },
+    "artifacts": [],
+    "software": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3"
+    },
+    "reason": "All four original byte counts and SHA256 values must match before CSV parsing."
+  },
+  "files": {
+    "scripts/analyze_kunzi_harvest_balance.py": {
+      "sha256": "ace36cc630c5fc9efd71b28140c71cc56788a7f6214f65466e6a9680f5707c94",
+      "bytes": 21581
+    },
+    "tests/test_kunzi_harvest_balance.py": {
+      "sha256": "fb069367d989b8390e8996d2e13520811226509baa398be0ee502c2eb94f4683",
+      "bytes": 5553
+    }
+  },
+  "scope": "Tests use small artificial fixtures only. Actual source parsing and end-to-end ecological estimation remain unverified until all four pinned original files are available."
+}

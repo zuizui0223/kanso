@@ -1,0 +1,116 @@
+{
+  "run_id": 47631027521,
+  "job_id": 146023361832,
+  "artifact_id": 15980300160,
+  "head_sha": "d690bbfb4f934dda1b89f1162323bd64aa6e27e9",
+  "doi": "10.5061/dryad.5mkkwh7g4",
+  "title": "Data from: Rooting depth and specific leaf area modify the impact of experimental drought duration on temperate grassland species",
+  "version": null,
+  "metadata": {
+    "Abundance_data.csv": {
+      "path": "Abundance_data.csv",
+      "size": 96732,
+      "digest": "77d07969f48651768326b5f16ec0c2232974b7b5cc192dfd09b0859af4c363f5",
+      "digestType": "sha-256"
+    },
+    "Biomass_data.csv": {
+      "path": "Biomass_data.csv",
+      "size": 58661,
+      "digest": "cc2efe49133e2fcf343238943eef4a38edaa126cac96f497eb0d22c0be8bba9c",
+      "digestType": "sha-256"
+    },
+    "README.md": {
+      "path": "README.md",
+      "size": 8813,
+      "digest": "ab1db5004f1f110323f63999a7e379424ccce3723a56feb45e2fc3079218ee7b",
+      "digestType": "sha-256"
+    },
+    "Species_traits_data.csv": {
+      "path": "Species_traits_data.csv",
+      "size": 2900,
+      "digest": "7c207b729f2476694a3f961bbf56cd151ed42df6af9e6928d3c53d196eccaf39",
+      "digestType": "sha-256"
+    }
+  },
+  "files": {},
+  "status": "blocked_or_incomplete",
+  "attempts": [
+    {
+      "tag": "dataset",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.5mkkwh7g4",
+      "status": 200,
+      "bytes": 7314,
+      "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.5mkkwh7g4"
+    },
+    {
+      "tag": "versions",
+      "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.5mkkwh7g4/versions",
+      "status": 200,
+      "bytes": 7285,
+      "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.5mkkwh7g4/versions"
+    },
+    {
+      "tag": "files",
+      "url": "https://datadryad.org/api/v2/versions/333693/files",
+      "status": 200,
+      "bytes": 2700,
+      "final_url": "https://datadryad.org/api/v2/versions/333693/files"
+    },
+    {
+      "tag": "file:Abundance_data.csv",
+      "url": "https://datadryad.org/api/v2/files/3708092/download",
+      "status": 401,
+      "bytes": 56,
+      "final_url": "https://datadryad.org/api/v2/files/3708092/download"
+    },
+    {
+      "tag": "file:Abundance_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3708092",
+      "status": 403,
+      "bytes": 118,
+      "final_url": "https://datadryad.org/downloads/file_stream/3708092"
+    },
+    {
+      "tag": "file:Biomass_data.csv",
+      "url": "https://datadryad.org/api/v2/files/3708093/download",
+      "status": 401,
+      "bytes": 56,
+      "final_url": "https://datadryad.org/api/v2/files/3708093/download"
+    },
+    {
+      "tag": "file:Biomass_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3708093",
+      "status": 403,
+      "bytes": 118,
+      "final_url": "https://datadryad.org/downloads/file_stream/3708093"
+    },
+    {
+      "tag": "file:README.md",
+      "url": "https://datadryad.org/api/v2/files/3708108/download",
+      "status": 401,
+      "bytes": 56,
+      "final_url": "https://datadryad.org/api/v2/files/3708108/download"
+    },
+    {
+      "tag": "file:README.md",
+      "url": "https://datadryad.org/downloads/file_stream/3708108",
+      "status": 403,
+      "bytes": 118,
+      "final_url": "https://datadryad.org/downloads/file_stream/3708108"
+    },
+    {
+      "tag": "file:Species_traits_data.csv",
+      "url": "https://datadryad.org/api/v2/files/3708091/download",
+      "status": 401,
+      "bytes": 56,
+      "final_url": "https://datadryad.org/api/v2/files/3708091/download"
+    },
+    {
+      "tag": "file:Species_traits_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3708091",
+      "status": 403,
+      "bytes": 118,
+      "final_url": "https://datadryad.org/downloads/file_stream/3708091"
+    }
+  ]
+}

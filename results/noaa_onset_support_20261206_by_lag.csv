@@ -1,0 +1,16 @@
+target,lag,events,chronologies,unique_coordinate_pairs,countries,climate_cells,blocks5,initial_drought_ongoing_events,new_drought_by_lag_events
+climate_onsets,1,9410,1995,1693,38,455,214,850,0
+climate_onsets,2,9264,1995,1693,38,455,214,99,1041
+climate_onsets,3,9093,1995,1693,38,455,214,14,1853
+climate_onsets,4,8903,1995,1693,38,455,214,0,2597
+climate_onsets,5,8703,1992,1690,38,454,214,0,2971
+onset_RWI_available,1,9410,1995,1693,38,455,214,850,0
+onset_RWI_available,2,9264,1995,1693,38,455,214,99,1041
+onset_RWI_available,3,9093,1995,1693,38,455,214,14,1853
+onset_RWI_available,4,8903,1995,1693,38,455,214,0,2597
+onset_RWI_available,5,8703,1992,1690,38,454,214,0,2971
+onset_and_pre3_RWI_climate_complete,1,9366,1993,1692,38,455,214,849,0
+onset_and_pre3_RWI_climate_complete,2,9220,1992,1691,38,455,214,99,1030
+onset_and_pre3_RWI_climate_complete,3,9053,1990,1689,38,455,214,14,1836
+onset_and_pre3_RWI_climate_complete,4,8863,1990,1689,38,455,214,0,2578
+onset_and_pre3_RWI_climate_complete,5,8664,1987,1686,38,454,214,0,2952

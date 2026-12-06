@@ -1,0 +1,925 @@
+{
+  "schema": "kanso.noaa_onset_support.v1",
+  "status": "availability_and_drought_timing_only",
+  "source_zip": "/workspace/scratch/a1110735b745/kanso_work/build/macro_readonly/284b/284b_noaa_macro_drought_sources_20261203.zip",
+  "source_zip_sha256": "62f4d1f05590a8cd5ae7b1e3b6eafe61b6893ec84ccdd24ac0b66380fdf74713",
+  "original_executed_code_sha256": "dc318cee48efef8b70690428f5d9a6565ed5cf81faad547970fab11deaba2cf1",
+  "executed_original_function": "load only",
+  "disabled_original_functions": [
+    "events",
+    "weighted_fit",
+    "panel",
+    "main"
+  ],
+  "support_script_sha256": "6201b58c5721dd5e7f913c7bd90a004d07d180bf4903186079677352a1c0a3da",
+  "original_parser": {
+    "chronologies": 2285,
+    "parse_exclusions": 0,
+    "northern_candidates": 1995,
+    "climate_eligible": 1995
+  },
+  "new_target": {
+    "season": "May-August total precipitation",
+    "climate_reference": [
+      1940,
+      2000
+    ],
+    "focal_onset_years": [
+      1943,
+      1998
+    ],
+    "geography": "30 <= latitude < 90 degrees north",
+    "drought": "GPCC seasonal precipitation <= within-cell 1940-2000 10th percentile; exact original np.nanquantile default",
+    "onset": "dry focal year with observed non-dry immediately preceding year",
+    "climate_support": ">=55 complete reference seasons and nonzero standard deviation; all constituent months required",
+    "removed_old_contrast_gates": [
+      "t+1/t+2 must be non-dry",
+      "each chronology must have both prior-history groups",
+      "six-year response window must be complete at entry",
+      "quiet-year reference must have >=10 years"
+    ],
+    "quiet_reference_note": "The old quiet-reference support flag is retained as metadata; no reference outcome is calculated.",
+    "pre3_note": "An optional availability target, not a fixed biological reference: all pre3 RWI/climate observed. These 3 years may include drought to retain antecedent-history variation.",
+    "lag_origin": "drought onset; lag1 can still be within the initial multi-year drought",
+    "recurrence": "a new dry run after at least one non-dry year; tracked but not excluded from availability",
+    "no_outcome_selection": "No RWI sign, deficit, recovery, coefficient or group effect is computed."
+  },
+  "targets": {
+    "climate_onsets": {
+      "entry": {
+        "events": 11541,
+        "chronologies": 1995,
+        "unique_coordinate_pairs": 1693,
+        "countries": 38,
+        "climate_cells": 455,
+        "blocks5": 214
+      },
+      "by_lag": {
+        "1": {
+          "endpoint_observed": {
+            "events": 9436,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9410,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 850,
+          "new_drought_by_lag_events": 0,
+          "fixed_period_end_events": 0,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 23,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1072,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1937,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6378,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "2": {
+          "endpoint_observed": {
+            "events": 9305,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9264,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 99,
+          "new_drought_by_lag_events": 1041,
+          "fixed_period_end_events": 0,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 20,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1054,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1898,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6292,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "3": {
+          "endpoint_observed": {
+            "events": 9138,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9093,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 14,
+          "new_drought_by_lag_events": 1853,
+          "fixed_period_end_events": 147,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 20,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1036,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1869,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6168,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "4": {
+          "endpoint_observed": {
+            "events": 8976,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 8903,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 0,
+          "new_drought_by_lag_events": 2597,
+          "fixed_period_end_events": 283,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 19,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1009,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1787,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6088,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "5": {
+          "endpoint_observed": {
+            "events": 8777,
+            "chronologies": 1992,
+            "unique_coordinate_pairs": 1690,
+            "countries": 38,
+            "climate_cells": 454,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 8703,
+            "chronologies": 1992,
+            "unique_coordinate_pairs": 1690,
+            "countries": 38,
+            "climate_cells": 454,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 0,
+          "new_drought_by_lag_events": 2971,
+          "fixed_period_end_events": 400,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 18,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 992,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1741,
+              "chronologies": 434,
+              "unique_coordinate_pairs": 371,
+              "countries": 25,
+              "climate_cells": 109,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 5952,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        }
+      }
+    },
+    "onset_RWI_available": {
+      "entry": {
+        "events": 9527,
+        "chronologies": 1995,
+        "unique_coordinate_pairs": 1693,
+        "countries": 38,
+        "climate_cells": 455,
+        "blocks5": 214
+      },
+      "by_lag": {
+        "1": {
+          "endpoint_observed": {
+            "events": 9410,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9410,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 850,
+          "new_drought_by_lag_events": 0,
+          "fixed_period_end_events": 0,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 23,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1072,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1937,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6378,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "2": {
+          "endpoint_observed": {
+            "events": 9279,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9264,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 99,
+          "new_drought_by_lag_events": 1041,
+          "fixed_period_end_events": 0,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 20,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1054,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1898,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6292,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "3": {
+          "endpoint_observed": {
+            "events": 9116,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9093,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 14,
+          "new_drought_by_lag_events": 1853,
+          "fixed_period_end_events": 10,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 20,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1036,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1869,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6168,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "4": {
+          "endpoint_observed": {
+            "events": 8950,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 8903,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 0,
+          "new_drought_by_lag_events": 2597,
+          "fixed_period_end_events": 37,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 19,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1009,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1787,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6088,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "5": {
+          "endpoint_observed": {
+            "events": 8754,
+            "chronologies": 1992,
+            "unique_coordinate_pairs": 1690,
+            "countries": 38,
+            "climate_cells": 454,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 8703,
+            "chronologies": 1992,
+            "unique_coordinate_pairs": 1690,
+            "countries": 38,
+            "climate_cells": 454,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 0,
+          "new_drought_by_lag_events": 2971,
+          "fixed_period_end_events": 56,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 18,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 992,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1741,
+              "chronologies": 434,
+              "unique_coordinate_pairs": 371,
+              "countries": 25,
+              "climate_cells": 109,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 5952,
+              "chronologies": 1347,
+              "unique_coordinate_pairs": 1149,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        }
+      }
+    },
+    "onset_and_pre3_RWI_climate_complete": {
+      "entry": {
+        "events": 9483,
+        "chronologies": 1995,
+        "unique_coordinate_pairs": 1693,
+        "countries": 38,
+        "climate_cells": 455,
+        "blocks5": 214
+      },
+      "by_lag": {
+        "1": {
+          "endpoint_observed": {
+            "events": 9366,
+            "chronologies": 1993,
+            "unique_coordinate_pairs": 1692,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9366,
+            "chronologies": 1993,
+            "unique_coordinate_pairs": 1692,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 849,
+          "new_drought_by_lag_events": 0,
+          "fixed_period_end_events": 0,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 23,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1072,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1937,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6334,
+              "chronologies": 1345,
+              "unique_coordinate_pairs": 1148,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "2": {
+          "endpoint_observed": {
+            "events": 9235,
+            "chronologies": 1994,
+            "unique_coordinate_pairs": 1692,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9220,
+            "chronologies": 1992,
+            "unique_coordinate_pairs": 1691,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 99,
+          "new_drought_by_lag_events": 1030,
+          "fixed_period_end_events": 0,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 20,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1054,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1898,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6248,
+              "chronologies": 1344,
+              "unique_coordinate_pairs": 1147,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "3": {
+          "endpoint_observed": {
+            "events": 9076,
+            "chronologies": 1992,
+            "unique_coordinate_pairs": 1690,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 9053,
+            "chronologies": 1990,
+            "unique_coordinate_pairs": 1689,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 14,
+          "new_drought_by_lag_events": 1836,
+          "fixed_period_end_events": 10,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 20,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1036,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1869,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6128,
+              "chronologies": 1342,
+              "unique_coordinate_pairs": 1145,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "4": {
+          "endpoint_observed": {
+            "events": 8906,
+            "chronologies": 1995,
+            "unique_coordinate_pairs": 1693,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 8863,
+            "chronologies": 1990,
+            "unique_coordinate_pairs": 1689,
+            "countries": 38,
+            "climate_cells": 455,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 0,
+          "new_drought_by_lag_events": 2578,
+          "fixed_period_end_events": 37,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 19,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 1009,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1787,
+              "chronologies": 437,
+              "unique_coordinate_pairs": 374,
+              "countries": 25,
+              "climate_cells": 110,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 6048,
+              "chronologies": 1342,
+              "unique_coordinate_pairs": 1145,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        },
+        "5": {
+          "endpoint_observed": {
+            "events": 8711,
+            "chronologies": 1992,
+            "unique_coordinate_pairs": 1690,
+            "countries": 38,
+            "climate_cells": 454,
+            "blocks5": 214
+          },
+          "continuous_annual_path": {
+            "events": 8664,
+            "chronologies": 1987,
+            "unique_coordinate_pairs": 1686,
+            "countries": 38,
+            "climate_cells": 454,
+            "blocks5": 214
+          },
+          "continuing_initial_drought_events": 0,
+          "new_drought_by_lag_events": 2952,
+          "fixed_period_end_events": 56,
+          "regions_continuous_path": {
+            "africa": {
+              "events": 18,
+              "chronologies": 7,
+              "unique_coordinate_pairs": 7,
+              "countries": 1,
+              "climate_cells": 5,
+              "blocks5": 4
+            },
+            "asia": {
+              "events": 992,
+              "chronologies": 204,
+              "unique_coordinate_pairs": 163,
+              "countries": 9,
+              "climate_cells": 117,
+              "blocks5": 76
+            },
+            "europe": {
+              "events": 1741,
+              "chronologies": 434,
+              "unique_coordinate_pairs": 371,
+              "countries": 25,
+              "climate_cells": 109,
+              "blocks5": 48
+            },
+            "northamerica": {
+              "events": 5913,
+              "chronologies": 1342,
+              "unique_coordinate_pairs": 1145,
+              "countries": 3,
+              "climate_cells": 226,
+              "blocks5": 91
+            }
+          }
+        }
+      }
+    }
+  },
+  "units": {
+    "RWI": "dimensionless standardized annual chronology index; not carbon, biomass or relative percentage growth",
+    "precipitation": "seasonal total mm"
+  },
+  "limitations": [
+    "Global archive with a northern analysis target, not globally representative forests",
+    "Chronology-level records, not counts of independent trees; unique coordinate pairs also do not certify independent field sites",
+    "Within-site repeated events and shared climate cells",
+    "Original standardization can affect low-frequency persistence",
+    "Fixed 2000 endpoint right-censors later onsets",
+    "This is a newly defined observational target, not re-testing closed moderator hypotheses"
+  ],
+  "statistical_fits": 0,
+  "bootstrap_runs": 0,
+  "outcome_effects": 0
+}

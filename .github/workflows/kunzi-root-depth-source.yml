@@ -1,0 +1,26 @@
+name: Künzi independent root depth drought duration source
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/capture_kunzi_rooting_depth.py
+      - .github/workflows/kunzi-root-depth-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests pandas
+      - run: python scripts/capture_kunzi_rooting_depth.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kunzi-root-depth-source
+          path: build/kunzi_source/
+          retention-days: 30

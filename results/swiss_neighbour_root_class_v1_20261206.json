@@ -1,0 +1,1416 @@
+{
+  "run_id": 47630793338,
+  "job_id": 146022638498,
+  "artifact_id": 15979452361,
+  "head_sha": "3381db91aa4447e2afbea271bf3b709b074d2468",
+  "source_artifact": 15955563119,
+  "schema": "kanso.swiss_neighbour_root_class.v1",
+  "source_item": "e5016f6d-4da8-418a-9107-e9ef3c31d78e",
+  "root_classes": {
+    "Lp": "shallow",
+    "Tr": "shallow",
+    "Ci": "deep",
+    "Tp": "deep"
+  },
+  "N_classes": {
+    "Lp": "nonlegume",
+    "Ci": "nonlegume",
+    "Tr": "legume",
+    "Tp": "legume"
+  },
+  "support": {
+    "Taenikon 2011": {
+      "Bi Ci-Tp": [
+        1,
+        2,
+        3
+      ],
+      "Bi Ci-Tr": [
+        1,
+        2,
+        3
+      ],
+      "Bi Lp-Ci": [
+        1,
+        2,
+        3
+      ],
+      "Bi Lp-Tp": [
+        1,
+        2,
+        3
+      ],
+      "Bi Lp-Tr": [
+        1,
+        2,
+        3
+      ],
+      "Bi Tr-Tp": [
+        1,
+        2,
+        3
+      ],
+      "Equal": [
+        1,
+        2,
+        3
+      ],
+      "Mono Ci": [
+        1,
+        2,
+        3
+      ],
+      "Mono Lp": [
+        1,
+        2,
+        3
+      ],
+      "Mono Tp": [
+        1,
+        2,
+        3
+      ],
+      "Mono Tr": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Zuerich 2012": {
+      "Bi Ci-Tp": [
+        9,
+        24
+      ],
+      "Bi Ci-Tr": [
+        16,
+        28
+      ],
+      "Bi Lp-Ci": [
+        6,
+        30
+      ],
+      "Bi Lp-Tp": [
+        5,
+        35
+      ],
+      "Bi Lp-Tr": [
+        3,
+        27
+      ],
+      "Bi Tr-Tp": [
+        1,
+        31
+      ],
+      "Equal": [
+        14,
+        20,
+        29
+      ],
+      "Mono Ci": [
+        10,
+        18,
+        33
+      ],
+      "Mono Lp": [
+        2,
+        11,
+        25
+      ],
+      "Mono Tp": [
+        7,
+        23,
+        32
+      ],
+      "Mono Tr": [
+        13,
+        17,
+        21
+      ]
+    },
+    "Zuerich 2013": {
+      "Bi Ci-Tp": [
+        9,
+        24
+      ],
+      "Bi Ci-Tr": [
+        16,
+        28
+      ],
+      "Bi Lp-Ci": [
+        6,
+        30
+      ],
+      "Bi Lp-Tp": [
+        5,
+        35
+      ],
+      "Bi Lp-Tr": [
+        3,
+        27
+      ],
+      "Bi Tr-Tp": [
+        1,
+        31
+      ],
+      "Equal": [
+        14,
+        20,
+        29
+      ],
+      "Mono Ci": [
+        10,
+        18,
+        33
+      ],
+      "Mono Lp": [
+        2,
+        11,
+        25
+      ],
+      "Mono Tp": [
+        7,
+        23,
+        32
+      ],
+      "Mono Tr": [
+        13,
+        17,
+        21
+      ]
+    }
+  },
+  "point_reproduction_max_error": 0,
+  "point_checks": 72,
+  "pool": {
+    "cross_root": {
+      "status": "estimated",
+      "effects": {
+        "actual_net": {
+          "estimate": 336.3641884369539,
+          "lo": -92.93193238040277,
+          "hi": 792.1624186047877,
+          "valid_draws": 5000
+        },
+        "context": {
+          "estimate": 300.7019125116733,
+          "lo": -120.48854290212303,
+          "hi": 764.4338258367934,
+          "valid_draws": 5000
+        },
+        "scaled_net": {
+          "estimate": 0.04556632317563027,
+          "lo": 0.003842404584069541,
+          "hi": 0.09125809302884118,
+          "valid_draws": 5000
+        },
+        "scaled_context": {
+          "estimate": 0.04005212830878975,
+          "lo": -0.001433219028858005,
+          "hi": 0.08821514623162734,
+          "valid_draws": 5000
+        }
+      }
+    },
+    "cross_N": {
+      "status": "estimated",
+      "effects": {
+        "actual_net": {
+          "estimate": 196.36208853336933,
+          "lo": -143.73873979549103,
+          "hi": 548.2015772479608,
+          "valid_draws": 5000
+        },
+        "context": {
+          "estimate": 290.43996074343164,
+          "lo": -51.80816989315094,
+          "hi": 631.3882451733182,
+          "valid_draws": 5000
+        },
+        "scaled_net": {
+          "estimate": 0.025155254966513683,
+          "lo": -0.008730499498652308,
+          "hi": 0.059585014267365226,
+          "valid_draws": 5000
+        },
+        "scaled_context": {
+          "estimate": 0.03962277457572821,
+          "lo": 0.0035555878327504743,
+          "hi": 0.07295456458938329,
+          "valid_draws": 5000
+        }
+      }
+    }
+  },
+  "site_year": {
+    "Taenikon 2011": {
+      "cross_root": {
+        "status": "estimated",
+        "effects": {
+          "actual_net": {
+            "estimate": 143.66858662237001,
+            "lo": -618.4964856831705,
+            "hi": 981.4776776680858,
+            "valid_draws": 5000
+          },
+          "context": {
+            "estimate": 95.74142733479943,
+            "lo": -680.6073625141261,
+            "hi": 971.4311899172856,
+            "valid_draws": 5000
+          },
+          "scaled_net": {
+            "estimate": 0.008480421044254692,
+            "lo": -0.06827541104854379,
+            "hi": 0.09311884961233341,
+            "valid_draws": 5000
+          },
+          "scaled_context": {
+            "estimate": 0.0023871447541529978,
+            "lo": -0.07435201929661658,
+            "hi": 0.08954023249062391,
+            "valid_draws": 5000
+          }
+        }
+      },
+      "cross_N": {
+        "status": "estimated",
+        "effects": {
+          "actual_net": {
+            "estimate": 469.9671925841676,
+            "lo": -164.02474442828117,
+            "hi": 1111.5925438476363,
+            "valid_draws": 5000
+          },
+          "context": {
+            "estimate": 591.4877743946516,
+            "lo": -52.614174370325365,
+            "hi": 1232.867261855105,
+            "valid_draws": 5000
+          },
+          "scaled_net": {
+            "estimate": 0.0614234141811943,
+            "lo": 0.0015186324373972447,
+            "hi": 0.12342792890157256,
+            "valid_draws": 5000
+          },
+          "scaled_context": {
+            "estimate": 0.0751804911065946,
+            "lo": 0.014803780414819875,
+            "hi": 0.13661791347305968,
+            "valid_draws": 5000
+          }
+        }
+      }
+    },
+    "Zuerich 2012": {
+      "cross_root": {
+        "status": "estimated",
+        "effects": {
+          "actual_net": {
+            "estimate": 406.7765692887602,
+            "lo": 58.04013997621922,
+            "hi": 755.5129986013008,
+            "valid_draws": 5000
+          },
+          "context": {
+            "estimate": 428.18376297044733,
+            "lo": 89.14965509727308,
+            "hi": 763.0447874114064,
+            "valid_draws": 5000
+          },
+          "scaled_net": {
+            "estimate": 0.05183467815881429,
+            "lo": 0.021037835316193288,
+            "hi": 0.08305588078810566,
+            "valid_draws": 5000
+          },
+          "scaled_context": {
+            "estimate": 0.055305965407616564,
+            "lo": 0.024734356750907505,
+            "hi": 0.08696707432691986,
+            "valid_draws": 5000
+          }
+        }
+      },
+      "cross_N": {
+        "status": "estimated",
+        "effects": {
+          "actual_net": {
+            "estimate": 33.26377703598956,
+            "lo": -330.8368514696331,
+            "hi": 397.34935390746745,
+            "valid_draws": 5000
+          },
+          "context": {
+            "estimate": 67.17644034902378,
+            "lo": -282.5741466825423,
+            "hi": 419.055117887165,
+            "valid_draws": 5000
+          },
+          "scaled_net": {
+            "estimate": 0.006552393733694543,
+            "lo": -0.03174636603725707,
+            "hi": 0.04484351713100074,
+            "valid_draws": 5000
+          },
+          "scaled_context": {
+            "estimate": 0.011511020938756193,
+            "lo": -0.02656374720415932,
+            "hi": 0.05037874402511215,
+            "valid_draws": 5000
+          }
+        }
+      }
+    },
+    "Zuerich 2013": {
+      "cross_root": {
+        "status": "estimated",
+        "effects": {
+          "actual_net": {
+            "estimate": 651.3430112143154,
+            "lo": 172.59740340061575,
+            "hi": 1134.1655275213927,
+            "valid_draws": 5000
+          },
+          "context": {
+            "estimate": 583.1410324066471,
+            "lo": 176.53141796565282,
+            "hi": 1015.4875000926259,
+            "valid_draws": 5000
+          },
+          "scaled_net": {
+            "estimate": 0.11346977245519742,
+            "lo": 0.0524689171952518,
+            "hi": 0.18796787963077216,
+            "valid_draws": 5000
+          },
+          "scaled_context": {
+            "estimate": 0.10012825831923644,
+            "lo": 0.04274597361690762,
+            "hi": 0.19060601849967446,
+            "valid_draws": 5000
+          }
+        }
+      },
+      "cross_N": {
+        "status": "estimated",
+        "effects": {
+          "actual_net": {
+            "estimate": -187.74980807084745,
+            "lo": -497.9557403670387,
+            "hi": 129.59346169830533,
+            "valid_draws": 5000
+          },
+          "context": {
+            "estimate": -88.39214616460055,
+            "lo": -436.67642930797626,
+            "hi": 248.52220732317858,
+            "valid_draws": 5000
+          },
+          "scaled_net": {
+            "estimate": -0.028778202230028423,
+            "lo": -0.0843817130169217,
+            "hi": 0.019899075189354236,
+            "valid_draws": 5000
+          },
+          "scaled_context": {
+            "estimate": -0.0033809048490325636,
+            "lo": -0.08008077157739657,
+            "hi": 0.0453531487538561,
+            "valid_draws": 5000
+          }
+        }
+      }
+    }
+  },
+  "association": {
+    "0_realized_partner": {
+      "all": {
+        "status": "estimated",
+        "r": -0.2044571582481177,
+        "slope": -0.15112094390772668,
+        "directions": 36
+      },
+      "site_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": 0.0006733571072572499,
+          "slope": 0.0007476064881271386,
+          "directions": 12
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.22363593871206122,
+          "slope": -0.18376953791018014,
+          "directions": 12
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.6107946481242688,
+          "slope": -0.23181412409110164,
+          "directions": 12
+        }
+      },
+      "omit_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": -0.4961572319441088,
+          "slope": -0.22606555530482497,
+          "directions": 24
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.20270415631499372,
+          "slope": -0.14827749187513387,
+          "directions": 24
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.033259730012977703,
+          "slope": -0.03526018710925628,
+          "directions": 24
+        }
+      },
+      "omit_species": {
+        "Lp": {
+          "status": "estimated",
+          "r": 0.02144887386457158,
+          "slope": 0.015659772728410622,
+          "directions": 27
+        },
+        "Ci": {
+          "status": "estimated",
+          "r": -0.5040283264817093,
+          "slope": -0.3817885512578204,
+          "directions": 27
+        },
+        "Tr": {
+          "status": "estimated",
+          "r": -0.17762221903962133,
+          "slope": -0.13023962700721917,
+          "directions": 27
+        },
+        "Tp": {
+          "status": "estimated",
+          "r": -0.2199114853655333,
+          "slope": -0.16279484076937079,
+          "directions": 27
+        }
+      }
+    },
+    "0_mono_partner": {
+      "all": {
+        "status": "estimated",
+        "r": 0.25066097777611956,
+        "slope": 0.22884325279675785,
+        "directions": 36
+      },
+      "site_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": 0.4257447515663962,
+          "slope": 0.38053790740205923,
+          "directions": 12
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.1442292605450009,
+          "slope": -0.41232197300071294,
+          "directions": 12
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.38004002338592213,
+          "slope": -0.29702706754014147,
+          "directions": 12
+        }
+      },
+      "omit_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": -0.309374669373123,
+          "slope": -0.302267989740437,
+          "directions": 24
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": 0.2702496292458918,
+          "slope": 0.2353843217481501,
+          "directions": 24
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": 0.3918461288970809,
+          "slope": 0.3703759687245897,
+          "directions": 24
+        }
+      },
+      "omit_species": {
+        "Lp": {
+          "status": "estimated",
+          "r": 0.3653625104444353,
+          "slope": 0.31557117111612243,
+          "directions": 27
+        },
+        "Ci": {
+          "status": "estimated",
+          "r": -0.02039333693157405,
+          "slope": -0.017105104889209643,
+          "directions": 27
+        },
+        "Tr": {
+          "status": "estimated",
+          "r": 0.48309638128038446,
+          "slope": 0.4582332011356858,
+          "directions": 27
+        },
+        "Tp": {
+          "status": "estimated",
+          "r": 0.1402212845471462,
+          "slope": 0.13849429045207817,
+          "directions": 27
+        }
+      }
+    },
+    "1_realized_partner": {
+      "all": {
+        "status": "estimated",
+        "r": -0.44739285334522094,
+        "slope": -0.3905077912163293,
+        "directions": 36
+      },
+      "site_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": -0.14638902398639422,
+          "slope": -0.10734007726954116,
+          "directions": 12
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.2753845277252492,
+          "slope": -0.247183625114013,
+          "directions": 12
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.7657337120804505,
+          "slope": -0.7786657613644963,
+          "directions": 12
+        }
+      },
+      "omit_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": -0.684207620713387,
+          "slope": -0.6815835591572866,
+          "directions": 24
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.4649723719196552,
+          "slope": -0.404695487188126,
+          "directions": 24
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.1689279851217284,
+          "slope": -0.12844074540847852,
+          "directions": 24
+        }
+      },
+      "omit_species": {
+        "Lp": {
+          "status": "estimated",
+          "r": -0.4614264141042511,
+          "slope": -0.41547447716771746,
+          "directions": 27
+        },
+        "Ci": {
+          "status": "estimated",
+          "r": -0.4370939894586016,
+          "slope": -0.3658418478092074,
+          "directions": 27
+        },
+        "Tr": {
+          "status": "estimated",
+          "r": -0.44881793916255763,
+          "slope": -0.31387699443051464,
+          "directions": 27
+        },
+        "Tp": {
+          "status": "estimated",
+          "r": -0.46536895792446614,
+          "slope": -0.5145050201948088,
+          "directions": 27
+        }
+      }
+    },
+    "1_mono_partner": {
+      "all": {
+        "status": "estimated",
+        "r": -0.19214687822089388,
+        "slope": -0.2379766633498623,
+        "directions": 36
+      },
+      "site_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": 0.359694251281852,
+          "slope": 0.44491328186951085,
+          "directions": 12
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.2801889205345779,
+          "slope": -0.21047630651332322,
+          "directions": 12
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.6055597375174356,
+          "slope": -0.8969831987779112,
+          "directions": 12
+        }
+      },
+      "omit_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": -0.5001053574821824,
+          "slope": -0.6198328512213191,
+          "directions": 24
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.1809217047273196,
+          "slope": -0.2475850783821031,
+          "directions": 24
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": 0.16039114629029788,
+          "slope": 0.17012739657415224,
+          "directions": 24
+        }
+      },
+      "omit_species": {
+        "Lp": {
+          "status": "estimated",
+          "r": -0.18741279071986017,
+          "slope": -0.24145522444340853,
+          "directions": 27
+        },
+        "Ci": {
+          "status": "estimated",
+          "r": -0.26127116207494644,
+          "slope": -0.3586641932004729,
+          "directions": 27
+        },
+        "Tr": {
+          "status": "estimated",
+          "r": -0.2530446279698628,
+          "slope": -0.25386180831709926,
+          "directions": 27
+        },
+        "Tp": {
+          "status": "estimated",
+          "r": -0.08603095701201321,
+          "slope": -0.1093380899323564,
+          "directions": 27
+        }
+      }
+    },
+    "same_realized_partner": {
+      "all": {
+        "status": "estimated",
+        "r": -0.38426919829713535,
+        "slope": -0.27759765633949035,
+        "directions": 36
+      },
+      "site_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": 0.03541061654494541,
+          "slope": 0.030181840129899804,
+          "directions": 12
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.4572927763983088,
+          "slope": -0.41373042882624533,
+          "directions": 12
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.7450873779441664,
+          "slope": -0.45048881670004254,
+          "directions": 12
+        }
+      },
+      "omit_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": -0.6986102807244209,
+          "slope": -0.44694017472350767,
+          "directions": 24
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.37897740233445176,
+          "slope": -0.26855693047043533,
+          "directions": 24
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.04193667125284029,
+          "slope": -0.036080764507698294,
+          "directions": 24
+        }
+      },
+      "omit_species": {
+        "Lp": {
+          "status": "estimated",
+          "r": -0.31347484276966064,
+          "slope": -0.24556936049127048,
+          "directions": 27
+        },
+        "Ci": {
+          "status": "estimated",
+          "r": -0.5161887993855465,
+          "slope": -0.3697735443690992,
+          "directions": 27
+        },
+        "Tr": {
+          "status": "estimated",
+          "r": -0.4126801891533066,
+          "slope": -0.2471721946375639,
+          "directions": 27
+        },
+        "Tp": {
+          "status": "estimated",
+          "r": -0.32948412659664755,
+          "slope": -0.2554169340063199,
+          "directions": 27
+        }
+      }
+    },
+    "same_mono_partner": {
+      "all": {
+        "status": "estimated",
+        "r": -0.08837031609682046,
+        "slope": -0.09180355980664055,
+        "directions": 36
+      },
+      "site_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": 0.30847735873342885,
+          "slope": 0.2730140005982181,
+          "directions": 12
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.32569203924216883,
+          "slope": -0.4338467609716403,
+          "directions": 12
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": -0.7444370368746728,
+          "slope": -0.9693437418298783,
+          "directions": 12
+        }
+      },
+      "omit_year": {
+        "Taenikon 2011": {
+          "status": "estimated",
+          "r": -0.665035662725164,
+          "slope": -0.8696961235791529,
+          "directions": 24
+        },
+        "Zuerich 2012": {
+          "status": "estimated",
+          "r": -0.06899262911368376,
+          "slope": -0.07019979057481278,
+          "directions": 24
+        },
+        "Zuerich 2013": {
+          "status": "estimated",
+          "r": 0.23283321012314254,
+          "slope": 0.2162775194195656,
+          "directions": 24
+        }
+      },
+      "omit_species": {
+        "Lp": {
+          "status": "estimated",
+          "r": -0.02398285900864799,
+          "slope": -0.025115841771368788,
+          "directions": 27
+        },
+        "Ci": {
+          "status": "estimated",
+          "r": -0.37710969398278854,
+          "slope": -0.40324854093091117,
+          "directions": 27
+        },
+        "Tr": {
+          "status": "estimated",
+          "r": 0.1554807154830488,
+          "slope": 0.14267063075620004,
+          "directions": 27
+        },
+        "Tp": {
+          "status": "estimated",
+          "r": -0.09859550040236188,
+          "slope": -0.10833014445616679,
+          "directions": 27
+        }
+      }
+    }
+  },
+  "species_neighbour_rows": [
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Ci-Tp",
+      "focal": "Ci",
+      "partner": "Tp",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": 1298.7730488445668,
+      "context": 1761.38467833205,
+      "scaled_net": 0.14867451230256082,
+      "scaled_context": 0.20163107654658505,
+      "partner_net_scaled": -0.05910080414981145,
+      "partner_mono_change": 0.08920043913612463,
+      "focal_mono_change": -0.11018815437349684
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Ci-Tp",
+      "focal": "Tp",
+      "partner": "Ci",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": -713.3367297977666,
+      "context": -1423.2859498379958,
+      "scaled_net": -0.05910080414981145,
+      "scaled_context": -0.11792094905080985,
+      "partner_net_scaled": 0.14867451230256082,
+      "partner_mono_change": -0.11018815437349684,
+      "focal_mono_change": 0.08920043913612463
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Ci-Tr",
+      "focal": "Ci",
+      "partner": "Tr",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": 329.0099875862479,
+      "context": 955.3306695092806,
+      "scaled_net": 0.03766277679581804,
+      "scaled_context": 0.10935961560284065,
+      "partner_net_scaled": 0.14729867755061388,
+      "partner_mono_change": 0.029760064767114833,
+      "focal_mono_change": -0.11018815437349684
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Ci-Tr",
+      "focal": "Tr",
+      "partner": "Ci",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": 1200.5520016334872,
+      "context": 1103.5711856136625,
+      "scaled_net": 0.14729867755061388,
+      "scaled_context": 0.13539986273204457,
+      "partner_net_scaled": 0.03766277679581804,
+      "partner_mono_change": -0.11018815437349684,
+      "focal_mono_change": 0.029760064767114833
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Lp-Ci",
+      "focal": "Lp",
+      "partner": "Ci",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": -1113.8035439954192,
+      "context": 427.7586602728925,
+      "scaled_net": -0.12620463018401867,
+      "scaled_context": 0.04846916120781683,
+      "partner_net_scaled": -0.14708734708282023,
+      "partner_mono_change": -0.11018815437349684,
+      "focal_mono_change": -0.211436517101428
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Lp-Ci",
+      "focal": "Ci",
+      "partner": "Lp",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": -1284.9080804680939,
+      "context": -1049.4581129935048,
+      "scaled_net": -0.14708734708282023,
+      "scaled_context": -0.12013467115758421,
+      "partner_net_scaled": -0.12620463018401867,
+      "partner_mono_change": -0.211436517101428,
+      "focal_mono_change": -0.11018815437349684
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Lp-Tp",
+      "focal": "Lp",
+      "partner": "Tp",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": -1880.2054573372434,
+      "context": -300.6747043416033,
+      "scaled_net": -0.2130453217647478,
+      "scaled_context": -0.034069329435781774,
+      "partner_net_scaled": 0.04803174042465039,
+      "partner_mono_change": 0.08920043913612463,
+      "focal_mono_change": -0.211436517101428
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Lp-Tp",
+      "focal": "Tp",
+      "partner": "Lp",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": 579.7349991070232,
+      "context": -0.47276158873444274,
+      "scaled_net": 0.04803174042465039,
+      "scaled_context": -0.00003916886499489415,
+      "partner_net_scaled": -0.2130453217647478,
+      "partner_mono_change": -0.211436517101428,
+      "focal_mono_change": 0.08920043913612463
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Lp-Tr",
+      "focal": "Lp",
+      "partner": "Tr",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": -1368.9915719500068,
+      "context": 456.2248056768017,
+      "scaled_net": -0.1551198826708883,
+      "scaled_context": 0.05169464865830355,
+      "partner_net_scaled": -0.12353063586140306,
+      "partner_mono_change": 0.029760064767114833,
+      "focal_mono_change": -0.211436517101428
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Lp-Tr",
+      "focal": "Tr",
+      "partner": "Lp",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": -1006.8315249843654,
+      "context": -1124.4908224829187,
+      "scaled_net": -0.12353063586140306,
+      "scaled_context": -0.13796654442637174,
+      "partner_net_scaled": -0.1551198826708883,
+      "partner_mono_change": -0.211436517101428,
+      "focal_mono_change": 0.029760064767114833
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Tr-Tp",
+      "focal": "Tr",
+      "partner": "Tp",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": -885.3964349229614,
+      "context": -994.8771613907954,
+      "scaled_net": -0.10863146602124045,
+      "scaled_context": -0.12206392559321293,
+      "partner_net_scaled": 0.051665317876698445,
+      "partner_mono_change": 0.08920043913612463,
+      "focal_mono_change": 0.029760064767114833
+    },
+    {
+      "site_year": "Taenikon 2011",
+      "stand": "Bi Tr-Tp",
+      "focal": "Tp",
+      "partner": "Tr",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": 623.5916656007757,
+      "context": -35.58093302692748,
+      "scaled_net": 0.051665317876698445,
+      "scaled_context": -0.002947923002490237,
+      "partner_net_scaled": -0.10863146602124045,
+      "partner_mono_change": 0.029760064767114833,
+      "focal_mono_change": 0.08920043913612463
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Ci-Tp",
+      "focal": "Ci",
+      "partner": "Tp",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": -45.27582546040139,
+      "context": 87.77190886563571,
+      "scaled_net": -0.006148825270124665,
+      "scaled_context": 0.011920138964934407,
+      "partner_net_scaled": -0.07187753626857706,
+      "partner_mono_change": -0.0747129365052682,
+      "focal_mono_change": -0.0497401565196019
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Ci-Tp",
+      "focal": "Tp",
+      "partner": "Ci",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": -924.677412230496,
+      "context": -253.7568542627189,
+      "scaled_net": -0.07187753626857706,
+      "scaled_context": -0.019725168209388494,
+      "partner_net_scaled": -0.006148825270124665,
+      "partner_mono_change": -0.0497401565196019,
+      "focal_mono_change": -0.0747129365052682
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Ci-Tr",
+      "focal": "Ci",
+      "partner": "Tr",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": 697.515483396799,
+      "context": 965.0064071162186,
+      "scaled_net": 0.0947282746808132,
+      "scaled_context": 0.1310557172965966,
+      "partner_net_scaled": -0.084724750799453,
+      "partner_mono_change": -0.03787952093990036,
+      "focal_mono_change": -0.0497401565196019
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Ci-Tr",
+      "focal": "Tr",
+      "partner": "Ci",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": -679.5385198475728,
+      "context": -498.9792812731814,
+      "scaled_net": -0.084724750799453,
+      "scaled_context": -0.06221265465487278,
+      "partner_net_scaled": 0.0947282746808132,
+      "partner_mono_change": -0.0497401565196019,
+      "focal_mono_change": -0.03787952093990036
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Lp-Ci",
+      "focal": "Lp",
+      "partner": "Ci",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": -577.4232673353736,
+      "context": -894.7849203513204,
+      "scaled_net": -0.08199752379004759,
+      "scaled_context": -0.1270647581142051,
+      "partner_net_scaled": 0.060242099420156556,
+      "partner_mono_change": -0.0497401565196019,
+      "focal_mono_change": 0.05522776284022564
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Lp-Ci",
+      "focal": "Ci",
+      "partner": "Lp",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": 443.5824175989078,
+      "context": 548.403936749,
+      "scaled_net": 0.060242099420156556,
+      "scaled_context": 0.07447771410523069,
+      "partner_net_scaled": -0.08199752379004759,
+      "partner_mono_change": 0.05522776284022564,
+      "focal_mono_change": -0.0497401565196019
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Lp-Tp",
+      "focal": "Lp",
+      "partner": "Tp",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": 861.4820538137319,
+      "context": 620.0591237815657,
+      "scaled_net": 0.12233555382738401,
+      "scaled_context": 0.0880520679191555,
+      "partner_net_scaled": -0.06141268812043765,
+      "partner_mono_change": -0.0747129365052682,
+      "focal_mono_change": 0.05522776284022564
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Lp-Tp",
+      "focal": "Tp",
+      "partner": "Lp",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": -790.0510851837662,
+      "context": -174.40127675358917,
+      "scaled_net": -0.06141268812043765,
+      "scaled_context": -0.013556656547826968,
+      "partner_net_scaled": 0.12233555382738401,
+      "partner_mono_change": 0.05522776284022564,
+      "focal_mono_change": -0.0747129365052682
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Lp-Tr",
+      "focal": "Lp",
+      "partner": "Tr",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": 259.51759284952095,
+      "context": -105.15455078566248,
+      "scaled_net": 0.036853035195159436,
+      "scaled_context": -0.014932568996515926,
+      "partner_net_scaled": -0.1818249508716795,
+      "partner_mono_change": -0.03787952093990036,
+      "focal_mono_change": 0.05522776284022564
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Lp-Tr",
+      "focal": "Tr",
+      "partner": "Lp",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": -1458.3348646154582,
+      "context": -1279.9594410526897,
+      "scaled_net": -0.1818249508716795,
+      "scaled_context": -0.1595851324232825,
+      "partner_net_scaled": 0.036853035195159436,
+      "partner_mono_change": 0.05522776284022564,
+      "focal_mono_change": -0.03787952093990036
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Tr-Tp",
+      "focal": "Tr",
+      "partner": "Tp",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": 5.6639944969369935,
+      "context": 124.91838427968096,
+      "scaled_net": 0.0007061859015587548,
+      "scaled_context": 0.015574803589854334,
+      "partner_net_scaled": -0.08119628027990351,
+      "partner_mono_change": -0.0747129365052682,
+      "focal_mono_change": -0.03787952093990036
+    },
+    {
+      "site_year": "Zuerich 2012",
+      "stand": "Bi Tr-Tp",
+      "focal": "Tp",
+      "partner": "Tr",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": -1044.5595415432508,
+      "context": -366.9501442556665,
+      "scaled_net": -0.08119628027990351,
+      "scaled_context": -0.02852397166150479,
+      "partner_net_scaled": 0.0007061859015587548,
+      "partner_mono_change": -0.03787952093990036,
+      "focal_mono_change": -0.0747129365052682
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Ci-Tp",
+      "focal": "Ci",
+      "partner": "Tp",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": 1214.5199639718953,
+      "context": 1252.5294408242526,
+      "scaled_net": 0.21870089629545422,
+      "scaled_context": 0.22554533434663823,
+      "partner_net_scaled": -0.4998166724864006,
+      "partner_mono_change": -0.2932335419174206,
+      "focal_mono_change": -0.1337971821485064
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Ci-Tp",
+      "focal": "Tp",
+      "partner": "Ci",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": -4625.7519658900055,
+      "context": -2152.3830076762288,
+      "scaled_net": -0.4998166724864006,
+      "scaled_context": -0.23256692549575939,
+      "partner_net_scaled": 0.21870089629545422,
+      "partner_mono_change": -0.1337971821485064,
+      "focal_mono_change": -0.2932335419174206
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Ci-Tr",
+      "focal": "Ci",
+      "partner": "Tr",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": 525.0213586844602,
+      "context": 1182.3271612380981,
+      "scaled_net": 0.09454158443228824,
+      "scaled_context": 0.21290387770292402,
+      "partner_net_scaled": -0.11854248242117549,
+      "partner_mono_change": -0.2184653358998075,
+      "focal_mono_change": -0.1337971821485064
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Ci-Tr",
+      "focal": "Tr",
+      "partner": "Ci",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": -453.86297234664335,
+      "context": -136.70948869792187,
+      "scaled_net": -0.11854248242117549,
+      "scaled_context": -0.03570655274430242,
+      "partner_net_scaled": 0.09454158443228824,
+      "partner_mono_change": -0.1337971821485064,
+      "focal_mono_change": -0.2184653358998075
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Lp-Ci",
+      "focal": "Lp",
+      "partner": "Ci",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": 506.3933492437827,
+      "context": 574.2361847522064,
+      "scaled_net": 0.10358057712333851,
+      "scaled_context": 0.11745753673613803,
+      "partner_net_scaled": -0.0221633467364198,
+      "partner_mono_change": -0.1337971821485064,
+      "focal_mono_change": -0.01655889357846846
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Lp-Ci",
+      "focal": "Ci",
+      "partner": "Lp",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": -123.08055218689424,
+      "context": 76.05197273890596,
+      "scaled_net": -0.0221633467364198,
+      "scaled_context": 0.01369482190201451,
+      "partner_net_scaled": 0.10358057712333851,
+      "partner_mono_change": -0.01655889357846846,
+      "focal_mono_change": -0.1337971821485064
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Lp-Tp",
+      "focal": "Lp",
+      "partner": "Tp",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": 1338.9601168744166,
+      "context": 1392.2913189811543,
+      "scaled_net": 0.2738785212287968,
+      "scaled_context": 0.2847871887718177,
+      "partner_net_scaled": -0.2837773722215846,
+      "partner_mono_change": -0.2932335419174206,
+      "focal_mono_change": -0.01655889357846846
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Lp-Tp",
+      "focal": "Tp",
+      "partner": "Lp",
+      "cross_root": true,
+      "cross_N": true,
+      "actual_net": -2626.3304321142095,
+      "context": -613.7980556566852,
+      "scaled_net": -0.2837773722215846,
+      "scaled_context": -0.06632143357862043,
+      "partner_net_scaled": 0.2738785212287968,
+      "partner_mono_change": -0.01655889357846846,
+      "focal_mono_change": -0.2932335419174206
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Lp-Tr",
+      "focal": "Lp",
+      "partner": "Tr",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": 1376.668585151161,
+      "context": 1465.96917172416,
+      "scaled_net": 0.2815916258980723,
+      "scaled_context": 0.2998576760120736,
+      "partner_net_scaled": -0.5628058458364448,
+      "partner_mono_change": -0.2184653358998075,
+      "focal_mono_change": -0.01655889357846846
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Lp-Tr",
+      "focal": "Tr",
+      "partner": "Lp",
+      "cross_root": false,
+      "cross_N": true,
+      "actual_net": -2154.811750422449,
+      "context": -1616.377785404055,
+      "scaled_net": -0.5628058458364448,
+      "scaled_context": -0.42217463614964107,
+      "partner_net_scaled": 0.2815916258980723,
+      "partner_mono_change": -0.01655889357846846,
+      "focal_mono_change": -0.2184653358998075
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Tr-Tp",
+      "focal": "Tr",
+      "partner": "Tp",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": -79.07327743950253,
+      "context": 37.78904410470395,
+      "scaled_net": -0.020652803096917555,
+      "scaled_context": 0.009869954963132659,
+      "partner_net_scaled": -0.24376649092538447,
+      "partner_mono_change": -0.2932335419174206,
+      "focal_mono_change": -0.2184653358998075
+    },
+    {
+      "site_year": "Zuerich 2013",
+      "stand": "Bi Tr-Tp",
+      "focal": "Tp",
+      "partner": "Tr",
+      "cross_root": true,
+      "cross_N": false,
+      "actual_net": -2256.0338353796833,
+      "context": 52.415760728973055,
+      "scaled_net": -0.24376649092538447,
+      "scaled_context": 0.005663570227410162,
+      "partner_net_scaled": -0.020652803096917555,
+      "partner_mono_change": -0.2184653358998075,
+      "focal_mono_change": -0.2932335419174206
+    }
+  ],
+  "scope": "four nominal root/N classes, 6 binary compositions, two sites; exploratory; not measured roots or causal competition",
+  "new_confirmatory_endpoints": 0
+}

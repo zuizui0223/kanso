@@ -1,0 +1,3319 @@
+{
+  "receipts": [
+    {
+      "state": "IL",
+      "rows": 340,
+      "strict": 213,
+      "near": 271,
+      "prior_artifact_verified": true,
+      "sources": {
+        "IL_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_PLOT.zip",
+          "sha256": "b1932fc8302a3d891d04d432463c12a483ae1cae750e6cdff7c457eb2af20833",
+          "bytes": 1079993
+        },
+        "IL_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_COND.zip",
+          "sha256": "3c706d0a00e5b8e52f33df57e087bdf1538c89c027854dcbc61827a867a563e8",
+          "bytes": 1290405
+        },
+        "IL_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_SUBPLOT.zip",
+          "sha256": "123689a3946699f35b3209c3cb6c70a69542e794720ac9cd95b5080fa8b813b2",
+          "bytes": 927461
+        },
+        "IL_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_TREE.zip",
+          "sha256": "365550c1d82fb26020c68c711c049507cd5f8ffed8ebf9b11e02cad37a6b2fd0",
+          "bytes": 21682422
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "4de4402ed09181dee94e0100ef2f5ce534e336af10cbdee5023f6d040cf121bf",
+      "informative_fine": 151,
+      "informative_coarse": 169,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "IN",
+      "rows": 382,
+      "strict": 303,
+      "near": 353,
+      "prior_artifact_verified": true,
+      "sources": {
+        "IN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_PLOT.zip",
+          "sha256": "575e8bc62043375894c91343c64d89ac1c1ea047511ab908fd73d4d66899c0bd",
+          "bytes": 954356
+        },
+        "IN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_COND.zip",
+          "sha256": "91d4760f7ddf510e7a1b9c32267ca7c585a28169ccd10cbc00854d5ccb4392bc",
+          "bytes": 1306188
+        },
+        "IN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_SUBPLOT.zip",
+          "sha256": "beef9e4721b4552cf02a68032e54402844f289f2bec8a4adfffff0a26bb409d1",
+          "bytes": 765110
+        },
+        "IN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_TREE.zip",
+          "sha256": "32a96c0c213b6d6ca5e8a038d5d09de1a0f635096e26300698dec769cddbc02d",
+          "bytes": 29599444
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "4de4402ed09181dee94e0100ef2f5ce534e336af10cbdee5023f6d040cf121bf",
+      "informative_fine": 142,
+      "informative_coarse": 170,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "KY",
+      "rows": 926,
+      "strict": 602,
+      "near": 794,
+      "prior_artifact_verified": true,
+      "sources": {
+        "KY_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_PLOT.zip",
+          "sha256": "eff1e342b7878c253e561ecfc27bad19ecec58742c9949dccabdcd6622ad4bfe",
+          "bytes": 707573
+        },
+        "KY_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_COND.zip",
+          "sha256": "f1214b63dd5777d145ae61b0ec57e0ebda120f5fd823fd6a9a0f31ec32c36052",
+          "bytes": 1452557
+        },
+        "KY_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_SUBPLOT.zip",
+          "sha256": "aa5b73a828ea17eaa35f12569de83b9303214b32b2ae249c86ba4e7d3b2e63a4",
+          "bytes": 730948
+        },
+        "KY_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_TREE.zip",
+          "sha256": "4e6106afdc48157e83d40f6e4c3568fecf764287f6f270b191afd1736b7e1cf9",
+          "bytes": 46141969
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "df18873ea38aaab8b79592eaf5123d746a1892d04e8f71ca9a3a406a4a497d0e",
+      "informative_fine": 384,
+      "informative_coarse": 438,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "ME",
+      "rows": 1803,
+      "strict": 1646,
+      "near": 1759,
+      "prior_artifact_verified": true,
+      "sources": {
+        "ME_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_PLOT.zip",
+          "sha256": "f73b5692b1f9ac4789327bfef5fdc798dfbf3a15e4694b84f1b7d0bbd9df17ab",
+          "bytes": 707534
+        },
+        "ME_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_COND.zip",
+          "sha256": "a828a595491468c8e28a40d86b54fc9b91531b60938df63fcea6ec6780360c58",
+          "bytes": 1873083
+        },
+        "ME_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_SUBPLOT.zip",
+          "sha256": "7d2aaaaf14d683a34f1f1315e364ea3144e751d436f3c6cce171af64b7213cf2",
+          "bytes": 830534
+        },
+        "ME_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_TREE.zip",
+          "sha256": "2dd60ffd75f70fdb3d916306076b6e3d3bcddab14f76b0e08c7fca5b9a70149d",
+          "bytes": 129569856
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "2c014a5e1e55d71fb6ebc11b0432bce1350740d3908130940ea6d8aedb41f19b",
+      "informative_fine": 662,
+      "informative_coarse": 699,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "MI",
+      "rows": 1790,
+      "strict": 1402,
+      "near": 1619,
+      "prior_artifact_verified": true,
+      "sources": {
+        "MI_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_PLOT.zip",
+          "sha256": "978fced4cbea1c00d4c0d0d00c340c5abf3ce6f26ad87b4275541b3b1c5574db",
+          "bytes": 2116536
+        },
+        "MI_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_COND.zip",
+          "sha256": "223469b94f95dca760f6db4d3a4bc0227e0922528682872816185e14af1f4bbe",
+          "bytes": 4648827
+        },
+        "MI_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_SUBPLOT.zip",
+          "sha256": "3e6f9f0e0bf354b4f359c80d64b2ed250f47a469e494c1c60a7ba3a7fd5ddf38",
+          "bytes": 1994124
+        },
+        "MI_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+          "sha256": "04aaa73346fcee46a7ca5d22c5f8e53e0bb749173abf0e1573c11e3a4ba23ee7",
+          "bytes": 198564388
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "c03df9d91ebc7a91f6b09783b6a06c44c0d342e0928cd13768e38f61f9c0b33c",
+      "informative_fine": 710,
+      "informative_coarse": 750,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "MN",
+      "rows": 2504,
+      "strict": 1929,
+      "near": 2235,
+      "prior_artifact_verified": true,
+      "sources": {
+        "MN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_PLOT.zip",
+          "sha256": "ff6261bde87a0929ae32769be0c8a5c582303a61bc17a2c242b945f93d5552f1",
+          "bytes": 4099627
+        },
+        "MN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_COND.zip",
+          "sha256": "68521dea859fe8e963ef1363e19a1804ad4840bd8c21b8cf017ef44626ab3745",
+          "bytes": 6676624
+        },
+        "MN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_SUBPLOT.zip",
+          "sha256": "ecb132288e5ffbdc3842999476af5754aab9081b6dbf25d908ebcc7954edcefc",
+          "bytes": 3621978
+        },
+        "MN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_TREE.zip",
+          "sha256": "45f03e6888dc95c5457d4c137568e87b56b9f3248041ca655a7981f22cb86cca",
+          "bytes": 189835849
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "c03df9d91ebc7a91f6b09783b6a06c44c0d342e0928cd13768e38f61f9c0b33c",
+      "informative_fine": 838,
+      "informative_coarse": 907,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "NC",
+      "rows": 1026,
+      "strict": 658,
+      "near": 893,
+      "prior_artifact_verified": true,
+      "sources": {
+        "NC_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_PLOT.zip",
+          "sha256": "2c13963af246809f4c268c1da54a838df8bbe93050010af93c77aa8a3e744e36",
+          "bytes": 1618239
+        },
+        "NC_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_COND.zip",
+          "sha256": "56840e81b188e0693a057e96b47cfc2a393ef1efeb2489bed5933612011f0ef8",
+          "bytes": 3259293
+        },
+        "NC_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_SUBPLOT.zip",
+          "sha256": "81a2bf58e2a4f3caca12efada61265369d0ff02926fd96f74b84c532935ac6b9",
+          "bytes": 3148495
+        },
+        "NC_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_TREE.zip",
+          "sha256": "dc267a086d9f6581126372dffa78d2dbcb5bca31886095feec5a0ec2f6b6c095",
+          "bytes": 113896527
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "df18873ea38aaab8b79592eaf5123d746a1892d04e8f71ca9a3a406a4a497d0e",
+      "informative_fine": 398,
+      "informative_coarse": 450,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "NH",
+      "rows": 517,
+      "strict": 463,
+      "near": 502,
+      "prior_artifact_verified": true,
+      "sources": {
+        "NH_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_PLOT.zip",
+          "sha256": "d9872e8c17440bef82e2cb9f226b94089ca5ff66aa81f08919714bc338e85e52",
+          "bytes": 164464
+        },
+        "NH_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_COND.zip",
+          "sha256": "a4d0afd5d168cd5a9769450872d901f3f74b68a930c21e1c5571b5bdb932f19f",
+          "bytes": 439155
+        },
+        "NH_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_SUBPLOT.zip",
+          "sha256": "50e747da2b5440c03f7b40868a794dd52fb72e0e735ea211ce99e10f26caca0f",
+          "bytes": 189382
+        },
+        "NH_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_TREE.zip",
+          "sha256": "7d16b6e3ae259ffb6dbfcf05b9ad13d57375d53b68b05e3917fd97407cda4a1e",
+          "bytes": 32926428
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "2c014a5e1e55d71fb6ebc11b0432bce1350740d3908130940ea6d8aedb41f19b",
+      "informative_fine": 279,
+      "informative_coarse": 301,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "OH",
+      "rows": 477,
+      "strict": 395,
+      "near": 444,
+      "prior_artifact_verified": true,
+      "sources": {
+        "OH_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_PLOT.zip",
+          "sha256": "a784825f27c2cbb6e22bedef340814e531dd40c7b84f61620942820affe6cab4",
+          "bytes": 642528
+        },
+        "OH_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_COND.zip",
+          "sha256": "2048e6d80a5abadafcb8ea92d6ec1941947421801c0f039249cf037bc29b3ec7",
+          "bytes": 1067322
+        },
+        "OH_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_SUBPLOT.zip",
+          "sha256": "71dfc42bc09a9ee8d061af8238f17851beedc9f51371c21e8d8c0fe71bfb2ee2",
+          "bytes": 732490
+        },
+        "OH_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_TREE.zip",
+          "sha256": "fed61cad80a641e5a33316075598f4b60473d566660cfe33f4d91dbccff4072b",
+          "bytes": 30474044
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "4de4402ed09181dee94e0100ef2f5ce534e336af10cbdee5023f6d040cf121bf",
+      "informative_fine": 194,
+      "informative_coarse": 219,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "PA",
+      "rows": 1320,
+      "strict": 1131,
+      "near": 1241,
+      "prior_artifact_verified": true,
+      "sources": {
+        "PA_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_PLOT.zip",
+          "sha256": "cf97aa6f436b64bd2d1094d98826ade7510337768d48e41ccfb74f3f093ab96b",
+          "bytes": 794871
+        },
+        "PA_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_COND.zip",
+          "sha256": "008899365c1f90be42583e81a80e8c68a1c0d5adce6320573472f8bc6c1f481d",
+          "bytes": 1752440
+        },
+        "PA_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_SUBPLOT.zip",
+          "sha256": "1ba10a37c76e320a32b0d9215d4c4719cb7e622464a18893874864766e83fd94",
+          "bytes": 891518
+        },
+        "PA_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_TREE.zip",
+          "sha256": "243678b57ac10aa1a92db2f5b71812783d005bd98b9fa633f1c35bbcbb6fb91d",
+          "bytes": 76035158
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "45baff22bc8ee0f6b6a3a6e6138789adff8996741ce764242855e555de308240",
+      "informative_fine": 509,
+      "informative_coarse": 567,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "TN",
+      "rows": 1176,
+      "strict": 759,
+      "near": 969,
+      "prior_artifact_verified": true,
+      "sources": {
+        "TN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_PLOT.zip",
+          "sha256": "7943bc78c339cd09e8517d8a9a600041b759257a1edace0d2608c5b484b35b83",
+          "bytes": 1007154
+        },
+        "TN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_COND.zip",
+          "sha256": "8098463badc011e1ec21cc77eb0114224ff8cc5f129c129d00f02bdbf828ecf2",
+          "bytes": 2118849
+        },
+        "TN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_SUBPLOT.zip",
+          "sha256": "98f408d5fd0d37d3f5f8a93ee3a328108f67a747bddb2dddf5859001fbdf9ba2",
+          "bytes": 1408633
+        },
+        "TN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_TREE.zip",
+          "sha256": "ae4fa0716e915db5293c23e98a00b24c3903cb4a0aaa55e2972362fd04dd9f7f",
+          "bytes": 75718263
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "df18873ea38aaab8b79592eaf5123d746a1892d04e8f71ca9a3a406a4a497d0e",
+      "informative_fine": 504,
+      "informative_coarse": 561,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "VA",
+      "rows": 1474,
+      "strict": 1062,
+      "near": 1342,
+      "prior_artifact_verified": true,
+      "sources": {
+        "VA_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_PLOT.zip",
+          "sha256": "d073bdbfc2f02587997b26cb2f89a8d1601de128d5caa6c36939507d4a3755c3",
+          "bytes": 1431343
+        },
+        "VA_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_COND.zip",
+          "sha256": "4c9c63a94e77304c0a01703114174748c5111363f4fe85e001c5eaace65a0dcf",
+          "bytes": 2950176
+        },
+        "VA_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_SUBPLOT.zip",
+          "sha256": "cf8f045a9d5899dd1839e2f49cdb95fc3ea120ee88c12179586121f94e8d1c43",
+          "bytes": 2638876
+        },
+        "VA_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_TREE.zip",
+          "sha256": "d85b866f42634c9f6954b3d51275a43d8fc63f992ca3135ed46040ed80d63ac0",
+          "bytes": 115425812
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "45baff22bc8ee0f6b6a3a6e6138789adff8996741ce764242855e555de308240",
+      "informative_fine": 575,
+      "informative_coarse": 632,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "VT",
+      "rows": 504,
+      "strict": 453,
+      "near": 491,
+      "prior_artifact_verified": true,
+      "sources": {
+        "VT_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_PLOT.zip",
+          "sha256": "74946f9daf337b6f619987696d3c78000dea7c930f18dad8b8a6cebaef128eac",
+          "bytes": 166398
+        },
+        "VT_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_COND.zip",
+          "sha256": "5b1e92baf861c933fdcefbed3c20ef4724a2fd46bb78d666a77eed8eacec2699",
+          "bytes": 413952
+        },
+        "VT_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_SUBPLOT.zip",
+          "sha256": "ad3d6e6711d7a96be8ce0d3cd954032c85b86e6c079c08248463e52abfc2d093",
+          "bytes": 191668
+        },
+        "VT_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_TREE.zip",
+          "sha256": "5d7b0e40c69eeba6bae9911b1168167ec83c31be240ed50c5b4c789316e06928",
+          "bytes": 26535396
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "2c014a5e1e55d71fb6ebc11b0432bce1350740d3908130940ea6d8aedb41f19b",
+      "informative_fine": 246,
+      "informative_coarse": 258,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "WI",
+      "rows": 2289,
+      "strict": 1882,
+      "near": 2085,
+      "prior_artifact_verified": true,
+      "sources": {
+        "WI_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_PLOT.zip",
+          "sha256": "2ae866909bf093225dd0715f335da99ce1825ecca1b4053c2ee1ac6e9333d5e5",
+          "bytes": 2263035
+        },
+        "WI_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_COND.zip",
+          "sha256": "ad599d00cabab33b22d27ca11111f5a1226e1ec2cbfa7755985ff95745a56a57",
+          "bytes": 4990788
+        },
+        "WI_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_SUBPLOT.zip",
+          "sha256": "befbcf002b50d45bee49635e6ec86be864c7631e11f3b21ebc7d0fb4c7dc122f",
+          "bytes": 2358518
+        },
+        "WI_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_TREE.zip",
+          "sha256": "b124c9aa724d361500b43d1ce128e4b0ef3b9c591a42b3282406267de7cad937",
+          "bytes": 159612885
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "c03df9d91ebc7a91f6b09783b6a06c44c0d342e0928cd13768e38f61f9c0b33c",
+      "informative_fine": 845,
+      "informative_coarse": 914,
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "WV",
+      "rows": 927,
+      "strict": 747,
+      "near": 863,
+      "prior_artifact_verified": true,
+      "sources": {
+        "WV_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_PLOT.zip",
+          "sha256": "6c862e001d4a620c2d37e50172a10f436042dfe0eedf51076eb8c61057dd3e0b",
+          "bytes": 493443
+        },
+        "WV_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_COND.zip",
+          "sha256": "75e2af4fe3ee6f79a2806c979dc1a6f00776c1fc79d1f6d7ec58159a917bc615",
+          "bytes": 1135601
+        },
+        "WV_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_SUBPLOT.zip",
+          "sha256": "9d015d13416c34b91b4afbfbb7510afd9cac657ba0572e60d9a7d8c2169751e1",
+          "bytes": 565575
+        },
+        "WV_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_TREE.zip",
+          "sha256": "0ef21cc41a42a78dec9505241f8cfff9564ee3f3edf7f1503b4b5c5876d980e5",
+          "bytes": 50620203
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "45baff22bc8ee0f6b6a3a6e6138789adff8996741ce764242855e555de308240",
+      "informative_fine": 453,
+      "informative_coarse": 488,
+      "new_sealed_284b_endpoints": 0
+    }
+  ],
+  "states": [
+    "IL",
+    "IN",
+    "KY",
+    "ME",
+    "MI",
+    "MN",
+    "NC",
+    "NH",
+    "OH",
+    "PA",
+    "TN",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+  ],
+  "missing_states": [],
+  "files": {
+    "IL_null.csv.gz": "d2c3166ecd6780f646fea165913723339a55ae6c416902648d8a966c44e40913",
+    "IN_null.csv.gz": "6620aac81d2aba9295aadf17eb1c6bf29b7c4a28c8d7d02a486717ce82c83994",
+    "KY_null.csv.gz": "2f09c9e0f47c9a90a073dc5a6b4cf8166e48a7d794fadd96a30d125a5a8f8803",
+    "ME_null.csv.gz": "5ad62030e1751c0c0b93e81eb772cddf691cd2756fbea7a8293ab56ec5f9feac",
+    "MI_null.csv.gz": "4d9e3f118fc5b3b63b3e33a0462aebd18c6ab1deda9d0dbf59bb5f2cbb3d2777",
+    "MN_null.csv.gz": "b83f99f596587dd332350db8e11d71b251af533065f9f4948124738d285a357d",
+    "NC_null.csv.gz": "e03295078e75fcfe160e2f8c7d5d4d0eea10bca8a7622cef1ed95cbcea445fff",
+    "NH_null.csv.gz": "fb5ecc1acfe6877dbf65d2d6ded25293aa65b624e27ff048b50bbce996f6a141",
+    "OH_null.csv.gz": "41a258dc16a47a1621e4a2faf439cdbd4a316a281769e9f5e938b1405473099c",
+    "PA_null.csv.gz": "5c674d5c198fbf927854c42fe904db18619f23ad868d081c9c29a90b71629d58",
+    "TN_null.csv.gz": "54bff7ba6a0d2e42bc8e06d2aecc375f04dbcb2579070786f7e80442f5489c1b",
+    "VA_null.csv.gz": "67c8ff915c10a2749b5b72312558dcbcabfa3c9d1d40dc658237f1870650c568",
+    "VT_null.csv.gz": "17095abf2837039ce250c2e46c85bc366cdd7b2208a988ae5e892654e613cb36",
+    "WI_null.csv.gz": "d565f520dc9a26e6418f31e8f82320b51ae600e654219a115dfc48d3abc52952",
+    "WV_null.csv.gz": "1bb95f037f960ef0e3a1e16588b4805b4a876ff6650bd89a44eb4071c5afffd9"
+  },
+  "new_sealed_284b_endpoints": 0,
+  "total_rows": 17455,
+  "status": "complete",
+  "strict": {
+    "modes": {
+      "fine": {
+        "cells": 26,
+        "clusters": 26,
+        "plots": 8466,
+        "group_n": {
+          "0": 4524,
+          "1": 3942
+        },
+        "groups": {
+          "0": {
+            "M": {
+              "estimate": 1.5690827896979964,
+              "lo": 1.2598749879290572,
+              "hi": 2.0029267709742897,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.237719524390079,
+              "lo": 3.781196433734685,
+              "hi": 4.715193417974065,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5270875956462127,
+              "lo": 0.4375124688098724,
+              "hi": 0.6229546863568554,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.45571620658207224,
+              "lo": 0.40511210698487654,
+              "hi": 0.5115959093456095,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.5137992415998467,
+              "lo": 0.4242622895691317,
+              "hi": 0.6085937000720647,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.013288354046365969,
+              "lo": 0.007614323071108252,
+              "hi": 0.018932847978465103,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.304318720345383,
+              "lo": 2.0231572890218086,
+              "hi": 2.5885081172838573,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0.36154378043211455,
+              "lo": 0.32185562917244276,
+              "hi": 0.39992758607574547,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 1.0579838763516107,
+              "lo": 0.8410995208025739,
+              "hi": 1.3346961061270177,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.3359208316520137,
+              "lo": 0.27256139703075005,
+              "hi": 0.40076562434889534,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.32745196427700185,
+              "lo": 0.26496469382430654,
+              "hi": 0.39198635166268264,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.008468867375011867,
+              "lo": 0.005145792381249734,
+              "hi": 0.011638349532827929,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0.6742689954270943,
+              "lo": 0.6172260650943366,
+              "hi": 0.7390198970126016,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.5437638586232382,
+              "lo": 0.4997413815864814,
+              "hi": 0.5830114623457957,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0.00013209870833042321,
+            "conditional_MC_se_ratio": 0.0000841884884581829
+          },
+          "1": {
+            "M": {
+              "estimate": 1.5599830165249544,
+              "lo": 1.3301837861147754,
+              "hi": 1.8257712552704293,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.130393686579406,
+              "lo": 3.710372863477376,
+              "hi": 4.571236949367145,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.49555024626335,
+              "lo": 0.4139181287229671,
+              "hi": 0.5886444070001144,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.4780981056099882,
+              "lo": 0.42949254097912143,
+              "hi": 0.528951882692779,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.4720145752141773,
+              "lo": 0.3936980289698001,
+              "hi": 0.561957291107962,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.023535671049172764,
+              "lo": 0.01652128740902006,
+              "hi": 0.031726531000451974,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.232738510828219,
+              "lo": 1.9360414856617139,
+              "hi": 2.54028975979962,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0.38987729677285154,
+              "lo": 0.35421633866529284,
+              "hi": 0.42440569623707464,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 1.077507525271152,
+              "lo": 0.9061131551540756,
+              "hi": 1.275379664275512,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.31766387262807927,
+              "lo": 0.2734327093895778,
+              "hi": 0.36372842077059286,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.30257673975556815,
+              "lo": 0.25995119732299615,
+              "hi": 0.34703168850098465,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.015087132872511162,
+              "lo": 0.01056146864130554,
+              "hi": 0.0203956033572023,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0.6907174718295501,
+              "lo": 0.624337849674806,
+              "hi": 0.7486944032142975,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.5405631230947542,
+              "lo": 0.4997719335658016,
+              "hi": 0.5811686564660701,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0.00013323065022710344,
+            "conditional_MC_se_ratio": 0.00008540519275901502
+          }
+        },
+        "difference": {
+          "M": {
+            "estimate": -0.009099773173042003,
+            "lo": -0.4781486623526653,
+            "hi": 0.36466167282382095,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": -0.10732583781067273,
+            "lo": -0.3029607436088021,
+            "hi": 0.09298152738951272,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": -0.03153734938286268,
+            "lo": -0.11421389731180756,
+            "hi": 0.04410080018049731,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.022381899027915986,
+            "lo": -0.04115860095477048,
+            "hi": 0.09290545836182625,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.04178466638566941,
+            "lo": -0.122314008028236,
+            "hi": 0.030835488226108723,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.010247317002806795,
+            "lo": 0.0012383376841014827,
+            "hi": 0.019662447418307027,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": -0.07158020951716404,
+            "lo": -0.19268418790577002,
+            "hi": 0.06536984923735,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0.028333516340736997,
+            "lo": -0.002678189046067093,
+            "hi": 0.05763543966177348,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 0.01952364891954117,
+            "lo": -0.30229430182613093,
+            "hi": 0.30839900889735844,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": -0.018256959023934427,
+            "lo": -0.07852990603678955,
+            "hi": 0.03707044106528074,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": -0.024875224521433703,
+            "lo": -0.08593059518951242,
+            "hi": 0.031599167325503885,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.006618265497499295,
+            "lo": 0.0017777273268237976,
+            "hi": 0.011740002699975062,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0.016448476402455836,
+            "lo": -0.047641646928089906,
+            "hi": 0.07411838832725644,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": -0.003200735528483989,
+            "lo": -0.03532755259002375,
+            "hi": 0.026107332301855798,
+            "valid_draws": 2000
+          }
+        },
+        "support": "estimated",
+        "informative_gate": true,
+        "loo_excess_dry_range": [
+          0.013417892999835031,
+          0.016080372289058394
+        ],
+        "loo_excess_dry_minus_no_range": [
+          0.005162252612514174,
+          0.007514680740447676
+        ]
+      },
+      "coarse": {
+        "cells": 26,
+        "clusters": 26,
+        "plots": 8466,
+        "group_n": {
+          "0": 4524,
+          "1": 3942
+        },
+        "groups": {
+          "0": {
+            "M": {
+              "estimate": 1.5690827896979964,
+              "lo": 1.2527679992944454,
+              "hi": 2.0223000809349956,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.237719524390079,
+              "lo": 3.7796845647419697,
+              "hi": 4.694503922313005,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5270875956462127,
+              "lo": 0.43322559979324665,
+              "hi": 0.6219744280073684,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.45571620658207224,
+              "lo": 0.4034117908614485,
+              "hi": 0.5117714837124264,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.516881223033361,
+              "lo": 0.4245821424960282,
+              "hi": 0.6134802890485731,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.010206372612851658,
+              "lo": 0.0019508175109503644,
+              "hi": 0.01698698403743306,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.9996394156897987,
+              "lo": 2.6127321857211014,
+              "hi": 3.3561847082829686,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0.40062989373830854,
+              "lo": 0.3634825022267389,
+              "hi": 0.44019840226799534,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 1.1428070814798572,
+              "lo": 0.9148115171584921,
+              "hi": 1.4130969710492631,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.3359208316520137,
+              "lo": 0.26835044678970027,
+              "hi": 0.4034138646239696,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.32941615727800183,
+              "lo": 0.26431615544056414,
+              "hi": 0.3945189344292738,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.006504674374011899,
+              "lo": 0.0012397145732597954,
+              "hi": 0.011671317247987445,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0.7283280965052296,
+              "lo": 0.6652134600238911,
+              "hi": 0.7924806377200125,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.707842838211792,
+              "lo": 0.6541755526631983,
+              "hi": 0.756600622225107,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0.00019399677209316327,
+            "conditional_MC_se_ratio": 0.00012363705303943974
+          },
+          "1": {
+            "M": {
+              "estimate": 1.5599830165249544,
+              "lo": 1.3184990924227875,
+              "hi": 1.8503979389280587,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.130393686579406,
+              "lo": 3.6977072120854415,
+              "hi": 4.553124402978781,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.49555024626335,
+              "lo": 0.4074749097404132,
+              "hi": 0.5892844864091235,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.4780981056099882,
+              "lo": 0.4306752931344813,
+              "hi": 0.5277221043660283,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.4663534113731439,
+              "lo": 0.3851516336896164,
+              "hi": 0.5547812975017166,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.029196834890206143,
+              "lo": 0.02097270906010867,
+              "hi": 0.038589566502584986,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.9317899071776456,
+              "lo": 2.5466934643217716,
+              "hi": 3.2982972320808215,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0.4311164063734377,
+              "lo": 0.3916075351796601,
+              "hi": 0.46608178179111226,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 1.1865595732681282,
+              "lo": 0.9759415471169486,
+              "hi": 1.4384423545651595,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.31766387262807927,
+              "lo": 0.274412428626821,
+              "hi": 0.3632992272051597,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.29894774906716676,
+              "lo": 0.25788464292565494,
+              "hi": 0.3410645927867601,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.018716123560912557,
+              "lo": 0.01388975212924908,
+              "hi": 0.02474216591238037,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0.7606233918567454,
+              "lo": 0.6975569694320116,
+              "hi": 0.8133126233840071,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.7098088292899782,
+              "lo": 0.6618242853014717,
+              "hi": 0.7522713060367869,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0.00018085234114386024,
+            "conditional_MC_se_ratio": 0.00011593225004893329
+          }
+        },
+        "difference": {
+          "M": {
+            "estimate": -0.009099773173042003,
+            "lo": -0.46833394060263567,
+            "hi": 0.36744161631362937,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": -0.10732583781067273,
+            "lo": -0.29240572739620535,
+            "hi": 0.08602333489103924,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": -0.03153734938286268,
+            "lo": -0.11209235447497892,
+            "hi": 0.04355510625995064,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.022381899027915986,
+            "lo": -0.041196513847456095,
+            "hi": 0.09180089269311228,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.05052781166021714,
+            "lo": -0.13254812884456474,
+            "hi": 0.0229734330900742,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.018990462277354486,
+            "lo": 0.007645492477852938,
+            "hi": 0.03287924622348712,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": -0.0678495085121531,
+            "lo": -0.19159169197004308,
+            "hi": 0.07671235897767356,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0.030486512635129137,
+            "lo": -0.0033575067807222595,
+            "hi": 0.06505675734600751,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 0.04375249178827101,
+            "lo": -0.2549368557497981,
+            "hi": 0.3366687374651215,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": -0.018256959023934427,
+            "lo": -0.07810702141806858,
+            "hi": 0.03475238174357926,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": -0.030468408210835074,
+            "lo": -0.08973328255805145,
+            "hi": 0.02263823141273881,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.012211449186900657,
+            "lo": 0.0053512746516978975,
+            "hi": 0.019700832527719682,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0.032295295351515874,
+            "lo": -0.02741888167955735,
+            "hi": 0.08733513024226572,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": 0.001965991078186291,
+            "lo": -0.02063701021491328,
+            "hi": 0.02561375700009241,
+            "valid_draws": 2000
+          }
+        },
+        "support": "estimated",
+        "informative_gate": true,
+        "loo_excess_dry_range": [
+          0.01691047063144499,
+          0.019363976115848284
+        ],
+        "loo_excess_dry_minus_no_range": [
+          0.010220230521155125,
+          0.01314948835572597
+        ]
+      },
+      "proportional": {
+        "cells": 26,
+        "clusters": 26,
+        "plots": 8466,
+        "group_n": {
+          "0": 4524,
+          "1": 3942
+        },
+        "groups": {
+          "0": {
+            "M": {
+              "estimate": 1.5690827896979964,
+              "lo": 1.2617358188424341,
+              "hi": 1.9650127589927304,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.237719524390079,
+              "lo": 3.7841123416196485,
+              "hi": 4.7281077809105145,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5270875956462127,
+              "lo": 0.43484443416783886,
+              "hi": 0.6178989791277557,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.45571620658207224,
+              "lo": 0.40284587929545523,
+              "hi": 0.5121682220119594,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.5092994464136179,
+              "lo": 0.4185058847943875,
+              "hi": 0.5981795248630825,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.01778814923259465,
+              "lo": 0.011730256177025635,
+              "hi": 0.02423617898499943,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.304318720345383,
+              "lo": 2.019740834626513,
+              "hi": 2.5959661464192454,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.3359208316520137,
+              "lo": 0.2737788455336999,
+              "hi": 0.4054403163598843,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.3245841773024886,
+              "lo": 0.262250451824016,
+              "hi": 0.3931098583831118,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.011336654349525025,
+              "lo": 0.007821824275345102,
+              "hi": 0.014973711322558841,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.5437638586232382,
+              "lo": 0.5016360148777932,
+              "hi": 0.5867476341241608,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0,
+            "conditional_MC_se_ratio": 0
+          },
+          "1": {
+            "M": {
+              "estimate": 1.5599830165249544,
+              "lo": 1.3148838750132994,
+              "hi": 1.8413251121038265,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.130393686579406,
+              "lo": 3.703131370450415,
+              "hi": 4.572270344035155,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.49555024626335,
+              "lo": 0.40334992911464373,
+              "hi": 0.5882089178880671,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.4780981056099882,
+              "lo": 0.4328119337517435,
+              "hi": 0.5275812043428982,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.46849132835264107,
+              "lo": 0.38072800597856427,
+              "hi": 0.5585095553408244,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.0270589179107089,
+              "lo": 0.02008517128420873,
+              "hi": 0.03514351232182274,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.232738510828219,
+              "lo": 1.9297970543005922,
+              "hi": 2.5440210540032333,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.31766387262807927,
+              "lo": 0.27379228780852644,
+              "hi": 0.3640682385025194,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.30031822358954946,
+              "lo": 0.25773331006360684,
+              "hi": 0.3433938300464711,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.017345649038529806,
+              "lo": 0.012971337429852424,
+              "hi": 0.023225486275743206,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.5405631230947542,
+              "lo": 0.4970771408182032,
+              "hi": 0.5791551091949112,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0,
+            "conditional_MC_se_ratio": 0
+          }
+        },
+        "difference": {
+          "M": {
+            "estimate": -0.009099773173042003,
+            "lo": -0.4666268200756333,
+            "hi": 0.3680418756133622,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": -0.10732583781067273,
+            "lo": -0.2982345471764702,
+            "hi": 0.08826715703720797,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": -0.03153734938286268,
+            "lo": -0.11438210275528798,
+            "hi": 0.04471634256862979,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.022381899027915986,
+            "lo": -0.040975865918212354,
+            "hi": 0.09296180800415645,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.04080811806097684,
+            "lo": -0.11862125440909353,
+            "hi": 0.03402884373449568,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.009270768678114247,
+            "lo": -0.00024163150893379186,
+            "hi": 0.01919178842342969,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": -0.07158020951716404,
+            "lo": -0.18723116971025697,
+            "hi": 0.06365941753108618,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": -0.018256959023934427,
+            "lo": -0.07805931461072375,
+            "hi": 0.03619021719312976,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": -0.02426595371293916,
+            "lo": -0.08401329859352286,
+            "hi": 0.03129204630125367,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.0060089946890047805,
+            "lo": 0.001231378441811065,
+            "hi": 0.011236393288981057,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": -0.003200735528483989,
+            "lo": -0.03391637692646253,
+            "hi": 0.027088467807798187,
+            "valid_draws": 2000
+          }
+        },
+        "support": "estimated",
+        "informative_gate": null,
+        "loo_excess_dry_range": [
+          0.015895491079299114,
+          0.018463589802488228
+        ],
+        "loo_excess_dry_minus_no_range": [
+          0.004725224150406472,
+          0.006883401770292263
+        ]
+      }
+    },
+    "diversity": {
+      "fine": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 26,
+        "interaction": {
+          "cross": {
+            "estimate": -0.06564243452562506,
+            "lo": -0.2237235156050999,
+            "hi": 0.09748443383921243,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.06945095489929444,
+            "lo": -0.21882282723539007,
+            "hi": 0.08249525361948976,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.003808520373669079,
+            "lo": -0.009569045320800008,
+            "hi": 0.018585446045651623,
+            "valid_draws": 2000
+          }
+        },
+        "diversity_dry": {
+          "cross": {
+            "estimate": 0.320666634296426,
+            "lo": 0.2199636177065085,
+            "hi": 0.4321849816237284,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.3068876245024015,
+            "lo": 0.2076718774045492,
+            "hi": 0.4147383214530273,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.01377900979402426,
+            "lo": 0.0034630586930392846,
+            "hi": 0.0244640337084863,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "coarse": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 26,
+        "interaction": {
+          "cross": {
+            "estimate": -0.06564243452562506,
+            "lo": -0.23043070084201994,
+            "hi": 0.09276218040237255,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.06906764028864958,
+            "lo": -0.22407847595381192,
+            "hi": 0.08291987974515858,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.0034252057630243487,
+            "lo": -0.016344074856715796,
+            "hi": 0.0210044239383178,
+            "valid_draws": 2000
+          }
+        },
+        "diversity_dry": {
+          "cross": {
+            "estimate": 0.320666634296426,
+            "lo": 0.22007532217473622,
+            "hi": 0.4364480835838565,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.3017692795897748,
+            "lo": 0.2039765335401079,
+            "hi": 0.41469400155038083,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.018897354706650993,
+            "lo": 0.007496429113542135,
+            "hi": 0.029837851688761664,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "proportional": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 26,
+        "interaction": {
+          "cross": {
+            "estimate": -0.06564243452562506,
+            "lo": -0.2235980664400611,
+            "hi": 0.08731110056727395,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.06712474414746172,
+            "lo": -0.21407710387637546,
+            "hi": 0.07549300889305786,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.0014823096218368917,
+            "lo": -0.014083754273822156,
+            "hi": 0.017840528380440528,
+            "valid_draws": 2000
+          }
+        },
+        "diversity_dry": {
+          "cross": {
+            "estimate": 0.320666634296426,
+            "lo": 0.21948884515491532,
+            "hi": 0.4264006618239545,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.3032267961810917,
+            "lo": 0.20162972533727574,
+            "hi": 0.4058913880952076,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.01743983811533423,
+            "lo": 0.007644786721547057,
+            "hi": 0.0270753890258855,
+            "valid_draws": 2000
+          }
+        }
+      }
+    },
+    "fine_block": {
+      "cells": 26,
+      "clusters": 12,
+      "plots": 8466,
+      "group_n": {
+        "0": 4524,
+        "1": 3942
+      },
+      "groups": {
+        "0": {
+          "M": {
+            "estimate": 1.5690827896979964,
+            "lo": 1.2317908553093917,
+            "hi": 2.085704899532811,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": 4.237719524390079,
+            "lo": 3.475312014622808,
+            "hi": 4.945464243978911,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": 0.5270875956462127,
+            "lo": 0.38264789479030475,
+            "hi": 0.671308310763296,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.45571620658207224,
+            "lo": 0.3980259173693559,
+            "hi": 0.522272467144463,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.5137992415998467,
+            "lo": 0.3709175802544123,
+            "hi": 0.6544742241633968,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.013288354046365969,
+            "lo": 0.008395241327707742,
+            "hi": 0.019788458095797545,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": 2.304318720345383,
+            "lo": 1.8105981559334918,
+            "hi": 2.7225338660875793,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0.36154378043211455,
+            "lo": 0.3166475289866,
+            "hi": 0.4090233074344342,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 1.0579838763516107,
+            "lo": 0.8137697086913174,
+            "hi": 1.3618193920085566,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": 0.3359208316520137,
+            "lo": 0.2517114179509491,
+            "hi": 0.41605611813425397,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": 0.32745196427700185,
+            "lo": 0.24274840267505587,
+            "hi": 0.4078603274485062,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.008468867375011867,
+            "lo": 0.005980625493392706,
+            "hi": 0.011426345990237997,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0.6742689954270943,
+            "lo": 0.6055921363341504,
+            "hi": 0.7329022239897397,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": 0.5437638586232382,
+            "lo": 0.49202960885518876,
+            "hi": 0.6010747291006773,
+            "valid_draws": 2000
+          },
+          "conditional_MC_se_mass": 0.00013209870833042321,
+          "conditional_MC_se_ratio": 0.0000841884884581829
+        },
+        "1": {
+          "M": {
+            "estimate": 1.5599830165249544,
+            "lo": 1.3104035916917731,
+            "hi": 1.7930266892946702,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": 4.130393686579406,
+            "lo": 3.3885496505068353,
+            "hi": 4.8008810748099355,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": 0.49555024626335,
+            "lo": 0.37985156777781093,
+            "hi": 0.6001494716796918,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.4780981056099882,
+            "lo": 0.4436845643079923,
+            "hi": 0.5232707333524725,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.4720145752141773,
+            "lo": 0.36383666817111304,
+            "hi": 0.5737698581239086,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.023535671049172764,
+            "lo": 0.013708816600039673,
+            "hi": 0.03372922099930409,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": 2.232738510828219,
+            "lo": 1.7190261833961273,
+            "hi": 2.7155710921024303,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0.38987729677285154,
+            "lo": 0.3487395448775076,
+            "hi": 0.4303129276229124,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 1.077507525271152,
+            "lo": 0.8709067712879929,
+            "hi": 1.25667141019976,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": 0.31766387262807927,
+            "lo": 0.2787423377342186,
+            "hi": 0.3535438940392858,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": 0.30257673975556815,
+            "lo": 0.26539006425623324,
+            "hi": 0.3373862906899192,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.015087132872511162,
+            "lo": 0.009655124449492831,
+            "hi": 0.020274308988162033,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0.6907174718295501,
+            "lo": 0.6095305424358721,
+            "hi": 0.7571874568503717,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": 0.5405631230947542,
+            "lo": 0.47616334994683784,
+            "hi": 0.5945331750893713,
+            "valid_draws": 2000
+          },
+          "conditional_MC_se_mass": 0.00013323065022710344,
+          "conditional_MC_se_ratio": 0.00008540519275901502
+        }
+      },
+      "difference": {
+        "M": {
+          "estimate": -0.009099773173042003,
+          "lo": -0.5870611821130745,
+          "hi": 0.3445633175561719,
+          "valid_draws": 2000
+        },
+        "A": {
+          "estimate": -0.10732583781067273,
+          "lo": -0.22249337007978012,
+          "hi": 0.04022783370264079,
+          "valid_draws": 2000
+        },
+        "cross": {
+          "estimate": -0.03153734938286268,
+          "lo": -0.11687279782361515,
+          "hi": 0.038400722693136456,
+          "valid_draws": 2000
+        },
+        "within": {
+          "estimate": 0.022381899027915986,
+          "lo": -0.0374792264582199,
+          "hi": 0.08819138279850505,
+          "valid_draws": 2000
+        },
+        "expected": {
+          "estimate": -0.04178466638566941,
+          "lo": -0.12010576003187745,
+          "hi": 0.025537646116518847,
+          "valid_draws": 2000
+        },
+        "delta": {
+          "estimate": 0.010247317002806795,
+          "lo": -0.0019966563001544676,
+          "hi": 0.02230473966661929,
+          "valid_draws": 2000
+        },
+        "mobile": {
+          "estimate": -0.07158020951716404,
+          "lo": -0.231159359615495,
+          "hi": 0.06083259524051547,
+          "valid_draws": 2000
+        },
+        "informative": {
+          "estimate": 0.028333516340736997,
+          "lo": -0.006658136448491585,
+          "hi": 0.05647272260824738,
+          "valid_draws": 2000
+        },
+        "Minfo": {
+          "estimate": 0.01952364891954117,
+          "lo": -0.3256316971724566,
+          "hi": 0.2590290800824498,
+          "valid_draws": 2000
+        },
+        "X_obs_over_M": {
+          "estimate": -0.018256959023934427,
+          "lo": -0.0861038336428515,
+          "hi": 0.04568378374512877,
+          "valid_draws": 2000
+        },
+        "X_null_over_M": {
+          "estimate": -0.024875224521433703,
+          "lo": -0.09305893817116233,
+          "hi": 0.041103117972986845,
+          "valid_draws": 2000
+        },
+        "excess_over_M": {
+          "estimate": 0.006618265497499295,
+          "lo": 0.0005739170123769548,
+          "hi": 0.012502076856052624,
+          "valid_draws": 2000
+        },
+        "informative_mortality_share": {
+          "estimate": 0.016448476402455836,
+          "lo": -0.025258415783572897,
+          "hi": 0.06256966940941668,
+          "valid_draws": 2000
+        },
+        "mobile_gain_share": {
+          "estimate": -0.003200735528483989,
+          "lo": -0.05263301057912351,
+          "hi": 0.028902653423342434,
+          "valid_draws": 2000
+        }
+      },
+      "support": "estimated",
+      "informative_gate": true,
+      "loo_excess_dry_range": [
+        0.013417892999835031,
+        0.016080372289058394
+      ],
+      "loo_excess_dry_minus_no_range": [
+        0.005162252612514174,
+        0.007514680740447676
+      ]
+    },
+    "fine_diversity_block": {
+      "rank": 9,
+      "parameters": 9,
+      "clusters": 12,
+      "interaction": {
+        "cross": {
+          "estimate": -0.06564243452562683,
+          "lo": -0.23077224399567675,
+          "hi": 0.10709294319554795,
+          "valid_draws": 2000
+        },
+        "expected": {
+          "estimate": -0.0694509548992961,
+          "lo": -0.22061420075058313,
+          "hi": 0.09491331929752056,
+          "valid_draws": 2000
+        },
+        "delta": {
+          "estimate": 0.003808520373669035,
+          "lo": -0.013573728684761258,
+          "hi": 0.02054665997489748,
+          "valid_draws": 2000
+        }
+      },
+      "diversity_dry": {
+        "cross": {
+          "estimate": 0.32066663429642517,
+          "lo": 0.24073792703473554,
+          "hi": 0.4413876948001119,
+          "valid_draws": 2000
+        },
+        "expected": {
+          "estimate": 0.30688762450240104,
+          "lo": 0.22868391638595464,
+          "hi": 0.42667534663077833,
+          "valid_draws": 2000
+        },
+        "delta": {
+          "estimate": 0.013779009794024227,
+          "lo": 0.007220693247029351,
+          "hi": 0.02030437074847333,
+          "valid_draws": 2000
+        }
+      }
+    }
+  },
+  "near": {
+    "modes": {
+      "fine": {
+        "cells": 26,
+        "clusters": 26,
+        "plots": 9926,
+        "group_n": {
+          "0": 5309,
+          "1": 4617
+        },
+        "groups": {
+          "0": {
+            "M": {
+              "estimate": 1.5229136788012316,
+              "lo": 1.2434366471633733,
+              "hi": 1.9137680538395914,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.246326420125175,
+              "lo": 3.8027583444636366,
+              "hi": 4.684406763388319,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5288780926574549,
+              "lo": 0.437878243512119,
+              "hi": 0.6181246998127075,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.45776083549707497,
+              "lo": 0.4094025788860542,
+              "hi": 0.508802388185554,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.5154271136423942,
+              "lo": 0.4279715314992854,
+              "hi": 0.6029062234224951,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.01345097901506059,
+              "lo": 0.007382658926734254,
+              "hi": 0.018595440220911367,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.334581001550763,
+              "lo": 2.033197900130692,
+              "hi": 2.5962050895995508,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0.37351924801268166,
+              "lo": 0.3439731039419296,
+              "hi": 0.4037601559130293,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 1.044305257169368,
+              "lo": 0.8530365624183328,
+              "hi": 1.262268985277541,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.34728041386676867,
+              "lo": 0.2927444585784404,
+              "hi": 0.4044821889785766,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.3384480163367598,
+              "lo": 0.284027153678742,
+              "hi": 0.3951227128455726,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.008832397530008784,
+              "lo": 0.005217902962273031,
+              "hi": 0.012125706260211127,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0.6857284636062877,
+              "lo": 0.6248767389551209,
+              "hi": 0.7478546275716536,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.5497883983874097,
+              "lo": 0.5117340832604962,
+              "hi": 0.5871099921147064,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0.00012415396569179912,
+            "conditional_MC_se_ratio": 0.00008152396778622902
+          },
+          "1": {
+            "M": {
+              "estimate": 1.5992383019757028,
+              "lo": 1.3376473479481632,
+              "hi": 1.9181943372210088,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.196546067850067,
+              "lo": 3.7690853181413915,
+              "hi": 4.627647641267757,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5343602963378297,
+              "lo": 0.43199390026821544,
+              "hi": 0.6496733683404482,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.497770871565589,
+              "lo": 0.45077680211142135,
+              "hi": 0.5579024037138747,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.5110853660379806,
+              "lo": 0.41080161051975544,
+              "hi": 0.6261032095173469,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.023274930299849002,
+              "lo": 0.016424829823181192,
+              "hi": 0.03040077718984355,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.3135085454233457,
+              "lo": 2.016587910154785,
+              "hi": 2.5901331605070905,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0.4062746051705467,
+              "lo": 0.3714396363589336,
+              "hi": 0.4411134883230638,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 1.147090336254143,
+              "lo": 0.9030542537885119,
+              "hi": 1.443574054406044,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.3341342535866479,
+              "lo": 0.2966064540350299,
+              "hi": 0.37068100526561176,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.3195804936678821,
+              "lo": 0.282501188304092,
+              "hi": 0.3548718307664547,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.014553759918765764,
+              "lo": 0.009958124573636165,
+              "hi": 0.02022988843135475,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0.7172729260154818,
+              "lo": 0.6442624804070552,
+              "hi": 0.7831719094850356,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.5512887284014922,
+              "lo": 0.5179555058346947,
+              "hi": 0.5830608229076051,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0.0001317892783571718,
+            "conditional_MC_se_ratio": 0.00008240753000622798
+          }
+        },
+        "difference": {
+          "M": {
+            "estimate": 0.0763246231744712,
+            "lo": -0.36683257779980666,
+            "hi": 0.5151253124388443,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": -0.0497803522751088,
+            "lo": -0.2185830375738393,
+            "hi": 0.12782173104494204,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": 0.005482203680374775,
+            "lo": -0.09839867432610959,
+            "hi": 0.12902231135351477,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.040010036068514054,
+            "lo": -0.025040539697731554,
+            "hi": 0.12083332026246493,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.004341747604413637,
+            "lo": -0.10806381055284657,
+            "hi": 0.11738356227028392,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.009823951284788413,
+            "lo": 0.002038974990097442,
+            "hi": 0.017312576309831084,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": -0.02107245612741737,
+            "lo": -0.1278526998342846,
+            "hi": 0.093638412581008,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0.03275535715786504,
+            "lo": 0.009236936350728097,
+            "hi": 0.061163548772159675,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 0.10278507908477486,
+            "lo": -0.19759069150173061,
+            "hi": 0.47610627489470214,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": -0.013146160280120778,
+            "lo": -0.06055062782339554,
+            "hi": 0.031638644564074815,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": -0.0188675226688777,
+            "lo": -0.06758444684970087,
+            "hi": 0.027680629833711105,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.00572136238875698,
+            "lo": 0.0014851891305603891,
+            "hi": 0.010681449390277752,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0.03154446240919406,
+            "lo": -0.036770199625067265,
+            "hi": 0.09955753170959114,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": 0.0015003300140825626,
+            "lo": -0.027299434186476977,
+            "hi": 0.025518447126731254,
+            "valid_draws": 2000
+          }
+        },
+        "support": "estimated",
+        "informative_gate": true,
+        "loo_excess_dry_range": [
+          0.013156586425003057,
+          0.016257182393537836
+        ],
+        "loo_excess_dry_minus_no_range": [
+          0.0045267316980434034,
+          0.006640000723824608
+        ]
+      },
+      "coarse": {
+        "cells": 26,
+        "clusters": 26,
+        "plots": 9926,
+        "group_n": {
+          "0": 5309,
+          "1": 4617
+        },
+        "groups": {
+          "0": {
+            "M": {
+              "estimate": 1.5229136788012316,
+              "lo": 1.2435036746694066,
+              "hi": 1.8955040047086462,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.246326420125175,
+              "lo": 3.7720498609732624,
+              "hi": 4.69171053627207,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5288780926574549,
+              "lo": 0.4342934120162908,
+              "hi": 0.6234568847684988,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.45776083549707497,
+              "lo": 0.40936790937524503,
+              "hi": 0.5096079231382656,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.517548965881099,
+              "lo": 0.42336517695305215,
+              "hi": 0.6138306411015108,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.01132912677635587,
+              "lo": 0.003326990604722939,
+              "hi": 0.01843096541888136,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 3.0298278474400955,
+              "lo": 2.6314179627361325,
+              "hi": 3.385638405614759,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0.41065868407333067,
+              "lo": 0.380342093663335,
+              "hi": 0.44368930719329863,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 1.1235610330378774,
+              "lo": 0.9250697454453187,
+              "hi": 1.3593574076006127,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.34728041386676867,
+              "lo": 0.2939538173852896,
+              "hi": 0.40629327878450255,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.3398413009780633,
+              "lo": 0.2874107180511169,
+              "hi": 0.3977444846691326,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.007439112888705316,
+              "lo": 0.002095278603494264,
+              "hi": 0.01290500398498419,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0.7377706620392913,
+              "lo": 0.6723667096306711,
+              "hi": 0.8027959802407857,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.7135174142714117,
+              "lo": 0.6628713806866718,
+              "hi": 0.7582215802843552,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0.00017760877696897296,
+            "conditional_MC_se_ratio": 0.00011662432312564065
+          },
+          "1": {
+            "M": {
+              "estimate": 1.5992383019757028,
+              "lo": 1.3317012012760105,
+              "hi": 1.919292808501784,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.196546067850067,
+              "lo": 3.7443629045575237,
+              "hi": 4.627380801652688,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5343602963378297,
+              "lo": 0.4309832227652807,
+              "hi": 0.648202082765163,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.497770871565589,
+              "lo": 0.4494606203857794,
+              "hi": 0.5532091331280437,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.5052673939553063,
+              "lo": 0.40306101276501405,
+              "hi": 0.6183279543753407,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.029092902382523326,
+              "lo": 0.02130116438280521,
+              "hi": 0.037329127667489526,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 3.0082843644339663,
+              "lo": 2.6130391391882153,
+              "hi": 3.358472518646002,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0.4464922552147131,
+              "lo": 0.4092871283971789,
+              "hi": 0.48243629701165186,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 1.2496697286984448,
+              "lo": 0.9899068155804048,
+              "hi": 1.5560182485601384,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.3341342535866479,
+              "lo": 0.2962615945509484,
+              "hi": 0.36899837557408527,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.31594252922225396,
+              "lo": 0.278424966052386,
+              "hi": 0.34808426078594296,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.018191724364393903,
+              "lo": 0.012463369163982795,
+              "hi": 0.024221421515574413,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0.7814155821271913,
+              "lo": 0.7160328925601338,
+              "hi": 0.8347860040740095,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.7168476923154906,
+              "lo": 0.6764070066523677,
+              "hi": 0.753469090443897,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0.0001760408754045276,
+            "conditional_MC_se_ratio": 0.00011007795097644064
+          }
+        },
+        "difference": {
+          "M": {
+            "estimate": 0.0763246231744712,
+            "lo": -0.3465881612507389,
+            "hi": 0.5044258188002729,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": -0.0497803522751088,
+            "lo": -0.22320462538124033,
+            "hi": 0.12813478839718667,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": 0.005482203680374775,
+            "lo": -0.09437824802354555,
+            "hi": 0.12093707127135156,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.040010036068514054,
+            "lo": -0.02785093284394844,
+            "hi": 0.11668365622704746,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.012281571925792711,
+            "lo": -0.11774000280503467,
+            "hi": 0.10677173857729129,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.017763775606167456,
+            "lo": 0.00847456753995419,
+            "hi": 0.028919659142442728,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": -0.021543483006129183,
+            "lo": -0.14751159820786264,
+            "hi": 0.1250731018842753,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0.035833571141382414,
+            "lo": 0.009731520559302296,
+            "hi": 0.06354685775207163,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 0.12610869566056748,
+            "lo": -0.1656811451180416,
+            "hi": 0.48885737080288655,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": -0.013146160280120778,
+            "lo": -0.061488681507056116,
+            "hi": 0.028583300286789022,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": -0.023898771755809345,
+            "lo": -0.07224627086927082,
+            "hi": 0.017728618023222575,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.010752611475688588,
+            "lo": 0.004166948314819298,
+            "hi": 0.01798851996416295,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0.0436449200879,
+            "lo": -0.02664008689475975,
+            "hi": 0.10735387469108065,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": 0.003330278044078927,
+            "lo": -0.01921877549035968,
+            "hi": 0.026364935094481876,
+            "valid_draws": 2000
+          }
+        },
+        "support": "estimated",
+        "informative_gate": true,
+        "loo_excess_dry_range": [
+          0.017150584296276892,
+          0.020687730606994033
+        ],
+        "loo_excess_dry_minus_no_range": [
+          0.008865208342115601,
+          0.012367291503826719
+        ]
+      },
+      "proportional": {
+        "cells": 26,
+        "clusters": 26,
+        "plots": 9926,
+        "group_n": {
+          "0": 5309,
+          "1": 4617
+        },
+        "groups": {
+          "0": {
+            "M": {
+              "estimate": 1.5229136788012316,
+              "lo": 1.2391736690562394,
+              "hi": 1.870506892902938,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.246326420125175,
+              "lo": 3.7980348953101704,
+              "hi": 4.694869937957135,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5288780926574549,
+              "lo": 0.43343820280607503,
+              "hi": 0.6251214364633415,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.45776083549707497,
+              "lo": 0.4087796616924523,
+              "hi": 0.5080510530033288,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.5109331394372324,
+              "lo": 0.41739134702880576,
+              "hi": 0.6049610239209128,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.017944953220222493,
+              "lo": 0.012130939094710035,
+              "hi": 0.02353110078571532,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.334581001550763,
+              "lo": 2.0376321733825487,
+              "hi": 2.6091089820168705,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.34728041386676867,
+              "lo": 0.2941566698773982,
+              "hi": 0.4024361097209097,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.33549711093239093,
+              "lo": 0.2833641452063257,
+              "hi": 0.3904487194164052,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.011783302934377701,
+              "lo": 0.008546040872679435,
+              "hi": 0.015349459432476906,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.5497883983874097,
+              "lo": 0.5125720426192958,
+              "hi": 0.5869782599938643,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0,
+            "conditional_MC_se_ratio": 0
+          },
+          "1": {
+            "M": {
+              "estimate": 1.5992383019757028,
+              "lo": 1.33764470885687,
+              "hi": 1.9315884335945308,
+              "valid_draws": 2000
+            },
+            "A": {
+              "estimate": 4.196546067850067,
+              "lo": 3.761307100872679,
+              "hi": 4.605685227582865,
+              "valid_draws": 2000
+            },
+            "cross": {
+              "estimate": 0.5343602963378297,
+              "lo": 0.437524181715437,
+              "hi": 0.6445916106787287,
+              "valid_draws": 2000
+            },
+            "within": {
+              "estimate": 0.497770871565589,
+              "lo": 0.4503526850936152,
+              "hi": 0.5548451232671929,
+              "valid_draws": 2000
+            },
+            "expected": {
+              "estimate": 0.5073378869828798,
+              "lo": 0.4136693624225292,
+              "hi": 0.6180424012814763,
+              "valid_draws": 2000
+            },
+            "delta": {
+              "estimate": 0.02702240935494976,
+              "lo": 0.020015305769135818,
+              "hi": 0.03444792682209405,
+              "valid_draws": 2000
+            },
+            "mobile": {
+              "estimate": 2.3135085454233457,
+              "lo": 2.0311068092138878,
+              "hi": 2.5974421975153863,
+              "valid_draws": 2000
+            },
+            "informative": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "Minfo": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "X_obs_over_M": {
+              "estimate": 0.3341342535866479,
+              "lo": 0.2992619785850574,
+              "hi": 0.37033680619484827,
+              "valid_draws": 2000
+            },
+            "X_null_over_M": {
+              "estimate": 0.31723720370886155,
+              "lo": 0.2827711101738775,
+              "hi": 0.3511127610412255,
+              "valid_draws": 2000
+            },
+            "excess_over_M": {
+              "estimate": 0.016897049877786327,
+              "lo": 0.012210186007495497,
+              "hi": 0.022695129249291908,
+              "valid_draws": 2000
+            },
+            "informative_mortality_share": {
+              "estimate": 0,
+              "lo": 0,
+              "hi": 0,
+              "valid_draws": 2000
+            },
+            "mobile_gain_share": {
+              "estimate": 0.5512887284014922,
+              "lo": 0.5203477221783045,
+              "hi": 0.5841120371563672,
+              "valid_draws": 2000
+            },
+            "conditional_MC_se_mass": 0,
+            "conditional_MC_se_ratio": 0
+          }
+        },
+        "difference": {
+          "M": {
+            "estimate": 0.0763246231744712,
+            "lo": -0.3410113605768697,
+            "hi": 0.5059208727213771,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": -0.0497803522751088,
+            "lo": -0.22966382571708538,
+            "hi": 0.11237092036203288,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": 0.005482203680374775,
+            "lo": -0.09535960741811464,
+            "hi": 0.12844389723808294,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.040010036068514054,
+            "lo": -0.028296487264739663,
+            "hi": 0.1198336065852158,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": -0.003595252454352549,
+            "lo": -0.10252792126464556,
+            "hi": 0.11824338390670248,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.009077456134727269,
+            "lo": 0.0009016528298109865,
+            "hi": 0.017281401348877016,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": -0.02107245612741737,
+            "lo": -0.12575243318313584,
+            "hi": 0.09338002190969012,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": -0.013146160280120778,
+            "lo": -0.060886737532003125,
+            "hi": 0.030878383148743756,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": -0.01825990722352938,
+            "lo": -0.06668908461054134,
+            "hi": 0.027335759979913252,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.005113746943408626,
+            "lo": 0.0005074277193952637,
+            "hi": 0.010240532940419872,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": 0.0015003300140825626,
+            "lo": -0.02718085664019547,
+            "hi": 0.02647773873513079,
+            "valid_draws": 2000
+          }
+        },
+        "support": "estimated",
+        "informative_gate": null,
+        "loo_excess_dry_range": [
+          0.015685682804657097,
+          0.018569700627904407
+        ],
+        "loo_excess_dry_minus_no_range": [
+          0.00405260306309721,
+          0.006131307753246294
+        ]
+      }
+    },
+    "diversity": {
+      "fine": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 26,
+        "interaction": {
+          "cross": {
+            "estimate": 0.03472500728283745,
+            "lo": -0.1487023814276559,
+            "hi": 0.276700340772269,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.034736875573289624,
+            "lo": -0.14257502383718484,
+            "hi": 0.27101467728732964,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": -0.000011868290451732614,
+            "lo": -0.011235910077948955,
+            "hi": 0.011455363747651125,
+            "valid_draws": 2000
+          }
+        },
+        "diversity_dry": {
+          "cross": {
+            "estimate": 0.3966549104907965,
+            "lo": 0.2578753507360445,
+            "hi": 0.598491426148893,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.388218587284164,
+            "lo": 0.25027059832765763,
+            "hi": 0.5866638949531943,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.008436323206632651,
+            "lo": -0.0008709439702941074,
+            "hi": 0.01728505556910499,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "coarse": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 26,
+        "interaction": {
+          "cross": {
+            "estimate": 0.03472500728283745,
+            "lo": -0.14705528690943204,
+            "hi": 0.2741436696172192,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.03461331225119354,
+            "lo": -0.14446544521793603,
+            "hi": 0.2736240261760119,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.0001116950316440903,
+            "lo": -0.015570460040313316,
+            "hi": 0.013916447749145371,
+            "valid_draws": 2000
+          }
+        },
+        "diversity_dry": {
+          "cross": {
+            "estimate": 0.3966549104907965,
+            "lo": 0.2551850386225207,
+            "hi": 0.5880278867243828,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.3802099073407597,
+            "lo": 0.23831410589693552,
+            "hi": 0.5740264038899832,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.016445003150036913,
+            "lo": 0.006100836085447557,
+            "hi": 0.027124297997093476,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "proportional": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 26,
+        "interaction": {
+          "cross": {
+            "estimate": 0.03472500728283745,
+            "lo": -0.14455333279676078,
+            "hi": 0.28439758094170225,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.03684422118222712,
+            "lo": -0.13619957852480913,
+            "hi": 0.2785160323777888,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": -0.002119213899389357,
+            "lo": -0.0168375472378206,
+            "hi": 0.010912550352371096,
+            "valid_draws": 2000
+          }
+        },
+        "diversity_dry": {
+          "cross": {
+            "estimate": 0.3966549104907965,
+            "lo": 0.2567136639812464,
+            "hi": 0.5871089136165356,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.38529971773528104,
+            "lo": 0.24618484359079795,
+            "hi": 0.577524025439308,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.011355192755515362,
+            "lo": 0.0024063607316150057,
+            "hi": 0.02053987485599558,
+            "valid_draws": 2000
+          }
+        }
+      }
+    },
+    "fine_block": {
+      "cells": 26,
+      "clusters": 12,
+      "plots": 9926,
+      "group_n": {
+        "0": 5309,
+        "1": 4617
+      },
+      "groups": {
+        "0": {
+          "M": {
+            "estimate": 1.5229136788012316,
+            "lo": 1.2240552499127413,
+            "hi": 1.9366009590780664,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": 4.246326420125175,
+            "lo": 3.5373758785709484,
+            "hi": 4.9437240562834965,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": 0.5288780926574549,
+            "lo": 0.3987800359125851,
+            "hi": 0.6633653479022857,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.45776083549707497,
+            "lo": 0.40765493975330586,
+            "hi": 0.5136726814757027,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.5154271136423942,
+            "lo": 0.3866236140388735,
+            "hi": 0.6496953223476063,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.01345097901506059,
+            "lo": 0.00864208967550555,
+            "hi": 0.01906487311005338,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": 2.334581001550763,
+            "lo": 1.8734151046176186,
+            "hi": 2.757792971376796,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0.37351924801268166,
+            "lo": 0.33420700028251177,
+            "hi": 0.4119053841748602,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 1.044305257169368,
+            "lo": 0.8349078175032872,
+            "hi": 1.2908122047510433,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": 0.34728041386676867,
+            "lo": 0.2763596636831626,
+            "hi": 0.4156408747759422,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": 0.3384480163367598,
+            "lo": 0.26784938158396604,
+            "hi": 0.4074301397746438,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.008832397530008784,
+            "lo": 0.006105077576072329,
+            "hi": 0.012029811981129443,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0.6857284636062877,
+            "lo": 0.6161806023200157,
+            "hi": 0.7416055107249738,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": 0.5497883983874097,
+            "lo": 0.5004678072493193,
+            "hi": 0.6020525639435059,
+            "valid_draws": 2000
+          },
+          "conditional_MC_se_mass": 0.00012415396569179912,
+          "conditional_MC_se_ratio": 0.00008152396778622902
+        },
+        "1": {
+          "M": {
+            "estimate": 1.5992383019757028,
+            "lo": 1.3426251110435994,
+            "hi": 1.8455433052018848,
+            "valid_draws": 2000
+          },
+          "A": {
+            "estimate": 4.196546067850067,
+            "lo": 3.476676504604133,
+            "hi": 4.881207867589403,
+            "valid_draws": 2000
+          },
+          "cross": {
+            "estimate": 0.5343602963378297,
+            "lo": 0.41472867072870956,
+            "hi": 0.6518255343201285,
+            "valid_draws": 2000
+          },
+          "within": {
+            "estimate": 0.497770871565589,
+            "lo": 0.4598511909670831,
+            "hi": 0.5462992224556865,
+            "valid_draws": 2000
+          },
+          "expected": {
+            "estimate": 0.5110853660379806,
+            "lo": 0.39552120901448656,
+            "hi": 0.6250664895398604,
+            "valid_draws": 2000
+          },
+          "delta": {
+            "estimate": 0.023274930299849002,
+            "lo": 0.01574323093831308,
+            "hi": 0.030190713968596048,
+            "valid_draws": 2000
+          },
+          "mobile": {
+            "estimate": 2.3135085454233457,
+            "lo": 1.8327829629542558,
+            "hi": 2.75698033895625,
+            "valid_draws": 2000
+          },
+          "informative": {
+            "estimate": 0.4062746051705467,
+            "lo": 0.3654779026825043,
+            "hi": 0.4456211850306483,
+            "valid_draws": 2000
+          },
+          "Minfo": {
+            "estimate": 1.147090336254143,
+            "lo": 0.9079166046838665,
+            "hi": 1.396917341831559,
+            "valid_draws": 2000
+          },
+          "X_obs_over_M": {
+            "estimate": 0.3341342535866479,
+            "lo": 0.29726522729811233,
+            "hi": 0.3669973275922071,
+            "valid_draws": 2000
+          },
+          "X_null_over_M": {
+            "estimate": 0.3195804936678821,
+            "lo": 0.28464735442415245,
+            "hi": 0.3525287944397809,
+            "valid_draws": 2000
+          },
+          "excess_over_M": {
+            "estimate": 0.014553759918765764,
+            "lo": 0.01051294407296352,
+            "hi": 0.018972162050631566,
+            "valid_draws": 2000
+          },
+          "informative_mortality_share": {
+            "estimate": 0.7172729260154818,
+            "lo": 0.6259925690233833,
+            "hi": 0.7810605996523873,
+            "valid_draws": 2000
+          },
+          "mobile_gain_share": {
+            "estimate": 0.5512887284014922,
+            "lo": 0.5036596469353134,
+            "hi": 0.5946672783504164,
+            "valid_draws": 2000
+          },
+          "conditional_MC_se_mass": 0.0001317892783571718,
+          "conditional_MC_se_ratio": 0.00008240753000622798
+        }
+      },
+      "difference": {
+        "M": {
+          "estimate": 0.0763246231744712,
+          "lo": -0.4243333671872035,
+          "hi": 0.4323372866478499,
+          "valid_draws": 2000
+        },
+        "A": {
+          "estimate": -0.0497803522751088,
+          "lo": -0.1746123259789799,
+          "hi": 0.09613500874572299,
+          "valid_draws": 2000
+        },
+        "cross": {
+          "estimate": 0.005482203680374775,
+          "lo": -0.09606287301948227,
+          "hi": 0.0932926672493431,
+          "valid_draws": 2000
+        },
+        "within": {
+          "estimate": 0.040010036068514054,
+          "lo": -0.02364122012322049,
+          "hi": 0.11129512241047862,
+          "valid_draws": 2000
+        },
+        "expected": {
+          "estimate": -0.004341747604413637,
+          "lo": -0.10105321471887573,
+          "hi": 0.07981881239130494,
+          "valid_draws": 2000
+        },
+        "delta": {
+          "estimate": 0.009823951284788413,
+          "lo": 0.0005170411452957575,
+          "hi": 0.01682060117045468,
+          "valid_draws": 2000
+        },
+        "mobile": {
+          "estimate": -0.02107245612741737,
+          "lo": -0.14471296872042866,
+          "hi": 0.08838223108573816,
+          "valid_draws": 2000
+        },
+        "informative": {
+          "estimate": 0.03275535715786504,
+          "lo": 0.00891519537469303,
+          "hi": 0.05552570365310434,
+          "valid_draws": 2000
+        },
+        "Minfo": {
+          "estimate": 0.10278507908477486,
+          "lo": -0.19070954815942612,
+          "hi": 0.37104902021159647,
+          "valid_draws": 2000
+        },
+        "X_obs_over_M": {
+          "estimate": -0.013146160280120778,
+          "lo": -0.06810422938180939,
+          "hi": 0.04024602798935284,
+          "valid_draws": 2000
+        },
+        "X_null_over_M": {
+          "estimate": -0.0188675226688777,
+          "lo": -0.07458438633565828,
+          "hi": 0.035253207126860406,
+          "valid_draws": 2000
+        },
+        "excess_over_M": {
+          "estimate": 0.00572136238875698,
+          "lo": 0.001518781603966266,
+          "hi": 0.00886446789661496,
+          "valid_draws": 2000
+        },
+        "informative_mortality_share": {
+          "estimate": 0.03154446240919406,
+          "lo": -0.026186696131236635,
+          "hi": 0.08706842766202577,
+          "valid_draws": 2000
+        },
+        "mobile_gain_share": {
+          "estimate": 0.0015003300140825626,
+          "lo": -0.04017192253041834,
+          "hi": 0.030920559764277097,
+          "valid_draws": 2000
+        }
+      },
+      "support": "estimated",
+      "informative_gate": true,
+      "loo_excess_dry_range": [
+        0.013156586425003057,
+        0.016257182393537836
+      ],
+      "loo_excess_dry_minus_no_range": [
+        0.0045267316980434034,
+        0.006640000723824608
+      ]
+    },
+    "fine_diversity_block": {
+      "rank": 9,
+      "parameters": 9,
+      "clusters": 12,
+      "interaction": {
+        "cross": {
+          "estimate": 0.03472500728283934,
+          "lo": -0.14224439904969968,
+          "hi": 0.28541941871171966,
+          "valid_draws": 2000
+        },
+        "expected": {
+          "estimate": 0.03473687557329129,
+          "lo": -0.12931423763037875,
+          "hi": 0.2822084114575685,
+          "valid_draws": 2000
+        },
+        "delta": {
+          "estimate": -0.000011868290451616574,
+          "lo": -0.01571758771442441,
+          "hi": 0.01013035918310672,
+          "valid_draws": 2000
+        }
+      },
+      "diversity_dry": {
+        "cross": {
+          "estimate": 0.3966549104907967,
+          "lo": 0.27781023615327755,
+          "hi": 0.6052095267786558,
+          "valid_draws": 2000
+        },
+        "expected": {
+          "estimate": 0.38821858728416414,
+          "lo": 0.26662366128186116,
+          "hi": 0.6010668055301746,
+          "valid_draws": 2000
+        },
+        "delta": {
+          "estimate": 0.00843632320663269,
+          "lo": -0.001528897984377718,
+          "hi": 0.01632247335138497,
+          "valid_draws": 2000
+        }
+      }
+    }
+  },
+  "protocol_sha": "7b07c77cd775ac5f6e5ebddae4fc050246aa2583",
+  "execution_sha": "1b56d32ba35a44acd3240af7a5c0fbdf57b0cada",
+  "run_id": 47755532435,
+  "job_id": 146418748825,
+  "artifact_id": 16031288675,
+  "state_artifacts": [
+    {
+      "name": "allocation-null-WI",
+      "id": 16032430026
+    },
+    {
+      "name": "allocation-null-VA",
+      "id": 16032300975
+    },
+    {
+      "name": "allocation-null-IL",
+      "id": 16032225815
+    },
+    {
+      "name": "allocation-null-WV",
+      "id": 16032220812
+    },
+    {
+      "name": "allocation-null-PA",
+      "id": 16032220797
+    },
+    {
+      "name": "allocation-null-ME",
+      "id": 16032071766
+    },
+    {
+      "name": "allocation-null-IN",
+      "id": 16032011697
+    },
+    {
+      "name": "allocation-null-VT",
+      "id": 16031838402
+    },
+    {
+      "name": "allocation-null-NH",
+      "id": 16031519220
+    },
+    {
+      "name": "allocation-null-OH",
+      "id": 16031424201
+    },
+    {
+      "name": "allocation-null-TN",
+      "id": 16031334377
+    },
+    {
+      "name": "allocation-null-KY",
+      "id": 16031228583
+    },
+    {
+      "name": "allocation-null-NC",
+      "id": 16031094201
+    },
+    {
+      "name": "allocation-null-MN",
+      "id": 16030899214
+    },
+    {
+      "name": "allocation-null-MI",
+      "id": 16030779502
+    }
+  ],
+  "failed_run": {
+    "id": 47755419565,
+    "reason": "Series.dt accessor collision when reading numeric census interval, fixed using explicit column access; no change to estimand"
+  }
+}

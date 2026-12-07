@@ -1,0 +1,68 @@
+name: FIA initial size structure and mortality risk
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - scripts/analyze_fia_size_risk.py
+      - .github/workflows/fia-size-risk.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas scikit-learn
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-appalachia
+          run-id: 47738434721
+          github-token: ${{ github.token }}
+          path: build/prior/appalachia
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-northeast
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/northeast
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-central_hardwoods
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/central_hardwoods
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-great_lakes
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/great_lakes
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-southern_uplands
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/southern_uplands
+      - uses: actions/download-artifact@v4
+        with:
+          name: fia-water-stress-reuse
+          run-id: 47760505000
+          github-token: ${{ github.token }}
+          path: build/water
+      - run: python scripts/analyze_fia_size_risk.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fia-size-risk
+          path: build/size_risk/
+          if-no-files-found: warn
+          retention-days: 30

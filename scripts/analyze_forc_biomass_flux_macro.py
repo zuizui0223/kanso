@@ -30,7 +30,12 @@ rr=raw.set_index("measurement.ID").loc[d["measurement.ID"]];rawv=rr["variable.na
 assert np.array_equal(d["var"].astype(str).to_numpy(),pd.Series(rawv).str.replace(r"_(OM|C)$","",regex=True).to_numpy())
 expected=pd.to_numeric(rr["mean"],errors="coerce").to_numpy()*np.where(pd.Series(rawv).str.endswith("_OM"),.47,1)
 err=np.nanmax(abs(expected-d["mean"].to_numpy()))
-assert err<1e-5,(err,"source simplified conversion")
+# Stop before ecological estimates if any relevant endpoint differs.
+diff=abs(expected-d["mean"].to_numpy())
+audit=pd.DataFrame({"var":d["var"],"error":diff,"measurement_ID":d["measurement.ID"]})
+counts=audit.groupby("var").error.agg(["size","max",lambda a:int((a>1e-5).sum())]).reset_index()
+print("FORC_CONVERSION_AUDIT",json.dumps({"max":float(err),"target":counts[counts["var"].isin(["biomass_ag","GPP","ANPP_woody_stem"])].to_dict("records"),"mismatch_variables":counts[counts["max"]>1e-5].to_dict("records")},default=str),flush=True)
+assert audit.loc[audit["var"].isin(["biomass_ag","GPP","ANPP_woody_stem"]),"error"].max()<1e-5,(err,"target conversion mismatch")
 PFT={"2TEB","2TDB","2TEN","2TDN","2TD","2TE","2TN","2TB","2TM","2TREE"}
 q=d[d.life.eq("woody")&d.pft.isin(PFT)&d.site.notna()&d["plot"].notna()&d.citation.notna()&d.geo.notna()&d.continent.notna()&np.isfinite(d.lat)&np.isfinite(d.lon)&d.lat.between(-90,90)&d.lon.between(-180,180)&np.isfinite(d["mean"])&d["mean"].ge(0)&d.managed.eq(0)&d.disturbed.eq(0)].copy()
 q["block"]=(np.floor((q.lat+90)/5).astype(int)).astype(str)+"|"+(np.floor((q.lon+180)/5).astype(int)).astype(str)

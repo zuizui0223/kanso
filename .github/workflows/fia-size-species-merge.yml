@@ -1,0 +1,60 @@
+name: FIA size-species merge verified completed regions
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - .github/workflows/fia-size-species-merge.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      REQUIRE_ALL_15: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-appalachia
+          run-id: 47738434721
+          github-token: ${{ github.token }}
+          path: build/merged/appalachia
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-northeast
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/merged/northeast
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-central_hardwoods
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/merged/central_hardwoods
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-great_lakes
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/merged/great_lakes
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-southern_uplands
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/merged/southern_uplands
+      - run: python scripts/summarize_fia_size_species_complete.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: size-species-15state-complete
+          path: build/size_species_summary/result.json
+          retention-days: 30

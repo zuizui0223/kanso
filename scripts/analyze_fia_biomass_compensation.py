@@ -2,7 +2,7 @@ import hashlib,json,math,os
 from pathlib import Path
 import numpy as np,pandas as pd,requests,xarray as xr
 O=Path("build/fia_compensation");O.mkdir(parents=True,exist_ok=True)
-def download(url,path):
+def download(url,path,expected=None):
     import time
     for attempt in range(5):
         try:
@@ -10,7 +10,9 @@ def download(url,path):
                 r.raise_for_status()
                 with open(path,"wb") as f:
                     for c in r.iter_content(1<<20): f.write(c)
-            return hashlib.sha256(path.read_bytes()).hexdigest()
+            digest=hashlib.sha256(path.read_bytes()).hexdigest()
+            if expected is not None and digest!=expected:raise requests.RequestException('SHA256 mismatch: '+digest)
+            return digest
         except requests.RequestException as e:
             print("source transfer retry",attempt+1,str(e),flush=True)
             if attempt==4:raise
@@ -53,9 +55,9 @@ out["preclimate_equal_plot_means"]={str(k):float(v) for k,v in base.items()}
 out["preclimate_plots"]=int(q.pltID.nunique())
 save()
 print("preclimate_receipt",json.dumps(out,allow_nan=False),flush=True)
-c=O/"gpcc.nc";ch=download("https://psl.noaa.gov/thredds/fileServer/Datasets/gpcc/full_v2020/precip.mon.total.2.5x2.5.v2020.nc",c)
+c=O/"gpcc.nc";ch=download("https://psl.noaa.gov/thredds/fileServer/Datasets/gpcc/full_v2020/precip.mon.total.2.5x2.5.v2020.nc",c,expected="91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff")
 out["climate_sha256"]=ch
-assert ch=="91135839db294eeee252dd79cd9fcd14cb8d6601d40818b3538181bbae665ff"
+assert ch=="91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff"
 z=xr.open_dataset(c)["precip"].transpose("time","lat","lon")
 years=z.time.dt.year.to_numpy();months=z.time.dt.month.to_numpy()
 raw=z.to_numpy().astype(float);annual=[]

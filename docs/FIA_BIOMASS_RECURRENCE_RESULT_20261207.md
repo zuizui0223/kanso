@@ -1,0 +1,32 @@
+# FIA: biomass compensation under repeated low-precipitation years (2026-12-07)
+
+Retrospective follow-up on the same processed Hogan FIA inventory and GPCC annual precipitation used in the completed binary compensation analysis. Protocol 0ab58a03d15aa638f50a2ec7924004feae077a65; implementation b26c72ddb1944fc000dd186aa365885b07495f1f. Successful run 47733935597, job 146349451548, artifact 16022303601. Initial run 47733819187 failed at duplicate dry_count column in prior_multiple grouping; corrected only grouping-column handling, retaining exact exposure and estimands. Source hashes and all 92,752 climate-complete intervals,53,030 plots,154 cells reproduced exactly; did not rerun completed binary inferential tests. New sealed 284b endpoints =0. Full results [JSON](../results/fia_biomass_recurrence_v1_20261207.json).
+
+Exposure: number of complete calendar years in a remeasurement interval with annual precipitation at/below the local 1940–2000 10th percentile. 0 dry:54,934 intervals; 1:29,133; >=2:8,685. Repeated dry years can be contiguous or separated. All mass estimates Mg aboveground dry matter/ha/yr. G=N+M-R (implied survivor mass gain), M mortality, R threshold ingrowth, N net living biomass accumulation, C=(G+R)/M, ratio of weighted means. Equal plots per exposure group within exact cell x full-year count strata, equal strata within cell, equal cells; 2000 paired cell bootstrap draws. Not forest-area weighted or causal drought attribution.
+
+## Primary common-support sample
+26 cells,62 strata,23,647 intervals. Distinct plots in groups 0,1,2+:7,849;8,118;4,616 (overlap). Pre-fixed support >=20 cells and >=100 plots per group satisfied.
+
+| Outcome | 0 dry years | 1 dry year | >=2 dry years |
+|---|---:|---:|---:|
+| G | 2.989 | 2.845 | 2.687 |
+| R | .221 | .251 | .270 |
+| M | 1.362 | 1.564 | 1.598 |
+| N | 1.848 | 1.533 | 1.359 |
+| C | 2.357 | 1.981 | 1.851 |
+| Weighted negative-net interval share | .202 | .228 | .245 |
+
+Primary 2+ minus 0: N -.488 [-.848,-.115], C -.506 [-.862,-.126] (-50.6 percentage points), negative-net share +.043 [.010,.080] (4.3 percentage points). G -.302 [-.705,.051], M +.236 [-.004,.508], R +.049 [-.061,.172]; individual components not resolved. Approximate tree-incremental G -.263 [-.556,.019]. 1 minus 0: N -.315 [-.566,-.068], C -.376 [-.620,-.102], M +.202 [.014,.391]; G/R unresolved. The primary recurrence contrast 2+ minus 1 has G -.158 [-.518,.220], N -.174 [-.517,.197], C -.130 [-.470,.187], M +.035 [-.187,.267], R +.019 [-.135,.168]. All include zero. Therefore cannot establish progressive deterioration beyond the first dry year. Both exposed groups retain positive mean net stock accumulation and C >1, no evidence of system-wide crossing into net loss. Among multiple-dry-year intervals, weighted share of >=2 separated episodes is .499 [.317,.670].
+
+## Robustness and geography
+Same-plot/duration 1 vs 2+: 718 matched plots,15 cells (below pre-fixed 20); C difference +.611 [-.459,1.405], N +.329 [-.605,1.362]; direction not robust. Stable expansion-factor subset:14 cells,1,687 intervals; 2+ minus 1 C -.298 [-1.059,.224], N -.269 [-.830,.267]. Five-year midpoint strata:14 cells,5,308 intervals; 2+ minus 1 C -.022 [-.573,.401], N -.064 [-.466,.340]. All low-support sensitivities remain descriptive. Adjacent census exact link and equal complete-year count:637 pairs,613 plots,15 cells; oriented multiple-minus-single N -.129 [-.978,.793], R -.200 [-.501,.073], G -.095 [-.733,.535]. Direction-specific panels remain in JSON, each below gate.
+
+East >=-100 longitude:21 cells,21,437 intervals, C 2.828/2.515/2.149, N 2.332/2.096/1.740. 2+ minus 0 C -.679 [-1.100,-.103], G -.412 [-.869,-.005], approximate G_direct -.371 [-.710,-.045], N -.592 [-1.019,-.133]. 2+ minus 1 C and N intervals include zero; negative-net share +.033 [.002,.065] exploratory. West only 5 cells,2,210 intervals, support insufficient. C .891/.642/.876, all intervals span 1; cannot establish regional deficit or interaction. Do not choose east as new primary.
+
+## Prior exposure and ingrowth: a possible lagged demographic response
+Prior exposure indicator is any low-precip year in the three fully preceding calendar years before the first census calendar year, excluding partial start year (floor t1 minus 3 through floor t1 minus 1), not necessarily a new discrete drought. Match current exposure count, duration and cell. With exactly one current dry year, 47 cells,119 strata,17,022 intervals (9,526 and 6,367 plots, overlap). Prior-none vs prior-dry R .3423 vs .1759, difference -.1664 [-.2995,-.0348] (~49% lower point estimate). G +.167 [-.052,.404], M +.129 [-.044,.314], N -.128 [-.449,.166], C -.139 [-.393,.114]; no other clear component change. With multiple current dry years (matched exact count), 26 cells,5,031 intervals, prior-none vs prior-dry R .1806 vs .1222, difference -.0585 [-.1445,.0112]; direction consistent but interval overlaps zero. G and N differences positive and unresolved; negative net share -.046 [-.088,-.007], so no general prior-history deterioration. These are exploratory history associations conditional on the current exposure group, not causal drought legacy, recruitment failure, or independent confirmation; time, initial stand state, threshold/expansion factors and selection could explain them. No formal interaction across different current-count support.
+
+Contiguous vs separated exactly two dry years:10 cells,1,986 intervals, below gate. N difference -.428 [-1.655,.737], C -.283 [-1.765,.966]; unresolved.
+
+## Decision
+First show broad dry exposure vs zero (previous result) and reduced biomass accrual/offset in the three-category matched sample. Do not claim a monotonic dose-response, repeated-drought collapse, or universal west/east effect: the decisive 2+ vs 1 contrast fails, the stricter same-plot/time sensitivities have limited support, and the average net stock still increases. A plausible next ecological target is the time structure of ingrowth and survivor compensation, tested prospectively with a fixed history-by-current-exposure design and source-level explicit stem fates. Avoid outcome-driven reruns of the recurrence contrasts. Prior-history signal is exploratory and may represent source sampling rather than biological recruitment. Original processed data are selected US forest inventories; annual precipitation is coarse; multi-year stock change includes recovery and measurement differences. No direct carbon or global inference.

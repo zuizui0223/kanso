@@ -1,0 +1,425 @@
+{
+  "run_id": 47730316571,
+  "job_id": 146337940548,
+  "artifact_id": 16020368971,
+  "source_artifact": 16021780320,
+  "Long_term_biomass_script.Rmd": {
+    "sha256": "2223845e1f8e23fc420f38473291d1afb98de8a2a6eef283703adb28545f1bff",
+    "source_lines": [
+      {
+        "line": 18,
+        "text": "This script documents the analyses and the plot generation for the manuscript *Long-term biomass dynamics in temperate forests in Europe after cessation of management*. We analyse biomass development in a network of 224 permanent plots located within 37 forest reserves. The dataset covers a wide environmental gradient with mean annual temperatures ranging from 1 to 10.4 °C and mean annual precipitation from 901 to 2,317 mm. Inventories have been conducted approximately every 10 years during the last 60 years. We calculate and plot the biomass development (Figure 2) and use mixed effect models to assess the role of time since the cessation of management (TSCM; Figure 3) and disentangle the environmental and forest structural drivers of biomass change (Figure 4 and 5)."
+      },
+      {
+        "line": 51,
+        "text": "#### `dat_biomass.RDS`:"
+      },
+      {
+        "line": 55,
+        "text": "-   **reserve**: Name of the forest reserve\\"
+      },
+      {
+        "line": 56,
+        "text": "-   **fg**: Code of the reserve\\"
+      },
+      {
+        "line": 58,
+        "text": "-   **fg_tf**: Unique identifier for each permanent plot within each reserve\\"
+      },
+      {
+        "line": 59,
+        "text": "-   **aj**: Year when the inventory took place\\"
+      },
+      {
+        "line": 63,
+        "text": "-   **tscm**: Time since cessation of management (years)\\"
+      },
+      {
+        "line": 67,
+        "text": "#### `dat_biomass_change.RDS`"
+      },
+      {
+        "line": 72,
+        "text": "-   **diff_aj**: Time between inventories (years)\\"
+      },
+      {
+        "line": 75,
+        "text": "-   **prcp_tot_y**: Annual total precipitation (mm)\\"
+      },
+      {
+        "line": 83,
+        "text": "#### `NFI_climspace_netCDF.RDS`"
+      },
+      {
+        "line": 85,
+        "text": "Climatic space covered by the Swiss National Forest Inventory (NFI) that will be used in Figure 5."
+      },
+      {
+        "line": 90,
+        "text": "url1 <- \"https://www.envidat.ch/dataset/81ea91cb-998e-447d-aa21-d190065a31d2/resource/67190b79-d5fc-4db4-8c3f-b7d97d32244e/download/dat_biomass.rds\""
+      },
+      {
+        "line": 91,
+        "text": "url2 <- \"https://www.envidat.ch/dataset/81ea91cb-998e-447d-aa21-d190065a31d2/resource/91298b80-c946-417a-b7e0-388040d2859d/download/dat_biomass_change.rds\""
+      },
+      {
+        "line": 92,
+        "text": "url3 <- \"https://www.envidat.ch/dataset/81ea91cb-998e-447d-aa21-d190065a31d2/resource/0cc704a3-8f8f-4eae-a9ca-8dd1cd8c9da9/download/nfi_climspace_netcdf.rds\""
+      },
+      {
+        "line": 95,
+        "text": "download.file(url1, destfile = \"dat_biomass.rds\", mode = \"wb\")"
+      },
+      {
+        "line": 96,
+        "text": "download.file(url2, destfile = \"dat_biomass_change.rds\", mode = \"wb\")"
+      },
+      {
+        "line": 97,
+        "text": "download.file(url3, destfile = \"NFI_climspace_netCDF.rds\", mode = \"wb\")"
+      },
+      {
+        "line": 101,
+        "text": "bio <- readRDS(\"dat_biomass.rds\")"
+      },
+      {
+        "line": 104,
+        "text": "d <- readRDS(\"dat_biomass_change.rds\")"
+      },
+      {
+        "line": 106,
+        "text": "# climatic space"
+      },
+      {
+        "line": 107,
+        "text": "nfi_clim <- readRDS( \"NFI_climspace_netCDF.rds\")"
+      },
+      {
+        "line": 119,
+        "text": "First, transform reserve into a factor and reorder the names by elevation, and then create elevation categories for ordering the reserves in the plot."
+      },
+      {
+        "line": 124,
+        "text": "  dplyr::group_by(reserve) %>% "
+      },
+      {
+        "line": 125,
+        "text": "  dplyr::summarise(ele_reserve = mean(ele)) %>%"
+      },
+      {
+        "line": 126,
+        "text": "  dplyr::arrange(ele_reserve)"
+      },
+      {
+        "line": 130,
+        "text": "resv_order_v <- resv_order$reserve "
+      },
+      {
+        "line": 133,
+        "text": "  dplyr::mutate(across(reserve, factor, levels=c(paste(resv_order_v))))"
+      },
+      {
+        "line": 148,
+        "text": "  dplyr::mutate(ele_reserve_cat = cut(ele_reserve,"
+      },
+      {
+        "line": 153,
+        "text": "  dplyr::mutate(dplyr::across(reserve, factor, levels=c(paste(resv_order_v))))"
+      },
+      {
+        "line": 162,
+        "text": "  facet_wrap(~reserve) +"
+      },
+      {
+        "line": 164,
+        "text": "       x = \"Inventory year\") +"
+      },
+      {
+        "line": 173,
+        "text": "             aes(label = reserve,"
+      },
+      {
+        "line": 174,
+        "text": "                 fill = factor(ele_reserve_cat)),"
+      },
+      {
+        "line": 450,
+        "text": "#### Figure 5 - Annual live biomass change as a function of annual precipitation and annual degree-day sum"
+      },
+      {
+        "line": 452,
+        "text": "We will repeat the same procedure as in Figure 4, but this time showing the effect of annual precipitation (prcp_tot_y) and annual degree-day sum (dds_tot_y) on annual live biomass change."
+      },
+      {
+        "line": 500,
+        "text": "# Check nfi_clim dataframe"
+      },
+      {
+        "line": 502,
+        "text": "head(nfi_clim)"
+      },
+      {
+        "line": 504,
+        "text": "nfi_clim$dds_tot_y <- nfi_clim$DDS"
+      },
+      {
+        "line": 506,
+        "text": "nfi_clim$prcp_tot_y <- nfi_clim$PRSUM"
+      },
+      {
+        "line": 508,
+        "text": "nfi_clim$diff_bio_living_aj <- NA_real_"
+      },
+      {
+        "line": 526,
+        "text": "  ylab(expression('Annual precipitation (mm'~ yr^-1*')')) +"
+      },
+      {
+        "line": 539,
+        "text": "  geom_path(data = nfi_clim, mapping = aes(x = dds_tot_y, y = prcp_tot_y), show.legend = F)"
+      }
+    ]
+  },
+  "dat_biomass.RDS": {
+    "sha256": "c3af7c4423d697af168fbb114b178043fa2945b3b00c549d2e8a50aeb79b5dbb",
+    "tables": {
+      "None": {
+        "rows": 695,
+        "columns": {
+          "reserve": {
+            "dtype": "str",
+            "nonmissing": 695,
+            "unique": 37,
+            "levels": [
+              "Adenberg",
+              "Aletschwald",
+              "Bannhalde",
+              "Bois de chênes",
+              "Bonfol",
+              "Bödmerenwald",
+              "Combe Biosse",
+              "Derborence",
+              "Follatères",
+              "Fürstenhalde",
+              "Girstel",
+              "Hüntwangenhalde",
+              "Josenwald",
+              "Krummenlinden",
+              "La Niva",
+              "Langgraben",
+              "Leihubelwald",
+              "Mettlenrain",
+              "Murgtal",
+              "Rinsberg",
+              "Scatlè",
+              "Seeliwald",
+              "Seldenhalde",
+              "St. Jean",
+              "Steibruchhau",
+              "Strassberg",
+              "Swiss National Park",
+              "Tamangur",
+              "Tariche Bois Banal",
+              "Tariche Haute Côte",
+              "Thurspitz",
+              "Tutschgenhalden",
+              "Umikerschachen",
+              "Unterwilerberg",
+              "Vorm Stein",
+              "Weidel",
+              "Weidwald"
+            ]
+          },
+          "fg": {
+            "dtype": "str",
+            "nonmissing": 695,
+            "unique": 37
+          },
+          "tf": {
+            "dtype": "str",
+            "nonmissing": 695,
+            "unique": 34
+          },
+          "fg_tf": {
+            "dtype": "str",
+            "nonmissing": 695,
+            "unique": 224
+          },
+          "aj": {
+            "dtype": "int32",
+            "nonmissing": 695,
+            "unique": 55
+          },
+          "area_ha": {
+            "dtype": "float64",
+            "nonmissing": 695,
+            "unique": 224
+          },
+          "ele": {
+            "dtype": "float64",
+            "nonmissing": 695,
+            "unique": 197
+          },
+          "bio_living_ha": {
+            "dtype": "float64",
+            "nonmissing": 695,
+            "unique": 695
+          },
+          "tscm": {
+            "dtype": "float64",
+            "nonmissing": 695,
+            "unique": 93
+          },
+          "sdi_t1": {
+            "dtype": "float64",
+            "nonmissing": 695,
+            "unique": 224
+          },
+          "n_ha": {
+            "dtype": "float64",
+            "nonmissing": 695,
+            "unique": 686
+          }
+        }
+      }
+    }
+  },
+  "dat_biomass_change.RDS": {
+    "sha256": "626a074ecd1be41301b7a8d9c677d68c454c1f0a63ddde86e7c49902a3cef997",
+    "tables": {
+      "None": {
+        "rows": 471,
+        "columns": {
+          "reserve": {
+            "dtype": "str",
+            "nonmissing": 471,
+            "unique": 31,
+            "levels": [
+              "Adenberg",
+              "Bois de chênes",
+              "Bonfol",
+              "Bödmerenwald",
+              "Combe Biosse",
+              "Derborence",
+              "Follatères",
+              "Fürstenhalde",
+              "Girstel",
+              "Hüntwangenhalde",
+              "Josenwald",
+              "Krummenlinden",
+              "Langgraben",
+              "Leihubelwald",
+              "Rinsberg",
+              "Scatlè",
+              "Seeliwald",
+              "Seldenhalde",
+              "St. Jean",
+              "Steibruchhau",
+              "Strassberg",
+              "Swiss National Park",
+              "Tariche Bois Banal",
+              "Tariche Haute Côte",
+              "Thurspitz",
+              "Tutschgenhalden",
+              "Umikerschachen",
+              "Unterwilerberg",
+              "Vorm Stein",
+              "Weidel",
+              "Weidwald"
+            ]
+          },
+          "fg": {
+            "dtype": "str",
+            "nonmissing": 471,
+            "unique": 31
+          },
+          "tf": {
+            "dtype": "str",
+            "nonmissing": 471,
+            "unique": 34
+          },
+          "fg_tf": {
+            "dtype": "str",
+            "nonmissing": 471,
+            "unique": 199
+          },
+          "aj": {
+            "dtype": "int32",
+            "nonmissing": 471,
+            "unique": 44
+          },
+          "area_ha": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 199
+          },
+          "ele": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 175
+          },
+          "bio_living_ha": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 471
+          },
+          "diff_bio_living": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 471
+          },
+          "diff_aj": {
+            "dtype": "int32",
+            "nonmissing": 471,
+            "unique": 19
+          },
+          "diff_bio_living_aj": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 471
+          },
+          "dds_tot_y": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 427
+          },
+          "prcp_tot_y": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 427
+          },
+          "prev_Ba_ha": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 471
+          },
+          "prev_n_ha": {
+            "dtype": "str",
+            "nonmissing": 471,
+            "unique": 466
+          },
+          "prev_gini": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 471
+          },
+          "slp": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 76
+          },
+          "beer_asp": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 147
+          },
+          "awc": {
+            "dtype": "float64",
+            "nonmissing": 471,
+            "unique": 112
+          }
+        }
+      }
+    }
+  }
+}

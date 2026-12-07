@@ -33,7 +33,14 @@ def read(root,state,t,visits=None):
             if visits is None:return pd.read_csv(f,**kw)
             return pd.concat([x[x.PLT_CN.isin(visits)] for x in pd.read_csv(f,chunksize=150000,**kw)],ignore_index=True)
 def climate(root):
-    p=root/"gpcc.nc";rec=download("https://psl.noaa.gov/thredds/fileServer/Datasets/gpcc/full_v2020/precip.mon.total.2.5x2.5.v2020.nc",p,"91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff")
+    p=root/"gpcc.nc"
+    expected="91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff"
+    if p.exists():
+        digest=hashlib.sha256(p.read_bytes()).hexdigest()
+        assert digest==expected,"archived climate hash mismatch"
+        rec={"sha256":digest,"bytes":p.stat().st_size,"source":"previous verified ForC run 47730120781 artifact 16021780320"}
+    else:
+        rec=download("https://psl.noaa.gov/thredds/fileServer/Datasets/gpcc/full_v2020/precip.mon.total.2.5x2.5.v2020.nc",p,expected)
     z=xr.open_dataset(p)["precip"].transpose("time","lat","lon");ys=z.time.dt.year.to_numpy();ms=z.time.dt.month.to_numpy()
     raw=z.to_numpy().astype(float);a=[]
     for y in range(1940,2020):

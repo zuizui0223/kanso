@@ -1,0 +1,35 @@
+name: European forest reserve independent biomass source
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/inspect_europe_reserve_biomass.py
+      - .github/workflows/europe-reserve-biomass-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas pyreadr
+      - name: Extract exact verified European resources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/europe_source
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16021780320/zip" > source.zip
+          unzip -tq source.zip
+          unzip -j -q source.zip '*.RDS' '*.Rmd' -d build/europe_source
+      - run: python scripts/inspect_europe_reserve_biomass.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: europe-reserve-biomass-schema
+          path: build/europe_reserve_schema/
+          retention-days: 30

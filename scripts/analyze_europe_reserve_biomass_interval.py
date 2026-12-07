@@ -58,7 +58,7 @@ def describe(x):
 def fit(x,cols,fe):
     x=x.copy().reset_index(drop=True);support=sup(x)
     if support["plots"]<50 or support["reserves"]<15:return {"status":"unresolved_support","support":support}
-    w=wt(x);W=boot(x);Y=x.delta_rate.to_numpy();X=x[cols].to_numpy()
+    w=wt(x);W=boot(x);Y=x.delta_rate.to_numpy(copy=True);X=x[cols].to_numpy(copy=True)
     if fe:
         # Within-reserve weighted means invariant to reserve multiplicity.
         for reg,t in x.groupby("reserve"):

@@ -94,7 +94,7 @@ def flux(q):
 climate_status={};CL=None
 try:
     p=O/"gpcc.nc";climate_status=get("https://psl.noaa.gov/thredds/fileServer/Datasets/gpcc/full_v2020/precip.mon.total.2.5x2.5.v2020.nc",p)
-    assert climate_status["sha256"]=="91135839db294eee252dd79cd9fcd14cb8d6601d40818b3538181bbae665ff"
+    assert climate_status["sha256"]=="91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff"
     ds=xr.open_dataset(p)
     z=ds["precip"]; assert set(z.dims)=={"time","lat","lon"}
     z=z.transpose("time","lat","lon");t=z.time.dt.year.to_numpy();m=z.time.dt.month.to_numpy();y=np.arange(1940,2020)

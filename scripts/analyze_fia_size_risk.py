@@ -174,7 +174,7 @@ def predict(d):
     for b in sorted(d.block.unique()):
         tr=d[d.block!=b];te=d[d.block==b]
         assert not set(tr.cell)&set(te.cell)
-        w=tr.w.to_numpy(float);w/=w.sum()
+        w=tr.w.to_numpy(float);w=w/w.sum()
         rec={"block":str(b),"train":len(tr),"test":len(te),"models":{}}
         for name,terms in models.items():
             X=tr[terms].to_numpy(float);Z=te[terms].to_numpy(float)
@@ -233,7 +233,7 @@ def assoc(d,entropy):
     ys=["M","N","tail","loss","H"]
     x=d[terms+ys].to_numpy(float);w=d.w.to_numpy(float);gc=pd.Categorical(d.cell);code=gc.codes
     mu=np.zeros((len(gc.categories),x.shape[1]));np.add.at(mu,code,x*w[:,None]);mu/=np.bincount(code,weights=w)[:,None]
-    x-=mu[code];a=x[:,:len(terms)];y=x[:,len(terms):]
+    x=x-mu[code];a=x[:,:len(terms)];y=x[:,len(terms):]
     ret={}
     for clus in ["cell","block"]:
         gc=pd.Categorical(d[clus]);xx=[];xy=[]

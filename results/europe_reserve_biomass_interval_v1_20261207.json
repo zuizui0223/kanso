@@ -1,0 +1,583 @@
+{
+  "run_id": 47730694796,
+  "job_id": 146339139835,
+  "artifact_id": 16021920422,
+  "execution_sha": "f84c1a113c5517bf082ae48cb1597209eb2b9442",
+  "protocol_sha": "c667f4d2743e6a777622be3af1ba1e95ff861e35",
+  "failed_run": 47730621704,
+  "source_artifact": 16021780320,
+  "schema": "kanso.europe_reserve_biomass_interval.v1",
+  "source": "10.16904/envidat.475",
+  "stock_rows": 695,
+  "interval_rows": 471,
+  "verified_intervals": 471,
+  "arithmetic_max_error": 0,
+  "failed_intervals": [],
+  "support": {
+    "pairs": 272,
+    "plots": 146,
+    "reserves": 30
+  },
+  "groups": {
+    "all": {
+      "support": {
+        "pairs": 272,
+        "plots": 146,
+        "reserves": 30
+      },
+      "means": {
+        "rate_early": {
+          "estimate": 3.6132131125960605,
+          "lo": 2.8913578912556717,
+          "hi": 4.354586386336577,
+          "valid_draws": 2000
+        },
+        "rate_late": {
+          "estimate": 2.9832077514637723,
+          "lo": 2.360315155649304,
+          "hi": 3.6459290904822974,
+          "valid_draws": 2000
+        },
+        "delta_rate": {
+          "estimate": -0.6300053611322877,
+          "lo": -1.1254584956177636,
+          "hi": -0.053380238292646875,
+          "valid_draws": 2000
+        },
+        "delta_precip100": {
+          "estimate": -0.18521823385284422,
+          "lo": -0.32254094651637205,
+          "hi": -0.045784090172594855,
+          "valid_draws": 2000
+        },
+        "delta_dds100": {
+          "estimate": 1.1680055053803553,
+          "lo": 1.0233998860473499,
+          "hi": 1.3197451707060368,
+          "valid_draws": 2000
+        }
+      }
+    },
+    "precip_increase": {
+      "support": {
+        "pairs": 99,
+        "plots": 88,
+        "reserves": 24
+      },
+      "means": {
+        "rate_early": {
+          "estimate": 3.6984321322087053,
+          "lo": 2.702438374654964,
+          "hi": 4.627484275132826,
+          "valid_draws": 2000
+        },
+        "rate_late": {
+          "estimate": 2.318005082042363,
+          "lo": 1.1417932994062696,
+          "hi": 3.48243971029374,
+          "valid_draws": 2000
+        },
+        "delta_rate": {
+          "estimate": -1.3804270501663423,
+          "lo": -2.5806275613509877,
+          "hi": -0.22337747845054035,
+          "valid_draws": 2000
+        },
+        "delta_precip100": {
+          "estimate": 0.46826673208568587,
+          "lo": 0.319286415118043,
+          "hi": 0.6276368624586858,
+          "valid_draws": 2000
+        },
+        "delta_dds100": {
+          "estimate": 1.084644566733892,
+          "lo": 0.8606304284073738,
+          "hi": 1.3006354445213277,
+          "valid_draws": 2000
+        }
+      }
+    },
+    "precip_decrease": {
+      "support": {
+        "pairs": 173,
+        "plots": 122,
+        "reserves": 29
+      },
+      "means": {
+        "rate_early": {
+          "estimate": 3.2576324023711978,
+          "lo": 2.261861160919964,
+          "hi": 4.165544944627958,
+          "valid_draws": 2000
+        },
+        "rate_late": {
+          "estimate": 2.953178873804083,
+          "lo": 2.3882594106435837,
+          "hi": 3.5685143087947604,
+          "valid_draws": 2000
+        },
+        "delta_rate": {
+          "estimate": -0.3044535285671146,
+          "lo": -1.0878981157906795,
+          "hi": 0.6001442525318388,
+          "valid_draws": 2000
+        },
+        "delta_precip100": {
+          "estimate": -0.6521146154867751,
+          "lo": -0.8527206716674397,
+          "hi": -0.48308971924788296,
+          "valid_draws": 2000
+        },
+        "delta_dds100": {
+          "estimate": 1.1120027454775887,
+          "lo": 0.9822306292069072,
+          "hi": 1.2377128040619614,
+          "valid_draws": 2000
+        }
+      }
+    },
+    "precip_equal": {
+      "support": {
+        "pairs": 0,
+        "plots": 0,
+        "reserves": 0
+      }
+    }
+  },
+  "models": {
+    "simple": {
+      "status": "estimated",
+      "support": {
+        "pairs": 272,
+        "plots": 146,
+        "reserves": 30
+      },
+      "reserve_FE": true,
+      "effects": {
+        "delta_precip100": {
+          "estimate": -0.6135169328896952,
+          "lo": -2.272247079647392,
+          "hi": 0.7973376586977968,
+          "valid_draws": 2000
+        }
+      },
+      "leave_one_reserve_out_precip_range": [
+        -1.060231785432557,
+        -0.2577037632990144
+      ],
+      "leave_one_reserve_out": {
+        "Adenberg": -0.549351965100814,
+        "Bois de chênes": -0.6758306986242126,
+        "Bonfol": -0.6120378636832282,
+        "Bödmerenwald": -0.5623052012188123,
+        "Derborence": -0.5793218129105198,
+        "Follatères": -0.6265053247148757,
+        "Fürstenhalde": -0.6164892380057031,
+        "Girstel": -0.6656055556529558,
+        "Hüntwangenhalde": -0.5997016613885597,
+        "Josenwald": -0.34856835529461166,
+        "Krummenlinden": -0.6951877786146082,
+        "Langgraben": -0.6481999357280975,
+        "Leihubelwald": -1.060231785432557,
+        "Rinsberg": -0.6200991138759935,
+        "Scatlè": -0.26801525054500197,
+        "Seeliwald": -0.7921924834479737,
+        "Seldenhalde": -0.6447043797364653,
+        "St. Jean": -0.589453425082418,
+        "Steibruchhau": -0.6130196147493795,
+        "Strassberg": -0.6299635122717607,
+        "Swiss National Park": -0.621160747287123,
+        "Tariche Bois Banal": -0.6263172746259174,
+        "Tariche Haute Côte": -0.6327186475321231,
+        "Thurspitz": -0.2577037632990144,
+        "Tutschgenhalden": -0.6084739990598323,
+        "Umikerschachen": -0.70579399495428,
+        "Unterwilerberg": -0.6575443955554902,
+        "Vorm Stein": -0.6236744122497818,
+        "Weidel": -0.6135169328896952,
+        "Weidwald": -0.6925682939605179
+      }
+    },
+    "main": {
+      "status": "estimated",
+      "support": {
+        "pairs": 272,
+        "plots": 146,
+        "reserves": 30
+      },
+      "reserve_FE": true,
+      "effects": {
+        "delta_precip100": {
+          "estimate": -0.7102172747854538,
+          "lo": -2.144592427662126,
+          "hi": 0.5360543560905257,
+          "valid_draws": 2000
+        },
+        "delta_dds100": {
+          "estimate": -0.3732858854383194,
+          "lo": -1.5947162412555507,
+          "hi": 1.4952502736359707,
+          "valid_draws": 2000
+        },
+        "delta_mid10": {
+          "estimate": 5.489605839674321,
+          "lo": 0.12084222397531667,
+          "hi": 13.310562722709697,
+          "valid_draws": 2000
+        },
+        "delta_duration10": {
+          "estimate": 0.48274114464769824,
+          "lo": -1.1260623862985368,
+          "hi": 1.9485302891668146,
+          "valid_draws": 2000
+        }
+      },
+      "leave_one_reserve_out_precip_range": [
+        -1.1016166500392672,
+        -0.33430553037772975
+      ],
+      "leave_one_reserve_out": {
+        "Adenberg": -0.6607298986917136,
+        "Bois de chênes": -0.7787204666298868,
+        "Bonfol": -0.7725033659122387,
+        "Bödmerenwald": -0.6553417108179088,
+        "Derborence": -0.6747058904036862,
+        "Follatères": -0.7628367744082729,
+        "Fürstenhalde": -0.6747018757999127,
+        "Girstel": -0.7486719205963795,
+        "Hüntwangenhalde": -0.8338264291760229,
+        "Josenwald": -0.48692312729142,
+        "Krummenlinden": -0.8268522914724267,
+        "Langgraben": -0.7791946742053224,
+        "Leihubelwald": -1.1016166500392672,
+        "Rinsberg": -0.7154934491622404,
+        "Scatlè": -0.33430553037772975,
+        "Seeliwald": -0.7147750785970305,
+        "Seldenhalde": -0.7403063567944944,
+        "St. Jean": -0.6770792659857977,
+        "Steibruchhau": -0.7096935924755817,
+        "Strassberg": -0.7278394558549629,
+        "Swiss National Park": -0.7197633612023976,
+        "Tariche Bois Banal": -0.727178987966522,
+        "Tariche Haute Côte": -0.7143777267461938,
+        "Thurspitz": -0.35576287792452777,
+        "Tutschgenhalden": -0.7049721852399075,
+        "Umikerschachen": -0.7915862658628036,
+        "Unterwilerberg": -0.7466174748376281,
+        "Vorm Stein": -0.721458970537074,
+        "Weidel": -0.710217274785454,
+        "Weidwald": -0.7678731632353983
+      }
+    },
+    "without_reserve_FE": {
+      "status": "estimated",
+      "support": {
+        "pairs": 272,
+        "plots": 146,
+        "reserves": 30
+      },
+      "reserve_FE": false,
+      "effects": {
+        "intercept": {
+          "estimate": -2.490095382803916,
+          "lo": -5.543274038655794,
+          "hi": 0.13130019968176496,
+          "valid_draws": 2000
+        },
+        "delta_precip100": {
+          "estimate": -0.623658387238688,
+          "lo": -1.7453456932249596,
+          "hi": 0.25944404282781175,
+          "valid_draws": 2000
+        },
+        "delta_dds100": {
+          "estimate": -0.8985556295374704,
+          "lo": -2.215505875345275,
+          "hi": 0.4221560300637552,
+          "valid_draws": 2000
+        },
+        "delta_mid10": {
+          "estimate": 2.045028961477697,
+          "lo": 0.31179649976248447,
+          "hi": 4.339432471556632,
+          "valid_draws": 2000
+        },
+        "delta_duration10": {
+          "estimate": 1.0038940848334756,
+          "lo": -0.43784071068515795,
+          "hi": 2.5998421298315595,
+          "valid_draws": 2000
+        }
+      },
+      "leave_one_reserve_out_precip_range": [
+        -0.837058784888597,
+        -0.37100032627100044
+      ],
+      "leave_one_reserve_out": {
+        "Adenberg": -0.5893865653017389,
+        "Bois de chênes": -0.6784834514081481,
+        "Bonfol": -0.6300305565986268,
+        "Bödmerenwald": -0.606438718074706,
+        "Derborence": -0.6218722301457544,
+        "Follatères": -0.6379055900946689,
+        "Fürstenhalde": -0.5750371965451964,
+        "Girstel": -0.6612171365155732,
+        "Hüntwangenhalde": -0.7124084843234944,
+        "Josenwald": -0.4936189090216083,
+        "Krummenlinden": -0.6262291435371998,
+        "Langgraben": -0.7134390451176613,
+        "Leihubelwald": -0.837058784888597,
+        "Rinsberg": -0.6275960306768047,
+        "Scatlè": -0.37100032627100044,
+        "Seeliwald": -0.7184230632733504,
+        "Seldenhalde": -0.6360123102527802,
+        "St. Jean": -0.626301315801149,
+        "Steibruchhau": -0.6202900177994732,
+        "Strassberg": -0.6311637491882485,
+        "Swiss National Park": -0.6322479145155151,
+        "Tariche Bois Banal": -0.63469647258945,
+        "Tariche Haute Côte": -0.6173813557016696,
+        "Thurspitz": -0.37148668110018734,
+        "Tutschgenhalden": -0.6741755100769173,
+        "Umikerschachen": -0.6818521762824079,
+        "Unterwilerberg": -0.6482559621415744,
+        "Vorm Stein": -0.6524524802566672,
+        "Weidel": -0.4863084626142484,
+        "Weidwald": -0.6828022057562049
+      }
+    },
+    "period": {
+      "status": "estimated",
+      "support": {
+        "pairs": 272,
+        "plots": 146,
+        "reserves": 30
+      },
+      "reserve_FE": true,
+      "effects": {
+        "delta_precip100": {
+          "estimate": -0.7251022529828978,
+          "lo": -2.1916237822220412,
+          "hi": 0.527044230090672,
+          "valid_draws": 2000
+        },
+        "delta_dds100": {
+          "estimate": -0.4340050805371246,
+          "lo": -1.7890678847090684,
+          "hi": 1.4295208571960063,
+          "valid_draws": 2000
+        },
+        "delta_mid10": {
+          "estimate": 7.345541727254115,
+          "lo": 0.489148204109522,
+          "hi": 16.940211649645907,
+          "valid_draws": 2000
+        },
+        "delta_duration10": {
+          "estimate": 0.17874949428240539,
+          "lo": -1.5874553656505832,
+          "hi": 1.8086156953204873,
+          "valid_draws": 2000
+        },
+        "first_mid10": {
+          "estimate": -0.4467546564770366,
+          "lo": -1.5658072372339151,
+          "hi": 0.8295946807618109,
+          "valid_draws": 2000
+        }
+      },
+      "leave_one_reserve_out_precip_range": [
+        -1.1162656862414806,
+        -0.3515425038966369
+      ],
+      "leave_one_reserve_out": {
+        "Adenberg": -0.6652872016417013,
+        "Bois de chênes": -0.7721512605155602,
+        "Bonfol": -0.7905363842025206,
+        "Bödmerenwald": -0.6649936638118283,
+        "Derborence": -0.6893689272925791,
+        "Follatères": -0.7778563820632096,
+        "Fürstenhalde": -0.6908174759395646,
+        "Girstel": -0.7629063320343332,
+        "Hüntwangenhalde": -0.8591977291346619,
+        "Josenwald": -0.5024655052004597,
+        "Krummenlinden": -0.8281014041624655,
+        "Langgraben": -0.8062195517336801,
+        "Leihubelwald": -1.1162656862414806,
+        "Rinsberg": -0.7248656992306001,
+        "Scatlè": -0.3515425038966369,
+        "Seeliwald": -0.7330732664369487,
+        "Seldenhalde": -0.7605504030033666,
+        "St. Jean": -0.6950315748536757,
+        "Steibruchhau": -0.7245774471413137,
+        "Strassberg": -0.7404981089857572,
+        "Swiss National Park": -0.7369042914813471,
+        "Tariche Bois Banal": -0.7410204515013435,
+        "Tariche Haute Côte": -0.728378497416581,
+        "Thurspitz": -0.3569466611929018,
+        "Tutschgenhalden": -0.71985435617984,
+        "Umikerschachen": -0.8214580030013658,
+        "Unterwilerberg": -0.7510850939966168,
+        "Vorm Stein": -0.7312543177730016,
+        "Weidel": -0.7251022529828978,
+        "Weidwald": -0.7955337514579968
+      }
+    },
+    "structure_common": {
+      "status": "estimated",
+      "support": {
+        "pairs": 272,
+        "plots": 146,
+        "reserves": 30
+      },
+      "reserve_FE": true,
+      "effects": {
+        "delta_precip100": {
+          "estimate": -0.7102172747854538,
+          "lo": -2.18415554528676,
+          "hi": 0.5999627438098951,
+          "valid_draws": 2000
+        },
+        "delta_dds100": {
+          "estimate": -0.3732858854383194,
+          "lo": -1.70002743402907,
+          "hi": 1.376140239859037,
+          "valid_draws": 2000
+        },
+        "delta_mid10": {
+          "estimate": 5.489605839674321,
+          "lo": 0.24800236292625663,
+          "hi": 13.45622246585746,
+          "valid_draws": 2000
+        },
+        "delta_duration10": {
+          "estimate": 0.48274114464769824,
+          "lo": -1.1432796198966142,
+          "hi": 1.850392288974762,
+          "valid_draws": 2000
+        }
+      },
+      "leave_one_reserve_out_precip_range": [
+        -1.1016166500392672,
+        -0.33430553037772975
+      ],
+      "leave_one_reserve_out": {
+        "Adenberg": -0.6607298986917136,
+        "Bois de chênes": -0.7787204666298868,
+        "Bonfol": -0.7725033659122387,
+        "Bödmerenwald": -0.6553417108179088,
+        "Derborence": -0.6747058904036862,
+        "Follatères": -0.7628367744082729,
+        "Fürstenhalde": -0.6747018757999127,
+        "Girstel": -0.7486719205963795,
+        "Hüntwangenhalde": -0.8338264291760229,
+        "Josenwald": -0.48692312729142,
+        "Krummenlinden": -0.8268522914724267,
+        "Langgraben": -0.7791946742053224,
+        "Leihubelwald": -1.1016166500392672,
+        "Rinsberg": -0.7154934491622404,
+        "Scatlè": -0.33430553037772975,
+        "Seeliwald": -0.7147750785970305,
+        "Seldenhalde": -0.7403063567944944,
+        "St. Jean": -0.6770792659857977,
+        "Steibruchhau": -0.7096935924755817,
+        "Strassberg": -0.7278394558549629,
+        "Swiss National Park": -0.7197633612023976,
+        "Tariche Bois Banal": -0.727178987966522,
+        "Tariche Haute Côte": -0.7143777267461938,
+        "Thurspitz": -0.35576287792452777,
+        "Tutschgenhalden": -0.7049721852399075,
+        "Umikerschachen": -0.7915862658628036,
+        "Unterwilerberg": -0.7466174748376281,
+        "Vorm Stein": -0.721458970537074,
+        "Weidel": -0.710217274785454,
+        "Weidwald": -0.7678731632353983
+      }
+    },
+    "structure_adjusted": {
+      "status": "estimated",
+      "support": {
+        "pairs": 272,
+        "plots": 146,
+        "reserves": 30
+      },
+      "reserve_FE": true,
+      "effects": {
+        "delta_precip100": {
+          "estimate": -0.1903617132385107,
+          "lo": -1.1619419415840753,
+          "hi": 0.6422752353029125,
+          "valid_draws": 2000
+        },
+        "delta_dds100": {
+          "estimate": -0.1755220559936741,
+          "lo": -1.2258250488805915,
+          "hi": 1.4220525227130638,
+          "valid_draws": 2000
+        },
+        "delta_mid10": {
+          "estimate": 1.5207305885058913,
+          "lo": -1.890682430133528,
+          "hi": 5.334659782736739,
+          "valid_draws": 2000
+        },
+        "delta_duration10": {
+          "estimate": -0.4406012895556004,
+          "lo": -1.6971341783056293,
+          "hi": 0.983185512517465,
+          "valid_draws": 2000
+        },
+        "delta_BA": {
+          "estimate": -6.981877711304059,
+          "lo": -8.674761466851855,
+          "hi": -4.081831194800044,
+          "valid_draws": 2000
+        },
+        "delta_log_density": {
+          "estimate": 0.6546698767441029,
+          "lo": -8.352294529623897,
+          "hi": 8.019291064399608,
+          "valid_draws": 2000
+        }
+      },
+      "leave_one_reserve_out_precip_range": [
+        -0.48793897334909814,
+        0.07229368751423229
+      ],
+      "leave_one_reserve_out": {
+        "Adenberg": -0.18225045579448254,
+        "Bois de chênes": -0.2571886349276743,
+        "Bonfol": -0.14722422010975716,
+        "Bödmerenwald": -0.16149229075122873,
+        "Derborence": -0.17339837264304694,
+        "Follatères": -0.21666154084320968,
+        "Fürstenhalde": -0.1613739239094386,
+        "Girstel": -0.20332623801992486,
+        "Hüntwangenhalde": -0.2085240815068396,
+        "Josenwald": -0.0501229619700188,
+        "Krummenlinden": -0.2939705156170844,
+        "Langgraben": -0.28135847352042986,
+        "Leihubelwald": -0.48793897334909814,
+        "Rinsberg": -0.2068680451374592,
+        "Scatlè": -0.06758195927333918,
+        "Seeliwald": -0.228589569071437,
+        "Seldenhalde": -0.20193479358042013,
+        "St. Jean": -0.16051691733183437,
+        "Steibruchhau": -0.183901403467138,
+        "Strassberg": -0.1909187308575945,
+        "Swiss National Park": -0.18501602051832508,
+        "Tariche Bois Banal": -0.20592215558177882,
+        "Tariche Haute Côte": -0.18080919759725192,
+        "Thurspitz": 0.07229368751423229,
+        "Tutschgenhalden": -0.19074247099618033,
+        "Umikerschachen": -0.1974127712383852,
+        "Unterwilerberg": -0.23516627715802757,
+        "Vorm Stein": -0.20133956592115348,
+        "Weidel": -0.19036171323851037,
+        "Weidwald": -0.16761937559937554
+      }
+    }
+  },
+  "scope": "Swiss reserve total live biomass dry mass (above+belowground), not carbon or annual drought exposure; inventory interval means; no causal or global claim",
+  "new_confirmatory_endpoints": 0
+}

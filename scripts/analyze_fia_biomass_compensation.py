@@ -3,11 +3,18 @@ from pathlib import Path
 import numpy as np,pandas as pd,requests,xarray as xr
 O=Path("build/fia_compensation");O.mkdir(parents=True,exist_ok=True)
 def download(url,path):
-    with requests.get(url,stream=True,timeout=(20,180)) as r:
-        r.raise_for_status()
-        with open(path,"wb") as f:
-            for c in r.iter_content(1<<20): f.write(c)
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    import time
+    for attempt in range(5):
+        try:
+            with requests.get(url,stream=True,timeout=(20,180)) as r:
+                r.raise_for_status()
+                with open(path,"wb") as f:
+                    for c in r.iter_content(1<<20): f.write(c)
+            return hashlib.sha256(path.read_bytes()).hexdigest()
+        except requests.RequestException as e:
+            print("source transfer retry",attempt+1,str(e),flush=True)
+            if attempt==4:raise
+            time.sleep(2**attempt)
 p=O/"Growth.Rdata"
 src=download("https://raw.githubusercontent.com/hoganhaben/FIA-forest-dynamics/d54851a97d5703839ec355a2ae6456105f8ba7f6/Growth.Rdata",p)
 assert hashlib.sha1(("blob "+str(p.stat().st_size)+"\0").encode()+p.read_bytes()).hexdigest()=="bf402f982a39ac1ce8a70975fc2c86bfb44cbb3f"
@@ -40,7 +47,12 @@ q["mort_pos"]=(q.M>0).astype(float);q["mort_pos_net_nonnegative"]=((q.M>0)&(q.N>
 out["mass_balance_check_max_abs"]=float((q.N+q.M-q.G_MassBal_MgHaYr).abs().max())
 assert out["mass_balance_check_max_abs"]<1e-5
 out["TPHa_matching_summary"]={str(k):float(v) for k,v in q.TPHa_Match_percent.describe().items()}
+# Climate-independent, equal-plot descriptive receipt; not a drought result.
+base=q.groupby("pltID")[["G","R","M","N","E","G_direct"]].mean().mean()
+out["preclimate_equal_plot_means"]={str(k):float(v) for k,v in base.items()}
+out["preclimate_plots"]=int(q.pltID.nunique())
 save()
+print("preclimate_receipt",json.dumps(out,allow_nan=False),flush=True)
 c=O/"gpcc.nc";ch=download("https://psl.noaa.gov/thredds/fileServer/Datasets/gpcc/full_v2020/precip.mon.total.2.5x2.5.v2020.nc",c)
 out["climate_sha256"]=ch
 assert ch=="91135839db294eeee252dd79cd9fcd14cb8d6601d40818b3538181bbae665ff"

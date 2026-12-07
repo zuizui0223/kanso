@@ -123,7 +123,7 @@ def matched(d,group,labels,strata,paired=False,minplots=5):
     d=d[d[group].isin(labels)].copy()
     if not len(d):return {"status":"no_data"}
     keys=["cell"]+strata
-    a=d.groupby(keys+["pltID",group],observed=True)[cols].mean().reset_index()
+    a=d.groupby(keys+["pltID",group],observed=True)[[k for k in cols if k not in keys and k!=group]].mean().reset_index()
     if paired:
         keep=a.groupby(keys+["pltID"])[group].nunique().reset_index(name="n")
         a=a.merge(keep[keep.n==len(labels)].drop(columns="n"),on=keys+["pltID"],how="inner")

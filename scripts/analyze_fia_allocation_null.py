@@ -171,7 +171,7 @@ def allocation_nulls(d,alive,sp,w):
     for key,row in w.iterrows():
         ip=pi[key];ip=ip[np.argsort(PS[ip])];a=PA[ip];m=PM[ip];labels=PS[ip]
         # w is annualized at this point; sp and survivor records are total interval mass.
-        dt=float(row.dt);obs=float(row.cross)*dt
+        dt=float(row["dt"]);obs=float(row["cross"])*dt
         cap=min(a.sum(),m.sum());wo=float(np.minimum(a,m).sum())
         assert abs(cap-wo-obs)<1e-6
         ix=si.get(key,np.array([],dtype=int));g=SA[ix];mass=SB[ix];sz=SS[ix];species=SC[ix]

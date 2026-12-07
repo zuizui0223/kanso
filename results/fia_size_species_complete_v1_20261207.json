@@ -1,0 +1,5915 @@
+{
+  "receipts": [
+    {
+      "audits": [
+        {
+          "state": "PA",
+          "full_area_pairs": 1336,
+          "climate_pairs": 1336,
+          "valid_tree_pairs": 1336,
+          "adult_pairs": 1320,
+          "cut_excluded": 0,
+          "strict": 1131,
+          "near": 1241,
+          "baseline_adults": 35661,
+          "matched_adult_survivors": 33174,
+          "explicit_adult_deaths": 2220,
+          "confirmed_entries": 2852,
+          "unresolved_baseline_adults": 263,
+          "unresolved_final_adults": 281,
+          "max_residual": 5.1514348342607263e-14
+        },
+        {
+          "state": "WV",
+          "full_area_pairs": 936,
+          "climate_pairs": 936,
+          "valid_tree_pairs": 936,
+          "adult_pairs": 927,
+          "cut_excluded": 0,
+          "strict": 747,
+          "near": 863,
+          "baseline_adults": 24325,
+          "matched_adult_survivors": 22393,
+          "explicit_adult_deaths": 1714,
+          "confirmed_entries": 1845,
+          "unresolved_baseline_adults": 213,
+          "unresolved_final_adults": 260,
+          "max_residual": 6.394884621840902e-14
+        },
+        {
+          "state": "VA",
+          "full_area_pairs": 1511,
+          "climate_pairs": 1511,
+          "valid_tree_pairs": 1511,
+          "adult_pairs": 1474,
+          "cut_excluded": 0,
+          "strict": 1062,
+          "near": 1342,
+          "baseline_adults": 40772,
+          "matched_adult_survivors": 37853,
+          "explicit_adult_deaths": 2312,
+          "confirmed_entries": 6439,
+          "unresolved_baseline_adults": 581,
+          "unresolved_final_adults": 640,
+          "max_residual": 5.861977570020827e-14
+        }
+      ],
+      "sources": {
+        "gpcc": {
+          "url": "https://psl.noaa.gov/thredds/fileServer/Datasets/gpcc/full_v2020/precip.mon.total.2.5x2.5.v2020.nc",
+          "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+          "bytes": 22549461
+        },
+        "PA_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_PLOT.zip",
+          "sha256": "cf97aa6f436b64bd2d1094d98826ade7510337768d48e41ccfb74f3f093ab96b",
+          "bytes": 794871
+        },
+        "PA_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_COND.zip",
+          "sha256": "008899365c1f90be42583e81a80e8c68a1c0d5adce6320573472f8bc6c1f481d",
+          "bytes": 1752440
+        },
+        "PA_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_SUBPLOT.zip",
+          "sha256": "1ba10a37c76e320a32b0d9215d4c4719cb7e622464a18893874864766e83fd94",
+          "bytes": 891518
+        },
+        "PA_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_TREE.zip",
+          "sha256": "243678b57ac10aa1a92db2f5b71812783d005bd98b9fa633f1c35bbcbb6fb91d",
+          "bytes": 76035158
+        },
+        "WV_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_PLOT.zip",
+          "sha256": "6c862e001d4a620c2d37e50172a10f436042dfe0eedf51076eb8c61057dd3e0b",
+          "bytes": 493443
+        },
+        "WV_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_COND.zip",
+          "sha256": "75e2af4fe3ee6f79a2806c979dc1a6f00776c1fc79d1f6d7ec58159a917bc615",
+          "bytes": 1135601
+        },
+        "WV_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_SUBPLOT.zip",
+          "sha256": "9d015d13416c34b91b4afbfbb7510afd9cac657ba0572e60d9a7d8c2169751e1",
+          "bytes": 565575
+        },
+        "WV_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_TREE.zip",
+          "sha256": "0ef21cc41a42a78dec9505241f8cfff9564ee3f3edf7f1503b4b5c5876d980e5",
+          "bytes": 50620203
+        },
+        "VA_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_PLOT.zip",
+          "sha256": "d073bdbfc2f02587997b26cb2f89a8d1601de128d5caa6c36939507d4a3755c3",
+          "bytes": 1431343
+        },
+        "VA_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_COND.zip",
+          "sha256": "4c9c63a94e77304c0a01703114174748c5111363f4fe85e001c5eaace65a0dcf",
+          "bytes": 2950176
+        },
+        "VA_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_SUBPLOT.zip",
+          "sha256": "cf8f045a9d5899dd1839e2f49cdb95fc3ea120ee88c12179586121f94e8d1c43",
+          "bytes": 2638876
+        },
+        "VA_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_TREE.zip",
+          "sha256": "d85b866f42634c9f6954b3d51275a43d8fc63f992ca3135ed46040ed80d63ac0",
+          "bytes": 115425812
+        }
+      }
+    },
+    {
+      "audits": [
+        {
+          "state": "OH",
+          "full_area_pairs": 489,
+          "climate_pairs": 489,
+          "valid_tree_pairs": 489,
+          "adult_pairs": 477,
+          "cut_excluded": 0,
+          "strict": 395,
+          "near": 444,
+          "baseline_adults": 11033,
+          "matched_adult_survivors": 9934,
+          "explicit_adult_deaths": 987,
+          "confirmed_entries": 1280,
+          "unresolved_baseline_adults": 110,
+          "unresolved_final_adults": 120,
+          "max_residual": 4.263256414560601e-14
+        },
+        {
+          "state": "IN",
+          "full_area_pairs": 384,
+          "climate_pairs": 384,
+          "valid_tree_pairs": 384,
+          "adult_pairs": 382,
+          "cut_excluded": 0,
+          "strict": 303,
+          "near": 353,
+          "baseline_adults": 8249,
+          "matched_adult_survivors": 7448,
+          "explicit_adult_deaths": 710,
+          "confirmed_entries": 822,
+          "unresolved_baseline_adults": 89,
+          "unresolved_final_adults": 104,
+          "max_residual": 6.217248937900877e-14
+        },
+        {
+          "state": "IL",
+          "full_area_pairs": 341,
+          "climate_pairs": 341,
+          "valid_tree_pairs": 341,
+          "adult_pairs": 340,
+          "cut_excluded": 0,
+          "strict": 213,
+          "near": 271,
+          "baseline_adults": 7433,
+          "matched_adult_survivors": 6406,
+          "explicit_adult_deaths": 719,
+          "confirmed_entries": 631,
+          "unresolved_baseline_adults": 305,
+          "unresolved_final_adults": 302,
+          "max_residual": 5.684341886080802e-14
+        }
+      ],
+      "sources": {
+        "gpcc": {
+          "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+          "bytes": 22549461,
+          "source": "previous verified ForC run 47730120781 artifact 16021780320"
+        },
+        "OH_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_PLOT.zip",
+          "sha256": "a784825f27c2cbb6e22bedef340814e531dd40c7b84f61620942820affe6cab4",
+          "bytes": 642528
+        },
+        "OH_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_COND.zip",
+          "sha256": "2048e6d80a5abadafcb8ea92d6ec1941947421801c0f039249cf037bc29b3ec7",
+          "bytes": 1067322
+        },
+        "OH_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_SUBPLOT.zip",
+          "sha256": "71dfc42bc09a9ee8d061af8238f17851beedc9f51371c21e8d8c0fe71bfb2ee2",
+          "bytes": 732490
+        },
+        "OH_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_TREE.zip",
+          "sha256": "fed61cad80a641e5a33316075598f4b60473d566660cfe33f4d91dbccff4072b",
+          "bytes": 30474044
+        },
+        "IN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_PLOT.zip",
+          "sha256": "575e8bc62043375894c91343c64d89ac1c1ea047511ab908fd73d4d66899c0bd",
+          "bytes": 954356
+        },
+        "IN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_COND.zip",
+          "sha256": "91d4760f7ddf510e7a1b9c32267ca7c585a28169ccd10cbc00854d5ccb4392bc",
+          "bytes": 1306188
+        },
+        "IN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_SUBPLOT.zip",
+          "sha256": "beef9e4721b4552cf02a68032e54402844f289f2bec8a4adfffff0a26bb409d1",
+          "bytes": 765110
+        },
+        "IN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_TREE.zip",
+          "sha256": "32a96c0c213b6d6ca5e8a038d5d09de1a0f635096e26300698dec769cddbc02d",
+          "bytes": 29599444
+        },
+        "IL_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_PLOT.zip",
+          "sha256": "b1932fc8302a3d891d04d432463c12a483ae1cae750e6cdff7c457eb2af20833",
+          "bytes": 1079993
+        },
+        "IL_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_COND.zip",
+          "sha256": "3c706d0a00e5b8e52f33df57e087bdf1538c89c027854dcbc61827a867a563e8",
+          "bytes": 1290405
+        },
+        "IL_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_SUBPLOT.zip",
+          "sha256": "123689a3946699f35b3209c3cb6c70a69542e794720ac9cd95b5080fa8b813b2",
+          "bytes": 927461
+        },
+        "IL_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_TREE.zip",
+          "sha256": "365550c1d82fb26020c68c711c049507cd5f8ffed8ebf9b11e02cad37a6b2fd0",
+          "bytes": 21682422
+        }
+      }
+    },
+    {
+      "audits": [
+        {
+          "state": "MI",
+          "full_area_pairs": 1836,
+          "climate_pairs": 1836,
+          "valid_tree_pairs": 1836,
+          "adult_pairs": 1790,
+          "cut_excluded": 0,
+          "strict": 1402,
+          "near": 1619,
+          "baseline_adults": 56779,
+          "matched_adult_survivors": 52214,
+          "explicit_adult_deaths": 3788,
+          "confirmed_entries": 6069,
+          "unresolved_baseline_adults": 772,
+          "unresolved_final_adults": 911,
+          "max_residual": 5.684341886080802e-14
+        },
+        {
+          "state": "WI",
+          "full_area_pairs": 2382,
+          "climate_pairs": 2382,
+          "valid_tree_pairs": 2382,
+          "adult_pairs": 2289,
+          "cut_excluded": 0,
+          "strict": 1882,
+          "near": 2085,
+          "baseline_adults": 58578,
+          "matched_adult_survivors": 53512,
+          "explicit_adult_deaths": 4292,
+          "confirmed_entries": 8697,
+          "unresolved_baseline_adults": 772,
+          "unresolved_final_adults": 860,
+          "max_residual": 5.5067062021407764e-14
+        },
+        {
+          "state": "MN",
+          "full_area_pairs": 2749,
+          "climate_pairs": 2749,
+          "valid_tree_pairs": 2749,
+          "adult_pairs": 2504,
+          "cut_excluded": 0,
+          "strict": 1929,
+          "near": 2235,
+          "baseline_adults": 62329,
+          "matched_adult_survivors": 55795,
+          "explicit_adult_deaths": 5481,
+          "confirmed_entries": 11511,
+          "unresolved_baseline_adults": 1043,
+          "unresolved_final_adults": 1322,
+          "max_residual": 4.973799150320701e-14
+        }
+      ],
+      "sources": {
+        "gpcc": {
+          "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+          "bytes": 22549461,
+          "source": "previous verified ForC run 47730120781 artifact 16021780320"
+        },
+        "MI_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_PLOT.zip",
+          "sha256": "978fced4cbea1c00d4c0d0d00c340c5abf3ce6f26ad87b4275541b3b1c5574db",
+          "bytes": 2116536
+        },
+        "MI_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_COND.zip",
+          "sha256": "223469b94f95dca760f6db4d3a4bc0227e0922528682872816185e14af1f4bbe",
+          "bytes": 4648827
+        },
+        "MI_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_SUBPLOT.zip",
+          "sha256": "3e6f9f0e0bf354b4f359c80d64b2ed250f47a469e494c1c60a7ba3a7fd5ddf38",
+          "bytes": 1994124
+        },
+        "MI_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+          "sha256": "04aaa73346fcee46a7ca5d22c5f8e53e0bb749173abf0e1573c11e3a4ba23ee7",
+          "bytes": 198564388
+        },
+        "WI_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_PLOT.zip",
+          "sha256": "2ae866909bf093225dd0715f335da99ce1825ecca1b4053c2ee1ac6e9333d5e5",
+          "bytes": 2263035
+        },
+        "WI_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_COND.zip",
+          "sha256": "ad599d00cabab33b22d27ca11111f5a1226e1ec2cbfa7755985ff95745a56a57",
+          "bytes": 4990788
+        },
+        "WI_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_SUBPLOT.zip",
+          "sha256": "befbcf002b50d45bee49635e6ec86be864c7631e11f3b21ebc7d0fb4c7dc122f",
+          "bytes": 2358518
+        },
+        "WI_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_TREE.zip",
+          "sha256": "b124c9aa724d361500b43d1ce128e4b0ef3b9c591a42b3282406267de7cad937",
+          "bytes": 159612885
+        },
+        "MN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_PLOT.zip",
+          "sha256": "ff6261bde87a0929ae32769be0c8a5c582303a61bc17a2c242b945f93d5552f1",
+          "bytes": 4099627
+        },
+        "MN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_COND.zip",
+          "sha256": "68521dea859fe8e963ef1363e19a1804ad4840bd8c21b8cf017ef44626ab3745",
+          "bytes": 6676624
+        },
+        "MN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_SUBPLOT.zip",
+          "sha256": "ecb132288e5ffbdc3842999476af5754aab9081b6dbf25d908ebcc7954edcefc",
+          "bytes": 3621978
+        },
+        "MN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_TREE.zip",
+          "sha256": "45f03e6888dc95c5457d4c137568e87b56b9f3248041ca655a7981f22cb86cca",
+          "bytes": 189835849
+        }
+      }
+    },
+    {
+      "audits": [
+        {
+          "state": "ME",
+          "full_area_pairs": 1843,
+          "climate_pairs": 1843,
+          "valid_tree_pairs": 1843,
+          "adult_pairs": 1803,
+          "cut_excluded": 0,
+          "strict": 1646,
+          "near": 1759,
+          "baseline_adults": 52945,
+          "matched_adult_survivors": 49713,
+          "explicit_adult_deaths": 3031,
+          "confirmed_entries": 11432,
+          "unresolved_baseline_adults": 198,
+          "unresolved_final_adults": 233,
+          "max_residual": 5.1514348342607263e-14
+        },
+        {
+          "state": "NH",
+          "full_area_pairs": 521,
+          "climate_pairs": 521,
+          "valid_tree_pairs": 521,
+          "adult_pairs": 517,
+          "cut_excluded": 0,
+          "strict": 463,
+          "near": 502,
+          "baseline_adults": 18573,
+          "matched_adult_survivors": 17235,
+          "explicit_adult_deaths": 1265,
+          "confirmed_entries": 1953,
+          "unresolved_baseline_adults": 72,
+          "unresolved_final_adults": 80,
+          "max_residual": 4.263256414560601e-14
+        },
+        {
+          "state": "VT",
+          "full_area_pairs": 506,
+          "climate_pairs": 506,
+          "valid_tree_pairs": 506,
+          "adult_pairs": 504,
+          "cut_excluded": 0,
+          "strict": 453,
+          "near": 491,
+          "baseline_adults": 15344,
+          "matched_adult_survivors": 14230,
+          "explicit_adult_deaths": 1018,
+          "confirmed_entries": 1386,
+          "unresolved_baseline_adults": 94,
+          "unresolved_final_adults": 95,
+          "max_residual": 4.196643033083092e-14
+        }
+      ],
+      "sources": {
+        "gpcc": {
+          "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+          "bytes": 22549461,
+          "source": "previous verified ForC run 47730120781 artifact 16021780320"
+        },
+        "ME_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_PLOT.zip",
+          "sha256": "f73b5692b1f9ac4789327bfef5fdc798dfbf3a15e4694b84f1b7d0bbd9df17ab",
+          "bytes": 707534
+        },
+        "ME_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_COND.zip",
+          "sha256": "a828a595491468c8e28a40d86b54fc9b91531b60938df63fcea6ec6780360c58",
+          "bytes": 1873083
+        },
+        "ME_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_SUBPLOT.zip",
+          "sha256": "7d2aaaaf14d683a34f1f1315e364ea3144e751d436f3c6cce171af64b7213cf2",
+          "bytes": 830534
+        },
+        "ME_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_TREE.zip",
+          "sha256": "2dd60ffd75f70fdb3d916306076b6e3d3bcddab14f76b0e08c7fca5b9a70149d",
+          "bytes": 129569856
+        },
+        "NH_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_PLOT.zip",
+          "sha256": "d9872e8c17440bef82e2cb9f226b94089ca5ff66aa81f08919714bc338e85e52",
+          "bytes": 164464
+        },
+        "NH_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_COND.zip",
+          "sha256": "a4d0afd5d168cd5a9769450872d901f3f74b68a930c21e1c5571b5bdb932f19f",
+          "bytes": 439155
+        },
+        "NH_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_SUBPLOT.zip",
+          "sha256": "50e747da2b5440c03f7b40868a794dd52fb72e0e735ea211ce99e10f26caca0f",
+          "bytes": 189382
+        },
+        "NH_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_TREE.zip",
+          "sha256": "7d16b6e3ae259ffb6dbfcf05b9ad13d57375d53b68b05e3917fd97407cda4a1e",
+          "bytes": 32926428
+        },
+        "VT_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_PLOT.zip",
+          "sha256": "74946f9daf337b6f619987696d3c78000dea7c930f18dad8b8a6cebaef128eac",
+          "bytes": 166398
+        },
+        "VT_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_COND.zip",
+          "sha256": "5b1e92baf861c933fdcefbed3c20ef4724a2fd46bb78d666a77eed8eacec2699",
+          "bytes": 413952
+        },
+        "VT_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_SUBPLOT.zip",
+          "sha256": "ad3d6e6711d7a96be8ce0d3cd954032c85b86e6c079c08248463e52abfc2d093",
+          "bytes": 191668
+        },
+        "VT_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_TREE.zip",
+          "sha256": "5d7b0e40c69eeba6bae9911b1168167ec83c31be240ed50c5b4c789316e06928",
+          "bytes": 26535396
+        }
+      }
+    },
+    {
+      "audits": [
+        {
+          "state": "KY",
+          "full_area_pairs": 937,
+          "climate_pairs": 937,
+          "valid_tree_pairs": 937,
+          "adult_pairs": 926,
+          "cut_excluded": 0,
+          "strict": 602,
+          "near": 794,
+          "baseline_adults": 21340,
+          "matched_adult_survivors": 19431,
+          "explicit_adult_deaths": 1499,
+          "confirmed_entries": 2300,
+          "unresolved_baseline_adults": 396,
+          "unresolved_final_adults": 491,
+          "max_residual": 7.083222897108499e-14
+        },
+        {
+          "state": "TN",
+          "full_area_pairs": 1189,
+          "climate_pairs": 1189,
+          "valid_tree_pairs": 1189,
+          "adult_pairs": 1176,
+          "cut_excluded": 0,
+          "strict": 759,
+          "near": 969,
+          "baseline_adults": 29666,
+          "matched_adult_survivors": 26726,
+          "explicit_adult_deaths": 2155,
+          "confirmed_entries": 3447,
+          "unresolved_baseline_adults": 779,
+          "unresolved_final_adults": 827,
+          "max_residual": 5.684341886080802e-14
+        },
+        {
+          "state": "NC",
+          "full_area_pairs": 1052,
+          "climate_pairs": 1052,
+          "valid_tree_pairs": 1052,
+          "adult_pairs": 1026,
+          "cut_excluded": 0,
+          "strict": 658,
+          "near": 893,
+          "baseline_adults": 29775,
+          "matched_adult_survivors": 26576,
+          "explicit_adult_deaths": 2651,
+          "confirmed_entries": 5899,
+          "unresolved_baseline_adults": 519,
+          "unresolved_final_adults": 538,
+          "max_residual": 9.237055564881302e-14
+        }
+      ],
+      "sources": {
+        "gpcc": {
+          "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+          "bytes": 22549461,
+          "source": "previous verified ForC run 47730120781 artifact 16021780320"
+        },
+        "KY_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_PLOT.zip",
+          "sha256": "eff1e342b7878c253e561ecfc27bad19ecec58742c9949dccabdcd6622ad4bfe",
+          "bytes": 707573
+        },
+        "KY_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_COND.zip",
+          "sha256": "f1214b63dd5777d145ae61b0ec57e0ebda120f5fd823fd6a9a0f31ec32c36052",
+          "bytes": 1452557
+        },
+        "KY_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_SUBPLOT.zip",
+          "sha256": "aa5b73a828ea17eaa35f12569de83b9303214b32b2ae249c86ba4e7d3b2e63a4",
+          "bytes": 730948
+        },
+        "KY_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_TREE.zip",
+          "sha256": "4e6106afdc48157e83d40f6e4c3568fecf764287f6f270b191afd1736b7e1cf9",
+          "bytes": 46141969
+        },
+        "TN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_PLOT.zip",
+          "sha256": "7943bc78c339cd09e8517d8a9a600041b759257a1edace0d2608c5b484b35b83",
+          "bytes": 1007154
+        },
+        "TN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_COND.zip",
+          "sha256": "8098463badc011e1ec21cc77eb0114224ff8cc5f129c129d00f02bdbf828ecf2",
+          "bytes": 2118849
+        },
+        "TN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_SUBPLOT.zip",
+          "sha256": "98f408d5fd0d37d3f5f8a93ee3a328108f67a747bddb2dddf5859001fbdf9ba2",
+          "bytes": 1408633
+        },
+        "TN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_TREE.zip",
+          "sha256": "ae4fa0716e915db5293c23e98a00b24c3903cb4a0aaa55e2972362fd04dd9f7f",
+          "bytes": 75718263
+        },
+        "NC_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_PLOT.zip",
+          "sha256": "2c13963af246809f4c268c1da54a838df8bbe93050010af93c77aa8a3e744e36",
+          "bytes": 1618239
+        },
+        "NC_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_COND.zip",
+          "sha256": "56840e81b188e0693a057e96b47cfc2a393ef1efeb2489bed5933612011f0ef8",
+          "bytes": 3259293
+        },
+        "NC_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_SUBPLOT.zip",
+          "sha256": "81a2bf58e2a4f3caca12efada61265369d0ff02926fd96f74b84c532935ac6b9",
+          "bytes": 3148495
+        },
+        "NC_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_TREE.zip",
+          "sha256": "dc267a086d9f6581126372dffa78d2dbcb5bca31886095feec5a0ec2f6b6c095",
+          "bytes": 113896527
+        }
+      }
+    }
+  ],
+  "files": [
+    "appalachia_plots.csv.gz",
+    "central_hardwoods_plots.csv.gz",
+    "great_lakes_plots.csv.gz",
+    "northeast_plots.csv.gz",
+    "southern_uplands_plots.csv.gz"
+  ],
+  "new_sealed_284b_endpoints": 0,
+  "states": [
+    "IL",
+    "IN",
+    "KY",
+    "ME",
+    "MI",
+    "MN",
+    "NC",
+    "NH",
+    "OH",
+    "PA",
+    "TN",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+  ],
+  "total_rows": 17455,
+  "artifact_sources": {
+    "appalachia": {
+      "run": 47738434721,
+      "artifact": 16024841947
+    },
+    "northeast": {
+      "run": 47738618722,
+      "artifact": 16024609969
+    },
+    "central_hardwoods": {
+      "run": 47738618722,
+      "artifact": 16024739613
+    },
+    "great_lakes": {
+      "run": 47738618722,
+      "artifact": 16024488561
+    },
+    "southern_uplands": {
+      "run": 47738618722,
+      "artifact": 16024389596
+    }
+  },
+  "input_file_sha256": {
+    "appalachia_plots.csv.gz": "45baff22bc8ee0f6b6a3a6e6138789adff8996741ce764242855e555de308240",
+    "central_hardwoods_plots.csv.gz": "4de4402ed09181dee94e0100ef2f5ce534e336af10cbdee5023f6d040cf121bf",
+    "great_lakes_plots.csv.gz": "c03df9d91ebc7a91f6b09783b6a06c44c0d342e0928cd13768e38f61f9c0b33c",
+    "northeast_plots.csv.gz": "2c014a5e1e55d71fb6ebc11b0432bce1350740d3908130940ea6d8aedb41f19b",
+    "southern_uplands_plots.csv.gz": "df18873ea38aaab8b79592eaf5123d746a1892d04e8f71ca9a3a406a4a497d0e"
+  },
+  "audit_totals": {
+    "full_area_pairs": 18012,
+    "adult_pairs": 17455,
+    "strict": 13645,
+    "near": 15861,
+    "baseline_adults": 472802,
+    "matched_adult_survivors": 432640,
+    "explicit_adult_deaths": 33842,
+    "confirmed_entries": 66563,
+    "unresolved_baseline_adults": 6206,
+    "unresolved_final_adults": 7064
+  },
+  "accounting_max_error": {
+    "net": 1.865174681370263e-14,
+    "mortality": 1.4210854715202004e-14
+  },
+  "strict": {
+    "cells": 26,
+    "plots": 8466,
+    "group_n": {
+      "0": 4524,
+      "1": 3942
+    },
+    "status": "estimated",
+    "groups": {
+      "0": {
+        "G": {
+          "estimate": 3.282554320282747,
+          "lo": 2.84110645246489,
+          "hi": 3.698383269797997
+        },
+        "R": {
+          "estimate": 0.6326022494814146,
+          "lo": 0.5199953150726936,
+          "hi": 0.7626659106929038
+        },
+        "M": {
+          "estimate": 1.5690827896979964,
+          "lo": 1.2438508682838691,
+          "hi": 1.9977882010955876
+        },
+        "N": {
+          "estimate": 2.3449091858889135,
+          "lo": 1.6994162069238308,
+          "hi": 2.9397987788925968
+        },
+        "Q": {
+          "estimate": 0.0011645941772514,
+          "lo": 0.0005403778130403659,
+          "hi": 0.001882360653856456
+        },
+        "A": {
+          "estimate": 4.237719524390079,
+          "lo": 3.778994234551927,
+          "hi": 4.699980454968166
+        },
+        "shrink": {
+          "estimate": 0.32256295462591805,
+          "lo": 0.2457953564229156,
+          "hi": 0.413834542225776
+        },
+        "U0": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "U1": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within": {
+          "estimate": 0.45571620658207224,
+          "lo": 0.40355321032790265,
+          "hi": 0.5098809400996511
+        },
+        "cross": {
+          "estimate": 0.5270875956462127,
+          "lo": 0.436491031930025,
+          "hi": 0.6229898705266315
+        },
+        "unreplaced": {
+          "estimate": 0.5862789874697116,
+          "lo": 0.3427515697851148,
+          "hi": 0.9340989974116768
+        },
+        "small_large": {
+          "estimate": 0.024584988660853603,
+          "lo": 0.016209552978392563,
+          "hi": 0.03384498192740945
+        },
+        "A0": {
+          "estimate": 1.9040392193896483,
+          "lo": 1.6638772634972705,
+          "hi": 2.1695186408980525
+        },
+        "A1": {
+          "estimate": 1.8703651269553936,
+          "lo": 1.5701516952110144,
+          "hi": 2.1374831147538993
+        },
+        "A2": {
+          "estimate": 0.46331517804503797,
+          "lo": 0.33188078507162644,
+          "hi": 0.6046142977806589
+        },
+        "M0": {
+          "estimate": 0.4372951639615288,
+          "lo": 0.39375546015620977,
+          "hi": 0.4842259338399815
+        },
+        "M1": {
+          "estimate": 0.6870650085491813,
+          "lo": 0.5943897103392078,
+          "hi": 0.7870069632254649
+        },
+        "M2": {
+          "estimate": 0.44472261718728645,
+          "lo": 0.18439565712127323,
+          "hi": 0.827883410077024
+        },
+        "G0": {
+          "estimate": 1.2074001141251498,
+          "lo": 1.0610641058488264,
+          "hi": 1.3650551397340123
+        },
+        "G1": {
+          "estimate": 1.7135368283437509,
+          "lo": 1.4333121517489291,
+          "hi": 1.9738607160260473
+        },
+        "G2": {
+          "estimate": 0.3616173778138456,
+          "lo": 0.22711555485877624,
+          "hi": 0.5071700688008656
+        },
+        "R0": {
+          "estimate": 0.6283412498344556,
+          "lo": 0.5180767025746177,
+          "hi": 0.7556031900011411
+        },
+        "R1": {
+          "estimate": 0.004260999646959126,
+          "lo": 0.0010044602636636378,
+          "hi": 0.008379532119036526
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": 0.2904347747449225,
+          "lo": 0.24298215810354687,
+          "hi": 0.35304280343448974
+        },
+        "cross_over_M": {
+          "estimate": 0.3359208316520137,
+          "lo": 0.2707234539684999,
+          "hi": 0.40856763239851607
+        },
+        "unreplaced_over_M": {
+          "estimate": 0.37364439360306384,
+          "lo": 0.26848023797946546,
+          "hi": 0.4730133599124624
+        },
+        "small_large_over_M": {
+          "estimate": 0.015668382077905215,
+          "lo": 0.010132938708040776,
+          "hi": 0.022216670142517228
+        },
+        "M0_over_M": {
+          "estimate": 0.2786947679450972,
+          "lo": 0.2172693737016064,
+          "hi": 0.349255735903
+        },
+        "M1_over_M": {
+          "estimate": 0.4378768367483157,
+          "lo": 0.35460622070849457,
+          "hi": 0.5289981487116392
+        },
+        "M2_over_M": {
+          "estimate": 0.28342839530658726,
+          "lo": 0.14689615511712253,
+          "hi": 0.4190994801451538
+        },
+        "offset_over_M": {
+          "estimate": 0.6263556063969362,
+          "lo": 0.5269866400875373,
+          "hi": 0.7315197620205343
+        }
+      },
+      "1": {
+        "G": {
+          "estimate": 3.317255585033342,
+          "lo": 2.895671329383408,
+          "hi": 3.7150352955152486
+        },
+        "R": {
+          "estimate": 0.5785530653846138,
+          "lo": 0.4845943908018139,
+          "hi": 0.6850712746577656
+        },
+        "M": {
+          "estimate": 1.5599830165249544,
+          "lo": 1.318336785940759,
+          "hi": 1.8431088153492554
+        },
+        "N": {
+          "estimate": 2.3351373367086694,
+          "lo": 1.917862516460961,
+          "hi": 2.7748334029464994
+        },
+        "Q": {
+          "estimate": 0.0006882971843319905,
+          "lo": 0.00016633667233218835,
+          "hi": 0.0014787964645500236
+        },
+        "A": {
+          "estimate": 4.130393686579406,
+          "lo": 3.6956656715758798,
+          "hi": 4.55700651443678
+        },
+        "shrink": {
+          "estimate": 0.23458503616144866,
+          "lo": 0.1940701440724272,
+          "hi": 0.2761751894124391
+        },
+        "U0": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "U1": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within": {
+          "estimate": 0.4780981056099882,
+          "lo": 0.4322895953863771,
+          "hi": 0.5312234442657147
+        },
+        "cross": {
+          "estimate": 0.49555024626335,
+          "lo": 0.4098400873750321,
+          "hi": 0.5870398838623422
+        },
+        "unreplaced": {
+          "estimate": 0.5863346646516167,
+          "lo": 0.39454139940636296,
+          "hi": 0.802559433029051
+        },
+        "small_large": {
+          "estimate": 0.02840896909124606,
+          "lo": 0.01883888591726649,
+          "hi": 0.03828646757694458
+        },
+        "A0": {
+          "estimate": 1.7400805173281972,
+          "lo": 1.5299466818391438,
+          "hi": 1.9845467653229532
+        },
+        "A1": {
+          "estimate": 1.8807744201430767,
+          "lo": 1.602369281993944,
+          "hi": 2.152012351041354
+        },
+        "A2": {
+          "estimate": 0.5095387491081314,
+          "lo": 0.36761823232596674,
+          "hi": 0.6633884859250001
+        },
+        "M0": {
+          "estimate": 0.4616839171039034,
+          "lo": 0.4035752855464453,
+          "hi": 0.5363552549631099
+        },
+        "M1": {
+          "estimate": 0.7775101298642592,
+          "lo": 0.6316500513300282,
+          "hi": 0.9458722669200672
+        },
+        "M2": {
+          "estimate": 0.32078896955679226,
+          "lo": 0.20603014096543448,
+          "hi": 0.4436540701622939
+        },
+        "G0": {
+          "estimate": 1.1038327771252192,
+          "lo": 0.9719654811508098,
+          "hi": 1.2562852039636563
+        },
+        "G1": {
+          "estimate": 1.751501906764137,
+          "lo": 1.4778767278526788,
+          "hi": 2.010600763759762
+        },
+        "G2": {
+          "estimate": 0.461920901143986,
+          "lo": 0.3288842394061789,
+          "hi": 0.6146203943712666
+        },
+        "R0": {
+          "estimate": 0.5751365623890516,
+          "lo": 0.483329825026303,
+          "hi": 0.6814170797044015
+        },
+        "R1": {
+          "estimate": 0.003416502995562121,
+          "lo": 0.0008392618034102721,
+          "hi": 0.007094314013895002
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": 0.3064764811831144,
+          "lo": 0.2571199364485367,
+          "hi": 0.36476567308044483
+        },
+        "cross_over_M": {
+          "estimate": 0.31766387262807927,
+          "lo": 0.2757398910048921,
+          "hi": 0.36471754814535706
+        },
+        "unreplaced_over_M": {
+          "estimate": 0.37585964618880663,
+          "lo": 0.29566361324464596,
+          "hi": 0.4397609870521263
+        },
+        "small_large_over_M": {
+          "estimate": 0.01821107588371723,
+          "lo": 0.012636104755875904,
+          "hi": 0.023870744365473505
+        },
+        "M0_over_M": {
+          "estimate": 0.2959544509223944,
+          "lo": 0.25771670197725793,
+          "hi": 0.34078588114940894
+        },
+        "M1_over_M": {
+          "estimate": 0.4984093555045582,
+          "lo": 0.4524087047788841,
+          "hi": 0.540096727393581
+        },
+        "M2_over_M": {
+          "estimate": 0.2056361935730476,
+          "lo": 0.14557310211081814,
+          "hi": 0.2641648474093434
+        },
+        "offset_over_M": {
+          "estimate": 0.6241403538111936,
+          "lo": 0.560239012947874,
+          "hi": 0.7043363867553539
+        }
+      }
+    },
+    "difference": {
+      "G": {
+        "estimate": 0.034701264750594873,
+        "lo": -0.16373319598687766,
+        "hi": 0.26019021055384106
+      },
+      "R": {
+        "estimate": -0.05404918409680082,
+        "lo": -0.10777698584796763,
+        "hi": -0.002386591434212007
+      },
+      "M": {
+        "estimate": -0.009099773173042003,
+        "lo": -0.493318752730282,
+        "hi": 0.38586674380149716
+      },
+      "N": {
+        "estimate": -0.009771849180244097,
+        "lo": -0.514558268411788,
+        "hi": 0.6471113969593859
+      },
+      "Q": {
+        "estimate": -0.00047629699291940964,
+        "lo": -0.0012875126301597078,
+        "hi": 0.0002852833764994285
+      },
+      "A": {
+        "estimate": -0.10732583781067273,
+        "lo": -0.29184176561958347,
+        "hi": 0.08271853720323555
+      },
+      "shrink": {
+        "estimate": -0.0879779184644694,
+        "lo": -0.1708546610003624,
+        "hi": -0.019434060048371886
+      },
+      "U0": {
+        "estimate": 0,
+        "lo": 0,
+        "hi": 0
+      },
+      "U1": {
+        "estimate": 0,
+        "lo": 0,
+        "hi": 0
+      },
+      "within": {
+        "estimate": 0.022381899027915986,
+        "lo": -0.04011191467534214,
+        "hi": 0.09351247551460248
+      },
+      "cross": {
+        "estimate": -0.03153734938286268,
+        "lo": -0.11055741596103284,
+        "hi": 0.04515387172605275
+      },
+      "unreplaced": {
+        "estimate": 0.0000556771819050228,
+        "lo": -0.3859516428773791,
+        "hi": 0.29071671098317503
+      },
+      "small_large": {
+        "estimate": 0.0038239804303924554,
+        "lo": -0.008581243085573712,
+        "hi": 0.015245561723596807
+      },
+      "A0": {
+        "estimate": -0.16395870206145102,
+        "lo": -0.2996680498625855,
+        "hi": -0.039033660972794995
+      },
+      "A1": {
+        "estimate": 0.010409293187683133,
+        "lo": -0.1110590276138671,
+        "hi": 0.12766631517007554
+      },
+      "A2": {
+        "estimate": 0.04622357106309338,
+        "lo": -0.06713995010274666,
+        "hi": 0.163930557691315
+      },
+      "M0": {
+        "estimate": 0.024388753142374597,
+        "lo": -0.04659490012854186,
+        "hi": 0.10943013862938059
+      },
+      "M1": {
+        "estimate": 0.09044512131507787,
+        "lo": -0.08172685488218452,
+        "hi": 0.29258333112496837
+      },
+      "M2": {
+        "estimate": -0.12393364763049419,
+        "lo": -0.49500511845179646,
+        "hi": 0.11575570048386347
+      },
+      "G0": {
+        "estimate": -0.10356733699993059,
+        "lo": -0.2060350835995245,
+        "hi": -0.0050242248598314325
+      },
+      "G1": {
+        "estimate": 0.03796507842038621,
+        "lo": -0.07767411180999817,
+        "hi": 0.15114825538137416
+      },
+      "G2": {
+        "estimate": 0.10030352333014037,
+        "lo": -0.02843932916190664,
+        "hi": 0.25010691911806054
+      },
+      "R0": {
+        "estimate": -0.053204687445403964,
+        "lo": -0.1078773702235296,
+        "hi": -0.001930899040274876
+      },
+      "R1": {
+        "estimate": -0.0008444966513970046,
+        "lo": -0.0021355618557055115,
+        "hi": 0.00023830626234095317
+      },
+      "R2": {
+        "estimate": 0,
+        "lo": 0,
+        "hi": 0
+      },
+      "within_over_M": {
+        "estimate": 0.01604170643819186,
+        "lo": -0.03773330518186245,
+        "hi": 0.08370707769589382
+      },
+      "cross_over_M": {
+        "estimate": -0.018256959023934427,
+        "lo": -0.08051425200755173,
+        "hi": 0.037218317716453536
+      },
+      "unreplaced_over_M": {
+        "estimate": 0.0022152525857427885,
+        "lo": -0.10995837203265063,
+        "hi": 0.10264564539082699
+      },
+      "small_large_over_M": {
+        "estimate": 0.0025426938058120165,
+        "lo": -0.00636538234994293,
+        "hi": 0.010031323783482633
+      },
+      "M0_over_M": {
+        "estimate": 0.01725968297729724,
+        "lo": -0.05672394392233738,
+        "hi": 0.08902249647895066
+      },
+      "M1_over_M": {
+        "estimate": 0.06053251875624255,
+        "lo": -0.026311128291202832,
+        "hi": 0.14249392056035515
+      },
+      "M2_over_M": {
+        "estimate": -0.07779220173353965,
+        "lo": -0.21214355417499128,
+        "hi": 0.0460708625896012
+      },
+      "offset_over_M": {
+        "estimate": -0.002215252585742622,
+        "lo": -0.10264564539082674,
+        "hi": 0.1099583720326506
+      }
+    },
+    "diversity": {
+      "cell": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 26,
+        "interaction": {
+          "G": {
+            "estimate": -0.19388821487759644,
+            "lo": -0.5193615436597939,
+            "hi": 0.13191317280556952
+          },
+          "R": {
+            "estimate": 0.0535444063844078,
+            "lo": -0.07788194074846229,
+            "hi": 0.18116076796616304
+          },
+          "M": {
+            "estimate": -0.016727452347563128,
+            "lo": -0.35629890426673266,
+            "hi": 0.3101623210283454
+          },
+          "N": {
+            "estimate": -0.12353517537214274,
+            "lo": -0.6075238943937123,
+            "hi": 0.3163322169464946
+          },
+          "within": {
+            "estimate": -0.07310895085979056,
+            "lo": -0.134636508714854,
+            "hi": -0.013510162495710524
+          },
+          "cross": {
+            "estimate": -0.06564243452562514,
+            "lo": -0.21680365099655294,
+            "hi": 0.09188305241086515
+          },
+          "unreplaced": {
+            "estimate": 0.12202393303785228,
+            "lo": -0.1162702846349535,
+            "hi": 0.3978119868328124
+          }
+        },
+        "diversity_dry": {
+          "G": {
+            "estimate": -0.6744592106827436,
+            "lo": -1.0328500755682923,
+            "hi": -0.2927016130492171
+          },
+          "R": {
+            "estimate": -0.005318069494992528,
+            "lo": -0.1195125041955629,
+            "hi": 0.13180803006345784
+          },
+          "M": {
+            "estimate": 0.0032475796011283004,
+            "lo": -0.1550398455373708,
+            "hi": 0.13865920607980192
+          },
+          "N": {
+            "estimate": -0.6822308089065862,
+            "lo": -1.0978487487828659,
+            "hi": -0.2157301898075787
+          },
+          "within": {
+            "estimate": -0.3023355244204847,
+            "lo": -0.3989327919852811,
+            "hi": -0.20826277302723706
+          },
+          "cross": {
+            "estimate": 0.3206666342964259,
+            "lo": 0.21803107586054407,
+            "hi": 0.43764241428126405
+          },
+          "unreplaced": {
+            "estimate": -0.01508353027481274,
+            "lo": -0.141113080844789,
+            "hi": 0.11626436324967011
+          }
+        },
+        "dry_at_div2": {
+          "G": {
+            "estimate": 0.1287469137561052,
+            "lo": -0.12509018631831612,
+            "hi": 0.43272569392994253
+          },
+          "R": {
+            "estimate": -0.053796232850206814,
+            "lo": -0.13492749416344754,
+            "hi": 0.029020180073503075
+          },
+          "M": {
+            "estimate": -0.01582692948731692,
+            "lo": -0.5194681306000821,
+            "hi": 0.37508228209390215
+          },
+          "N": {
+            "estimate": 0.09131521205673777,
+            "lo": -0.3937980779853088,
+            "hi": 0.7891799030705885
+          },
+          "within": {
+            "estimate": 0.053067073733797016,
+            "lo": -0.023115991611071654,
+            "hi": 0.13620728235578297
+          },
+          "cross": {
+            "estimate": -0.016300451412676782,
+            "lo": -0.07864509690872619,
+            "hi": 0.030664969678606085
+          },
+          "unreplaced": {
+            "estimate": -0.05259355180843688,
+            "lo": -0.5020585769832236,
+            "hi": 0.27739767277251964
+          }
+        }
+      },
+      "block": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 12,
+        "interaction": {
+          "G": {
+            "estimate": -0.19388821487759683,
+            "lo": -0.5664924944151395,
+            "hi": 0.0799353678502574
+          },
+          "R": {
+            "estimate": 0.05354440638440845,
+            "lo": -0.08106594059309054,
+            "hi": 0.19039023492317053
+          },
+          "M": {
+            "estimate": -0.016727452347563378,
+            "lo": -0.3425944476174592,
+            "hi": 0.3490630956020304
+          },
+          "N": {
+            "estimate": -0.12353517537214101,
+            "lo": -0.6865168148750702,
+            "hi": 0.26897802866707143
+          },
+          "within": {
+            "estimate": -0.07310895085979065,
+            "lo": -0.13903790866612165,
+            "hi": -0.02193893806627527
+          },
+          "cross": {
+            "estimate": -0.0656424345256255,
+            "lo": -0.23075637813704966,
+            "hi": 0.11234111602771883
+          },
+          "unreplaced": {
+            "estimate": 0.12202393303785122,
+            "lo": -0.1136124151842918,
+            "hi": 0.44742466971385375
+          }
+        },
+        "diversity_dry": {
+          "G": {
+            "estimate": -0.6744592106827436,
+            "lo": -1.2103809031540997,
+            "hi": -0.12109606845406305
+          },
+          "R": {
+            "estimate": -0.005318069494992465,
+            "lo": -0.129768335423425,
+            "hi": 0.16864248622664854
+          },
+          "M": {
+            "estimate": 0.0032475796011287965,
+            "lo": -0.1785627101304992,
+            "hi": 0.1310497299122449
+          },
+          "N": {
+            "estimate": -0.6822308089065855,
+            "lo": -1.2824325974750748,
+            "hi": -0.001292633012194968
+          },
+          "within": {
+            "estimate": -0.3023355244204847,
+            "lo": -0.421951814975411,
+            "hi": -0.21146073375410537
+          },
+          "cross": {
+            "estimate": 0.32066663429642595,
+            "lo": 0.2384969907510167,
+            "hi": 0.44449055204198984
+          },
+          "unreplaced": {
+            "estimate": -0.015083530274813323,
+            "lo": -0.1732625198297575,
+            "hi": 0.13358745552413423
+          }
+        },
+        "dry_at_div2": {
+          "G": {
+            "estimate": 0.1287469137561057,
+            "lo": -0.08145745777792913,
+            "hi": 0.478007642939669
+          },
+          "R": {
+            "estimate": -0.053796232850207064,
+            "lo": -0.13465556282813243,
+            "hi": 0.030398613753804513
+          },
+          "M": {
+            "estimate": -0.01582692948731689,
+            "lo": -0.6553854705866983,
+            "hi": 0.3228674576015435
+          },
+          "N": {
+            "estimate": 0.09131521205673747,
+            "lo": -0.3056873371875766,
+            "hi": 0.9826148811276589
+          },
+          "within": {
+            "estimate": 0.053067073733797175,
+            "lo": -0.007402910414016483,
+            "hi": 0.13071629242639
+          },
+          "cross": {
+            "estimate": -0.016300451412676532,
+            "lo": -0.09017145960608829,
+            "hi": 0.022330481185398536
+          },
+          "unreplaced": {
+            "estimate": -0.052593551808436535,
+            "lo": -0.6378041915111383,
+            "hi": 0.2484696252659488
+          }
+        }
+      }
+    }
+  },
+  "near": {
+    "cells": 26,
+    "plots": 9926,
+    "group_n": {
+      "0": 5309,
+      "1": 4617
+    },
+    "status": "estimated",
+    "groups": {
+      "0": {
+        "G": {
+          "estimate": 3.289434452692932,
+          "lo": 2.8745836335285406,
+          "hi": 3.7051481180851216
+        },
+        "R": {
+          "estimate": 0.6251517156228933,
+          "lo": 0.5207661218363121,
+          "hi": 0.7379437001559568
+        },
+        "M": {
+          "estimate": 1.5229136788012316,
+          "lo": 1.2440090200000853,
+          "hi": 1.9139901758562414
+        },
+        "N": {
+          "estimate": 2.4101072684910045,
+          "lo": 1.8365824642736956,
+          "hi": 2.939962157520179
+        },
+        "Q": {
+          "estimate": 0.0012242662102295574,
+          "lo": 0.000611034685860601,
+          "hi": 0.0019134695700584424
+        },
+        "A": {
+          "estimate": 4.246326420125175,
+          "lo": 3.8081837289523692,
+          "hi": 4.694517705784915
+        },
+        "shrink": {
+          "estimate": 0.3317402518093495,
+          "lo": 0.2606914947174556,
+          "hi": 0.4195060698461439
+        },
+        "U0": {
+          "estimate": 0.05794415290130539,
+          "lo": 0.040705421230112414,
+          "hi": 0.07865771428198713
+        },
+        "U1": {
+          "estimate": 0.07760319808794446,
+          "lo": 0.05891860765895444,
+          "hi": 0.09891153331026323
+        },
+        "within": {
+          "estimate": 0.45776083549707497,
+          "lo": 0.40860388188332986,
+          "hi": 0.5083047619118701
+        },
+        "cross": {
+          "estimate": 0.5288780926574549,
+          "lo": 0.43973708932191974,
+          "hi": 0.6228310691501984
+        },
+        "unreplaced": {
+          "estimate": 0.5362747506467016,
+          "lo": 0.33730647067898173,
+          "hi": 0.8423833414728832
+        },
+        "small_large": {
+          "estimate": 0.024726504024684945,
+          "lo": 0.015580023851797546,
+          "hi": 0.03514370181326313
+        },
+        "A0": {
+          "estimate": 1.912125934091817,
+          "lo": 1.6926787749029863,
+          "hi": 2.1761707706452125
+        },
+        "A1": {
+          "estimate": 1.8825310889593705,
+          "lo": 1.5950704447036255,
+          "hi": 2.1409896438245593
+        },
+        "A2": {
+          "estimate": 0.4516693970739879,
+          "lo": 0.33317174876879585,
+          "hi": 0.5744742092066885
+        },
+        "M0": {
+          "estimate": 0.4401446257133636,
+          "lo": 0.3976980148096313,
+          "hi": 0.48763533123519515
+        },
+        "M1": {
+          "estimate": 0.6860339895483251,
+          "lo": 0.5890222544825466,
+          "hi": 0.787853928076479
+        },
+        "M2": {
+          "estimate": 0.3967350635395424,
+          "lo": 0.18283046921016877,
+          "hi": 0.7363653463686756
+        },
+        "G0": {
+          "estimate": 1.2220355386734123,
+          "lo": 1.0848393092841349,
+          "hi": 1.3897343519615666
+        },
+        "G1": {
+          "estimate": 1.7215228293959313,
+          "lo": 1.451891681378225,
+          "hi": 1.9678347652664054
+        },
+        "G2": {
+          "estimate": 0.3458760846235893,
+          "lo": 0.2303796172440406,
+          "hi": 0.4685022757107405
+        },
+        "R0": {
+          "estimate": 0.6207834226884122,
+          "lo": 0.5182908497905354,
+          "hi": 0.7312552408590013
+        },
+        "R1": {
+          "estimate": 0.00436829293448121,
+          "lo": 0.0014170210254076622,
+          "hi": 0.008155840969878647
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": 0.3005822600906727,
+          "lo": 0.2521576557728002,
+          "hi": 0.35485707629778834
+        },
+        "cross_over_M": {
+          "estimate": 0.34728041386676867,
+          "lo": 0.2942337479431339,
+          "hi": 0.4054704571835389
+        },
+        "unreplaced_over_M": {
+          "estimate": 0.35213732604255854,
+          "lo": 0.2630669194090813,
+          "hi": 0.44416893084310743
+        },
+        "small_large_over_M": {
+          "estimate": 0.0162363135671278,
+          "lo": 0.01028335179147542,
+          "hi": 0.023527576013251287
+        },
+        "M0_over_M": {
+          "estimate": 0.2890148219430437,
+          "lo": 0.22743565765387544,
+          "hi": 0.3562971329196162
+        },
+        "M1_over_M": {
+          "estimate": 0.4504746389095013,
+          "lo": 0.379366683659755,
+          "hi": 0.5234703914739516
+        },
+        "M2_over_M": {
+          "estimate": 0.26051053914745465,
+          "lo": 0.14279475654921947,
+          "hi": 0.38532127247464154
+        },
+        "offset_over_M": {
+          "estimate": 0.6478626739574413,
+          "lo": 0.5558310691568924,
+          "hi": 0.7369330805909188
+        }
+      },
+      "1": {
+        "G": {
+          "estimate": 3.371821530519873,
+          "lo": 2.958525502019768,
+          "hi": 3.768051670366918
+        },
+        "R": {
+          "estimate": 0.5772475270769153,
+          "lo": 0.4891513325587178,
+          "hi": 0.6736853692616718
+        },
+        "M": {
+          "estimate": 1.5992383019757028,
+          "lo": 1.3540208667381177,
+          "hi": 1.9117287475578444
+        },
+        "N": {
+          "estimate": 2.371089223701396,
+          "lo": 1.933784198992726,
+          "hi": 2.8175494643428984
+        },
+        "Q": {
+          "estimate": 0.0008443001518803133,
+          "lo": 0.0002840492558695768,
+          "hi": 0.001596698250785154
+        },
+        "A": {
+          "estimate": 4.196546067850067,
+          "lo": 3.7640498194053156,
+          "hi": 4.611994756829399
+        },
+        "shrink": {
+          "estimate": 0.24747701025327792,
+          "lo": 0.2052021545458921,
+          "hi": 0.2917503119375088
+        },
+        "U0": {
+          "estimate": 0.06952854878813211,
+          "lo": 0.04927819082853883,
+          "hi": 0.09081749768068993
+        },
+        "U1": {
+          "estimate": 0.09163131702032355,
+          "lo": 0.06643650426989464,
+          "hi": 0.11832269273048167
+        },
+        "within": {
+          "estimate": 0.497770871565589,
+          "lo": 0.4516186866551948,
+          "hi": 0.556312394764312
+        },
+        "cross": {
+          "estimate": 0.5343602963378297,
+          "lo": 0.43922175322147194,
+          "hi": 0.6434817365623006
+        },
+        "unreplaced": {
+          "estimate": 0.5671071340722845,
+          "lo": 0.4069569611633114,
+          "hi": 0.7607437122500891
+        },
+        "small_large": {
+          "estimate": 0.029499941229687205,
+          "lo": 0.01984496178299074,
+          "hi": 0.04081272351839886
+        },
+        "A0": {
+          "estimate": 1.7966959916464942,
+          "lo": 1.5907629989214664,
+          "hi": 2.0523380707859538
+        },
+        "A1": {
+          "estimate": 1.8787215097957701,
+          "lo": 1.603406716162418,
+          "hi": 2.1437771062562367
+        },
+        "A2": {
+          "estimate": 0.521128566407802,
+          "lo": 0.38410889329112197,
+          "hi": 0.6672411104872136
+        },
+        "M0": {
+          "estimate": 0.4730829600946367,
+          "lo": 0.4148219706009692,
+          "hi": 0.5455830296446295
+        },
+        "M1": {
+          "estimate": 0.7920027091644269,
+          "lo": 0.6546897216610752,
+          "hi": 0.9693877336781366
+        },
+        "M2": {
+          "estimate": 0.3341526327166393,
+          "lo": 0.21066676446766203,
+          "hi": 0.4911801928300931
+        },
+        "G0": {
+          "estimate": 1.1582737031483323,
+          "lo": 1.026585758797757,
+          "hi": 1.3202462712890244
+        },
+        "G1": {
+          "estimate": 1.7467796772458195,
+          "lo": 1.4835969692319615,
+          "hi": 2.001583792871888
+        },
+        "G2": {
+          "estimate": 0.4667681501257209,
+          "lo": 0.3377397285026033,
+          "hi": 0.6102530253866764
+        },
+        "R0": {
+          "estimate": 0.5741160826760684,
+          "lo": 0.48654897776410955,
+          "hi": 0.66953231665835
+        },
+        "R1": {
+          "estimate": 0.003131444400846886,
+          "lo": 0.0008129506700932106,
+          "hi": 0.006104158931986815
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": 0.31125497116386075,
+          "lo": 0.26727595921482245,
+          "hi": 0.3625582116257518
+        },
+        "cross_over_M": {
+          "estimate": 0.3341342535866479,
+          "lo": 0.29821684793717146,
+          "hi": 0.3711407484557987
+        },
+        "unreplaced_over_M": {
+          "estimate": 0.3546107752494916,
+          "lo": 0.2932512618444942,
+          "hi": 0.411781298361699
+        },
+        "small_large_over_M": {
+          "estimate": 0.01844624481119725,
+          "lo": 0.013057393293417662,
+          "hi": 0.023344546166798586
+        },
+        "M0_over_M": {
+          "estimate": 0.2958176773969138,
+          "lo": 0.2542067000506574,
+          "hi": 0.3442033152483723
+        },
+        "M1_over_M": {
+          "estimate": 0.49523745659792223,
+          "lo": 0.4519673444290338,
+          "hi": 0.5365798552283799
+        },
+        "M2_over_M": {
+          "estimate": 0.20894486600516404,
+          "lo": 0.14557568709578372,
+          "hi": 0.27329158862091757
+        },
+        "offset_over_M": {
+          "estimate": 0.6453892247505086,
+          "lo": 0.588218701638301,
+          "hi": 0.7067487381555061
+        }
+      }
+    },
+    "difference": {
+      "G": {
+        "estimate": 0.0823870778269411,
+        "lo": -0.10720001181778364,
+        "hi": 0.27865322184360236
+      },
+      "R": {
+        "estimate": -0.047904188545978,
+        "lo": -0.09174120740853556,
+        "hi": -0.004506021285446169
+      },
+      "M": {
+        "estimate": 0.0763246231744712,
+        "lo": -0.3575956260567295,
+        "hi": 0.5039046929781625
+      },
+      "N": {
+        "estimate": -0.039018044789608464,
+        "lo": -0.5452609311967868,
+        "hi": 0.5316879622578673
+      },
+      "Q": {
+        "estimate": -0.0003799660583492441,
+        "lo": -0.0011144221066681215,
+        "hi": 0.0003120068998745987
+      },
+      "A": {
+        "estimate": -0.0497803522751088,
+        "lo": -0.22157178417725046,
+        "hi": 0.12540080560522673
+      },
+      "shrink": {
+        "estimate": -0.0842632415560716,
+        "lo": -0.15933349950523126,
+        "hi": -0.021793952771868415
+      },
+      "U0": {
+        "estimate": 0.01158439588682672,
+        "lo": -0.017232209204366022,
+        "hi": 0.03787108664065109
+      },
+      "U1": {
+        "estimate": 0.014028118932379097,
+        "lo": -0.01846482336845212,
+        "hi": 0.04445213975938153
+      },
+      "within": {
+        "estimate": 0.040010036068514054,
+        "lo": -0.027075972853131066,
+        "hi": 0.11987631680264753
+      },
+      "cross": {
+        "estimate": 0.005482203680374775,
+        "lo": -0.10138740065461871,
+        "hi": 0.12409747147354805
+      },
+      "unreplaced": {
+        "estimate": 0.03083238342558292,
+        "lo": -0.2814290051705247,
+        "hi": 0.2923597323437896
+      },
+      "small_large": {
+        "estimate": 0.00477343720500226,
+        "lo": -0.009232595292075705,
+        "hi": 0.018253443372019843
+      },
+      "A0": {
+        "estimate": -0.1154299424453229,
+        "lo": -0.23528005805917201,
+        "hi": 0.004193018306815899
+      },
+      "A1": {
+        "estimate": -0.003809579163600363,
+        "lo": -0.0998159731852987,
+        "hi": 0.09138263547839691
+      },
+      "A2": {
+        "estimate": 0.06945916933381413,
+        "lo": -0.019918567914470525,
+        "hi": 0.1600749342311783
+      },
+      "M0": {
+        "estimate": 0.03293833438127308,
+        "lo": -0.03722335487132886,
+        "hi": 0.11511385963955019
+      },
+      "M1": {
+        "estimate": 0.10596871961610188,
+        "lo": -0.0773476234288338,
+        "hi": 0.3348564225890788
+      },
+      "M2": {
+        "estimate": -0.0625824308229031,
+        "lo": -0.39392853817025286,
+        "hi": 0.15659923723907326
+      },
+      "G0": {
+        "estimate": -0.06376183552507997,
+        "lo": -0.16235791434303365,
+        "hi": 0.037449930174466996
+      },
+      "G1": {
+        "estimate": 0.025256847849888242,
+        "lo": -0.07134847192352786,
+        "hi": 0.12172577765655233
+      },
+      "G2": {
+        "estimate": 0.12089206550213161,
+        "lo": 0.016547708764904818,
+        "hi": 0.2366264879482146
+      },
+      "R0": {
+        "estimate": -0.04666734001234385,
+        "lo": -0.0902587268061468,
+        "hi": -0.004551379875195521
+      },
+      "R1": {
+        "estimate": -0.0012368485336343238,
+        "lo": -0.0028676719627781008,
+        "hi": 0.00006293476633356016
+      },
+      "R2": {
+        "estimate": 0,
+        "lo": 0,
+        "hi": 0
+      },
+      "within_over_M": {
+        "estimate": 0.010672711073188068,
+        "lo": -0.037829462161664495,
+        "hi": 0.07169599413576731
+      },
+      "cross_over_M": {
+        "estimate": -0.013146160280120778,
+        "lo": -0.060243703412464635,
+        "hi": 0.030704032262120973
+      },
+      "unreplaced_over_M": {
+        "estimate": 0.0024734492069330427,
+        "lo": -0.09293368114336782,
+        "hi": 0.08093646023472292
+      },
+      "small_large_over_M": {
+        "estimate": 0.0022099312440694505,
+        "lo": -0.006677268761451299,
+        "hi": 0.009863960870677523
+      },
+      "M0_over_M": {
+        "estimate": 0.006802855453870105,
+        "lo": -0.06925603420381668,
+        "hi": 0.08289550655869447
+      },
+      "M1_over_M": {
+        "estimate": 0.04476281768842094,
+        "lo": -0.028377870685991978,
+        "hi": 0.11262498035961738
+      },
+      "M2_over_M": {
+        "estimate": -0.0515656731422906,
+        "lo": -0.17907271929492044,
+        "hi": 0.06096084956635656
+      },
+      "offset_over_M": {
+        "estimate": -0.0024734492069327096,
+        "lo": -0.08093646023472292,
+        "hi": 0.09293368114336802
+      }
+    },
+    "diversity": {
+      "cell": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 26,
+        "interaction": {
+          "G": {
+            "estimate": -0.09265452126835072,
+            "lo": -0.37719253370216793,
+            "hi": 0.18765846936820652
+          },
+          "R": {
+            "estimate": 0.03811597744491266,
+            "lo": -0.07735179408516887,
+            "hi": 0.16174352787383486
+          },
+          "M": {
+            "estimate": 0.16929390747959708,
+            "lo": -0.20597764073185784,
+            "hi": 0.6079403719226532
+          },
+          "N": {
+            "estimate": -0.22215440792768468,
+            "lo": -0.7645077874337889,
+            "hi": 0.24139106442545366
+          },
+          "within": {
+            "estimate": -0.027485405566976533,
+            "lo": -0.0963133650115917,
+            "hi": 0.035770168175440396
+          },
+          "cross": {
+            "estimate": 0.03472500728283752,
+            "lo": -0.1426668174743436,
+            "hi": 0.2567721061714584
+          },
+          "unreplaced": {
+            "estimate": 0.16205430576373575,
+            "lo": -0.06215400052962966,
+            "hi": 0.4462556720022214
+          }
+        },
+        "diversity_dry": {
+          "G": {
+            "estimate": -0.5821649449570713,
+            "lo": -0.920711459154902,
+            "hi": -0.22964030827876522
+          },
+          "R": {
+            "estimate": -0.014742038739007486,
+            "lo": -0.11297350281699994,
+            "hi": 0.09965971415830387
+          },
+          "M": {
+            "estimate": 0.15748261315656875,
+            "lo": -0.10639398479324938,
+            "hi": 0.4815398172588662
+          },
+          "N": {
+            "estimate": -0.7404202022830387,
+            "lo": -1.1830004959462743,
+            "hi": -0.22813942863244116
+          },
+          "within": {
+            "estimate": -0.2592259329039616,
+            "lo": -0.34506573109206357,
+            "hi": -0.18963725332557163
+          },
+          "cross": {
+            "estimate": 0.3966549104907965,
+            "lo": 0.26231070196378603,
+            "hi": 0.5814922121648777
+          },
+          "unreplaced": {
+            "estimate": 0.020053635569733524,
+            "lo": -0.13463794023723033,
+            "hi": 0.18317745425475926
+          }
+        },
+        "dry_at_div2": {
+          "G": {
+            "estimate": 0.11579242978763554,
+            "lo": -0.13165087988151852,
+            "hi": 0.386972327457386
+          },
+          "R": {
+            "estimate": -0.04116599527808124,
+            "lo": -0.11828737400863362,
+            "hi": 0.02896296461374031
+          },
+          "M": {
+            "estimate": -0.02173203323519603,
+            "lo": -0.5183875430823466,
+            "hi": 0.3428044135370332
+          },
+          "N": {
+            "estimate": 0.0982397423903167,
+            "lo": -0.3652702198592551,
+            "hi": 0.7072627186965158
+          },
+          "within": {
+            "estimate": 0.05139619977835809,
+            "lo": -0.03047878978211144,
+            "hi": 0.1343705480538056
+          },
+          "cross": {
+            "estimate": -0.025371966947209876,
+            "lo": -0.1054654983363168,
+            "hi": 0.03156392880845775
+          },
+          "unreplaced": {
+            "estimate": -0.04775626606634407,
+            "lo": -0.45913213599090796,
+            "hi": 0.24206545623091044
+          }
+        }
+      },
+      "block": {
+        "rank": 9,
+        "parameters": 9,
+        "clusters": 12,
+        "interaction": {
+          "G": {
+            "estimate": -0.0926545212683516,
+            "lo": -0.43199951749677223,
+            "hi": 0.11579889361154296
+          },
+          "R": {
+            "estimate": 0.03811597744491273,
+            "lo": -0.08596441840626581,
+            "hi": 0.15160861077374133
+          },
+          "M": {
+            "estimate": 0.16929390747959583,
+            "lo": -0.19603482163379973,
+            "hi": 0.6570068673763674
+          },
+          "N": {
+            "estimate": -0.2221544079276858,
+            "lo": -0.8333847311334125,
+            "hi": 0.16412984643894957
+          },
+          "within": {
+            "estimate": -0.02748540556697695,
+            "lo": -0.10734982867816983,
+            "hi": 0.040741757177826375
+          },
+          "cross": {
+            "estimate": 0.03472500728283882,
+            "lo": -0.1431887939578241,
+            "hi": 0.28636951442188413
+          },
+          "unreplaced": {
+            "estimate": 0.16205430576373753,
+            "lo": -0.0672420646245461,
+            "hi": 0.479384553269815
+          }
+        },
+        "diversity_dry": {
+          "G": {
+            "estimate": -0.5821649449570714,
+            "lo": -1.107736536998833,
+            "hi": -0.06933570214981963
+          },
+          "R": {
+            "estimate": -0.014742038739007493,
+            "lo": -0.12534315627702938,
+            "hi": 0.1341022016524246
+          },
+          "M": {
+            "estimate": 0.15748261315656845,
+            "lo": -0.11650181446354042,
+            "hi": 0.4762146734778352
+          },
+          "N": {
+            "estimate": -0.740420202283039,
+            "lo": -1.3604835997924023,
+            "hi": -0.05031985524679534
+          },
+          "within": {
+            "estimate": -0.2592259329039616,
+            "lo": -0.35183390301195766,
+            "hi": -0.191597870111988
+          },
+          "cross": {
+            "estimate": 0.396654910490797,
+            "lo": 0.2746757785356853,
+            "hi": 0.5903221084351566
+          },
+          "unreplaced": {
+            "estimate": 0.020053635569734718,
+            "lo": -0.15204544286553578,
+            "hi": 0.20168032475594747
+          }
+        },
+        "dry_at_div2": {
+          "G": {
+            "estimate": 0.11579242978763576,
+            "lo": -0.06541581812760364,
+            "hi": 0.42141299041787394
+          },
+          "R": {
+            "estimate": -0.04116599527808121,
+            "lo": -0.11478563697782358,
+            "hi": 0.0491269476402425
+          },
+          "M": {
+            "estimate": -0.021732033235195118,
+            "lo": -0.5819614301317704,
+            "hi": 0.28922112791089943
+          },
+          "N": {
+            "estimate": 0.09823974239031705,
+            "lo": -0.26325689265018376,
+            "hi": 0.8446747229041413
+          },
+          "within": {
+            "estimate": 0.051396199778358326,
+            "lo": -0.014224856962997072,
+            "hi": 0.13416918156562094
+          },
+          "cross": {
+            "estimate": -0.02537196694721067,
+            "lo": -0.1167613853944138,
+            "hi": 0.023749423335786505
+          },
+          "unreplaced": {
+            "estimate": -0.047756266066344664,
+            "lo": -0.5177810312982472,
+            "hi": 0.21256326481833124
+          }
+        }
+      }
+    }
+  },
+  "regions": {
+    "northeast": {
+      "cells": 2,
+      "plots": 1153,
+      "group_n": {
+        "0": 916,
+        "1": 237
+      },
+      "status": "descriptive_low_support",
+      "groups": {
+        "0": {
+          "G": {
+            "estimate": 3.2642156192071257,
+            "lo": 3.209635761484433,
+            "hi": 3.318795476929818
+          },
+          "R": {
+            "estimate": 0.4437186929323651,
+            "lo": 0.37526684145689626,
+            "hi": 0.5121705444078339
+          },
+          "M": {
+            "estimate": 1.3839618745606166,
+            "lo": 1.118437668897653,
+            "hi": 1.6494860802235802
+          },
+          "N": {
+            "estimate": 2.323834623183762,
+            "lo": 2.0445762381631343,
+            "hi": 2.6030930082043904
+          },
+          "Q": {
+            "estimate": 0.00013781439511175426,
+            "lo": 0,
+            "hi": 0.0002756287902235085
+          },
+          "A": {
+            "estimate": 4.12717375579435,
+            "lo": 4.025064244531748,
+            "hi": 4.229283267056951
+          },
+          "shrink": {
+            "estimate": 0.4192394436548592,
+            "lo": 0.30325793863948114,
+            "hi": 0.5352209486702373
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.5776699080756509,
+            "lo": 0.5353058222916415,
+            "hi": 0.6200339938596603
+          },
+          "cross": {
+            "estimate": 0.5529164080692763,
+            "lo": 0.43024916299881033,
+            "hi": 0.6755836531397422
+          },
+          "unreplaced": {
+            "estimate": 0.25337555841568943,
+            "lo": 0.15288268360720117,
+            "hi": 0.3538684332241777
+          },
+          "small_large": {
+            "estimate": 0.033899562146023715,
+            "lo": 0.025534096343242163,
+            "hi": 0.04226502794880526
+          },
+          "A0": {
+            "estimate": 1.8229141563725029,
+            "lo": 1.6878537121102244,
+            "hi": 1.9579746006347816
+          },
+          "A1": {
+            "estimate": 2.0329551817796188,
+            "lo": 1.8573503241674734,
+            "hi": 2.2085600393917644
+          },
+          "A2": {
+            "estimate": 0.2713044176422277,
+            "lo": 0.20973931972949275,
+            "hi": 0.33286951555496264
+          },
+          "M0": {
+            "estimate": 0.44246568926381014,
+            "lo": 0.4401653835077835,
+            "hi": 0.4447659950198368
+          },
+          "M1": {
+            "estimate": 0.7746761134114151,
+            "lo": 0.5677378232673901,
+            "hi": 0.9816144035554402
+          },
+          "M2": {
+            "estimate": 0.16682007188539133,
+            "lo": 0.1105344621224794,
+            "hi": 0.22310568164830327
+          },
+          "G0": {
+            "estimate": 1.2710080245193538,
+            "lo": 1.1980480176425286,
+            "hi": 1.3439680313961788
+          },
+          "G1": {
+            "estimate": 1.8052521220678308,
+            "lo": 1.6878809194634754,
+            "hi": 1.922623324672186
+          },
+          "G2": {
+            "estimate": 0.1879554726199409,
+            "lo": 0.17778681062477827,
+            "hi": 0.1981241346151035
+          },
+          "R0": {
+            "estimate": 0.44306103118474344,
+            "lo": 0.37526684145689626,
+            "hi": 0.5108552209125906
+          },
+          "R1": {
+            "estimate": 0.0006576617476216425,
+            "lo": 0,
+            "hi": 0.001315323495243285
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.41740305039764974,
+            "lo": 0.37589525688850767,
+            "hi": 0.4786192714872041
+          },
+          "cross_over_M": {
+            "estimate": 0.39951708080456877,
+            "lo": 0.3846876540047776,
+            "hi": 0.40957220630086794
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.18307986879778151,
+            "lo": 0.1366930745080183,
+            "hi": 0.21453253681062437
+          },
+          "small_large_over_M": {
+            "estimate": 0.024494578043767447,
+            "lo": 0.022830146957057436,
+            "hi": 0.025623149207222428
+          },
+          "M0_over_M": {
+            "estimate": 0.3197094496582756,
+            "lo": 0.2696391320620001,
+            "hi": 0.39355379003070984
+          },
+          "M1_over_M": {
+            "estimate": 0.559752495824613,
+            "lo": 0.5076168650747968,
+            "hi": 0.5951031750582502
+          },
+          "M2_over_M": {
+            "estimate": 0.12053805451711143,
+            "lo": 0.09882934489449344,
+            "hi": 0.13525769287974976
+          },
+          "offset_over_M": {
+            "estimate": 0.8169201312022185,
+            "lo": 0.7854674631893757,
+            "hi": 0.8633069254919817
+          }
+        },
+        "1": {
+          "G": {
+            "estimate": 2.9840085627714172,
+            "lo": 2.7899893471691226,
+            "hi": 3.1780277783737123
+          },
+          "R": {
+            "estimate": 0.5297833393028788,
+            "lo": 0.46152364313485417,
+            "hi": 0.5980430354709034
+          },
+          "M": {
+            "estimate": 1.1718160681467744,
+            "lo": 1.0977560242840476,
+            "hi": 1.2458761120095012
+          },
+          "N": {
+            "estimate": 2.341975833927522,
+            "lo": 2.2902763583559786,
+            "hi": 2.393675309499065
+          },
+          "Q": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "A": {
+            "estimate": 3.7936684549936217,
+            "lo": 3.560921953663931,
+            "hi": 4.026414956323313
+          },
+          "shrink": {
+            "estimate": 0.27987655291932556,
+            "lo": 0.1728895710239048,
+            "hi": 0.3868635348147464
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.49128103650164967,
+            "lo": 0.46981259949434634,
+            "hi": 0.5127494735089531
+          },
+          "cross": {
+            "estimate": 0.4875452040943078,
+            "lo": 0.4256703475096631,
+            "hi": 0.5494200606789524
+          },
+          "unreplaced": {
+            "estimate": 0.19298982755081703,
+            "lo": 0.1837065778215958,
+            "hi": 0.20227307728003827
+          },
+          "small_large": {
+            "estimate": 0.03387710578527421,
+            "lo": 0.025812901883340674,
+            "hi": 0.04194130968720775
+          },
+          "A0": {
+            "estimate": 1.7616684291413889,
+            "lo": 1.5900030280346307,
+            "hi": 1.933333830248147
+          },
+          "A1": {
+            "estimate": 1.6833036262908263,
+            "lo": 1.4471207053909652,
+            "hi": 1.9194865471906872
+          },
+          "A2": {
+            "estimate": 0.34869639956140663,
+            "lo": 0.18046741802481864,
+            "hi": 0.5169253810979947
+          },
+          "M0": {
+            "estimate": 0.4207388886874359,
+            "lo": 0.3189372596585834,
+            "hi": 0.5225405177162885
+          },
+          "M1": {
+            "estimate": 0.5716633215402936,
+            "lo": 0.4710180144891455,
+            "hi": 0.6723086285914418
+          },
+          "M2": {
+            "estimate": 0.17941385791904488,
+            "lo": 0.10419749207861366,
+            "hi": 0.2546302237594761
+          },
+          "G0": {
+            "estimate": 1.1587022177666915,
+            "lo": 1.0570690227999484,
+            "hi": 1.2603354127334345
+          },
+          "G1": {
+            "estimate": 1.5341019358453125,
+            "lo": 1.3604764918196297,
+            "hi": 1.7077273798709953
+          },
+          "G2": {
+            "estimate": 0.29120440915941337,
+            "lo": 0.16917744261605844,
+            "hi": 0.41323137570276836
+          },
+          "R0": {
+            "estimate": 0.5297833393028788,
+            "lo": 0.46152364313485417,
+            "hi": 0.5980430354709034
+          },
+          "R1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.41924756781890693,
+            "lo": 0.4115573519440292,
+            "hi": 0.4279754235926479
+          },
+          "cross_over_M": {
+            "estimate": 0.4160594971746376,
+            "lo": 0.38776407333977847,
+            "hi": 0.4409909262910424
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.16469293500645557,
+            "lo": 0.14745172176492843,
+            "hi": 0.1842605030675737
+          },
+          "small_large_over_M": {
+            "estimate": 0.028909917440243682,
+            "lo": 0.023514242975961577,
+            "hi": 0.03366410936281593
+          },
+          "M0_over_M": {
+            "estimate": 0.35904857436614085,
+            "lo": 0.2559943613849072,
+            "hi": 0.4760078798538933
+          },
+          "M1_over_M": {
+            "estimate": 0.48784390065957917,
+            "lo": 0.42907349544844603,
+            "hi": 0.5396271925521232
+          },
+          "M2_over_M": {
+            "estimate": 0.15310752497428,
+            "lo": 0.09491862469766074,
+            "hi": 0.20437844606296957
+          },
+          "offset_over_M": {
+            "estimate": 0.8353070649935446,
+            "lo": 0.8157394969324263,
+            "hi": 0.8525482782350716
+          }
+        }
+      },
+      "difference": {
+        "G": {
+          "estimate": -0.2802070564357084,
+          "lo": -0.41964641431531025,
+          "hi": -0.1407676985561057
+        },
+        "R": {
+          "estimate": 0.0860646463705137,
+          "lo": 0.08587249106306949,
+          "hi": 0.0862568016779579
+        },
+        "M": {
+          "estimate": -0.21214580641384218,
+          "lo": -0.403609968214079,
+          "hi": -0.020681644613605332
+        },
+        "N": {
+          "estimate": 0.01814121074375974,
+          "lo": -0.31281664984841173,
+          "hi": 0.34909907133593077
+        },
+        "Q": {
+          "estimate": -0.00013781439511175426,
+          "lo": -0.0002756287902235085,
+          "hi": 0
+        },
+        "A": {
+          "estimate": -0.33350530080072804,
+          "lo": -0.4641422908678172,
+          "hi": -0.20286831073363842
+        },
+        "shrink": {
+          "estimate": -0.13936289073553365,
+          "lo": -0.1483574138554909,
+          "hi": -0.13036836761557635
+        },
+        "U0": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "U1": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within": {
+          "estimate": -0.08638887157400121,
+          "lo": -0.10728452035070724,
+          "hi": -0.06549322279729514
+        },
+        "cross": {
+          "estimate": -0.06537120397496854,
+          "lo": -0.1261635924607898,
+          "hi": -0.004578815489147237
+        },
+        "unreplaced": {
+          "estimate": -0.060385730864872394,
+          "lo": -0.1701618554025819,
+          "hi": 0.049390393672837096
+        },
+        "small_large": {
+          "estimate": -0.000022456360749503745,
+          "lo": -0.00032371826159750816,
+          "hi": 0.0002788055400985111
+        },
+        "A0": {
+          "estimate": -0.06124572723111399,
+          "lo": -0.09785068407559372,
+          "hi": -0.02464077038663448
+        },
+        "A1": {
+          "estimate": -0.34965155548879245,
+          "lo": -0.4102296187765082,
+          "hi": -0.28907349220107714
+        },
+        "A2": {
+          "estimate": 0.07739198191917895,
+          "lo": -0.029271901704674114,
+          "hi": 0.18405586554303205
+        },
+        "M0": {
+          "estimate": -0.021726800576374217,
+          "lo": -0.12582873536125344,
+          "hi": 0.08237513420850501
+        },
+        "M1": {
+          "estimate": -0.20301279187112142,
+          "lo": -0.30930577496399836,
+          "hi": -0.0967198087782446
+        },
+        "M2": {
+          "estimate": 0.012593786033653548,
+          "lo": -0.006336970043865742,
+          "hi": 0.03152454211117281
+        },
+        "G0": {
+          "estimate": -0.11230580675266233,
+          "lo": -0.14097899484258014,
+          "hi": -0.0836326186627443
+        },
+        "G1": {
+          "estimate": -0.2711501862225183,
+          "lo": -0.3274044276438457,
+          "hi": -0.21489594480119067
+        },
+        "G2": {
+          "estimate": 0.10324893653947248,
+          "lo": -0.008609368008719837,
+          "hi": 0.21510724108766485
+        },
+        "R0": {
+          "estimate": 0.08672230811813536,
+          "lo": 0.0862568016779579,
+          "hi": 0.08718781455831282
+        },
+        "R1": {
+          "estimate": -0.0006576617476216425,
+          "lo": -0.001315323495243285,
+          "hi": 0
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": 0.0018445174212571858,
+          "lo": -0.050643847894556226,
+          "hi": 0.03566209505552154
+        },
+        "cross_over_M": {
+          "estimate": 0.016542416370068813,
+          "lo": 0.0030764193350008573,
+          "hi": 0.03141871999017448
+        },
+        "unreplaced_over_M": {
+          "estimate": -0.018386933791325943,
+          "lo": -0.06708081504569594,
+          "hi": 0.0475674285595554
+        },
+        "small_large_over_M": {
+          "estimate": 0.0044153393964762346,
+          "lo": 0.0006840960189041408,
+          "hi": 0.0080409601555935
+        },
+        "M0_over_M": {
+          "estimate": 0.03933912470786527,
+          "lo": -0.013644770677092855,
+          "hi": 0.08245408982318347
+        },
+        "M1_over_M": {
+          "estimate": -0.07190859516503378,
+          "lo": -0.07854336962635072,
+          "hi": -0.05547598250612695
+        },
+        "M2_over_M": {
+          "estimate": 0.032569470457168584,
+          "lo": -0.0039107201968326954,
+          "hi": 0.06912075318321981
+        },
+        "offset_over_M": {
+          "estimate": 0.018386933791326054,
+          "lo": -0.047567428559555425,
+          "hi": 0.06708081504569596
+        }
+      },
+      "diversity": {
+        "cell": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 2,
+          "interaction": {
+            "G": {
+              "estimate": -0.2784525877702541,
+              "lo": -0.6536738786491814,
+              "hi": -0.12726261326569246
+            },
+            "R": {
+              "estimate": -0.09777549698379565,
+              "lo": -0.09777549698379565,
+              "hi": -0.06995014389995785
+            },
+            "M": {
+              "estimate": -0.3390011673665731,
+              "lo": -0.4524555087855033,
+              "hi": -0.14546821166925983
+            },
+            "N": {
+              "estimate": -0.03782179911169703,
+              "lo": -0.57815581087988,
+              "hi": 0.2368494843760034
+            },
+            "within": {
+              "estimate": 0.04140741763140139,
+              "lo": 0.005444234611409406,
+              "hi": 0.04140741763140139
+            },
+            "cross": {
+              "estimate": -0.09424457088118687,
+              "lo": -0.09424457088118687,
+              "hi": 0.011027275927649488
+            },
+            "unreplaced": {
+              "estimate": -0.2861640141167859,
+              "lo": -0.41494663304548485,
+              "hi": -0.16865200778348385
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": 0.23468767256811035,
+              "lo": -0.2200145694014039,
+              "hi": 0.44556149269403145
+            },
+            "R": {
+              "estimate": 0.03320417167324782,
+              "lo": -0.027320195945624376,
+              "hi": 0.10997385706689727
+            },
+            "M": {
+              "estimate": -0.2738551822353386,
+              "lo": -0.47209739150076196,
+              "hi": 0.19843400635279124
+            },
+            "N": {
+              "estimate": 0.5417815796727268,
+              "lo": -0.4457687716998193,
+              "hi": 1.027702414046416
+            },
+            "within": {
+              "estimate": -0.2376866339132243,
+              "lo": -0.31692915299004204,
+              "hi": -0.22801442823581608
+            },
+            "cross": {
+              "estimate": 0.3161345039989006,
+              "lo": 0.16559244626232367,
+              "hi": 0.7565242036541617
+            },
+            "unreplaced": {
+              "estimate": -0.3523030523210139,
+              "lo": -0.4096754095272688,
+              "hi": -0.24116104431132718
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": 0.19153237490448244,
+              "lo": 0.1299076242477041,
+              "hi": 0.3868007629653727
+            },
+            "R": {
+              "estimate": 0.17820729118637216,
+              "lo": 0.15723639208236548,
+              "hi": 0.2067053652534495
+            },
+            "M": {
+              "estimate": -0.4314914644416002,
+              "lo": -0.8436765230757679,
+              "hi": -0.09915662273390762
+            },
+            "N": {
+              "estimate": 0.8014817771465058,
+              "lo": 0.6436570561713401,
+              "hi": 1.1802895125769197
+            },
+            "within": {
+              "estimate": -0.2725896258650913,
+              "lo": -0.35225404040330077,
+              "hi": -0.17711502105895321
+            },
+            "cross": {
+              "estimate": -0.028525845862371814,
+              "lo": -0.10341261987577352,
+              "hi": -0.028525845862371814
+            },
+            "unreplaced": {
+              "estimate": -0.13037599271413816,
+              "lo": -0.3880098627966963,
+              "hi": 0.11657187430705714
+            }
+          }
+        },
+        "block": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 1,
+          "interaction": {
+            "G": {
+              "estimate": -0.27845258777025234,
+              "lo": -0.27845258777025234,
+              "hi": -0.27845258777025234
+            },
+            "R": {
+              "estimate": -0.09777549698379581,
+              "lo": -0.09777549698379581,
+              "hi": -0.09777549698379581
+            },
+            "M": {
+              "estimate": -0.339001167366573,
+              "lo": -0.339001167366573,
+              "hi": -0.339001167366573
+            },
+            "N": {
+              "estimate": -0.03782179911169748,
+              "lo": -0.03782179911169748,
+              "hi": -0.03782179911169748
+            },
+            "within": {
+              "estimate": 0.041407417631401836,
+              "lo": 0.041407417631401836,
+              "hi": 0.041407417631401836
+            },
+            "cross": {
+              "estimate": -0.09424457088118701,
+              "lo": -0.09424457088118701,
+              "hi": -0.09424457088118701
+            },
+            "unreplaced": {
+              "estimate": -0.286164014116786,
+              "lo": -0.286164014116786,
+              "hi": -0.286164014116786
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": 0.23468767256811113,
+              "lo": 0.23468767256811113,
+              "hi": 0.23468767256811113
+            },
+            "R": {
+              "estimate": 0.03320417167324771,
+              "lo": 0.03320417167324771,
+              "hi": 0.03320417167324771
+            },
+            "M": {
+              "estimate": -0.27385518223533845,
+              "lo": -0.27385518223533845,
+              "hi": -0.27385518223533845
+            },
+            "N": {
+              "estimate": 0.541781579672727,
+              "lo": 0.541781579672727,
+              "hi": 0.541781579672727
+            },
+            "within": {
+              "estimate": -0.2376866339132241,
+              "lo": -0.2376866339132241,
+              "hi": -0.2376866339132241
+            },
+            "cross": {
+              "estimate": 0.31613450399890075,
+              "lo": 0.31613450399890075,
+              "hi": 0.31613450399890075
+            },
+            "unreplaced": {
+              "estimate": -0.352303052321014,
+              "lo": -0.352303052321014,
+              "hi": -0.352303052321014
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": 0.19153237490448227,
+              "lo": 0.19153237490448227,
+              "hi": 0.19153237490448227
+            },
+            "R": {
+              "estimate": 0.1782072911863728,
+              "lo": 0.1782072911863728,
+              "hi": 0.1782072911863728
+            },
+            "M": {
+              "estimate": -0.43149146444159997,
+              "lo": -0.43149146444159997,
+              "hi": -0.43149146444159997
+            },
+            "N": {
+              "estimate": 0.8014817771465108,
+              "lo": 0.8014817771465108,
+              "hi": 0.8014817771465108
+            },
+            "within": {
+              "estimate": -0.27258962586509233,
+              "lo": -0.27258962586509233,
+              "hi": -0.27258962586509233
+            },
+            "cross": {
+              "estimate": -0.028525845862371745,
+              "lo": -0.028525845862371745,
+              "hi": -0.028525845862371745
+            },
+            "unreplaced": {
+              "estimate": -0.13037599271413602,
+              "lo": -0.13037599271413602,
+              "hi": -0.13037599271413602
+            }
+          }
+        }
+      }
+    },
+    "appalachia": {
+      "cells": 6,
+      "plots": 1091,
+      "group_n": {
+        "0": 859,
+        "1": 232
+      },
+      "status": "descriptive_low_support",
+      "groups": {
+        "0": {
+          "G": {
+            "estimate": 4.558025855086966,
+            "lo": 3.9648072963955605,
+            "hi": 5.194122370986108
+          },
+          "R": {
+            "estimate": 0.8638206851910418,
+            "lo": 0.40920560430537245,
+            "hi": 1.4002371551069792
+          },
+          "M": {
+            "estimate": 1.4939903953145544,
+            "lo": 1.289814173707579,
+            "hi": 1.7284428018444296
+          },
+          "N": {
+            "estimate": 3.9260983805775442,
+            "lo": 3.104234673240431,
+            "hi": 4.91792988589003
+          },
+          "Q": {
+            "estimate": 0.0017577643859099778,
+            "lo": 0.0005953544378648423,
+            "hi": 0.002939490680483809
+          },
+          "A": {
+            "estimate": 5.7135460833137115,
+            "lo": 4.846583536086883,
+            "hi": 6.605044980955334
+          },
+          "shrink": {
+            "estimate": 0.29169954303570317,
+            "lo": 0.2155899878964709,
+            "hi": 0.3846311346645641
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.43295306605364975,
+            "lo": 0.37225985681269197,
+            "hi": 0.5003124682933403
+          },
+          "cross": {
+            "estimate": 0.5594138145874388,
+            "lo": 0.4492276732203936,
+            "hi": 0.709744336150318
+          },
+          "unreplaced": {
+            "estimate": 0.501623514673466,
+            "lo": 0.27182393476289185,
+            "hi": 0.8178899369822741
+          },
+          "small_large": {
+            "estimate": 0.03782989553756287,
+            "lo": 0.019967755768281324,
+            "hi": 0.05835721173772652
+          },
+          "A0": {
+            "estimate": 2.53826098461442,
+            "lo": 1.7190870159086393,
+            "hi": 3.5140796635582734
+          },
+          "A1": {
+            "estimate": 2.620020908205344,
+            "lo": 2.2310273755015424,
+            "hi": 3.138597559739832
+          },
+          "A2": {
+            "estimate": 0.5552641904939476,
+            "lo": 0.4328073464555726,
+            "hi": 0.6797593757999222
+          },
+          "M0": {
+            "estimate": 0.41751731817394117,
+            "lo": 0.3606035442959031,
+            "hi": 0.5067302239390977
+          },
+          "M1": {
+            "estimate": 0.7124275585598173,
+            "lo": 0.6364078141221055,
+            "hi": 0.7884473029975293
+          },
+          "M2": {
+            "estimate": 0.36404551858079587,
+            "lo": 0.2271270541279943,
+            "hi": 0.5087014968141873
+          },
+          "G0": {
+            "estimate": 1.6047837422659663,
+            "lo": 1.225894329959495,
+            "hi": 2.0667482158635253
+          },
+          "G1": {
+            "estimate": 2.4644240539628384,
+            "lo": 2.0624328118971174,
+            "hi": 2.9976874215292253
+          },
+          "G2": {
+            "estimate": 0.4888180588581617,
+            "lo": 0.34712567709872894,
+            "hi": 0.6404276666129375
+          },
+          "R0": {
+            "estimate": 0.8580299891801276,
+            "lo": 0.40390469370021054,
+            "hi": 1.393271112099334
+          },
+          "R1": {
+            "estimate": 0.005790696010914309,
+            "lo": 0.0012586748407910026,
+            "hi": 0.012170732981458756
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.28979641864598,
+            "lo": 0.23375413109288565,
+            "hi": 0.3338167891455675
+          },
+          "cross_over_M": {
+            "estimate": 0.374442711507296,
+            "lo": 0.27783208751407085,
+            "hi": 0.48187419303479023
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.3357608698467241,
+            "lo": 0.18479985779788338,
+            "hi": 0.4884137813930434
+          },
+          "small_large_over_M": {
+            "estimate": 0.02532137800631437,
+            "lo": 0.014398130399946701,
+            "hi": 0.03756107869458043
+          },
+          "M0_over_M": {
+            "estimate": 0.27946452633387536,
+            "lo": 0.25072784091062905,
+            "hi": 0.305192441664439
+          },
+          "M1_over_M": {
+            "estimate": 0.47686220794600104,
+            "lo": 0.4249653081672948,
+            "hi": 0.5359939039597809
+          },
+          "M2_over_M": {
+            "estimate": 0.24367326572012357,
+            "lo": 0.17551489552769328,
+            "hi": 0.3179124429076775
+          },
+          "offset_over_M": {
+            "estimate": 0.664239130153276,
+            "lo": 0.5115862186069565,
+            "hi": 0.8152001422021165
+          }
+        },
+        "1": {
+          "G": {
+            "estimate": 4.332687828987399,
+            "lo": 3.845507068909269,
+            "hi": 4.996101183696394
+          },
+          "R": {
+            "estimate": 0.6583934576383244,
+            "lo": 0.3506901212508408,
+            "hi": 0.9685388871164139
+          },
+          "M": {
+            "estimate": 1.2807628937404036,
+            "lo": 1.1123669718331972,
+            "hi": 1.4410677686801114
+          },
+          "N": {
+            "estimate": 3.7103183928853185,
+            "lo": 2.962397899261518,
+            "hi": 4.6174250687018095
+          },
+          "Q": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "A": {
+            "estimate": 5.327809222870781,
+            "lo": 4.550567133627651,
+            "hi": 6.277630693259328
+          },
+          "shrink": {
+            "estimate": 0.3367279362450586,
+            "lo": 0.2514661918086154,
+            "hi": 0.4174142532295919
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.4347796454923003,
+            "lo": 0.38803652515501486,
+            "hi": 0.48728286855030567
+          },
+          "cross": {
+            "estimate": 0.5468617245910435,
+            "lo": 0.44358458685861996,
+            "hi": 0.6568488342691766
+          },
+          "unreplaced": {
+            "estimate": 0.2991215236570601,
+            "lo": 0.1216824229904603,
+            "hi": 0.47165996631384255
+          },
+          "small_large": {
+            "estimate": 0.03614283332579354,
+            "lo": 0.004777646339060574,
+            "hi": 0.08358923421837432
+          },
+          "A0": {
+            "estimate": 2.160159132497915,
+            "lo": 1.4125403027604488,
+            "hi": 3.0789855957445718
+          },
+          "A1": {
+            "estimate": 2.5532096797462933,
+            "lo": 2.3760675333814043,
+            "hi": 2.7273500676485227
+          },
+          "A2": {
+            "estimate": 0.614440410626573,
+            "lo": 0.5054241245560661,
+            "hi": 0.7108716421184953
+          },
+          "M0": {
+            "estimate": 0.40559322690958083,
+            "lo": 0.3459169829922779,
+            "hi": 0.46243773643580477
+          },
+          "M1": {
+            "estimate": 0.5995527269926523,
+            "lo": 0.5325449768130371,
+            "hi": 0.669702365773456
+          },
+          "M2": {
+            "estimate": 0.27561693983817054,
+            "lo": 0.10991815336090548,
+            "hi": 0.4413157263154357
+          },
+          "G0": {
+            "estimate": 1.4190378398821755,
+            "lo": 0.9804703790390907,
+            "hi": 2.019489921894072
+          },
+          "G1": {
+            "estimate": 2.379179894039314,
+            "lo": 2.2390194053700876,
+            "hi": 2.5184937440727717
+          },
+          "G2": {
+            "estimate": 0.5344700950659085,
+            "lo": 0.4394519251286624,
+            "hi": 0.631768174653897
+          },
+          "R0": {
+            "estimate": 0.6583934576383244,
+            "lo": 0.3506901212508408,
+            "hi": 0.9685388871164139
+          },
+          "R1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.3394692707114181,
+            "lo": 0.2868937803896823,
+            "hi": 0.4211701624658614
+          },
+          "cross_over_M": {
+            "estimate": 0.4269812369360275,
+            "lo": 0.35081677464883754,
+            "hi": 0.5017955205029534
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.23354949235255457,
+            "lo": 0.10523952291310266,
+            "hi": 0.34844223015621456
+          },
+          "small_large_over_M": {
+            "estimate": 0.028219769250372496,
+            "lo": 0.0042640256856360985,
+            "hi": 0.06031437852582992
+          },
+          "M0_over_M": {
+            "estimate": 0.3166809632695293,
+            "lo": 0.2432481645960276,
+            "hi": 0.4172314211882102
+          },
+          "M1_over_M": {
+            "estimate": 0.46812156248662756,
+            "lo": 0.4244420829232943,
+            "hi": 0.5096680105186646
+          },
+          "M2_over_M": {
+            "estimate": 0.21519747424384314,
+            "lo": 0.09811900819168697,
+            "hi": 0.30619869827350593
+          },
+          "offset_over_M": {
+            "estimate": 0.7664505076474456,
+            "lo": 0.651557769843785,
+            "hi": 0.8947604770868971
+          }
+        }
+      },
+      "difference": {
+        "G": {
+          "estimate": -0.22533802609956766,
+          "lo": -1.154410414560651,
+          "hi": 0.7501845290613263
+        },
+        "R": {
+          "estimate": -0.20542722755271747,
+          "lo": -0.44596851015923344,
+          "hi": -0.007673520925552624
+        },
+        "M": {
+          "estimate": -0.2132275015741507,
+          "lo": -0.448273083186737,
+          "hi": 0.018172236452396184
+        },
+        "N": {
+          "estimate": -0.21577998769222573,
+          "lo": -1.126396201342422,
+          "hi": 0.8103293214042173
+        },
+        "Q": {
+          "estimate": -0.0017577643859099778,
+          "lo": -0.002939490680483809,
+          "hi": -0.0005953544378648423
+        },
+        "A": {
+          "estimate": -0.38573686044293076,
+          "lo": -1.3141311165719243,
+          "hi": 0.5181830121325692
+        },
+        "shrink": {
+          "estimate": 0.04502839320935542,
+          "lo": -0.04021099745336935,
+          "hi": 0.13299059220421192
+        },
+        "U0": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "U1": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within": {
+          "estimate": 0.0018265794386505552,
+          "lo": -0.04400246029317062,
+          "hi": 0.035319247534639275
+        },
+        "cross": {
+          "estimate": -0.012552089996395233,
+          "lo": -0.2238346332415283,
+          "hi": 0.15040575023604308
+        },
+        "unreplaced": {
+          "estimate": -0.20250199101640592,
+          "lo": -0.42429359973222786,
+          "hi": 0.03372136455306185
+        },
+        "small_large": {
+          "estimate": -0.0016870622117693343,
+          "lo": -0.04602796107040589,
+          "hi": 0.048068292563735654
+        },
+        "A0": {
+          "estimate": -0.37810185211650493,
+          "lo": -0.9240660780605672,
+          "hi": 0.11501553519354869
+        },
+        "A1": {
+          "estimate": -0.06681122845905074,
+          "lo": -0.630292426416796,
+          "hi": 0.39427011943683166
+        },
+        "A2": {
+          "estimate": 0.05917622013262536,
+          "lo": -0.074723473326669,
+          "hi": 0.18705631205389195
+        },
+        "M0": {
+          "estimate": -0.011924091264360337,
+          "lo": -0.14445532122581833,
+          "hi": 0.10267874451495207
+        },
+        "M1": {
+          "estimate": -0.11287483156716505,
+          "lo": -0.18570885786117408,
+          "hi": -0.05331652820000877
+        },
+        "M2": {
+          "estimate": -0.08842857874262533,
+          "lo": -0.3407566730962349,
+          "hi": 0.11811986702717303
+        },
+        "G0": {
+          "estimate": -0.18574590238379085,
+          "lo": -0.5766150538805626,
+          "hi": 0.2776024180360588
+        },
+        "G1": {
+          "estimate": -0.08524415992352452,
+          "lo": -0.6690383627957406,
+          "hi": 0.4002416411272316
+        },
+        "G2": {
+          "estimate": 0.04565203620774677,
+          "lo": -0.11746935284550963,
+          "hi": 0.20510590485677643
+        },
+        "R0": {
+          "estimate": -0.19963653154180327,
+          "lo": -0.43581244866631597,
+          "hi": -0.004989515555850477
+        },
+        "R1": {
+          "estimate": -0.005790696010914309,
+          "lo": -0.012170732981458756,
+          "hi": -0.0012586748407910026
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": 0.04967285206543809,
+          "lo": -0.00430584989237773,
+          "hi": 0.11017629034274046
+        },
+        "cross_over_M": {
+          "estimate": 0.0525385254287315,
+          "lo": -0.07155951911973751,
+          "hi": 0.15686776622896176
+        },
+        "unreplaced_over_M": {
+          "estimate": -0.10221137749416953,
+          "lo": -0.20853558905355762,
+          "hi": 0.026359135802924316
+        },
+        "small_large_over_M": {
+          "estimate": 0.0028983912440581246,
+          "lo": -0.029216346120537653,
+          "hi": 0.038055679941970816
+        },
+        "M0_over_M": {
+          "estimate": 0.03721643693565396,
+          "lo": -0.05353491073185853,
+          "hi": 0.16156999802212713
+        },
+        "M1_over_M": {
+          "estimate": -0.008740645459373475,
+          "lo": -0.06442019439524058,
+          "hi": 0.048526839459798576
+        },
+        "M2_over_M": {
+          "estimate": -0.028475791476280432,
+          "lo": -0.20375016316363836,
+          "hi": 0.08753969258495371
+        },
+        "offset_over_M": {
+          "estimate": 0.10221137749416964,
+          "lo": -0.026359135802924483,
+          "hi": 0.20853558905355754
+        }
+      },
+      "diversity": {
+        "cell": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 6,
+          "interaction": {
+            "G": {
+              "estimate": -1.0606754560644085,
+              "lo": -2.333390551561116,
+              "hi": 0.19063972687765313
+            },
+            "R": {
+              "estimate": 0.19005854979238027,
+              "lo": -0.10112160395787527,
+              "hi": 0.6608736092040052
+            },
+            "M": {
+              "estimate": 0.26292133069411583,
+              "lo": -0.5341038098262326,
+              "hi": 1.0440198002590866
+            },
+            "N": {
+              "estimate": -1.132203832133296,
+              "lo": -2.3576822686195777,
+              "hi": 0.4305725993759387
+            },
+            "within": {
+              "estimate": -0.03543575133116668,
+              "lo": -0.4051154142108329,
+              "hi": 0.15180472902922176
+            },
+            "cross": {
+              "estimate": 0.12132811421898843,
+              "lo": -0.19903230407671021,
+              "hi": 0.6336033949424683
+            },
+            "unreplaced": {
+              "estimate": 0.17702896780629185,
+              "lo": -0.25671972725131675,
+              "hi": 0.5921014069946976
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": -1.907381253724151,
+              "lo": -2.7164725895156727,
+              "hi": -0.29201247702466504
+            },
+            "R": {
+              "estimate": -0.1802383108148116,
+              "lo": -0.25424487137238466,
+              "hi": 0.07781210370181435
+            },
+            "M": {
+              "estimate": 0.49566838012608483,
+              "lo": -0.340341806826435,
+              "hi": 1.100928297447999
+            },
+            "N": {
+              "estimate": -2.5833217971255182,
+              "lo": -3.5310322325760364,
+              "hi": -0.39894906808344127
+            },
+            "within": {
+              "estimate": -0.21107777019632534,
+              "lo": -0.6400408140302984,
+              "hi": 0.0326175446625399
+            },
+            "cross": {
+              "estimate": 0.47760460162799656,
+              "lo": 0.12718255332108847,
+              "hi": 0.9147650048446624
+            },
+            "unreplaced": {
+              "estimate": 0.22914154869441303,
+              "lo": -0.26756909538887014,
+              "hi": 0.6629937515139026
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": 0.606197400289307,
+              "lo": -0.36802874717960027,
+              "hi": 2.197162285861766
+            },
+            "R": {
+              "estimate": -0.13177544767590235,
+              "lo": -0.6678939052521508,
+              "hi": 0.26571773710403673
+            },
+            "M": {
+              "estimate": -0.366021437966274,
+              "lo": -0.879304939427841,
+              "hi": 0.2661361391986505
+            },
+            "N": {
+              "estimate": 0.8408669919662156,
+              "lo": -0.530144868608818,
+              "hi": 3.0301646835400033
+            },
+            "within": {
+              "estimate": 0.07183399295334959,
+              "lo": -0.05327656023319478,
+              "hi": 0.32289049385762253
+            },
+            "cross": {
+              "estimate": -0.034263319875010204,
+              "lo": -0.28763437673203834,
+              "hi": 0.14955039013669275
+            },
+            "unreplaced": {
+              "estimate": -0.40359211104461185,
+              "lo": -0.8128982883234749,
+              "hi": 0.09243870967836243
+            }
+          }
+        },
+        "block": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 3,
+          "interaction": {
+            "G": {
+              "estimate": -1.0606754560644143,
+              "lo": -1.8227638812506934,
+              "hi": 0.6655690835809345
+            },
+            "R": {
+              "estimate": 0.19005854979238146,
+              "lo": -0.07792353096824417,
+              "hi": 0.30031179018542353
+            },
+            "M": {
+              "estimate": 0.26292133069411755,
+              "lo": -1.488796802875015,
+              "hi": 2.657956516460981
+            },
+            "N": {
+              "estimate": -1.1322038321333057,
+              "lo": -1.9768717695012337,
+              "hi": -0.393927618746069
+            },
+            "within": {
+              "estimate": -0.035435751331167734,
+              "lo": -0.5200246783497106,
+              "hi": 0.16033151557660094
+            },
+            "cross": {
+              "estimate": 0.12132811421898877,
+              "lo": -0.19687624245888075,
+              "hi": 1.846165275521572
+            },
+            "unreplaced": {
+              "estimate": 0.17702896780629426,
+              "lo": -0.7718958820664255,
+              "hi": 0.9467228612557537
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": -1.9073812537241532,
+              "lo": -2.31464206361518,
+              "hi": 1.2199088895643335
+            },
+            "R": {
+              "estimate": -0.18023831081481106,
+              "lo": -0.20364514832050143,
+              "hi": 0.24883265766414459
+            },
+            "M": {
+              "estimate": 0.4956683801260864,
+              "lo": -1.18510724805386,
+              "hi": 1.7842342263151574
+            },
+            "N": {
+              "estimate": -2.5833217971255187,
+              "lo": -3.395339345679819,
+              "hi": 0.2850345243604347
+            },
+            "within": {
+              "estimate": -0.21107777019632584,
+              "lo": -0.7356135680486459,
+              "hi": 0.058950288890492614
+            },
+            "cross": {
+              "estimate": 0.47760460162799706,
+              "lo": 0.18947182361098897,
+              "hi": 2.0354334627816106
+            },
+            "unreplaced": {
+              "estimate": 0.22914154869441397,
+              "lo": -0.6389655036162037,
+              "hi": 0.4404748716656981
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": 0.6061974002893105,
+              "lo": -0.21880137109889722,
+              "hi": 2.4655107528518183
+            },
+            "R": {
+              "estimate": -0.13177544767590366,
+              "lo": -0.21748261735917152,
+              "hi": 0.28250122790502236
+            },
+            "M": {
+              "estimate": -0.36602143796627595,
+              "lo": -2.196177463584178,
+              "hi": 0.9851988925266113
+            },
+            "N": {
+              "estimate": 0.840866991966222,
+              "lo": -0.08039552778699559,
+              "hi": 3.657248857994995
+            },
+            "within": {
+              "estimate": 0.0718339929533502,
+              "lo": -0.2891557593643836,
+              "hi": 0.4483812168002824
+            },
+            "cross": {
+              "estimate": -0.034263319875010946,
+              "lo": -0.9950691477006386,
+              "hi": 0.04055146149532041
+            },
+            "unreplaced": {
+              "estimate": -0.4035921110446143,
+              "lo": -0.965096848482077,
+              "hi": 0.496266214231008
+            }
+          }
+        }
+      }
+    },
+    "great_lakes": {
+      "cells": 10,
+      "plots": 3939,
+      "group_n": {
+        "0": 1484,
+        "1": 2455
+      },
+      "status": "descriptive_low_support",
+      "groups": {
+        "0": {
+          "G": {
+            "estimate": 2.2262927779981934,
+            "lo": 1.7026123475484938,
+            "hi": 2.8441980597850054
+          },
+          "R": {
+            "estimate": 0.6146829463634621,
+            "lo": 0.47924680735903447,
+            "hi": 0.7370640047976533
+          },
+          "M": {
+            "estimate": 1.1735133233947856,
+            "lo": 0.9703184696580422,
+            "hi": 1.3906030134120582
+          },
+          "N": {
+            "estimate": 1.6672762886139303,
+            "lo": 1.203316749529585,
+            "hi": 2.1448946119762575
+          },
+          "Q": {
+            "estimate": 0.0001861123529390261,
+            "lo": 0,
+            "hi": 0.00044592328510406674
+          },
+          "A": {
+            "estimate": 3.1228033249227187,
+            "lo": 2.6379081636187185,
+            "hi": 3.6541478705444743
+          },
+          "shrink": {
+            "estimate": 0.28182760056106393,
+            "lo": 0.15101071173711386,
+            "hi": 0.48028281357442537
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.4014954273666936,
+            "lo": 0.329607128641788,
+            "hi": 0.4742985103512496
+          },
+          "cross": {
+            "estimate": 0.44129876508786403,
+            "lo": 0.26300479360964724,
+            "hi": 0.6803033503283522
+          },
+          "unreplaced": {
+            "estimate": 0.33071913094022826,
+            "lo": 0.20584477909774532,
+            "hi": 0.4605547388153379
+          },
+          "small_large": {
+            "estimate": 0.007992237751734995,
+            "lo": 0.0021193697548606625,
+            "hi": 0.014281481297858872
+          },
+          "A0": {
+            "estimate": 1.7312454810383056,
+            "lo": 1.5854189381950072,
+            "hi": 1.8641105621677774
+          },
+          "A1": {
+            "estimate": 1.1099750581010404,
+            "lo": 0.7397976081472558,
+            "hi": 1.4874955449066913
+          },
+          "A2": {
+            "estimate": 0.2815827857833734,
+            "lo": 0.09343362473411808,
+            "hi": 0.5665104742258538
+          },
+          "M0": {
+            "estimate": 0.45202864519115515,
+            "lo": 0.3675063549711028,
+            "hi": 0.5422290964492319
+          },
+          "M1": {
+            "estimate": 0.6602730627610802,
+            "lo": 0.4899736881021341,
+            "hi": 0.873925994914301
+          },
+          "M2": {
+            "estimate": 0.06121161544255048,
+            "lo": 0.016474194507120263,
+            "hi": 0.10718046614669181
+          },
+          "G0": {
+            "estimate": 1.048741315012418,
+            "lo": 0.9618317825274628,
+            "hi": 1.1294778373886174
+          },
+          "G1": {
+            "estimate": 0.9947534155184126,
+            "lo": 0.6473002865538126,
+            "hi": 1.3574203832178628
+          },
+          "G2": {
+            "estimate": 0.1827980474673622,
+            "lo": -0.00476018942872491,
+            "hi": 0.457237031575816
+          },
+          "R0": {
+            "estimate": 0.6146829463634621,
+            "lo": 0.47924680735903447,
+            "hi": 0.7370640047976533
+          },
+          "R1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.342131119743261,
+            "lo": 0.27921891513003905,
+            "hi": 0.39606422995952734
+          },
+          "cross_over_M": {
+            "estimate": 0.3760492158804448,
+            "lo": 0.2491032158925638,
+            "hi": 0.5254468431294594
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.28181966437629435,
+            "lo": 0.17870655020314027,
+            "hi": 0.39130914800598
+          },
+          "small_large_over_M": {
+            "estimate": 0.006810521527454613,
+            "lo": 0.0018521016028274521,
+            "hi": 0.01230857114125923
+          },
+          "M0_over_M": {
+            "estimate": 0.385192597458978,
+            "lo": 0.3121017002348008,
+            "hi": 0.4671862911472594
+          },
+          "M1_over_M": {
+            "estimate": 0.5626464136350973,
+            "lo": 0.477427252168091,
+            "hi": 0.6487368949237062
+          },
+          "M2_over_M": {
+            "estimate": 0.0521609889059249,
+            "lo": 0.014948920902387107,
+            "hi": 0.09483501429299113
+          },
+          "offset_over_M": {
+            "estimate": 0.7181803356237058,
+            "lo": 0.60869085199402,
+            "hi": 0.8212934497968598
+          }
+        },
+        "1": {
+          "G": {
+            "estimate": 2.2591029188761924,
+            "lo": 1.7394364829916658,
+            "hi": 2.8680719872780736
+          },
+          "R": {
+            "estimate": 0.5715832632203338,
+            "lo": 0.4631872806506214,
+            "hi": 0.6731349612235957
+          },
+          "M": {
+            "estimate": 1.3889292849126806,
+            "lo": 1.1241237578193812,
+            "hi": 1.7356339283352422
+          },
+          "N": {
+            "estimate": 1.4414932835080203,
+            "lo": 1.067121888514136,
+            "hi": 1.8376467867901682
+          },
+          "Q": {
+            "estimate": 0.0002636136758251569,
+            "lo": 0,
+            "hi": 0.0006498055314340422
+          },
+          "A": {
+            "estimate": 3.038966989542734,
+            "lo": 2.557751653810753,
+            "hi": 3.583095895041007
+          },
+          "shrink": {
+            "estimate": 0.20828080744620786,
+            "lo": 0.15578186103809558,
+            "hi": 0.26735293692685086
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.44300072510572663,
+            "lo": 0.37545731276809574,
+            "hi": 0.5027069730777489
+          },
+          "cross": {
+            "estimate": 0.4495604063005663,
+            "lo": 0.29333603315603696,
+            "hi": 0.657099835289338
+          },
+          "unreplaced": {
+            "estimate": 0.4963681535063875,
+            "lo": 0.3245575673569694,
+            "hi": 0.7029651224880465
+          },
+          "small_large": {
+            "estimate": 0.015598090781677402,
+            "lo": 0.00952522641668755,
+            "hi": 0.02138472411154616
+          },
+          "A0": {
+            "estimate": 1.5722839650550196,
+            "lo": 1.4136916181913177,
+            "hi": 1.716482511753523
+          },
+          "A1": {
+            "estimate": 1.2207383392583102,
+            "lo": 0.8154882564933315,
+            "hi": 1.7395218696210082
+          },
+          "A2": {
+            "estimate": 0.24594468522940413,
+            "lo": 0.09964564191205662,
+            "hi": 0.4304180863899156
+          },
+          "M0": {
+            "estimate": 0.5101718469611789,
+            "lo": 0.4189876185079491,
+            "hi": 0.6341159026089578
+          },
+          "M1": {
+            "estimate": 0.7672648898877202,
+            "lo": 0.5486801832906425,
+            "hi": 1.0356641776328848
+          },
+          "M2": {
+            "estimate": 0.1114925480637814,
+            "lo": 0.04826405398416318,
+            "hi": 0.19757467855470648
+          },
+          "G0": {
+            "estimate": 0.9341735572059118,
+            "lo": 0.8552745248892504,
+            "hi": 1.0151466044508959
+          },
+          "G1": {
+            "estimate": 1.1172621535420948,
+            "lo": 0.723111120710127,
+            "hi": 1.618278412085085
+          },
+          "G2": {
+            "estimate": 0.20766720812818548,
+            "lo": 0.08179565474123394,
+            "hi": 0.36015297942683594
+          },
+          "R0": {
+            "estimate": 0.5715832632203338,
+            "lo": 0.4631872806506214,
+            "hi": 0.6731349612235957
+          },
+          "R1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.3189512453354148,
+            "lo": 0.23281832911478487,
+            "hi": 0.3982598951653622
+          },
+          "cross_over_M": {
+            "estimate": 0.32367407843145113,
+            "lo": 0.23970955501544025,
+            "hi": 0.39510667598140126
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.35737467623313396,
+            "lo": 0.26995221088551347,
+            "hi": 0.43091413097474635
+          },
+          "small_large_over_M": {
+            "estimate": 0.011230298728029213,
+            "lo": 0.005969241311023907,
+            "hi": 0.01730753285788965
+          },
+          "M0_over_M": {
+            "estimate": 0.3673130464617228,
+            "lo": 0.31256104443157623,
+            "hi": 0.43693386921713795
+          },
+          "M1_over_M": {
+            "estimate": 0.5524146536632041,
+            "lo": 0.474275897644733,
+            "hi": 0.6062730623659329
+          },
+          "M2_over_M": {
+            "estimate": 0.08027229987507299,
+            "lo": 0.03366866736510891,
+            "hi": 0.14747937144716994
+          },
+          "offset_over_M": {
+            "estimate": 0.642625323766866,
+            "lo": 0.5690858690252536,
+            "hi": 0.7300477891144864
+          }
+        }
+      },
+      "difference": {
+        "G": {
+          "estimate": 0.03281014087799905,
+          "lo": -0.13208689666610393,
+          "hi": 0.22225720055230389
+        },
+        "R": {
+          "estimate": -0.04309968314312829,
+          "lo": -0.12063292566960448,
+          "hi": 0.033858109754973824
+        },
+        "M": {
+          "estimate": 0.215415961517895,
+          "lo": -0.016532033805654295,
+          "hi": 0.4781418773379176
+        },
+        "N": {
+          "estimate": -0.22578300510590998,
+          "lo": -0.553118327335098,
+          "hi": 0.14234408634567333
+        },
+        "Q": {
+          "estimate": 0.00007750132288613081,
+          "lo": -0.0003722247058780522,
+          "hi": 0.0005562033392761713
+        },
+        "A": {
+          "estimate": -0.08383633537998492,
+          "lo": -0.1935353745738686,
+          "hi": 0.026654770453022458
+        },
+        "shrink": {
+          "estimate": -0.07354679311485607,
+          "lo": -0.22296606657099965,
+          "hi": 0.0248101021214363
+        },
+        "U0": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "U1": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within": {
+          "estimate": 0.041505297739033054,
+          "lo": -0.017939116927498406,
+          "hi": 0.10026268231790277
+        },
+        "cross": {
+          "estimate": 0.008261641212702286,
+          "lo": -0.0498714390598824,
+          "hi": 0.05824765890465011
+        },
+        "unreplaced": {
+          "estimate": 0.16564902256615927,
+          "lo": -0.005686848595585271,
+          "hi": 0.41637611299237176
+        },
+        "small_large": {
+          "estimate": 0.007605853029942407,
+          "lo": 0.0006823847569771642,
+          "hi": 0.015431619605579133
+        },
+        "A0": {
+          "estimate": -0.158961515983286,
+          "lo": -0.3019330151229963,
+          "hi": 0.008398727725859022
+        },
+        "A1": {
+          "estimate": 0.11076328115726986,
+          "lo": -0.0991824108779835,
+          "hi": 0.3692066961141377
+        },
+        "A2": {
+          "estimate": -0.03563810055396929,
+          "lo": -0.28014854073568457,
+          "hi": 0.14453165569367654
+        },
+        "M0": {
+          "estimate": 0.058143201770023745,
+          "lo": -0.049993008313374485,
+          "hi": 0.1662557733950559
+        },
+        "M1": {
+          "estimate": 0.10699182712664002,
+          "lo": -0.13232871869432078,
+          "hi": 0.3378398721842585
+        },
+        "M2": {
+          "estimate": 0.050280932621230914,
+          "lo": -0.02126897519263209,
+          "hi": 0.1272000217918636
+        },
+        "G0": {
+          "estimate": -0.1145677578065063,
+          "lo": -0.21034365122388338,
+          "hi": -0.000140046321017927
+        },
+        "G1": {
+          "estimate": 0.12250873802368223,
+          "lo": -0.08551667448056183,
+          "hi": 0.37475173419021923
+        },
+        "G2": {
+          "estimate": 0.024869160660823286,
+          "lo": -0.23285610112116448,
+          "hi": 0.2931215375149251
+        },
+        "R0": {
+          "estimate": -0.04309968314312829,
+          "lo": -0.12063292566960448,
+          "hi": 0.033858109754973824
+        },
+        "R1": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": -0.02317987440784619,
+          "lo": -0.061894456242907986,
+          "hi": 0.027400260090498476
+        },
+        "cross_over_M": {
+          "estimate": -0.05237513744899369,
+          "lo": -0.14201339242673927,
+          "hi": 0.008504778346312936
+        },
+        "unreplaced_over_M": {
+          "estimate": 0.0755550118568396,
+          "lo": -0.011844929963072638,
+          "hi": 0.19198160355802432
+        },
+        "small_large_over_M": {
+          "estimate": 0.0044197772005746,
+          "lo": -0.0014448988317578657,
+          "hi": 0.011469129760990415
+        },
+        "M0_over_M": {
+          "estimate": -0.01787955099725519,
+          "lo": -0.09505316680502433,
+          "hi": 0.06279780126998741
+        },
+        "M1_over_M": {
+          "estimate": -0.010231759971893184,
+          "lo": -0.11744443117352439,
+          "hi": 0.08650357686963553
+        },
+        "M2_over_M": {
+          "estimate": 0.02811131096914809,
+          "lo": -0.02780689266057534,
+          "hi": 0.0901283190018412
+        },
+        "offset_over_M": {
+          "estimate": -0.07555501185683977,
+          "lo": -0.1919816035580242,
+          "hi": 0.011844929963072478
+        }
+      },
+      "diversity": {
+        "cell": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 10,
+          "interaction": {
+            "G": {
+              "estimate": 0.05255605031953006,
+              "lo": -0.23669534947862345,
+              "hi": 0.34861750662148633
+            },
+            "R": {
+              "estimate": -0.0092371959475762,
+              "lo": -0.16239981218574465,
+              "hi": 0.13237272481842055
+            },
+            "M": {
+              "estimate": 0.21968662058610672,
+              "lo": -0.21682951173123943,
+              "hi": 0.46560772572068615
+            },
+            "N": {
+              "estimate": -0.176133491041905,
+              "lo": -0.6003744602633452,
+              "hi": 0.33334828779551856
+            },
+            "within": {
+              "estimate": -0.01774285037612389,
+              "lo": -0.09076819128507597,
+              "hi": 0.03213028486741569
+            },
+            "cross": {
+              "estimate": 0.056888656448424994,
+              "lo": -0.07592570279882321,
+              "hi": 0.16233387282019132
+            },
+            "unreplaced": {
+              "estimate": 0.18054081451380488,
+              "lo": -0.08048240964255736,
+              "hi": 0.32648624358265044
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": -0.16577914543553923,
+              "lo": -0.5383548307825926,
+              "hi": 0.09014041521061768
+            },
+            "R": {
+              "estimate": 0.008077804049580499,
+              "lo": -0.1279558775991093,
+              "hi": 0.15367511066023115
+            },
+            "M": {
+              "estimate": 0.18330738083839682,
+              "lo": -0.12635203051217345,
+              "hi": 0.3510646184629779
+            },
+            "N": {
+              "estimate": -0.34065637445838914,
+              "lo": -0.7731257167625285,
+              "hi": 0.13140986210024047
+            },
+            "within": {
+              "estimate": -0.18136646497676087,
+              "lo": -0.2981989846701681,
+              "hi": -0.08301655646312343
+            },
+            "cross": {
+              "estimate": 0.30819878072729073,
+              "lo": 0.16810296201900743,
+              "hi": 0.42315116721565693
+            },
+            "unreplaced": {
+              "estimate": 0.05647506508786747,
+              "lo": -0.14351589243761592,
+              "hi": 0.1804095091458746
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": -0.04499177230533031,
+              "lo": -0.22826388238512205,
+              "hi": 0.134007839670611
+            },
+            "R": {
+              "estimate": -0.018535212530775457,
+              "lo": -0.08788423570473426,
+              "hi": 0.07548636568609786
+            },
+            "M": {
+              "estimate": 0.15760478260198524,
+              "lo": -0.07855431188445583,
+              "hi": 0.38061443759167646
+            },
+            "N": {
+              "estimate": -0.22118393238557144,
+              "lo": -0.47613562264905945,
+              "hi": 0.10958886039268334
+            },
+            "within": {
+              "estimate": 0.06755278218040126,
+              "lo": -0.011975000375977303,
+              "hi": 0.15253665380727569
+            },
+            "cross": {
+              "estimate": 0.003863249185134509,
+              "lo": -0.10553612296497643,
+              "hi": 0.07754655060448185
+            },
+            "unreplaced": {
+              "estimate": 0.08618875123644992,
+              "lo": -0.08073895284372895,
+              "hi": 0.28652281837821253
+            }
+          }
+        },
+        "block": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 5,
+          "interaction": {
+            "G": {
+              "estimate": 0.05255605031953064,
+              "lo": -0.25701743300891144,
+              "hi": 0.38840450524178705
+            },
+            "R": {
+              "estimate": -0.009237195947575032,
+              "lo": -0.23604098978572755,
+              "hi": 0.09803346824087884
+            },
+            "M": {
+              "estimate": 0.21968662058610436,
+              "lo": -0.22550184154017203,
+              "hi": 0.4545895270023427
+            },
+            "N": {
+              "estimate": -0.17613349104190265,
+              "lo": -0.6760834649083388,
+              "hi": 0.33646596262266487
+            },
+            "within": {
+              "estimate": -0.017742850376124036,
+              "lo": -0.12464356527455894,
+              "hi": 0.02603737712058234
+            },
+            "cross": {
+              "estimate": 0.05688865644842425,
+              "lo": -0.02106006453566423,
+              "hi": 0.15483162074840015
+            },
+            "unreplaced": {
+              "estimate": 0.180540814513804,
+              "lo": -0.14794172900338398,
+              "hi": 0.31910079396846475
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": -0.1657791454355395,
+              "lo": -0.8583949013517402,
+              "hi": 0.11707163424098266
+            },
+            "R": {
+              "estimate": 0.008077804049580844,
+              "lo": -0.1559192564693001,
+              "hi": 0.13673931044536974
+            },
+            "M": {
+              "estimate": 0.18330738083839676,
+              "lo": -0.0003466972703626281,
+              "hi": 0.3072508315227785
+            },
+            "N": {
+              "estimate": -0.34065637445838837,
+              "lo": -1.0198360072152908,
+              "hi": 0.06996206749505088
+            },
+            "within": {
+              "estimate": -0.18136646497676082,
+              "lo": -0.2583408178377821,
+              "hi": -0.06827710406072407
+            },
+            "cross": {
+              "estimate": 0.3081987807272907,
+              "lo": 0.13649412687117915,
+              "hi": 0.3920937526698577
+            },
+            "unreplaced": {
+              "estimate": 0.05647506508786729,
+              "lo": -0.11973111354029248,
+              "hi": 0.15643138349252605
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": -0.04499177230533035,
+              "lo": -0.3396871940031777,
+              "hi": 0.2806703328205051
+            },
+            "R": {
+              "estimate": -0.01853521253077566,
+              "lo": -0.05704782952964063,
+              "hi": 0.19582817078119674
+            },
+            "M": {
+              "estimate": 0.15760478260198607,
+              "lo": -0.06556459878390536,
+              "hi": 0.7480519130982941
+            },
+            "N": {
+              "estimate": -0.22118393238557205,
+              "lo": -0.8117572280746519,
+              "hi": 0.21071866845247966
+            },
+            "within": {
+              "estimate": 0.06755278218040144,
+              "lo": -0.009096903478979346,
+              "hi": 0.3209394253711056
+            },
+            "cross": {
+              "estimate": 0.0038632491851346607,
+              "lo": -0.1604425182268295,
+              "hi": 0.1650054181888991
+            },
+            "unreplaced": {
+              "estimate": 0.08618875123644995,
+              "lo": -0.046264586960909695,
+              "hi": 0.4285485744167419
+            }
+          }
+        }
+      }
+    },
+    "central_hardwoods": {
+      "cells": 7,
+      "plots": 507,
+      "group_n": {
+        "0": 176,
+        "1": 331
+      },
+      "status": "descriptive_low_support",
+      "groups": {
+        "0": {
+          "G": {
+            "estimate": 3.71063030410598,
+            "lo": 3.0656216663224454,
+            "hi": 4.316949238928666
+          },
+          "R": {
+            "estimate": 0.4037340685429191,
+            "lo": 0.29463459059080516,
+            "hi": 0.521083771474262
+          },
+          "M": {
+            "estimate": 2.3243648581525482,
+            "lo": 1.3119307953348003,
+            "hi": 3.7047242992903335
+          },
+          "N": {
+            "estimate": 1.7885471313884371,
+            "lo": -0.11150615701440465,
+            "hi": 3.266321150113914
+          },
+          "Q": {
+            "estimate": 0.0014523831079138706,
+            "lo": 0,
+            "hi": 0.0033435622607675478
+          },
+          "A": {
+            "estimate": 4.5760232249750485,
+            "lo": 3.919605178406926,
+            "hi": 5.20636148085221
+          },
+          "shrink": {
+            "estimate": 0.46165885232615,
+            "lo": 0.30899761332477055,
+            "hi": 0.6128785755764916
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.4964367746859822,
+            "lo": 0.3277848832975945,
+            "hi": 0.6738894751521504
+          },
+          "cross": {
+            "estimate": 0.7496999575302061,
+            "lo": 0.5662275256328874,
+            "hi": 0.9084844465587185
+          },
+          "unreplaced": {
+            "estimate": 1.0782281259363597,
+            "lo": 0.25598744202398216,
+            "hi": 2.278526295807223
+          },
+          "small_large": {
+            "estimate": 0.043339253066696885,
+            "lo": 0.016466951192159514,
+            "hi": 0.06947802965151549
+          },
+          "A0": {
+            "estimate": 1.400770279203479,
+            "lo": 1.115283325171488,
+            "hi": 1.7205564600618268
+          },
+          "A1": {
+            "estimate": 2.322180935985727,
+            "lo": 2.0662322782952782,
+            "hi": 2.605310914348884
+          },
+          "A2": {
+            "estimate": 0.8530720097858436,
+            "lo": 0.5429708172388716,
+            "hi": 1.1146923736372814
+          },
+          "M0": {
+            "estimate": 0.4301325093816745,
+            "lo": 0.3357167634382443,
+            "hi": 0.5255527861485388
+          },
+          "M1": {
+            "estimate": 0.754711218401002,
+            "lo": 0.5177907650814972,
+            "hi": 0.9704147270625559
+          },
+          "M2": {
+            "estimate": 1.1395211303698718,
+            "lo": 0.28446467419125054,
+            "hi": 2.426898705251568
+          },
+          "G0": {
+            "estimate": 0.9146578847130387,
+            "lo": 0.7123364174348704,
+            "hi": 1.1544251950236242
+          },
+          "G1": {
+            "estimate": 2.1232593915426,
+            "lo": 1.8792387504603998,
+            "hi": 2.401022680107394
+          },
+          "G2": {
+            "estimate": 0.6727130278503417,
+            "lo": 0.31908007247767045,
+            "hi": 0.9896846345293743
+          },
+          "R0": {
+            "estimate": 0.4037340685429191,
+            "lo": 0.29463459059080516,
+            "hi": 0.521083771474262
+          },
+          "R1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.21357953891996118,
+            "lo": 0.15595108342587638,
+            "hi": 0.33629984158865583
+          },
+          "cross_over_M": {
+            "estimate": 0.32253970580422675,
+            "lo": 0.20934216659517096,
+            "hi": 0.5173302090512263
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.463880755275812,
+            "lo": 0.19721746662123402,
+            "hi": 0.6177157326984563
+          },
+          "small_large_over_M": {
+            "estimate": 0.018645632554066316,
+            "lo": 0.0063455836038878045,
+            "hi": 0.04014572084320773
+          },
+          "M0_over_M": {
+            "estimate": 0.18505378270240777,
+            "lo": 0.11395222054429704,
+            "hi": 0.31738869238732376
+          },
+          "M1_over_M": {
+            "estimate": 0.32469567579027225,
+            "lo": 0.2115404481803632,
+            "hi": 0.5135232854608126
+          },
+          "M2_over_M": {
+            "estimate": 0.49025054150732,
+            "lo": 0.20213894239030372,
+            "hi": 0.668232971190751
+          },
+          "offset_over_M": {
+            "estimate": 0.5361192447241879,
+            "lo": 0.3822842673015438,
+            "hi": 0.8027825333787658
+          }
+        },
+        "1": {
+          "G": {
+            "estimate": 4.154028253157069,
+            "lo": 3.8364651662402283,
+            "hi": 4.523757575589037
+          },
+          "R": {
+            "estimate": 0.35065244719894023,
+            "lo": 0.3234151211111776,
+            "hi": 0.3712478770351425
+          },
+          "M": {
+            "estimate": 2.518313891044265,
+            "lo": 1.7767763984597782,
+            "hi": 3.3303972165825337
+          },
+          "N": {
+            "estimate": 1.9861478071888479,
+            "lo": 1.143189036576692,
+            "hi": 2.9147106161480365
+          },
+          "Q": {
+            "estimate": 0.00021900212289631974,
+            "lo": 0,
+            "hi": 0.0006570063686889593
+          },
+          "A": {
+            "estimate": 4.811788573393043,
+            "lo": 4.546546948157174,
+            "hi": 5.120077843204112
+          },
+          "shrink": {
+            "estimate": 0.30710787303703346,
+            "lo": 0.17335891365818493,
+            "hi": 0.45929700405585977
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.553441839876991,
+            "lo": 0.4380680810208844,
+            "hi": 0.6952222903916814
+          },
+          "cross": {
+            "estimate": 0.6852623315302745,
+            "lo": 0.4644574919278884,
+            "hi": 0.8856218223881335
+          },
+          "unreplaced": {
+            "estimate": 1.2796097196369995,
+            "lo": 0.6969914440409998,
+            "hi": 1.9219675437106247
+          },
+          "small_large": {
+            "estimate": 0.03426435136648583,
+            "lo": 0.01078781799474125,
+            "hi": 0.05829148641559523
+          },
+          "A0": {
+            "estimate": 1.3233673403330004,
+            "lo": 1.1681859285909464,
+            "hi": 1.4940253324692196
+          },
+          "A1": {
+            "estimate": 2.5425472335022232,
+            "lo": 2.3702294658199152,
+            "hi": 2.73941760408543
+          },
+          "A2": {
+            "estimate": 0.9458739995578191,
+            "lo": 0.7385945163958315,
+            "hi": 1.2019745699684066
+          },
+          "M0": {
+            "estimate": 0.6333752984269073,
+            "lo": 0.4314778983333399,
+            "hi": 0.9686707038340912
+          },
+          "M1": {
+            "estimate": 1.1292576854004606,
+            "lo": 0.678501205181511,
+            "hi": 1.6594652902623541
+          },
+          "M2": {
+            "estimate": 0.7556809072168972,
+            "lo": 0.42057546705876087,
+            "hi": 1.0785116245067052
+          },
+          "G0": {
+            "estimate": 0.9106302357572014,
+            "lo": 0.7545804197428665,
+            "hi": 1.0855611601169732
+          },
+          "G1": {
+            "estimate": 2.413033057569726,
+            "lo": 2.243816582463781,
+            "hi": 2.6039443187448073
+          },
+          "G2": {
+            "estimate": 0.8303649598301427,
+            "lo": 0.5611169488864413,
+            "hi": 1.1634724829327574
+          },
+          "R0": {
+            "estimate": 0.3500538887119015,
+            "lo": 0.322673732517268,
+            "hi": 0.37085929581490557
+          },
+          "R1": {
+            "estimate": 0.0005985584870387183,
+            "lo": 0,
+            "hi": 0.0017956754611161546
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.21976682169969536,
+            "lo": 0.1426573067108702,
+            "hi": 0.3345247069612529
+          },
+          "cross_over_M": {
+            "estimate": 0.27211156399813125,
+            "lo": 0.22570531495507354,
+            "hi": 0.3274373876127735
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.5081216143021734,
+            "lo": 0.3861933450796858,
+            "hi": 0.5904951029636792
+          },
+          "small_large_over_M": {
+            "estimate": 0.013606068523998607,
+            "lo": 0.00435683272834863,
+            "hi": 0.02317641523191536
+          },
+          "M0_over_M": {
+            "estimate": 0.25150768563019227,
+            "lo": 0.18872762582759622,
+            "hi": 0.320512894935774
+          },
+          "M1_over_M": {
+            "estimate": 0.4484181616185237,
+            "lo": 0.3336093373040612,
+            "hi": 0.5523239306818086
+          },
+          "M2_over_M": {
+            "estimate": 0.300074152751284,
+            "lo": 0.1844961457309442,
+            "hi": 0.43473039957605936
+          },
+          "offset_over_M": {
+            "estimate": 0.4918783856978266,
+            "lo": 0.40950489703632065,
+            "hi": 0.6138066549203142
+          }
+        }
+      },
+      "difference": {
+        "G": {
+          "estimate": 0.44339794905108887,
+          "lo": -0.029987434160398507,
+          "hi": 0.9851446107265333
+        },
+        "R": {
+          "estimate": -0.05308162134397887,
+          "lo": -0.16602191166853628,
+          "hi": 0.06280035823111191
+        },
+        "M": {
+          "estimate": 0.19394903289171683,
+          "lo": -1.6180006778827987,
+          "hi": 1.6790476686523226
+        },
+        "N": {
+          "estimate": 0.19760067580041074,
+          "lo": -1.7385139216233432,
+          "hi": 2.4244321013057695
+        },
+        "Q": {
+          "estimate": -0.0012333809850175509,
+          "lo": -0.0033435622607675478,
+          "hi": 0.00043800424579263947
+        },
+        "A": {
+          "estimate": 0.23576534841799468,
+          "lo": -0.2560028829527319,
+          "hi": 0.7708567818412246
+        },
+        "shrink": {
+          "estimate": -0.15455097928911654,
+          "lo": -0.3530922398470185,
+          "hi": -0.0043911038470439406
+        },
+        "U0": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "U1": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within": {
+          "estimate": 0.05700506519100884,
+          "lo": -0.15692439733403515,
+          "hi": 0.2940730044430983
+        },
+        "cross": {
+          "estimate": -0.06443762599993164,
+          "lo": -0.3508768098400912,
+          "hi": 0.21292234947253413
+        },
+        "unreplaced": {
+          "estimate": 0.2013815937006398,
+          "lo": -1.2807928074028012,
+          "hi": 1.346367434675893
+        },
+        "small_large": {
+          "estimate": -0.009074901700211052,
+          "lo": -0.050653642929166603,
+          "hi": 0.030543523338861858
+        },
+        "A0": {
+          "estimate": -0.07740293887047867,
+          "lo": -0.3399930153237977,
+          "hi": 0.16076803423802588
+        },
+        "A1": {
+          "estimate": 0.22036629751649617,
+          "lo": 0.011336588365649802,
+          "hi": 0.461578639489521
+        },
+        "A2": {
+          "estimate": 0.09280198977197551,
+          "lo": -0.26397525528355453,
+          "hi": 0.4857942902010107
+        },
+        "M0": {
+          "estimate": 0.2032427890452328,
+          "lo": -0.022965704927825015,
+          "hi": 0.528475988990793
+        },
+        "M1": {
+          "estimate": 0.3745464669994586,
+          "lo": -0.25675099599056495,
+          "hi": 1.1176060712348348
+        },
+        "M2": {
+          "estimate": -0.3838402231529746,
+          "lo": -1.8076129920350863,
+          "hi": 0.5671262248049299
+        },
+        "G0": {
+          "estimate": -0.004027648955837293,
+          "lo": -0.17680945955042537,
+          "hi": 0.1447463391524848
+        },
+        "G1": {
+          "estimate": 0.28977366602712573,
+          "lo": 0.09785599687473878,
+          "hi": 0.5020356304374571
+        },
+        "G2": {
+          "estimate": 0.15765193197980099,
+          "lo": -0.2624390226213573,
+          "hi": 0.5950777926489387
+        },
+        "R0": {
+          "estimate": -0.05368017983101758,
+          "lo": -0.16619106760478783,
+          "hi": 0.06220179974407325
+        },
+        "R1": {
+          "estimate": 0.0005985584870387183,
+          "lo": 0,
+          "hi": 0.0017956754611161546
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": 0.006187282779734182,
+          "lo": -0.12916415306538467,
+          "hi": 0.1485490602680493
+        },
+        "cross_over_M": {
+          "estimate": -0.050428141806095506,
+          "lo": -0.24414947512299698,
+          "hi": 0.05217790068919427
+        },
+        "unreplaced_over_M": {
+          "estimate": 0.04424085902636138,
+          "lo": -0.16053281072717718,
+          "hi": 0.2883086778169208
+        },
+        "small_large_over_M": {
+          "estimate": -0.005039564030067709,
+          "lo": -0.0317466630334917,
+          "hi": 0.01160625243122839
+        },
+        "M0_over_M": {
+          "estimate": 0.0664539029277845,
+          "lo": -0.09639069637848913,
+          "hi": 0.18423074689897545
+        },
+        "M1_over_M": {
+          "estimate": 0.12372248582825146,
+          "lo": -0.09385906475969856,
+          "hi": 0.26905100064280824
+        },
+        "M2_over_M": {
+          "estimate": -0.19017638875603599,
+          "lo": -0.4122768552227023,
+          "hi": 0.1420340097741542
+        },
+        "offset_over_M": {
+          "estimate": -0.04424085902636132,
+          "lo": -0.2883086778169208,
+          "hi": 0.16053281072717712
+        }
+      },
+      "diversity": {
+        "cell": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 7,
+          "interaction": {
+            "G": {
+              "estimate": -0.4065026040739722,
+              "lo": -1.566745491582707,
+              "hi": 1.0300224661936912
+            },
+            "R": {
+              "estimate": -0.1125888306004567,
+              "lo": -0.38860667274985444,
+              "hi": 0.07679966772476667
+            },
+            "M": {
+              "estimate": 0.42065091657555037,
+              "lo": -1.8090572928413178,
+              "hi": 2.4275424186317522
+            },
+            "N": {
+              "estimate": -0.9449871478238615,
+              "lo": -3.223463039455606,
+              "hi": 2.0238279415373888
+            },
+            "within": {
+              "estimate": -0.03333844202966882,
+              "lo": -0.34309603751745793,
+              "hi": 0.379531354876559
+            },
+            "cross": {
+              "estimate": 0.03432883830791194,
+              "lo": -0.5582935537350088,
+              "hi": 0.6218488051276181
+            },
+            "unreplaced": {
+              "estimate": 0.4196605202973064,
+              "lo": -1.4782245174226822,
+              "hi": 1.7929356974613595
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": -0.81384216851884,
+              "lo": -1.187039835785568,
+              "hi": -0.3555284345380422
+            },
+            "R": {
+              "estimate": 0.07773608078021514,
+              "lo": -0.15799119255107025,
+              "hi": 0.2611765009571009
+            },
+            "M": {
+              "estimate": 0.09169147061643246,
+              "lo": -1.0972092850896291,
+              "hi": 1.1234347514841798
+            },
+            "N": {
+              "estimate": -0.8285232726987989,
+              "lo": -1.6767122527217748,
+              "hi": 0.22984315970561542
+            },
+            "within": {
+              "estimate": -0.5666058311050092,
+              "lo": -0.7830079628762273,
+              "hi": -0.27243330611477534
+            },
+            "cross": {
+              "estimate": 0.380712116158441,
+              "lo": 0.020838225107002176,
+              "hi": 0.683526657397005
+            },
+            "unreplaced": {
+              "estimate": 0.2775851855629998,
+              "lo": -1.0768705117744242,
+              "hi": 1.2816078785959408
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": 0.36772293249450577,
+              "lo": -0.7594189079743522,
+              "hi": 1.220858894231785
+            },
+            "R": {
+              "estimate": -0.02407096969531251,
+              "lo": -0.16953467406966827,
+              "hi": 0.1680551202848724
+            },
+            "M": {
+              "estimate": -1.4430672263649693,
+              "lo": -5.191075049505148,
+              "hi": 1.2951733884328656
+            },
+            "N": {
+              "estimate": 1.7897822272846617,
+              "lo": -1.968143659510801,
+              "hi": 6.176087060783461
+            },
+            "within": {
+              "estimate": 0.0005907031437217844,
+              "lo": -0.49729934829582584,
+              "hi": 0.4020694599155442
+            },
+            "cross": {
+              "estimate": -0.29043050723196023,
+              "lo": -0.4588023800656302,
+              "hi": -0.01966420013774486
+            },
+            "unreplaced": {
+              "estimate": -1.1532274222767307,
+              "lo": -4.497595547329846,
+              "hi": 1.4789091983299998
+            }
+          }
+        },
+        "block": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 4,
+          "interaction": {
+            "G": {
+              "estimate": -0.406502604073971,
+              "lo": -2.265683765569054,
+              "hi": 1.128725393394928
+            },
+            "R": {
+              "estimate": -0.11258883060045664,
+              "lo": -0.2685320325721922,
+              "hi": -0.02801816555246238
+            },
+            "M": {
+              "estimate": 0.42065091657554854,
+              "lo": -1.4284631716487624,
+              "hi": 1.7702407835163012
+            },
+            "N": {
+              "estimate": -0.9449871478238601,
+              "lo": -2.524445156414214,
+              "hi": 1.309770464978783
+            },
+            "within": {
+              "estimate": -0.03333844202966888,
+              "lo": -0.24639615412069024,
+              "hi": 0.367718126152805
+            },
+            "cross": {
+              "estimate": 0.034328838307912016,
+              "lo": -0.5338812827719375,
+              "hi": 0.5566782342168902
+            },
+            "unreplaced": {
+              "estimate": 0.41966052029730755,
+              "lo": -0.9775355179302003,
+              "hi": 1.4724099096075056
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": -0.8138421685188395,
+              "lo": -1.321897359281954,
+              "hi": -0.29797684995694396
+            },
+            "R": {
+              "estimate": 0.0777360807802152,
+              "lo": 0.018661093476690815,
+              "hi": 0.12625811707134543
+            },
+            "M": {
+              "estimate": 0.09169147061643163,
+              "lo": -1.125211683550106,
+              "hi": 1.2123036508578422
+            },
+            "N": {
+              "estimate": -0.8285232726987982,
+              "lo": -1.5972571070497226,
+              "hi": 0.14530405708870964
+            },
+            "within": {
+              "estimate": -0.566605831105009,
+              "lo": -0.8599415192087243,
+              "hi": -0.37396341425357943
+            },
+            "cross": {
+              "estimate": 0.3807121161584408,
+              "lo": 0.0532305582260057,
+              "hi": 0.6636743693993581
+            },
+            "unreplaced": {
+              "estimate": 0.2775851855630004,
+              "lo": -1.028543365447726,
+              "hi": 1.4250660978599856
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": 0.3677229324945034,
+              "lo": -0.4416262517332959,
+              "hi": 1.2296464141411563
+            },
+            "R": {
+              "estimate": -0.024070969695312448,
+              "lo": -0.14168407474443495,
+              "hi": 0.2186430380461686
+            },
+            "M": {
+              "estimate": -1.4430672263649693,
+              "lo": -6.822968112962245,
+              "hi": 1.1673686320376504
+            },
+            "N": {
+              "estimate": 1.7897822272846609,
+              "lo": -1.4447328175867817,
+              "hi": 8.148039003943701
+            },
+            "within": {
+              "estimate": 0.0005907031437214687,
+              "lo": -0.6545625879505254,
+              "hi": 0.3228378106313746
+            },
+            "cross": {
+              "estimate": -0.2904305072319598,
+              "lo": -0.4593231801447847,
+              "hi": -0.08876562293191327
+            },
+            "unreplaced": {
+              "estimate": -1.1532274222767316,
+              "lo": -5.833264603414025,
+              "hi": 1.0741506953767406
+            }
+          }
+        }
+      }
+    },
+    "southern_uplands": {
+      "cells": 8,
+      "plots": 1773,
+      "group_n": {
+        "0": 1087,
+        "1": 686
+      },
+      "status": "descriptive_low_support",
+      "groups": {
+        "0": {
+          "G": {
+            "estimate": 4.130547500139835,
+            "lo": 3.767978918315651,
+            "hi": 4.584195302553304
+          },
+          "R": {
+            "estimate": 0.7514836012353541,
+            "lo": 0.5362651423440404,
+            "hi": 1.0132522069380263
+          },
+          "M": {
+            "estimate": 1.647106364521233,
+            "lo": 1.3230555676109559,
+            "hi": 1.9912783580329774
+          },
+          "N": {
+            "estimate": 3.232733959362525,
+            "lo": 2.5179817507093487,
+            "hi": 4.100813462237147
+          },
+          "Q": {
+            "estimate": 0.002190777491430726,
+            "lo": 0.0008974747173138755,
+            "hi": 0.0037844322032231682
+          },
+          "A": {
+            "estimate": 5.1501469727040785,
+            "lo": 4.700670251312535,
+            "hi": 5.726906166320747
+          },
+          "shrink": {
+            "estimate": 0.26811587132888937,
+            "lo": 0.1917885879194313,
+            "hi": 0.3461561428189011
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.5012724956704546,
+            "lo": 0.40820344118360363,
+            "hi": 0.6087993613839233
+          },
+          "cross": {
+            "estimate": 0.5488693379482177,
+            "lo": 0.39550249738881116,
+            "hi": 0.689872057669706
+          },
+          "unreplaced": {
+            "estimate": 0.5969645309025606,
+            "lo": 0.34109240481887876,
+            "hi": 0.9136510377750435
+          },
+          "small_large": {
+            "estimate": 0.01944137022847359,
+            "lo": 0.009264562690685837,
+            "hi": 0.030711923221797718
+          },
+          "A0": {
+            "estimate": 2.2300100528150226,
+            "lo": 1.6753191550045692,
+            "hi": 2.889840215636493
+          },
+          "A1": {
+            "estimate": 2.3789159029775395,
+            "lo": 2.240794027575263,
+            "hi": 2.511175178302227
+          },
+          "A2": {
+            "estimate": 0.5412210169115166,
+            "lo": 0.3509803300409841,
+            "hi": 0.7502307313162573
+          },
+          "M0": {
+            "estimate": 0.49407896582156596,
+            "lo": 0.41991756218362136,
+            "hi": 0.5818846613008458
+          },
+          "M1": {
+            "estimate": 0.6940956038677489,
+            "lo": 0.5634659770765681,
+            "hi": 0.8304607801423523
+          },
+          "M2": {
+            "estimate": 0.458931794831918,
+            "lo": 0.19435899451074903,
+            "hi": 0.8140180252702611
+          },
+          "G0": {
+            "estimate": 1.4428646800624951,
+            "lo": 1.1030468176476098,
+            "hi": 1.875163234307545
+          },
+          "G1": {
+            "estimate": 2.224923543153235,
+            "lo": 2.0887831340028398,
+            "hi": 2.3491932638049513
+          },
+          "G2": {
+            "estimate": 0.462759276924105,
+            "lo": 0.2670830783181177,
+            "hi": 0.6759961033880485
+          },
+          "R0": {
+            "estimate": 0.7368171758927408,
+            "lo": 0.5258628879875601,
+            "hi": 0.9931008814391328
+          },
+          "R1": {
+            "estimate": 0.014666425342613358,
+            "lo": 0.004426066219409623,
+            "hi": 0.026134785566866815
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.3043352308435529,
+            "lo": 0.23082134487108338,
+            "hi": 0.40485009578596487
+          },
+          "cross_over_M": {
+            "estimate": 0.33323247955984825,
+            "lo": 0.2468867060929253,
+            "hi": 0.42736888439033593
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.36243228959659884,
+            "lo": 0.25272688804222976,
+            "hi": 0.46158522952811376
+          },
+          "small_large_over_M": {
+            "estimate": 0.011803348373390959,
+            "lo": 0.00549952816235659,
+            "hi": 0.018598378309387015
+          },
+          "M0_over_M": {
+            "estimate": 0.2999678566388035,
+            "lo": 0.23606654433225396,
+            "hi": 0.3833403867274052
+          },
+          "M1_over_M": {
+            "estimate": 0.42140302461250145,
+            "lo": 0.32548448419225456,
+            "hi": 0.511891071668512
+          },
+          "M2_over_M": {
+            "estimate": 0.27862911874869506,
+            "lo": 0.14364147615163864,
+            "hi": 0.4176971697587853
+          },
+          "offset_over_M": {
+            "estimate": 0.6375677104034012,
+            "lo": 0.5384147704718862,
+            "hi": 0.7472731119577702
+          }
+        },
+        "1": {
+          "G": {
+            "estimate": 3.8837717649310495,
+            "lo": 3.430534597199582,
+            "hi": 4.361043399873345
+          },
+          "R": {
+            "estimate": 0.7844852342214796,
+            "lo": 0.555966586360102,
+            "hi": 1.0531811176406853
+          },
+          "M": {
+            "estimate": 1.6152337197335525,
+            "lo": 1.1860435392113486,
+            "hi": 2.1193569931356033
+          },
+          "N": {
+            "estimate": 3.051175001330316,
+            "lo": 2.184878610397273,
+            "hi": 3.9030297730548704
+          },
+          "Q": {
+            "estimate": 0.0018482780886607602,
+            "lo": 0.0002702970925398061,
+            "hi": 0.0041550419570015205
+          },
+          "A": {
+            "estimate": 4.893714726105086,
+            "lo": 4.421365840241957,
+            "hi": 5.409728699426182
+          },
+          "shrink": {
+            "estimate": 0.22545772695255722,
+            "lo": 0.15117301598397864,
+            "hi": 0.2999392090985737
+          },
+          "U0": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "U1": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within": {
+            "estimate": 0.4635752118389803,
+            "lo": 0.38615732712730755,
+            "hi": 0.5549874191296761
+          },
+          "cross": {
+            "estimate": 0.49819119323722316,
+            "lo": 0.32113249008757655,
+            "hi": 0.6723243999563273
+          },
+          "unreplaced": {
+            "estimate": 0.6534673146573488,
+            "lo": 0.3004657549326432,
+            "hi": 1.1907431340908265
+          },
+          "small_large": {
+            "estimate": 0.041769583279675435,
+            "lo": 0.021768698549611987,
+            "hi": 0.061161321973377265
+          },
+          "A0": {
+            "estimate": 2.2110479631056714,
+            "lo": 1.700916987026645,
+            "hi": 2.787332975078412
+          },
+          "A1": {
+            "estimate": 2.1975898163779504,
+            "lo": 1.9957692059625631,
+            "hi": 2.38686590603808
+          },
+          "A2": {
+            "estimate": 0.4850769466214649,
+            "lo": 0.2976650022526492,
+            "hi": 0.6773858727412179
+          },
+          "M0": {
+            "estimate": 0.42054165173901786,
+            "lo": 0.33609827330226016,
+            "hi": 0.5215235551744368
+          },
+          "M1": {
+            "estimate": 0.7737998936250071,
+            "lo": 0.5169061824114608,
+            "hi": 1.0784407025990692
+          },
+          "M2": {
+            "estimate": 0.42089217436952736,
+            "lo": 0.24316512037061486,
+            "hi": 0.5852391642707417
+          },
+          "G0": {
+            "estimate": 1.3893115603362078,
+            "lo": 1.0841683431393425,
+            "hi": 1.7283340289698097
+          },
+          "G1": {
+            "estimate": 2.046126045074226,
+            "lo": 1.8063657568007647,
+            "hi": 2.268698048408412
+          },
+          "G2": {
+            "estimate": 0.4483341595206158,
+            "lo": 0.27324256844315115,
+            "hi": 0.6323188149453339
+          },
+          "R0": {
+            "estimate": 0.769315785659473,
+            "lo": 0.5442845012756435,
+            "hi": 1.0366956884869085
+          },
+          "R1": {
+            "estimate": 0.015169448562006659,
+            "lo": 0.006329234167734201,
+            "hi": 0.024688711968334318
+          },
+          "R2": {
+            "estimate": 0,
+            "lo": 0,
+            "hi": 0
+          },
+          "within_over_M": {
+            "estimate": 0.2870019404470155,
+            "lo": 0.21006653617426477,
+            "hi": 0.4138788884319002
+          },
+          "cross_over_M": {
+            "estimate": 0.3084328832111085,
+            "lo": 0.18712042044555657,
+            "hi": 0.4251605645571332
+          },
+          "unreplaced_over_M": {
+            "estimate": 0.4045651763418759,
+            "lo": 0.23999584848409644,
+            "hi": 0.5763604227200075
+          },
+          "small_large_over_M": {
+            "estimate": 0.02585977668084202,
+            "lo": 0.01482037869703575,
+            "hi": 0.038230894534073835
+          },
+          "M0_over_M": {
+            "estimate": 0.26035962882720776,
+            "lo": 0.22746646783460225,
+            "hi": 0.3075766127206399
+          },
+          "M1_over_M": {
+            "estimate": 0.4790637318744513,
+            "lo": 0.38557993813713176,
+            "hi": 0.564260299654036
+          },
+          "M2_over_M": {
+            "estimate": 0.2605766392983409,
+            "lo": 0.18348960450244994,
+            "hi": 0.3386134553180698
+          },
+          "offset_over_M": {
+            "estimate": 0.595434823658124,
+            "lo": 0.4236395772799924,
+            "hi": 0.7600041515159033
+          }
+        }
+      },
+      "difference": {
+        "G": {
+          "estimate": -0.24677573520878582,
+          "lo": -0.6770269469958823,
+          "hi": 0.22944952159327217
+        },
+        "R": {
+          "estimate": 0.03300163298612557,
+          "lo": -0.061093050980706075,
+          "hi": 0.13971000223775365
+        },
+        "M": {
+          "estimate": -0.03187264478768048,
+          "lo": -0.34433880275584444,
+          "hi": 0.32179192821997893
+        },
+        "N": {
+          "estimate": -0.181558958032209,
+          "lo": -0.821540458789884,
+          "hi": 0.38634190734064416
+        },
+        "Q": {
+          "estimate": -0.00034249940276996583,
+          "lo": -0.0019944995929889555,
+          "hi": 0.0013821415890248301
+        },
+        "A": {
+          "estimate": -0.2564322465989921,
+          "lo": -0.5706017762092248,
+          "hi": 0.1224885312040923
+        },
+        "shrink": {
+          "estimate": -0.04265814437633214,
+          "lo": -0.1318628335809518,
+          "hi": 0.04335751848923323
+        },
+        "U0": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "U1": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within": {
+          "estimate": -0.037697283831474304,
+          "lo": -0.15457981620643116,
+          "hi": 0.08175547140914204
+        },
+        "cross": {
+          "estimate": -0.05067814471099452,
+          "lo": -0.14132251530592735,
+          "hi": 0.0698284241379203
+        },
+        "unreplaced": {
+          "estimate": 0.05650278375478812,
+          "lo": -0.32075744451519206,
+          "hi": 0.5068495099199893
+        },
+        "small_large": {
+          "estimate": 0.022328213051201844,
+          "lo": 0.0009635292523892011,
+          "hi": 0.0426645221312753
+        },
+        "A0": {
+          "estimate": -0.018962089709351204,
+          "lo": -0.20751804772479931,
+          "hi": 0.15492417710243492
+        },
+        "A1": {
+          "estimate": -0.18132608659958915,
+          "lo": -0.40127309469330297,
+          "hi": 0.04331268833168629
+        },
+        "A2": {
+          "estimate": -0.056144070290051695,
+          "lo": -0.1634849416887954,
+          "hi": 0.06364125867284916
+        },
+        "M0": {
+          "estimate": -0.0735373140825481,
+          "lo": -0.1838119355591384,
+          "hi": -0.00701851293329422
+        },
+        "M1": {
+          "estimate": 0.07970428975725818,
+          "lo": -0.17614132362532708,
+          "hi": 0.3682269069997957
+        },
+        "M2": {
+          "estimate": -0.03803962046239062,
+          "lo": -0.4397726243169324,
+          "hi": 0.24728585349711552
+        },
+        "G0": {
+          "estimate": -0.05355311972628729,
+          "lo": -0.27258708362598993,
+          "hi": 0.15639986409732307
+        },
+        "G1": {
+          "estimate": -0.17879749807900902,
+          "lo": -0.40438738707489574,
+          "hi": 0.06432538866150768
+        },
+        "G2": {
+          "estimate": -0.01442511740348923,
+          "lo": -0.13064325785690065,
+          "hi": 0.11769037171959597
+        },
+        "R0": {
+          "estimate": 0.032498609766732245,
+          "lo": -0.0612542548740975,
+          "hi": 0.13912383039270296
+        },
+        "R1": {
+          "estimate": 0.0005030232193933004,
+          "lo": -0.004163469035258009,
+          "hi": 0.005764986743164769
+        },
+        "R2": {
+          "estimate": 0,
+          "lo": 0,
+          "hi": 0
+        },
+        "within_over_M": {
+          "estimate": -0.017333290396537415,
+          "lo": -0.10594238363044765,
+          "hi": 0.06962512263504639
+        },
+        "cross_over_M": {
+          "estimate": -0.02479959634873974,
+          "lo": -0.09948336839607258,
+          "hi": 0.08223850297045941
+        },
+        "unreplaced_over_M": {
+          "estimate": 0.04213288674527704,
+          "lo": -0.14590476481806833,
+          "hi": 0.2016731218009457
+        },
+        "small_large_over_M": {
+          "estimate": 0.01405642830745106,
+          "lo": 0.0018091441745926246,
+          "hi": 0.026638163717078327
+        },
+        "M0_over_M": {
+          "estimate": -0.03960822781159573,
+          "lo": -0.10078951602626252,
+          "hi": 0.012663305753796967
+        },
+        "M1_over_M": {
+          "estimate": 0.05766070726194983,
+          "lo": -0.1026497371985486,
+          "hi": 0.2284701340652482
+        },
+        "M2_over_M": {
+          "estimate": -0.018052479450354153,
+          "lo": -0.206766579426067,
+          "hi": 0.1437238182434721
+        },
+        "offset_over_M": {
+          "estimate": -0.042132886745277265,
+          "lo": -0.20167312180094582,
+          "hi": 0.14590476481806827
+        }
+      },
+      "diversity": {
+        "cell": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 8,
+          "interaction": {
+            "G": {
+              "estimate": -0.45037035215924726,
+              "lo": -0.9350770592049721,
+              "hi": 0.1701818933072649
+            },
+            "R": {
+              "estimate": -0.023529412830176046,
+              "lo": -0.44931820851525134,
+              "hi": 0.4082779284051594
+            },
+            "M": {
+              "estimate": -0.03756205777405168,
+              "lo": -0.6446654284819849,
+              "hi": 0.8707605984778443
+            },
+            "N": {
+              "estimate": -0.43417992453148574,
+              "lo": -1.855529007146898,
+              "hi": 0.7784676479191331
+            },
+            "within": {
+              "estimate": -0.0535455407742711,
+              "lo": -0.22968300181479506,
+              "hi": 0.12649474166366842
+            },
+            "cross": {
+              "estimate": -0.10412524721097788,
+              "lo": -0.2926505695082647,
+              "hi": 0.05844396576235779
+            },
+            "unreplaced": {
+              "estimate": 0.12010873021119814,
+              "lo": -0.23740411837667286,
+              "hi": 0.8167570143853645
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": -1.257313964442898,
+              "lo": -1.6580509730523625,
+              "hi": -0.7336677057900725
+            },
+            "R": {
+              "estimate": -0.09811926875277668,
+              "lo": -0.4038408108284262,
+              "hi": 0.2879594549308231
+            },
+            "M": {
+              "estimate": -0.17132167694078337,
+              "lo": -0.4063069104621709,
+              "hi": 0.05755000965338135
+            },
+            "N": {
+              "estimate": -1.1821699850169944,
+              "lo": -1.7692939728740809,
+              "hi": -0.5444501036527409
+            },
+            "within": {
+              "estimate": -0.28547200825219765,
+              "lo": -0.46007923084408886,
+              "hi": -0.13605246459991388
+            },
+            "cross": {
+              "estimate": 0.2702093859195906,
+              "lo": 0.1966705735829665,
+              "hi": 0.3322229464680717
+            },
+            "unreplaced": {
+              "estimate": -0.1560590546081759,
+              "lo": -0.34512116603483883,
+              "hi": 0.0718032642237905
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": 0.35879229201828067,
+              "lo": -0.5135490277256198,
+              "hi": 1.0111257191090435
+            },
+            "R": {
+              "estimate": 0.031110488037806985,
+              "lo": -0.2734347542966931,
+              "hi": 0.36382285430082145
+            },
+            "M": {
+              "estimate": -0.05826121674141785,
+              "lo": -0.739461641038389,
+              "hi": 0.4769661647556578
+            },
+            "N": {
+              "estimate": 0.44756130693477275,
+              "lo": -0.16545344085547772,
+              "hi": 1.0232048288359963
+            },
+            "within": {
+              "estimate": 0.013588265675162078,
+              "lo": -0.16184264233444395,
+              "hi": 0.20787858346894864
+            },
+            "cross": {
+              "estimate": 0.022067964302408098,
+              "lo": -0.14144262139319827,
+              "hi": 0.10763724431415672
+            },
+            "unreplaced": {
+              "estimate": -0.0939174467189887,
+              "lo": -0.6525469891798562,
+              "hi": 0.36308157467200863
+            }
+          }
+        },
+        "block": {
+          "rank": 9,
+          "parameters": 9,
+          "clusters": 4,
+          "interaction": {
+            "G": {
+              "estimate": -0.45037035215925025,
+              "lo": -0.7968474175676672,
+              "hi": -0.12775022125035235
+            },
+            "R": {
+              "estimate": -0.023529412830176163,
+              "lo": -0.3144998901865983,
+              "hi": 0.4990739245676884
+            },
+            "M": {
+              "estimate": -0.03756205777405148,
+              "lo": -0.8139133844479469,
+              "hi": 0.4280735038482774
+            },
+            "N": {
+              "estimate": -0.43417992453148985,
+              "lo": -0.9221930313250699,
+              "hi": 0.6867705343223186
+            },
+            "within": {
+              "estimate": -0.05354554077427121,
+              "lo": -0.2885994792535176,
+              "hi": 0.10221779927832961
+            },
+            "cross": {
+              "estimate": -0.10412524721097839,
+              "lo": -0.35204053969395815,
+              "hi": -0.011812561584488014
+            },
+            "unreplaced": {
+              "estimate": 0.12010873021119856,
+              "lo": -0.08625884836093704,
+              "hi": 0.46833731080349905
+            }
+          },
+          "diversity_dry": {
+            "G": {
+              "estimate": -1.2573139644428988,
+              "lo": -1.6371830632185422,
+              "hi": -0.7425534240466899
+            },
+            "R": {
+              "estimate": -0.09811926875277693,
+              "lo": -0.39251101115332265,
+              "hi": 0.3652002834318427
+            },
+            "M": {
+              "estimate": -0.1713216769407839,
+              "lo": -0.3177346725605654,
+              "hi": -0.0007558794176970307
+            },
+            "N": {
+              "estimate": -1.1821699850169953,
+              "lo": -1.495859587555829,
+              "hi": -0.7103927751994416
+            },
+            "within": {
+              "estimate": -0.28547200825219765,
+              "lo": -0.5029891918547075,
+              "hi": -0.12991490127539645
+            },
+            "cross": {
+              "estimate": 0.2702093859195903,
+              "lo": 0.1998952993952381,
+              "hi": 0.30875805072270696
+            },
+            "unreplaced": {
+              "estimate": -0.1560590546081761,
+              "lo": -0.2331496399848373,
+              "hi": 0.0021820455743739794
+            }
+          },
+          "dry_at_div2": {
+            "G": {
+              "estimate": 0.3587922920182826,
+              "lo": -0.591965537704369,
+              "hi": 1.1610514387131587
+            },
+            "R": {
+              "estimate": 0.03111048803780715,
+              "lo": -0.2935130135133551,
+              "hi": 0.26002542929771955
+            },
+            "M": {
+              "estimate": -0.05826121674141865,
+              "lo": -0.5547831663311871,
+              "hi": 0.08762340648951435
+            },
+            "N": {
+              "estimate": 0.44756130693477586,
+              "lo": -0.5528005974260192,
+              "hi": 1.0522758253054565
+            },
+            "within": {
+              "estimate": 0.013588265675162014,
+              "lo": -0.23570117074520577,
+              "hi": 0.11379825990961999
+            },
+            "cross": {
+              "estimate": 0.022067964302408382,
+              "lo": -0.10393192788177594,
+              "hi": 0.10796252544212313
+            },
+            "unreplaced": {
+              "estimate": -0.09391744671898987,
+              "lo": -0.5734162569416847,
+              "hi": 0.09376479927241467
+            }
+          }
+        }
+      }
+    }
+  },
+  "protocol_sha": "8657889fad0dc97fd609d9eaba7c76a71031cbb2",
+  "climate_repair_sha": "ed25f8701262699cad8ea630533d3da33c0769d2",
+  "execution_sha": "9792f3091a3458fffa3f456a9c99145907a5a704",
+  "run_id": 47741689118,
+  "job_id": 146374090140,
+  "artifact_id": 16025744685
+}

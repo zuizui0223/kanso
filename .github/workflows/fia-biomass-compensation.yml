@@ -1,0 +1,31 @@
+name: FIA drought biomass compensation
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - scripts/analyze_fia_biomass_compensation.py
+      - .github/workflows/fia-biomass-compensation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests xarray netCDF4 cftime pyreadr rdata
+      - run: python scripts/analyze_fia_biomass_compensation.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fia-biomass-compensation
+          path: build/fia_compensation/result.json
+          if-no-files-found: warn
+          retention-days: 30

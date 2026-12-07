@@ -1,0 +1,65 @@
+name: FIA individual size and species biomass compensation
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - scripts/analyze_fia_size_species.py
+      - scripts/summarize_fia_size_species.py
+      - .github/workflows/fia-size-species.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regional:
+    strategy:
+      fail-fast: false
+      matrix:
+        region: [northeast, appalachia, great_lakes, central_hardwoods, southern_uplands]
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests xarray netCDF4 cftime
+      - run: python scripts/analyze_fia_size_species.py --region ${{ matrix.region }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: size-species-${{ matrix.region }}
+          path: |
+            build/size_species/
+            build/raw/*_source.json
+            build/raw/*_audit.json
+          if-no-files-found: warn
+          retention-days: 30
+  summarize:
+    needs: regional
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: size-species-*
+          path: build/merged
+      - run: python -m pip install numpy pandas
+      - run: python scripts/summarize_fia_size_species.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: size-species-summary
+          path: build/size_species_summary/
+          if-no-files-found: warn
+          retention-days: 30

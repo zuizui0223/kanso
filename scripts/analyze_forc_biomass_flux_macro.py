@@ -105,7 +105,7 @@ try:
             a=data[ix];valid=np.isfinite(a).all(0)&(a>=0).all(0);annual.append(np.where(valid,a.sum(0),np.nan))
         else:annual.append(np.full(data.shape[1:],np.nan))
     vals=np.stack(annual)
-    la=z.lat.to_numpy(float);lo=z.lon.to_numpy(float)
+    la=z.lat.to_numpy().astype(float);lo=z.lon.to_numpy().astype(float)
     assert np.isfinite(la).all() and np.isfinite(lo).all()
     climat=vals[:61];n=np.isfinite(climat).sum(0)
     with np.errstate(all="ignore"):threshold=np.nanquantile(climat,.1,axis=0)

@@ -16,7 +16,7 @@ raw=pd.read_csv(O/"ForC_measurements.csv",low_memory=False,encoding="utf-8-sig",
 d=pd.read_csv(O/"ForC_simplified.csv",low_memory=False,encoding="utf-8-sig",na_values=["NAC","NRA","NI"])
 assert raw["measurement.ID"].is_unique
 assert set(d["measurement.ID"]).issubset(set(raw["measurement.ID"]))
-meta=["measurement.ID","variable.name","date.loc","start.date.loc","end.date.loc","flag.suspicious","method.ID","allometry_1","allometry_2","area.sampled"]
+meta=["measurement.ID","variable.name","date.loc","start.date.loc","end.date.loc","flag.suspicious","method.ID","allometry_1","allometry_2","area.sampled","conflicts"]
 m=raw[meta].rename(columns={"variable.name":"original_variable"})
 d=d.merge(m,on="measurement.ID",validate="many_to_one")
 assert d["flag.suspicious"].eq(0).all()
@@ -35,7 +35,14 @@ diff=abs(expected-d["mean"].to_numpy())
 audit=pd.DataFrame({"var":d["var"],"error":diff,"measurement_ID":d["measurement.ID"]})
 counts=audit.groupby("var").error.agg(["size","max",lambda a:int((a>1e-5).sum())]).reset_index()
 print("FORC_CONVERSION_AUDIT",json.dumps({"max":float(err),"target":counts[counts["var"].isin(["biomass_ag","GPP","ANPP_woody_stem"])].to_dict("records"),"mismatch_variables":counts[counts["max"]>1e-5].to_dict("records")},default=str),flush=True)
-assert audit.loc[audit["var"].isin(["biomass_ag","GPP","ANPP_woody_stem"]),"error"].max()<1e-5,(err,"target conversion mismatch")
+aggregate=d.conflicts.fillna("").astype(str).str.contains("R",regex=False)
+target=d["var"].isin(["biomass_ag","GPP","ANPP_woody_stem"])
+target_n={v:int((aggregate&d["var"].eq(v)).sum()) for v in ["biomass_ag","GPP","ANPP_woody_stem"]}
+remain=float(audit.loc[target&~aggregate,"error"].max())
+print("FORC_REPLICATE_AUDIT",json.dumps({"replicate_rows_removed":int(aggregate.sum()),"target_removed":target_n,"remaining_target_max_error":remain}),flush=True)
+assert remain<1e-5,(remain,"non-replicate target conversion mismatch")
+replicate_n=int(aggregate.sum())
+d=d[~aggregate].copy()
 PFT={"2TEB","2TDB","2TEN","2TDN","2TD","2TE","2TN","2TB","2TM","2TREE"}
 q=d[d.life.eq("woody")&d.pft.isin(PFT)&d.site.notna()&d["plot"].notna()&d.citation.notna()&d.geo.notna()&d.continent.notna()&np.isfinite(d.lat)&np.isfinite(d.lon)&d.lat.between(-90,90)&d.lon.between(-180,180)&np.isfinite(d["mean"])&d["mean"].ge(0)&d.managed.eq(0)&d.disturbed.eq(0)].copy()
 q["block"]=(np.floor((q.lat+90)/5).astype(int)).astype(str)+"|"+(np.floor((q.lon+180)/5).astype(int)).astype(str)
@@ -167,7 +174,7 @@ def biomass(q,strict=False):
             with np.errstate(divide="ignore",invalid="ignore"):df=(W[:,g]@Y[g])/(W[:,g].sum(1))-(W[:,l]@Y[l])/(W[:,l].sum(1))
             result["increasing_minus_decreasing"]=iv(df[0],df[1:])
     return result,x,p
-result={"schema":"kanso.forc_biomass_flux_macro.v1","source_head":HEAD,"source_receipts":receipts,"source_rows":{"full":len(raw),"simplified_before_duplicate_exclusion":len(d)+dup_n,"duplicate_simplified_rows":dup_n,"conversion_max_abs_error":float(err),"wood_unmanaged_undisturbed":len(q)},"climate":climate_status,"panels":{}}
+result={"schema":"kanso.forc_biomass_flux_macro.v1","source_head":HEAD,"source_receipts":receipts,"source_rows":{"full":len(raw),"simplified_before_duplicate_exclusion":len(d)+dup_n+replicate_n,"duplicate_simplified_rows":dup_n,"replicate_aggregates_removed":replicate_n,"target_replicate_rows_removed":target_n,"conversion_max_abs_error_before_replicate_exclusion":float(err),"remaining_target_conversion_max_error":remain,"wood_unmanaged_undisturbed":len(q)},"climate":climate_status,"panels":{}}
 for name,t in [("primary",q[q["history.no.info"].eq(0)]),("unknown_history_included",q)]:
     a,x=flux(t);b,y,p=biomass(t);c,yy,pp=biomass(t,True)
     x.to_csv(O/(name+"_matched_flux.csv"),index=False);y.to_csv(O/(name+"_stock_intervals.csv"),index=False);p.to_csv(O/(name+"_adjacent_intervals.csv"),index=False)

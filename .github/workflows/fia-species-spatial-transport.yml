@@ -1,0 +1,38 @@
+name: FIA species response spatial transport from verified cohort artifacts
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - .github/workflows/fia-species-spatial-transport.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spatial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: species-transport-*
+          run-id: 47756693737
+          github-token: ${{ github.token }}
+          path: build/merged
+      - run: rm -rf build/merged/species-transport-summary
+      - run: python -m pip install numpy pandas scipy scikit-learn
+      - run: python scripts/summarize_fia_species_spatial_transport.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: species-spatial-transport-summary
+          path: build/spatial_transport_summary/
+          if-no-files-found: warn
+          retention-days: 30

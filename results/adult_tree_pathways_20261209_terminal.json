@@ -1,0 +1,903 @@
+{
+  "schema": "kanso.adult_tree_pathways.v1",
+  "status": "completed_exploratory",
+  "new_confirmatory_endpoints": 0,
+  "state_audits": [
+    {
+      "state": "MO",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_PLOT.zip",
+          "bytes": 1508095,
+          "sha256": "e87be536ef8198698bce1b7ec3cc4ab3fea3c710dad86697dbc27528048a2a93"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_COND.zip",
+          "bytes": 2467469,
+          "sha256": "3b30eebf7cf40a3f85bc08c53344c37ea92dd88d1e193312496f3b142c093719"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_SUBPLOT.zip",
+          "bytes": 1643284,
+          "sha256": "0268bee42c92400b6ef77a4a8a570523dbe1c4ae8b2320dba2bbf8478b059057"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_TREE.zip",
+          "bytes": 74450401,
+          "sha256": "bb02043272dad34c1a38a2803a741449878c23f35f0c74049571557e7a86f1c0"
+        }
+      },
+      "prior_pairs_in_state": 3037,
+      "complete_design_pairs": 871,
+      "exact_current_triplets": 871,
+      "tree_rows": 88918,
+      "complete_pairs": 355,
+      "unique_intervals": 1742,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 614,
+        "unverified_new_adult": 26,
+        "unverified_adult_promotion": 17,
+        "empty_adult_stock": 4
+      },
+      "identity_max_error": 3.108624468950438e-14
+    },
+    {
+      "state": "WI",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_PLOT.zip",
+          "bytes": 2263035,
+          "sha256": "2ae866909bf093225dd0715f335da99ce1825ecca1b4053c2ee1ac6e9333d5e5"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_COND.zip",
+          "bytes": 4990788,
+          "sha256": "ad599d00cabab33b22d27ca11111f5a1226e1ec2cbfa7755985ff95745a56a57"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_SUBPLOT.zip",
+          "bytes": 2358518,
+          "sha256": "befbcf002b50d45bee49635e6ec86be864c7631e11f3b21ebc7d0fb4c7dc122f"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_TREE.zip",
+          "bytes": 159612885,
+          "sha256": "b124c9aa724d361500b43d1ce128e4b0ef3b9c591a42b3282406267de7cad937"
+        }
+      },
+      "prior_pairs_in_state": 4189,
+      "complete_design_pairs": 1038,
+      "exact_current_triplets": 1038,
+      "tree_rows": 127519,
+      "complete_pairs": 686,
+      "unique_intervals": 2076,
+      "failed_interval_occurrences": {
+        "empty_adult_stock": 67,
+        "baseline_link_identity": 284,
+        "unverified_new_adult": 56,
+        "unverified_adult_promotion": 19
+      },
+      "identity_max_error": 4.973799150320701e-14
+    },
+    {
+      "state": "AL",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_PLOT.zip",
+          "bytes": 1317719,
+          "sha256": "1a76387f1f00f52c033dbf02837ebab9519dfbbfc0a82c66eb08a248eff8adcf"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_COND.zip",
+          "bytes": 3129853,
+          "sha256": "a7e2199eae8ec5d2afda8f850ad14c540c7f9e37f4164ee700f418b4690d0fb1"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_SUBPLOT.zip",
+          "bytes": 1834208,
+          "sha256": "219697ef283083da11509b7e41f891d76316c7fb4f80a4cfe8e1efc16c304cad"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_TREE.zip",
+          "bytes": 111201451,
+          "sha256": "0e5d36b5048c2562076920787986bd3eed428c021accd9951f6bb02b52a88b6d"
+        }
+      },
+      "prior_pairs_in_state": 1469,
+      "complete_design_pairs": 1036,
+      "exact_current_triplets": 1036,
+      "tree_rows": 99915,
+      "complete_pairs": 405,
+      "unique_intervals": 1763,
+      "failed_interval_occurrences": {
+        "invalid_adult_biomass_or_design": 236,
+        "baseline_link_identity": 470,
+        "unverified_new_adult": 59,
+        "empty_adult_stock": 11,
+        "unverified_adult_promotion": 23,
+        "adult_exit_or_unknown": 2
+      },
+      "identity_max_error": 4.263256414560601e-14
+    },
+    {
+      "state": "MI",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_PLOT.zip",
+          "bytes": 2116536,
+          "sha256": "978fced4cbea1c00d4c0d0d00c340c5abf3ce6f26ad87b4275541b3b1c5574db"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_COND.zip",
+          "bytes": 4648827,
+          "sha256": "223469b94f95dca760f6db4d3a4bc0227e0922528682872816185e14af1f4bbe"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_SUBPLOT.zip",
+          "bytes": 1994124,
+          "sha256": "3e6f9f0e0bf354b4f359c80d64b2ed250f47a469e494c1c60a7ba3a7fd5ddf38"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+          "bytes": 198564388,
+          "sha256": "04aaa73346fcee46a7ca5d22c5f8e53e0bb749173abf0e1573c11e3a4ba23ee7"
+        }
+      },
+      "prior_pairs_in_state": 2984,
+      "complete_design_pairs": 805,
+      "exact_current_triplets": 805,
+      "tree_rows": 112647,
+      "complete_pairs": 502,
+      "unique_intervals": 1610,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 235,
+        "unverified_adult_promotion": 15,
+        "unverified_new_adult": 76,
+        "empty_adult_stock": 27,
+        "adult_exit_or_unknown": 1
+      },
+      "identity_max_error": 5.3290705182007514e-14
+    },
+    {
+      "state": "OH",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_PLOT.zip",
+          "bytes": 642528,
+          "sha256": "a784825f27c2cbb6e22bedef340814e531dd40c7b84f61620942820affe6cab4"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_COND.zip",
+          "bytes": 1067322,
+          "sha256": "2048e6d80a5abadafcb8ea92d6ec1941947421801c0f039249cf037bc29b3ec7"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_SUBPLOT.zip",
+          "bytes": 732490,
+          "sha256": "71dfc42bc09a9ee8d061af8238f17851beedc9f51371c21e8d8c0fe71bfb2ee2"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_TREE.zip",
+          "bytes": 30474044,
+          "sha256": "fed61cad80a641e5a33316075598f4b60473d566660cfe33f4d91dbccff4072b"
+        }
+      },
+      "prior_pairs_in_state": 532,
+      "complete_design_pairs": 207,
+      "exact_current_triplets": 207,
+      "tree_rows": 18664,
+      "complete_pairs": 130,
+      "unique_intervals": 387,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 77,
+        "unverified_adult_promotion": 3,
+        "unverified_new_adult": 5,
+        "empty_adult_stock": 1
+      },
+      "identity_max_error": 5.1514348342607263e-14
+    },
+    {
+      "state": "KY",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_PLOT.zip",
+          "bytes": 707573,
+          "sha256": "eff1e342b7878c253e561ecfc27bad19ecec58742c9949dccabdcd6622ad4bfe"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_COND.zip",
+          "bytes": 1452557,
+          "sha256": "f1214b63dd5777d145ae61b0ec57e0ebda120f5fd823fd6a9a0f31ec32c36052"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_SUBPLOT.zip",
+          "bytes": 730948,
+          "sha256": "aa5b73a828ea17eaa35f12569de83b9303214b32b2ae249c86ba4e7d3b2e63a4"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_TREE.zip",
+          "bytes": 46141969,
+          "sha256": "4e6106afdc48157e83d40f6e4c3568fecf764287f6f270b191afd1736b7e1cf9"
+        }
+      },
+      "prior_pairs_in_state": 1042,
+      "complete_design_pairs": 748,
+      "exact_current_triplets": 748,
+      "tree_rows": 68945,
+      "complete_pairs": 289,
+      "unique_intervals": 1391,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 445,
+        "unverified_adult_promotion": 21,
+        "unverified_new_adult": 99,
+        "empty_adult_stock": 6,
+        "adult_exit_or_unknown": 7
+      },
+      "identity_max_error": 4.618527782440651e-14
+    },
+    {
+      "state": "NY",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_PLOT.zip",
+          "bytes": 785030,
+          "sha256": "12c7b6b3cc4e6464e0444db19c730e6d70d6aaeded0eabc635190a5c38b676bc"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_COND.zip",
+          "bytes": 1655184,
+          "sha256": "b405feda092e3fb74ef4911c9a308105d0745d2c895627b7e71fd8c67022f5a1"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_SUBPLOT.zip",
+          "bytes": 819868,
+          "sha256": "e52629f8b741c13c171b37cd8e965cb69412e462ce890cce8444250adde5d830"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_TREE.zip",
+          "bytes": 78372529,
+          "sha256": "ae6e3cc17a4362f266f5b30a0e1b8795b632a316d790bdce129a66ff932c7d4b"
+        }
+      },
+      "prior_pairs_in_state": 1388,
+      "complete_design_pairs": 702,
+      "exact_current_triplets": 702,
+      "tree_rows": 90888,
+      "complete_pairs": 492,
+      "unique_intervals": 1372,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 165,
+        "unverified_adult_promotion": 18,
+        "unverified_new_adult": 50,
+        "empty_adult_stock": 7,
+        "adult_exit_or_unknown": 1
+      },
+      "identity_max_error": 5.3290705182007514e-14
+    },
+    {
+      "state": "NC",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_PLOT.zip",
+          "bytes": 1618239,
+          "sha256": "2c13963af246809f4c268c1da54a838df8bbe93050010af93c77aa8a3e744e36"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_COND.zip",
+          "bytes": 3259293,
+          "sha256": "56840e81b188e0693a057e96b47cfc2a393ef1efeb2489bed5933612011f0ef8"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_SUBPLOT.zip",
+          "bytes": 3148495,
+          "sha256": "81a2bf58e2a4f3caca12efada61265369d0ff02926fd96f74b84c532935ac6b9"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_TREE.zip",
+          "bytes": 113896527,
+          "sha256": "dc267a086d9f6581126372dffa78d2dbcb5bca31886095feec5a0ec2f6b6c095"
+        }
+      },
+      "prior_pairs_in_state": 1189,
+      "complete_design_pairs": 915,
+      "exact_current_triplets": 915,
+      "tree_rows": 106894,
+      "complete_pairs": 212,
+      "unique_intervals": 1634,
+      "failed_interval_occurrences": {
+        "invalid_adult_biomass_or_design": 271,
+        "baseline_link_identity": 553,
+        "unverified_new_adult": 106,
+        "empty_adult_stock": 22,
+        "unverified_adult_promotion": 9,
+        "adult_exit_or_unknown": 6
+      },
+      "identity_max_error": 9.103828801926284e-14
+    },
+    {
+      "state": "PA",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_PLOT.zip",
+          "bytes": 794871,
+          "sha256": "cf97aa6f436b64bd2d1094d98826ade7510337768d48e41ccfb74f3f093ab96b"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_COND.zip",
+          "bytes": 1752440,
+          "sha256": "008899365c1f90be42583e81a80e8c68a1c0d5adce6320573472f8bc6c1f481d"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_SUBPLOT.zip",
+          "bytes": 891518,
+          "sha256": "1ba10a37c76e320a32b0d9215d4c4719cb7e622464a18893874864766e83fd94"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_TREE.zip",
+          "bytes": 76035158,
+          "sha256": "243678b57ac10aa1a92db2f5b71812783d005bd98b9fa633f1c35bbcbb6fb91d"
+        }
+      },
+      "prior_pairs_in_state": 1876,
+      "complete_design_pairs": 1138,
+      "exact_current_triplets": 1138,
+      "tree_rows": 104575,
+      "complete_pairs": 757,
+      "unique_intervals": 1976,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 344,
+        "baseline_adult_unresolved": 8,
+        "unverified_new_adult": 42,
+        "unverified_adult_promotion": 14,
+        "empty_adult_stock": 23
+      },
+      "identity_max_error": 5.684341886080802e-14
+    },
+    {
+      "state": "ME",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_PLOT.zip",
+          "bytes": 707534,
+          "sha256": "f73b5692b1f9ac4789327bfef5fdc798dfbf3a15e4694b84f1b7d0bbd9df17ab"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_COND.zip",
+          "bytes": 1873083,
+          "sha256": "a828a595491468c8e28a40d86b54fc9b91531b60938df63fcea6ec6780360c58"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_SUBPLOT.zip",
+          "bytes": 830534,
+          "sha256": "7d2aaaaf14d683a34f1f1315e364ea3144e751d436f3c6cce171af64b7213cf2"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_TREE.zip",
+          "bytes": 129569856,
+          "sha256": "2dd60ffd75f70fdb3d916306076b6e3d3bcddab14f76b0e08c7fca5b9a70149d"
+        }
+      },
+      "prior_pairs_in_state": 3148,
+      "complete_design_pairs": 1879,
+      "exact_current_triplets": 1879,
+      "tree_rows": 261974,
+      "complete_pairs": 1433,
+      "unique_intervals": 3145,
+      "failed_interval_occurrences": {
+        "unverified_new_adult": 76,
+        "baseline_link_identity": 305,
+        "empty_adult_stock": 54,
+        "unverified_adult_promotion": 43,
+        "adult_exit_or_unknown": 1,
+        "baseline_adult_unresolved": 14
+      },
+      "identity_max_error": 5.684341886080802e-14
+    },
+    {
+      "state": "SC",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_PLOT.zip",
+          "bytes": 1424543,
+          "sha256": "38777a2d5e1eaa4a3453fd43150b325a1dfd6307f29b763db69a9770efdc74fc"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_COND.zip",
+          "bytes": 2801371,
+          "sha256": "bdd9b8cba352d8fa4cb709c9762809597e068d262d97b5d11be2b9872362b351"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_SUBPLOT.zip",
+          "bytes": 2639911,
+          "sha256": "ec9e51cf159814fdf168a2f7ee24738b2b2fba0d1fbae6c82d5094c546323b0a"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_TREE.zip",
+          "bytes": 101136605,
+          "sha256": "8684db2c9443bc93b9334fa8d88744207c1a2186ef8d16209cdcf9b9c4311e39"
+        }
+      },
+      "prior_pairs_in_state": 1230,
+      "complete_design_pairs": 927,
+      "exact_current_triplets": 927,
+      "tree_rows": 86053,
+      "complete_pairs": 288,
+      "unique_intervals": 1461,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 574,
+        "invalid_adult_biomass_or_design": 166,
+        "unverified_adult_promotion": 17,
+        "empty_adult_stock": 16,
+        "unverified_new_adult": 51,
+        "adult_exit_or_unknown": 2
+      },
+      "identity_max_error": 5.684341886080802e-14
+    }
+  ],
+  "missing_states": [
+    "GA"
+  ],
+  "completed_states": [
+    "AL",
+    "KY",
+    "ME",
+    "MI",
+    "MO",
+    "NC",
+    "NY",
+    "OH",
+    "PA",
+    "SC",
+    "WI"
+  ],
+  "support": {
+    "pairs": 5549,
+    "plots": 4840,
+    "cells": 55,
+    "provinces": 10
+  },
+  "provinces": {
+    "211": {
+      "pairs": 1234,
+      "plots": 965,
+      "cells": 11,
+      "increase": 130,
+      "decrease": 92,
+      "unchanged": 1012,
+      "states": [
+        "ME",
+        "NY",
+        "PA"
+      ],
+      "status": "estimated",
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": 0.11197277640199343,
+          "lo": -0.3492528553195116,
+          "hi": 0.3865593029750382
+        },
+        "S": {
+          "estimate": 0.11653306107750973,
+          "lo": -0.2142529166708956,
+          "hi": 0.33452508039127865
+        },
+        "R": {
+          "estimate": -0.042443783611699655,
+          "lo": -0.10679188150732144,
+          "hi": 0.00396716937005738
+        },
+        "M": {
+          "estimate": -0.037883498936182376,
+          "lo": -0.1330188752591549,
+          "hi": 0.15840478173574923
+        },
+        "R_link": {
+          "estimate": -0.0019526600732521597,
+          "lo": -0.019310528456143578,
+          "hi": 0.014268644186517758
+        },
+        "R_new": {
+          "estimate": -0.04049112353844766,
+          "lo": -0.11057633188463373,
+          "hi": 0.01189659466993756
+        },
+        "M_small": {
+          "estimate": 0.05878088200484758,
+          "lo": -0.03686489652491972,
+          "hi": 0.16887185332461319
+        },
+        "M_large": {
+          "estimate": -0.09666438094103152,
+          "lo": -0.173562350254636,
+          "hi": 0.07543438396020982
+        },
+        "prior_N": {
+          "estimate": 0.0606903139426473,
+          "lo": -0.42400549902015405,
+          "hi": 0.44649395332627334
+        },
+        "prior_G": {
+          "estimate": 0.1422655327571576,
+          "lo": -0.21498348287136337,
+          "hi": 0.46945297311836703
+        },
+        "prior_M": {
+          "estimate": 0.08157521881450917,
+          "lo": -0.033938864962857904,
+          "hi": 0.27076114258063244
+        },
+        "prior_T": {
+          "estimate": 0.17471030983900565,
+          "lo": -0.09674354311148785,
+          "hi": 0.4388555790098042
+        }
+      },
+      "adult_production": {
+        "estimate": 0.07408927746581007,
+        "interval": [
+          -0.27956698803905916,
+          0.28781677917396975
+        ]
+      }
+    },
+    "212": {
+      "pairs": 979,
+      "plots": 979,
+      "cells": 10,
+      "increase": 155,
+      "decrease": 458,
+      "unchanged": 366,
+      "states": [
+        "MI",
+        "WI"
+      ],
+      "status": "estimated",
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": -0.2660195460887752,
+          "lo": -0.4037814321898368,
+          "hi": 0.4520291010682528
+        },
+        "S": {
+          "estimate": -0.1376888069562619,
+          "lo": -0.18258889935159633,
+          "hi": 0.6696357831161478
+        },
+        "R": {
+          "estimate": -0.030121741680994237,
+          "lo": -0.11813157731185693,
+          "hi": 0.013408482906771971
+        },
+        "M": {
+          "estimate": 0.09820899745151938,
+          "lo": -0.004253478154484151,
+          "hi": 0.27613773703080435
+        },
+        "R_link": {
+          "estimate": 0.001049536842446427,
+          "lo": -0.012475904194163782,
+          "hi": 0.006391744782165404
+        },
+        "R_new": {
+          "estimate": -0.03117127852344072,
+          "lo": -0.1133920508273147,
+          "hi": 0.008099688067958613
+        },
+        "M_small": {
+          "estimate": 0.06257049341723862,
+          "lo": 0.015486383369436162,
+          "hi": 0.38113349673750574
+        },
+        "M_large": {
+          "estimate": 0.03563850403428057,
+          "lo": -0.26408948881145766,
+          "hi": 0.1352872984297093
+        },
+        "prior_N": {
+          "estimate": -0.16147432315672772,
+          "lo": -0.5540846028768394,
+          "hi": 0.07174519944319646
+        },
+        "prior_G": {
+          "estimate": -0.0671918178743218,
+          "lo": -0.25230660892676926,
+          "hi": 0.18348031731998019
+        },
+        "prior_M": {
+          "estimate": 0.09428250528240587,
+          "lo": -0.007509871411248624,
+          "hi": 0.30493720025120274
+        },
+        "prior_T": {
+          "estimate": -0.042573912311536115,
+          "lo": -0.20014733321270012,
+          "hi": 0.066599758843099
+        }
+      },
+      "adult_production": {
+        "estimate": -0.16781054863725614,
+        "interval": [
+          -0.19506691910800225,
+          0.6192512659267789
+        ]
+      }
+    },
+    "221": {
+      "pairs": 462,
+      "plots": 402,
+      "cells": 12,
+      "increase": 54,
+      "decrease": 69,
+      "unchanged": 339,
+      "states": [
+        "KY",
+        "ME",
+        "NY",
+        "OH",
+        "PA"
+      ],
+      "status": "estimated",
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": -0.4075841353106318,
+          "lo": -0.7548090083827392,
+          "hi": 0.22047220823503758
+        },
+        "S": {
+          "estimate": 0.038558952089082235,
+          "lo": -0.5354673889035326,
+          "hi": 0.24062184042194876
+        },
+        "R": {
+          "estimate": -0.09659685033136117,
+          "lo": -0.2158236091773332,
+          "hi": 0.12809515107849911
+        },
+        "M": {
+          "estimate": 0.3495462370683518,
+          "lo": -0.11883945279073617,
+          "hi": 0.5907647724481772
+        },
+        "R_link": {
+          "estimate": -0.0014860230927048349,
+          "lo": -0.012453334470209423,
+          "hi": 0.015026390320600056
+        },
+        "R_new": {
+          "estimate": -0.09511082723865631,
+          "lo": -0.2118661709965348,
+          "hi": 0.1287909850422406
+        },
+        "M_small": {
+          "estimate": 0.06779711623098192,
+          "lo": -0.0657910750748799,
+          "hi": 0.17669537387605844
+        },
+        "M_large": {
+          "estimate": 0.2817491208373701,
+          "lo": -0.15664192838910215,
+          "hi": 0.49260916775092894
+        },
+        "prior_N": {
+          "estimate": -0.4683998677981712,
+          "lo": -0.7115273693487297,
+          "hi": 0.20583030258354917
+        },
+        "prior_G": {
+          "estimate": -0.19240253520624545,
+          "lo": -0.2988877381094744,
+          "hi": 0.15577939479843625
+        },
+        "prior_M": {
+          "estimate": 0.27599733259192577,
+          "lo": -0.08171258584934457,
+          "hi": 0.4437833378078065
+        },
+        "prior_T": {
+          "estimate": -0.14769011676158691,
+          "lo": -0.3064006812609309,
+          "hi": 0.13161925203691666
+        }
+      },
+      "adult_production": {
+        "estimate": -0.05803789824227894,
+        "interval": [
+          -0.4612711609803517,
+          0.251525343275829
+        ]
+      }
+    },
+    "222": {
+      "pairs": 250,
+      "plots": 247,
+      "cells": 15,
+      "increase": 63,
+      "decrease": 17,
+      "unchanged": 170,
+      "states": [
+        "MI",
+        "NY",
+        "OH",
+        "PA",
+        "WI"
+      ],
+      "status": "insufficient_support"
+    },
+    "223": {
+      "pairs": 418,
+      "plots": 408,
+      "cells": 12,
+      "increase": 256,
+      "decrease": 57,
+      "unchanged": 105,
+      "states": [
+        "AL",
+        "KY",
+        "MO",
+        "OH"
+      ],
+      "status": "estimated",
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": 0.29215707217536085,
+          "lo": -0.033775278138755256,
+          "hi": 0.7950878951582996
+        },
+        "S": {
+          "estimate": 0.15919937347971455,
+          "lo": -0.045912439475022805,
+          "hi": 0.4779681485984839
+        },
+        "R": {
+          "estimate": 0.013903134326188895,
+          "lo": -0.0389032121029406,
+          "hi": 0.10433397837119342
+        },
+        "M": {
+          "estimate": -0.1190545643694577,
+          "lo": -0.4721971375924094,
+          "hi": 0.3253257471564739
+        },
+        "R_link": {
+          "estimate": -0.002819251461545794,
+          "lo": -0.007451639686197926,
+          "hi": 0.005712573449822899
+        },
+        "R_new": {
+          "estimate": 0.01672238578773466,
+          "lo": -0.03449797755281102,
+          "hi": 0.10729005526313942
+        },
+        "M_small": {
+          "estimate": -0.016596291639143806,
+          "lo": -0.1459125909205795,
+          "hi": 0.054026752974443454
+        },
+        "M_large": {
+          "estimate": -0.10245827273031373,
+          "lo": -0.37522157934928363,
+          "hi": 0.3150397478985023
+        },
+        "prior_N": {
+          "estimate": 0.05463573538693792,
+          "lo": -0.29028455252530877,
+          "hi": 0.4941513629861988
+        },
+        "prior_G": {
+          "estimate": -0.011874552159799646,
+          "lo": -0.1346901290462129,
+          "hi": 0.24856498434869298
+        },
+        "prior_M": {
+          "estimate": -0.06651028754673764,
+          "lo": -0.40335756964089936,
+          "hi": 0.2915301201439766
+        },
+        "prior_T": {
+          "estimate": -0.04175552185189044,
+          "lo": -0.20282386513014933,
+          "hi": 0.2519724122774247
+        }
+      },
+      "adult_production": {
+        "estimate": 0.17310250780590344,
+        "interval": [
+          -0.010879928737850682,
+          0.537714418927368
+        ]
+      }
+    },
+    "231": {
+      "pairs": 461,
+      "plots": 407,
+      "cells": 9,
+      "increase": 118,
+      "decrease": 280,
+      "unchanged": 63,
+      "states": [
+        "AL",
+        "KY",
+        "NC",
+        "SC"
+      ],
+      "status": "insufficient_support"
+    },
+    "232": {
+      "pairs": 370,
+      "plots": 315,
+      "cells": 8,
+      "increase": 69,
+      "decrease": 252,
+      "unchanged": 49,
+      "states": [
+        "AL",
+        "NC",
+        "SC"
+      ],
+      "status": "insufficient_support"
+    },
+    "251": {
+      "pairs": 67,
+      "plots": 67,
+      "cells": 5,
+      "increase": 51,
+      "decrease": 3,
+      "unchanged": 13,
+      "states": [
+        "MO"
+      ],
+      "status": "insufficient_support"
+    },
+    "M211": {
+      "pairs": 943,
+      "plots": 743,
+      "cells": 5,
+      "increase": 147,
+      "decrease": 81,
+      "unchanged": 715,
+      "states": [
+        "ME",
+        "NY"
+      ],
+      "status": "insufficient_support"
+    },
+    "M221": {
+      "pairs": 365,
+      "plots": 307,
+      "cells": 9,
+      "increase": 63,
+      "decrease": 83,
+      "unchanged": 219,
+      "states": [
+        "KY",
+        "NC",
+        "PA",
+        "SC"
+      ],
+      "status": "insufficient_support"
+    }
+  },
+  "execution": {
+    "run_id": 48142663635,
+    "job_id": 147759230631,
+    "commit": "61f0ba58259c52ffa136ecb387290ff27b6db214",
+    "artifact_id": 16208453829,
+    "artifact_digest": "sha256:7580726a127d41bf635ade6f69f0199d96b883f7d47e44510ae2e9204af19e19"
+  },
+  "interpretation_status": "incomplete_11_of_12_states_exploratory"
+}

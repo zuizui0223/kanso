@@ -1,0 +1,33 @@
+name: Macro demographic biomass balance
+on:
+  push:
+    branches: ['analysis/macro-demographic-compensation-20261209']
+    paths:
+      - scripts/analyze_macro_demographic_compensation.py
+      - .github/workflows/macro-demographic-compensation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests xarray netCDF4 cftime pyreadr
+      - run: python scripts/analyze_macro_demographic_compensation.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro-demographic-balance
+          path: |
+            build/macro_demographic_balance/summary.json
+            build/macro_demographic_balance/linked_interval_pairs.csv
+          if-no-files-found: warn
+          retention-days: 30

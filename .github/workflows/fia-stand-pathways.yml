@@ -1,0 +1,43 @@
+name: FIA stand pathway decomposition and continuous overlap
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - scripts/analyze_fia_stand_pathways.py
+      - .github/workflows/fia-stand-pathways.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas scipy
+      - uses: actions/download-artifact@v4
+        with:
+          name: fia-climate-sensitivity
+          run-id: 48052256744
+          github-token: ${{ github.token }}
+          path: build/intervals
+      - uses: actions/download-artifact@v4
+        with:
+          name: fia-spatial-pooling
+          run-id: 48034444401
+          github-token: ${{ github.token }}
+          path: build/pooling
+      - run: python scripts/analyze_fia_stand_pathways.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fia-stand-pathways
+          path: build/stand_pathways/
+          if-no-files-found: warn
+          retention-days: 30

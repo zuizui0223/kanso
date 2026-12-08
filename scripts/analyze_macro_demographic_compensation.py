@@ -26,7 +26,13 @@ def get(url,path):
 def support(x):
     return {"rows":len(x),"plots":int(x.pltID.nunique()),"cells":int(x.cell.nunique())}
 def read_climate():
-    p=O/"gpcc.nc"; r=get(GPCC,p)
+    archived=list(Path("build/prior_forc").rglob("gpcc.nc"))
+    if len(archived)==1:
+        p=archived[0]
+        raw=p.read_bytes()
+        r={"source":"archived exact GPCC file","prior_run":47730120781,"artifact_id":16021780320,"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()}
+    else:
+        p=O/"gpcc.nc"; r=get(GPCC,p)
     OUT["gpcc_receipt"]=r;dump()
     assert r["sha256"]=="91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff"
     with xr.open_dataset(p) as ds:

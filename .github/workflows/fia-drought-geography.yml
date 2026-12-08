@@ -1,0 +1,58 @@
+name: FIA macro moisture geography and within-plot water deficit
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - scripts/analyze_fia_drought_geography.py
+      - .github/workflows/fia-drought-geography.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests xarray netCDF4 cftime pyreadr rdata
+      - uses: actions/download-artifact@v4
+        with:
+          name: forc-biomass-flux-macro
+          run-id: 47730120781
+          github-token: ${{ github.token }}
+          path: build/archived
+      - run: |
+          mkdir -p build/archived-climate
+          f=$(find build/archived -name gpcc.nc -type f -print -quit)
+          test -n "$f"
+          cp "$f" build/archived-climate/gpcc.nc
+      - uses: actions/download-artifact@v4
+        with:
+          name: fia-water-stress
+          run-id: 47759117073
+          github-token: ${{ github.token }}
+          path: build/captured
+      - uses: actions/download-artifact@v4
+        with:
+          name: fia-spatial-pooling
+          run-id: 48034444401
+          github-token: ${{ github.token }}
+          path: build/pooling
+      - run: python scripts/analyze_fia_drought_geography.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fia-drought-geography
+          path: |
+            build/fia_drought_geography/result.json
+            build/fia_drought_geography/*_cells.csv
+            build/fia_drought_geography/cell_year_moisture.csv.gz
+          if-no-files-found: warn
+          retention-days: 30

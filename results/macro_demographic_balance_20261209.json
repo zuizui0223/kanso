@@ -1,0 +1,623 @@
+{
+  "schema": "kanso.macro_demographic_balance.v1",
+  "status": "exploratory",
+  "new_confirmatory_endpoints": 0,
+  "self_test": "passed (synthetic only)",
+  "fia_receipt": {
+    "url": "https://raw.githubusercontent.com/hoganhaben/FIA-forest-dynamics/b3a43842450f454a1e7c4a6cace4a336c6d1cb5b/Growth.Rdata",
+    "final_url": "https://raw.githubusercontent.com/hoganhaben/FIA-forest-dynamics/b3a43842450f454a1e7c4a6cace4a336c6d1cb5b/Growth.Rdata",
+    "bytes": 15693860,
+    "sha256": "64a547269b46dd40704a64625302be4533558b9e7167a46bd147e5ace9228688",
+    "git_blob": "bf402f982a39ac1ce8a70975fc2c86bfb44cbb3f"
+  },
+  "r_objects": {
+    "G": {
+      "rows": 117584,
+      "columns": [
+        "pltID",
+        "PLT_CN",
+        "PREV_PLT_CN",
+        "MEASYEAR",
+        "MEASMON",
+        "INVYR",
+        "REMPER",
+        "LAT",
+        "LON",
+        "ECOSUBCD",
+        "STATE",
+        "B_plt_t1_MgHa",
+        "B_plt_t1_g5_MgHa",
+        "B_plt_t2_MgHa",
+        "B_plt_t2_g5_MgHa",
+        "B_dead_MgHa",
+        "B_cut_MgHa",
+        "B_ingrow_MgHa",
+        "B_surv_MgHa",
+        "G_MassBal_MgHaYr",
+        "G_MassBal_g5_MgHaYr",
+        "G_obs_TreeInc_MgHaYr",
+        "B_L_prop",
+        "G_pot_TreeInc_MgHaYr",
+        "G_obs_TreeInc_NoIngrow_MgHaYr",
+        "nTree_Rec",
+        "nTrees_t1",
+        "nTrees_t2",
+        "nTrees_both",
+        "nIngrowTrees",
+        "sumTPHa_Ingrow",
+        "Ingrowth",
+        "nDeadTrees",
+        "sumTPHa_Dead",
+        "Mortality",
+        "nCutTrees",
+        "sumTPHa_Cut",
+        "Harvest",
+        "sumTPHa_Surv",
+        "PREVDIA_NA",
+        "TPHa_Match",
+        "TPHa_Match_percent",
+        "MEASTIME_t2",
+        "MEASTIME_t1",
+        "MEASTIME_REMPER",
+        "diff_T",
+        "CN",
+        "STDAGE_t2",
+        "STDORGCD",
+        "CONDPROP_UNADJ",
+        "SITECLCD",
+        "STDSZCD",
+        "COND_STATUS_CD",
+        "P3_OZONE_IND",
+        "ANN_INVENTORY",
+        "ECOPROVCD",
+        "MEASTIME_avg",
+        "STDAGE_t1",
+        "diff_STDAGE"
+      ]
+    }
+  },
+  "fia_source_support": {
+    "raw": 117584,
+    "ambiguous_rows_removed": 0,
+    "eligible_before_climate": 103951,
+    "identity_max_error": 7.105427357601002e-15
+  },
+  "gpcc_receipt": {
+    "source": "archived exact GPCC file",
+    "prior_run": 47730120781,
+    "artifact_id": 16021780320,
+    "bytes": 22549461,
+    "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff"
+  },
+  "matched_intervals": {
+    "rows": 101742,
+    "plots": 55558,
+    "cells": 154
+  },
+  "adjacent_support": {
+    "rows": 43810,
+    "plots": 27582,
+    "cells": 114
+  },
+  "provinces": {
+    "211": {
+      "status": "estimated",
+      "rows": 3007,
+      "plots": 2000,
+      "cells": 12,
+      "increase": 279,
+      "decrease": 373,
+      "unchanged": 2355,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": -0.0235350744447387,
+          "lo": -0.6506581779753872,
+          "hi": 0.457554169849081
+        },
+        "G": {
+          "estimate": -0.014583716845243072,
+          "lo": -0.3153569639233059,
+          "hi": 0.32180612293102995
+        },
+        "M": {
+          "estimate": 0.008951357599496237,
+          "lo": -0.2348026370494385,
+          "hi": 0.37823532691848255
+        },
+        "T": {
+          "estimate": 0.02659434235848826,
+          "lo": -0.21591337517771916,
+          "hi": 0.2588199270795555
+        }
+      }
+    },
+    "212": {
+      "status": "estimated",
+      "rows": 10789,
+      "plots": 5696,
+      "cells": 14,
+      "increase": 3261,
+      "decrease": 3550,
+      "unchanged": 3978,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": 0.07580824081810779,
+          "lo": -0.44658272541454397,
+          "hi": 0.5434715247577597
+        },
+        "G": {
+          "estimate": 0.08383894607067333,
+          "lo": -0.3428383225211958,
+          "hi": 0.469204992342547
+        },
+        "M": {
+          "estimate": 0.008030705252566168,
+          "lo": -0.1070363101268422,
+          "hi": 0.10851513623403497
+        },
+        "T": {
+          "estimate": -0.058937086182213654,
+          "lo": -0.12718297774774473,
+          "hi": -0.004893857016506067
+        }
+      }
+    },
+    "221": {
+      "status": "estimated",
+      "rows": 2870,
+      "plots": 2240,
+      "cells": 16,
+      "increase": 570,
+      "decrease": 497,
+      "unchanged": 1803,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": -0.27492526336420947,
+          "lo": -0.5127522709090816,
+          "hi": -0.027519393985631174
+        },
+        "G": {
+          "estimate": -0.16066856360691975,
+          "lo": -0.3643657616961482,
+          "hi": 0.0548867014157611
+        },
+        "M": {
+          "estimate": 0.11425669975729003,
+          "lo": -0.16274673144561796,
+          "hi": 0.3051089591150189
+        },
+        "T": {
+          "estimate": -0.22449552220317118,
+          "lo": -0.5262620423803128,
+          "hi": 0.047467662624937255
+        }
+      }
+    },
+    "222": {
+      "status": "estimated",
+      "rows": 2726,
+      "plots": 1573,
+      "cells": 22,
+      "increase": 682,
+      "decrease": 244,
+      "unchanged": 1800,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": 0.3062062039904703,
+          "lo": -1.1187997796611504,
+          "hi": 0.9314837718001432
+        },
+        "G": {
+          "estimate": 0.19381998083310603,
+          "lo": -0.9915998969868988,
+          "hi": 0.7212710457982412
+        },
+        "M": {
+          "estimate": -0.11238622315736455,
+          "lo": -0.27722465199161095,
+          "hi": 0.20552683416908188
+        },
+        "T": {
+          "estimate": -0.05667187184191562,
+          "lo": -0.17072091927787117,
+          "hi": 0.05123459952294167
+        }
+      }
+    },
+    "223": {
+      "status": "estimated",
+      "rows": 4946,
+      "plots": 2832,
+      "cells": 13,
+      "increase": 1863,
+      "decrease": 898,
+      "unchanged": 2185,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": 0.15626501516995442,
+          "lo": -0.3037773531641759,
+          "hi": 1.207154721022907
+        },
+        "G": {
+          "estimate": 0.2540115559592637,
+          "lo": -0.0961103195266,
+          "hi": 1.2377917895587929
+        },
+        "M": {
+          "estimate": 0.0977465407893095,
+          "lo": -0.05567626603173504,
+          "hi": 0.3051783858552943
+        },
+        "T": {
+          "estimate": -0.23871666015993473,
+          "lo": -0.33057837941245866,
+          "hi": -0.04554091500120753
+        }
+      }
+    },
+    "231": {
+      "status": "estimated",
+      "rows": 4678,
+      "plots": 3106,
+      "cells": 24,
+      "increase": 1548,
+      "decrease": 2219,
+      "unchanged": 911,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": -0.2941943581726703,
+          "lo": -0.5977658812843512,
+          "hi": -0.12341244755059899
+        },
+        "G": {
+          "estimate": -0.13017524103627764,
+          "lo": -0.2964974357150792,
+          "hi": -0.018810163398836958
+        },
+        "M": {
+          "estimate": 0.16401911713639258,
+          "lo": 0.08036748754081378,
+          "hi": 0.31048511134812246
+        },
+        "T": {
+          "estimate": -0.25559950690502703,
+          "lo": -0.4411942891401223,
+          "hi": -0.09580092593689332
+        }
+      }
+    },
+    "232": {
+      "status": "estimated",
+      "rows": 4795,
+      "plots": 3295,
+      "cells": 24,
+      "increase": 1187,
+      "decrease": 2864,
+      "unchanged": 744,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": -0.23694304304631464,
+          "lo": -0.5648169947169117,
+          "hi": -0.02220444321641237
+        },
+        "G": {
+          "estimate": -0.08912570204939978,
+          "lo": -0.3102935646567219,
+          "hi": 0.09590022109290727
+        },
+        "M": {
+          "estimate": 0.14781734099691457,
+          "lo": 0.03467442367719853,
+          "hi": 0.3260047990308222
+        },
+        "T": {
+          "estimate": -0.2185093547751527,
+          "lo": -0.3888973533044921,
+          "hi": -0.10351405539544327
+        }
+      }
+    },
+    "234": {
+      "status": "insufficient_support",
+      "rows": 486,
+      "plots": 353,
+      "cells": 5,
+      "increase": 84,
+      "decrease": 265,
+      "unchanged": 137
+    },
+    "242": {
+      "status": "insufficient_support",
+      "rows": 1,
+      "plots": 1,
+      "cells": 1,
+      "increase": 0,
+      "decrease": 0,
+      "unchanged": 1
+    },
+    "251": {
+      "status": "estimated",
+      "rows": 1207,
+      "plots": 655,
+      "cells": 18,
+      "increase": 463,
+      "decrease": 201,
+      "unchanged": 543,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": -0.735816024243167,
+          "lo": -1.6521404900432022,
+          "hi": 0.3478464551632883
+        },
+        "G": {
+          "estimate": -0.6399101369597966,
+          "lo": -1.4678052711615701,
+          "hi": 0.36026628080395723
+        },
+        "M": {
+          "estimate": 0.09590588728337161,
+          "lo": -0.051129318000048135,
+          "hi": 0.2943268375789856
+        },
+        "T": {
+          "estimate": -0.1552088603272154,
+          "lo": -0.2634113514720039,
+          "hi": 0.014867629341068032
+        }
+      }
+    },
+    "255": {
+      "status": "insufficient_support",
+      "rows": 285,
+      "plots": 179,
+      "cells": 9,
+      "increase": 45,
+      "decrease": 140,
+      "unchanged": 100
+    },
+    "261": {
+      "status": "insufficient_support",
+      "rows": 2,
+      "plots": 2,
+      "cells": 1,
+      "increase": 2,
+      "decrease": 0,
+      "unchanged": 0
+    },
+    "263": {
+      "status": "insufficient_support",
+      "rows": 5,
+      "plots": 5,
+      "cells": 2,
+      "increase": 5,
+      "decrease": 0,
+      "unchanged": 0
+    },
+    "331": {
+      "status": "insufficient_support",
+      "rows": 74,
+      "plots": 58,
+      "cells": 8,
+      "increase": 36,
+      "decrease": 21,
+      "unchanged": 17
+    },
+    "332": {
+      "status": "insufficient_support",
+      "rows": 98,
+      "plots": 74,
+      "cells": 11,
+      "increase": 47,
+      "decrease": 17,
+      "unchanged": 34
+    },
+    "341": {
+      "status": "insufficient_support",
+      "rows": 2,
+      "plots": 2,
+      "cells": 1,
+      "increase": 1,
+      "decrease": 1,
+      "unchanged": 0
+    },
+    "342": {
+      "status": "insufficient_support",
+      "rows": 1,
+      "plots": 1,
+      "cells": 1,
+      "increase": 1,
+      "decrease": 0,
+      "unchanged": 0
+    },
+    "411": {
+      "status": "insufficient_support",
+      "rows": 31,
+      "plots": 31,
+      "cells": 1,
+      "increase": 0,
+      "decrease": 0,
+      "unchanged": 31
+    },
+    "M211": {
+      "status": "insufficient_support",
+      "rows": 2845,
+      "plots": 2111,
+      "cells": 7,
+      "increase": 618,
+      "decrease": 262,
+      "unchanged": 1965
+    },
+    "M221": {
+      "status": "estimated",
+      "rows": 3564,
+      "plots": 2340,
+      "cells": 10,
+      "increase": 692,
+      "decrease": 1133,
+      "unchanged": 1739,
+      "valid_draws": 1000,
+      "per_20pp": {
+        "N": {
+          "estimate": -0.019644461486850378,
+          "lo": -0.3272563125694489,
+          "hi": 0.12660354987345943
+        },
+        "G": {
+          "estimate": -0.09141082530444987,
+          "lo": -0.3166147427593395,
+          "hi": 0.0727505708258619
+        },
+        "M": {
+          "estimate": -0.0717663638175995,
+          "lo": -0.12241557212686537,
+          "hi": 0.05918739185693044
+        },
+        "T": {
+          "estimate": -0.07194382534202011,
+          "lo": -0.5061650280645106,
+          "hi": 0.3598586665882511
+        }
+      }
+    },
+    "M223": {
+      "status": "insufficient_support",
+      "rows": 451,
+      "plots": 276,
+      "cells": 3,
+      "increase": 237,
+      "decrease": 153,
+      "unchanged": 61
+    },
+    "M231": {
+      "status": "insufficient_support",
+      "rows": 373,
+      "plots": 246,
+      "cells": 5,
+      "increase": 99,
+      "decrease": 225,
+      "unchanged": 49
+    },
+    "M242": {
+      "status": "insufficient_support",
+      "rows": 39,
+      "plots": 39,
+      "cells": 7,
+      "increase": 20,
+      "decrease": 3,
+      "unchanged": 16
+    },
+    "M261": {
+      "status": "insufficient_support",
+      "rows": 314,
+      "plots": 314,
+      "cells": 6,
+      "increase": 220,
+      "decrease": 77,
+      "unchanged": 17
+    },
+    "M262": {
+      "status": "insufficient_support",
+      "rows": 4,
+      "plots": 4,
+      "cells": 2,
+      "increase": 0,
+      "decrease": 2,
+      "unchanged": 2
+    },
+    "M332": {
+      "status": "insufficient_support",
+      "rows": 9,
+      "plots": 9,
+      "cells": 4,
+      "increase": 5,
+      "decrease": 4,
+      "unchanged": 0
+    },
+    "M333": {
+      "status": "insufficient_support",
+      "rows": 12,
+      "plots": 12,
+      "cells": 2,
+      "increase": 0,
+      "decrease": 6,
+      "unchanged": 6
+    },
+    "M334": {
+      "status": "insufficient_support",
+      "rows": 196,
+      "plots": 128,
+      "cells": 1,
+      "increase": 93,
+      "decrease": 72,
+      "unchanged": 31
+    }
+  },
+  "fia_status": "completed",
+  "canada_status": "unresolved",
+  "canada_error": "HTTPError('403 Client Error: Forbidden for url: https://datadryad.org/downloads/file_stream/3169503')",
+  "execution": {
+    "run_id": 48138871359,
+    "job_id": 147734685002,
+    "commit": "d87ee892c7fefd7f3719f87a5b71a5cfd3b1d639",
+    "artifact_id": 16203776831,
+    "artifact_digest": "sha256:11d7a3ea3b4e81cbd7ff2e16caacb6ca221ebe4b67f4fd89171c8217442ae8cf"
+  },
+  "descriptive_summary": {
+    "estimated_provinces": 9,
+    "all_provinces": 28,
+    "net_negative": 6,
+    "net_negative_interval": [
+      "221",
+      "231",
+      "232"
+    ],
+    "growth_negative": 6,
+    "growth_negative_interval": [
+      "231"
+    ],
+    "mortality_positive": 7,
+    "mortality_positive_interval": [
+      "231",
+      "232"
+    ],
+    "tree_increment_negative": 8,
+    "tree_increment_negative_interval": [
+      "212",
+      "223",
+      "231",
+      "232"
+    ],
+    "sign_disagreement": [
+      "211",
+      "212",
+      "222",
+      "223"
+    ],
+    "valid_compensation_ratio": []
+  },
+  "descriptive_partition": [
+    {
+      "k": "221",
+      "mortality_share": 0.4155918534337368,
+      "growth_share": 0.5844081465662644
+    },
+    {
+      "k": "231",
+      "mortality_share": 0.557519587238738,
+      "growth_share": 0.44248041276126177
+    },
+    {
+      "k": "232",
+      "mortality_share": 0.623851787739643,
+      "growth_share": 0.3761482122603558
+    }
+  ]
+}

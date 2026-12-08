@@ -102,39 +102,50 @@ ent=(-(sp.share*np.log(sp.share))).groupby(sp.ordinal).sum().reindex(raw.ordinal
 assert np.allclose(ent,raw.logdiv,rtol=1e-9,atol=1e-8)
 assert np.allclose(sp.groupby("ordinal").size().reindex(raw.ordinal),raw.richness)
 # Compact plot records; exact conditional expectation decomposition, no simulations.
-rows=[];pairs=[]
-for oid,t in trees.groupby("ordinal",sort=False):
-    u=t[t.fate.isin([0,1])].copy()
-    dt=float(raw.iloc[int(oid)]["dt"])
-    B0=float(t.mass.sum());n=len(u);d=int((u.fate==1).sum())
-    obs=float(u.loc[u.fate==1,"mass"].sum()/dt)
-    row={"ordinal":int(oid),"n":n,"d":d,"d_rate":d/dt,"obs_M":obs}
-    for k in [0,1,2]:
-        z=u[u["size"]==k];row["n"+str(k)]=len(z);row["d"+str(k)]=int(z.fate.eq(1).sum());row["dr"+str(k)]=row["d"+str(k)]/dt
-    full=t.groupby("species").mass.sum().sort_index()
-    row["dominance"]=float(full.max()/B0);row["simpson"]=float(((full/B0)**2).sum())
-    if n==0:
-        row.update(M0=0.,Ms=0.,Msc=0.,dom_M=0.,dom_M0=0.,dom_Ms=0.,dom_Msc=0.,dom_d=0.,dom_d0=0.,dom_eligible_share=0.,dom_eligible_n=0)
-    else:
-        u["dead"]=u.fate.eq(1).astype(int);u["dead_mass"]=u.mass*u.dead
-        a=u.groupby("species",sort=True).agg(n=("mass","size"),B=("mass","sum"),d=("dead","sum"),M=("dead_mass","sum"))
-        c=u.groupby(["species","size"],sort=True).agg(n=("mass","size"),B=("mass","sum"),d=("dead","sum"))
-        a["expected"]=a.d*a.B/a.n/dt;c["expected"]=c.d*c.B/c.n/dt
-        dom=a.B.idxmax()
-        row.update(M0=float(d*u.mass.mean()/dt),Ms=float(a.expected.sum()),Msc=float(c.expected.sum()),dom_M=float(a.loc[dom,"M"]/dt),dom_M0=float(d/n*a.loc[dom,"B"]/dt),dom_Ms=float(a.loc[dom,"expected"]),dom_Msc=float(c.loc[dom,"expected"].sum()),dom_d=float(a.loc[dom,"d"]),dom_d0=float(d/n*a.loc[dom,"n"]),dom_eligible_share=float(a.loc[dom,"B"]/a.B.sum()),dom_eligible_n=int(a.loc[dom,"n"]))
-    row.update(species_alloc=row["Ms"]-row["M0"],size_alloc=row["Msc"]-row["Ms"],within_size_alloc=obs-row["Msc"],departure=obs-row["M0"])
-    assert np.isclose(row["species_alloc"]+row["size_alloc"]+row["within_size_alloc"],row["departure"],atol=1e-10)
-    rows.append(row)
-    if n:
-        a=u.assign(dead=u.fate.eq(1).astype(int)).groupby(["species","size"]).agg(n=("mass","size"),d=("dead","sum")).reset_index()
-        for k,l in [(2,0),(1,0),(2,1)]:
-            z=a[a["size"].eq(k)].merge(a[a["size"].eq(l)],on="species",suffixes=("_a","_b"))
-            if len(z):
-                w=z.n_a*z.n_b/(z.n_a+z.n_b)
-                ra=100*z.d_a/z.n_a/dt;rb=100*z.d_b/z.n_b/dt
-                pairs.append({"ordinal":int(oid),"pair":str(k)+str(l),"a":float(np.average(ra,weights=w)),"b":float(np.average(rb,weights=w)),"weight":float(w.sum()),"n_species":len(z)})
-z=pd.DataFrame(rows)
-assert z.ordinal.is_unique and len(z)==len(raw)
+# Grouped equivalent of the original plot loop; no changes to conditional estimands.
+dt=raw.set_index("ordinal")["dt"]
+idx=raw.ordinal.to_numpy()
+u=trees[trees.fate.isin([0,1])].copy()
+u["dead"]=u.fate.eq(1).astype(int)
+u["dead_mass"]=u.mass*u.dead
+g=u.groupby("ordinal").agg(n=("mass","size"),d=("dead","sum"),B=("mass","sum"),M=("dead_mass","sum"))
+z=g.reindex(idx,fill_value=0).copy()
+z["d_rate"]=z.d/dt;z["obs_M"]=z.M/dt
+z["M0"]=np.divide((z.d*z.B).to_numpy(float),z.n.to_numpy(float),out=np.zeros(len(z)),where=z.n.to_numpy()>0)/dt
+z=z.drop(columns=["B","M"])
+for k in [0,1,2]:
+    a=u[u["size"]==k].groupby("ordinal").agg(n=("mass","size"),d=("dead","sum")).reindex(idx,fill_value=0)
+    z["n"+str(k)]=a.n;z["d"+str(k)]=a.d;z["dr"+str(k)]=a.d/dt
+z["dominance"]=sp.groupby("ordinal").share.max().reindex(idx)
+z["simpson"]=(sp.share**2).groupby(sp.ordinal).sum().reindex(idx)
+a=u.groupby(["ordinal","species"],sort=True).agg(n=("mass","size"),B=("mass","sum"),d=("dead","sum"),M=("dead_mass","sum")).reset_index()
+c=u.groupby(["ordinal","species","size"],sort=True).agg(n=("mass","size"),B=("mass","sum"),d=("dead","sum")).reset_index()
+a["dt"]=a.ordinal.map(dt);c["dt"]=c.ordinal.map(dt)
+a["expected"]=a.d*a.B/a.n/a.dt;c["expected"]=c.d*c.B/c.n/c.dt
+z["Ms"]=a.groupby("ordinal").expected.sum().reindex(idx,fill_value=0)
+z["Msc"]=c.groupby("ordinal").expected.sum().reindex(idx,fill_value=0)
+a["Msc"]=a.set_index(["ordinal","species"]).index.map(c.groupby(["ordinal","species"]).expected.sum())
+dom=a.sort_values(["ordinal","B","species"],ascending=[True,False,True]).drop_duplicates("ordinal").set_index("ordinal")
+z["dom_M"]=(dom.M/dom.dt).reindex(idx,fill_value=0)
+z["dom_M0"]=(z.d*dom.B.reindex(idx,fill_value=0)/z.n.replace(0,np.nan)/dt).fillna(0)
+z["dom_Ms"]=dom.expected.reindex(idx,fill_value=0);z["dom_Msc"]=dom.Msc.reindex(idx,fill_value=0)
+z["dom_d"]=dom.d.reindex(idx,fill_value=0)
+z["dom_d0"]=(z.d*dom.n.reindex(idx,fill_value=0)/z.n.replace(0,np.nan)).fillna(0)
+z["dom_eligible_share"]=(dom.B/g.B).reindex(idx,fill_value=0).fillna(0)
+z["dom_eligible_n"]=dom.n.reindex(idx,fill_value=0)
+z["species_alloc"]=z.Ms-z.M0;z["size_alloc"]=z.Msc-z.Ms;z["within_size_alloc"]=z.obs_M-z.Msc;z["departure"]=z.obs_M-z.M0
+z.index.name="ordinal";z=z.reset_index()
+pairs=[]
+for k,l in [(2,0),(1,0),(2,1)]:
+    x=c[c["size"].eq(k)].merge(c[c["size"].eq(l)],on=["ordinal","species"],suffixes=("_a","_b"),validate="one_to_one")
+    x["weight"]=x.n_a*x.n_b/(x.n_a+x.n_b)
+    x["aw"]=x.weight*100*x.d_a/x.n_a/x.dt_a
+    x["bw"]=x.weight*100*x.d_b/x.n_b/x.dt_b
+    x=x.groupby("ordinal").agg(aw=("aw","sum"),bw=("bw","sum"),weight=("weight","sum"),n_species=("species","size")).reset_index()
+    x["a"]=x.aw/x.weight;x["b"]=x.bw/x.weight;x["pair"]=str(k)+str(l)
+    pairs.extend(x[["ordinal","pair","a","b","weight","n_species"]].to_dict("records"))
+assert len(z)==len(raw) and z.ordinal.is_unique
+assert np.isfinite(z.select_dtypes(include="number")).all().all()
 z=z.rename(columns={"n0":"n0_tree"})
 q=q.rename(columns={"M0":"M0_size"})
 q=q.merge(z,on="ordinal",validate="one_to_one")

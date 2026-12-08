@@ -1,0 +1,164 @@
+name: FIA count-conditioned mortality mass null
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - .github/workflows/fia-count-mass.yml
+      - scripts/extract_fia_count_mass.py
+      - scripts/summarize_fia_count_mass.py
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  state:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        include:
+          - state: ME
+            region: northeast
+            run: 47738618722
+          - state: NH
+            region: northeast
+            run: 47738618722
+          - state: VT
+            region: northeast
+            run: 47738618722
+          - state: PA
+            region: appalachia
+            run: 47738434721
+          - state: WV
+            region: appalachia
+            run: 47738434721
+          - state: VA
+            region: appalachia
+            run: 47738434721
+          - state: MI
+            region: great_lakes
+            run: 47738618722
+          - state: WI
+            region: great_lakes
+            run: 47738618722
+          - state: MN
+            region: great_lakes
+            run: 47738618722
+          - state: OH
+            region: central_hardwoods
+            run: 47738618722
+          - state: IN
+            region: central_hardwoods
+            run: 47738618722
+          - state: IL
+            region: central_hardwoods
+            run: 47738618722
+          - state: KY
+            region: southern_uplands
+            run: 47738618722
+          - state: TN
+            region: southern_uplands
+            run: 47738618722
+          - state: NC
+            region: southern_uplands
+            run: 47738618722
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests xarray netCDF4 cftime
+      - uses: actions/download-artifact@v4
+        with:
+          name: forc-biomass-flux-macro
+          run-id: 47730120781
+          github-token: ${{ github.token }}
+          path: build/archived-climate
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-${{ matrix.region }}
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+          path: build/prior
+      - run: |
+          mkdir -p build/raw
+          f=$(find build/archived-climate -name gpcc.nc -type f -print -quit)
+          test -n "$f"
+          echo "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff  $f" | sha256sum -c -
+          cp "$f" build/raw/gpcc.nc
+      - run: python scripts/extract_fia_count_mass.py --state ${{ matrix.state }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: count-mass-${{ matrix.state }}
+          path: build/count_mass/
+          if-no-files-found: warn
+          retention-days: 30
+  summarize:
+    needs: state
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: count-mass-*
+          path: build/trees
+      - run: python -m pip install numpy pandas
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-appalachia
+          run-id: 47738434721
+          github-token: ${{ github.token }}
+          path: build/prior/appalachia
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-northeast
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/northeast
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-central_hardwoods
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/central_hardwoods
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-great_lakes
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/great_lakes
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-southern_uplands
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/southern_uplands
+      - uses: actions/download-artifact@v4
+        with:
+          name: fia-water-stress-reuse
+          run-id: 47760505000
+          github-token: ${{ github.token }}
+          path: build/water
+      - run: python scripts/summarize_fia_count_mass.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: count-mass-summary
+          path: build/count_mass_summary/
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,5473 @@
+{
+  "status": "complete",
+  "input_rows": 17422,
+  "input_file_sha256": {
+    "matched_exposures.csv.gz": "0cf0cf56504b38ea5593b60a67980bffd633577b0c045a7f9905971696c7674c",
+    "cell_year_climate.csv.gz": "b5136054c17e4b6a71ace5e1367728233c9de157fdebebc89b14564dbc13ff32"
+  },
+  "new_sealed_284b_endpoints": 0,
+  "states": [
+    "IL",
+    "IN",
+    "KY",
+    "ME",
+    "MI",
+    "MN",
+    "NC",
+    "NH",
+    "OH",
+    "PA",
+    "TN",
+    "VA",
+    "VT",
+    "WI",
+    "WV"
+  ],
+  "missing_states": [],
+  "receipts": [
+    {
+      "state": "IL",
+      "rows": 340,
+      "tree_rows": 7433,
+      "strict": 213,
+      "near": 271,
+      "prior_artifact_verified": true,
+      "sources": {
+        "IL_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_PLOT.zip",
+          "sha256": "b1932fc8302a3d891d04d432463c12a483ae1cae750e6cdff7c457eb2af20833",
+          "bytes": 1079993
+        },
+        "IL_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_COND.zip",
+          "sha256": "3c706d0a00e5b8e52f33df57e087bdf1538c89c027854dcbc61827a867a563e8",
+          "bytes": 1290405
+        },
+        "IL_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_SUBPLOT.zip",
+          "sha256": "123689a3946699f35b3209c3cb6c70a69542e794720ac9cd95b5080fa8b813b2",
+          "bytes": 927461
+        },
+        "IL_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IL_TREE.zip",
+          "sha256": "365550c1d82fb26020c68c711c049507cd5f8ffed8ebf9b11e02cad37a6b2fd0",
+          "bytes": 21682422
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "4de4402ed09181dee94e0100ef2f5ce534e336af10cbdee5023f6d040cf121bf",
+      "baseline_sha256": "26f2336be95fb8a18b247fb151d6962b33580e5b6066fd24c27974e94bb4db8c",
+      "fates": {
+        "0": 6406,
+        "1": 719,
+        "2": 3,
+        "3": 305
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "IN",
+      "rows": 382,
+      "tree_rows": 8249,
+      "strict": 303,
+      "near": 353,
+      "prior_artifact_verified": true,
+      "sources": {
+        "IN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_PLOT.zip",
+          "sha256": "575e8bc62043375894c91343c64d89ac1c1ea047511ab908fd73d4d66899c0bd",
+          "bytes": 954356
+        },
+        "IN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_COND.zip",
+          "sha256": "91d4760f7ddf510e7a1b9c32267ca7c585a28169ccd10cbc00854d5ccb4392bc",
+          "bytes": 1306188
+        },
+        "IN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_SUBPLOT.zip",
+          "sha256": "beef9e4721b4552cf02a68032e54402844f289f2bec8a4adfffff0a26bb409d1",
+          "bytes": 765110
+        },
+        "IN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/IN_TREE.zip",
+          "sha256": "32a96c0c213b6d6ca5e8a038d5d09de1a0f635096e26300698dec769cddbc02d",
+          "bytes": 29599444
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "4de4402ed09181dee94e0100ef2f5ce534e336af10cbdee5023f6d040cf121bf",
+      "baseline_sha256": "cda42b56b2e5d0812b4388b9617a45bab43e3bfaaf2fa605ab3d2573e3642115",
+      "fates": {
+        "0": 7448,
+        "1": 710,
+        "2": 2,
+        "3": 89
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "KY",
+      "rows": 926,
+      "tree_rows": 21340,
+      "strict": 602,
+      "near": 794,
+      "prior_artifact_verified": true,
+      "sources": {
+        "KY_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_PLOT.zip",
+          "sha256": "eff1e342b7878c253e561ecfc27bad19ecec58742c9949dccabdcd6622ad4bfe",
+          "bytes": 707573
+        },
+        "KY_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_COND.zip",
+          "sha256": "f1214b63dd5777d145ae61b0ec57e0ebda120f5fd823fd6a9a0f31ec32c36052",
+          "bytes": 1452557
+        },
+        "KY_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_SUBPLOT.zip",
+          "sha256": "aa5b73a828ea17eaa35f12569de83b9303214b32b2ae249c86ba4e7d3b2e63a4",
+          "bytes": 730948
+        },
+        "KY_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_TREE.zip",
+          "sha256": "4e6106afdc48157e83d40f6e4c3568fecf764287f6f270b191afd1736b7e1cf9",
+          "bytes": 46141969
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "df18873ea38aaab8b79592eaf5123d746a1892d04e8f71ca9a3a406a4a497d0e",
+      "baseline_sha256": "22ed5242d23de44fcaeea25631692a893b4d362b872375f017fc9b849e3f8462",
+      "fates": {
+        "0": 19431,
+        "1": 1499,
+        "2": 14,
+        "3": 396
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "ME",
+      "rows": 1803,
+      "tree_rows": 52945,
+      "strict": 1646,
+      "near": 1759,
+      "prior_artifact_verified": true,
+      "sources": {
+        "ME_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_PLOT.zip",
+          "sha256": "f73b5692b1f9ac4789327bfef5fdc798dfbf3a15e4694b84f1b7d0bbd9df17ab",
+          "bytes": 707534
+        },
+        "ME_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_COND.zip",
+          "sha256": "a828a595491468c8e28a40d86b54fc9b91531b60938df63fcea6ec6780360c58",
+          "bytes": 1873083
+        },
+        "ME_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_SUBPLOT.zip",
+          "sha256": "7d2aaaaf14d683a34f1f1315e364ea3144e751d436f3c6cce171af64b7213cf2",
+          "bytes": 830534
+        },
+        "ME_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_TREE.zip",
+          "sha256": "2dd60ffd75f70fdb3d916306076b6e3d3bcddab14f76b0e08c7fca5b9a70149d",
+          "bytes": 129569856
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "2c014a5e1e55d71fb6ebc11b0432bce1350740d3908130940ea6d8aedb41f19b",
+      "baseline_sha256": "f127976f55c90329bc61e19f639d542c2471f85031408663c5d9fa395839f64f",
+      "fates": {
+        "0": 49713,
+        "1": 3031,
+        "2": 3,
+        "3": 198
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "MI",
+      "rows": 1790,
+      "tree_rows": 56779,
+      "strict": 1402,
+      "near": 1619,
+      "prior_artifact_verified": true,
+      "sources": {
+        "MI_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_PLOT.zip",
+          "sha256": "978fced4cbea1c00d4c0d0d00c340c5abf3ce6f26ad87b4275541b3b1c5574db",
+          "bytes": 2116536
+        },
+        "MI_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_COND.zip",
+          "sha256": "223469b94f95dca760f6db4d3a4bc0227e0922528682872816185e14af1f4bbe",
+          "bytes": 4648827
+        },
+        "MI_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_SUBPLOT.zip",
+          "sha256": "3e6f9f0e0bf354b4f359c80d64b2ed250f47a469e494c1c60a7ba3a7fd5ddf38",
+          "bytes": 1994124
+        },
+        "MI_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+          "sha256": "04aaa73346fcee46a7ca5d22c5f8e53e0bb749173abf0e1573c11e3a4ba23ee7",
+          "bytes": 198564388
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "c03df9d91ebc7a91f6b09783b6a06c44c0d342e0928cd13768e38f61f9c0b33c",
+      "baseline_sha256": "aa0891de094946c07a16f7bed9743ea999181b4d4bb3196a9cd7c7b2b3a10ea5",
+      "fates": {
+        "0": 52214,
+        "1": 3788,
+        "2": 5,
+        "3": 772
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "MN",
+      "rows": 2504,
+      "tree_rows": 62329,
+      "strict": 1929,
+      "near": 2235,
+      "prior_artifact_verified": true,
+      "sources": {
+        "MN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_PLOT.zip",
+          "sha256": "ff6261bde87a0929ae32769be0c8a5c582303a61bc17a2c242b945f93d5552f1",
+          "bytes": 4099627
+        },
+        "MN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_COND.zip",
+          "sha256": "68521dea859fe8e963ef1363e19a1804ad4840bd8c21b8cf017ef44626ab3745",
+          "bytes": 6676624
+        },
+        "MN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_SUBPLOT.zip",
+          "sha256": "ecb132288e5ffbdc3842999476af5754aab9081b6dbf25d908ebcc7954edcefc",
+          "bytes": 3621978
+        },
+        "MN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MN_TREE.zip",
+          "sha256": "45f03e6888dc95c5457d4c137568e87b56b9f3248041ca655a7981f22cb86cca",
+          "bytes": 189835849
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "c03df9d91ebc7a91f6b09783b6a06c44c0d342e0928cd13768e38f61f9c0b33c",
+      "baseline_sha256": "cf488218ba256ecf844034f8c2ad090003e512ad87f555216a830c1f69ad5ef2",
+      "fates": {
+        "0": 55795,
+        "1": 5481,
+        "2": 10,
+        "3": 1043
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "NC",
+      "rows": 1026,
+      "tree_rows": 29775,
+      "strict": 658,
+      "near": 893,
+      "prior_artifact_verified": true,
+      "sources": {
+        "NC_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_PLOT.zip",
+          "sha256": "2c13963af246809f4c268c1da54a838df8bbe93050010af93c77aa8a3e744e36",
+          "bytes": 1618239
+        },
+        "NC_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_COND.zip",
+          "sha256": "56840e81b188e0693a057e96b47cfc2a393ef1efeb2489bed5933612011f0ef8",
+          "bytes": 3259293
+        },
+        "NC_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_SUBPLOT.zip",
+          "sha256": "81a2bf58e2a4f3caca12efada61265369d0ff02926fd96f74b84c532935ac6b9",
+          "bytes": 3148495
+        },
+        "NC_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_TREE.zip",
+          "sha256": "dc267a086d9f6581126372dffa78d2dbcb5bca31886095feec5a0ec2f6b6c095",
+          "bytes": 113896527
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "df18873ea38aaab8b79592eaf5123d746a1892d04e8f71ca9a3a406a4a497d0e",
+      "baseline_sha256": "496b132dd10b7d34e239d091879dc1b95245925e1ef5fd4f59432b13aef820cc",
+      "fates": {
+        "0": 26576,
+        "1": 2651,
+        "2": 29,
+        "3": 519
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "NH",
+      "rows": 517,
+      "tree_rows": 18573,
+      "strict": 463,
+      "near": 502,
+      "prior_artifact_verified": true,
+      "sources": {
+        "NH_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_PLOT.zip",
+          "sha256": "d9872e8c17440bef82e2cb9f226b94089ca5ff66aa81f08919714bc338e85e52",
+          "bytes": 164464
+        },
+        "NH_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_COND.zip",
+          "sha256": "a4d0afd5d168cd5a9769450872d901f3f74b68a930c21e1c5571b5bdb932f19f",
+          "bytes": 439155
+        },
+        "NH_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_SUBPLOT.zip",
+          "sha256": "50e747da2b5440c03f7b40868a794dd52fb72e0e735ea211ce99e10f26caca0f",
+          "bytes": 189382
+        },
+        "NH_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NH_TREE.zip",
+          "sha256": "7d16b6e3ae259ffb6dbfcf05b9ad13d57375d53b68b05e3917fd97407cda4a1e",
+          "bytes": 32926428
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "2c014a5e1e55d71fb6ebc11b0432bce1350740d3908130940ea6d8aedb41f19b",
+      "baseline_sha256": "b90f9158475fcc961fe4203eb21595e347b1a4bafb45b0ae3ae64c38a1d67a4a",
+      "fates": {
+        "0": 17235,
+        "1": 1265,
+        "2": 1,
+        "3": 72
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "OH",
+      "rows": 477,
+      "tree_rows": 11033,
+      "strict": 395,
+      "near": 444,
+      "prior_artifact_verified": true,
+      "sources": {
+        "OH_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_PLOT.zip",
+          "sha256": "a784825f27c2cbb6e22bedef340814e531dd40c7b84f61620942820affe6cab4",
+          "bytes": 642528
+        },
+        "OH_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_COND.zip",
+          "sha256": "2048e6d80a5abadafcb8ea92d6ec1941947421801c0f039249cf037bc29b3ec7",
+          "bytes": 1067322
+        },
+        "OH_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_SUBPLOT.zip",
+          "sha256": "71dfc42bc09a9ee8d061af8238f17851beedc9f51371c21e8d8c0fe71bfb2ee2",
+          "bytes": 732490
+        },
+        "OH_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_TREE.zip",
+          "sha256": "fed61cad80a641e5a33316075598f4b60473d566660cfe33f4d91dbccff4072b",
+          "bytes": 30474044
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "4de4402ed09181dee94e0100ef2f5ce534e336af10cbdee5023f6d040cf121bf",
+      "baseline_sha256": "c574e0f5f541e49e5eec25b84b5437646623e58ed430bc62c569782f92a31b69",
+      "fates": {
+        "0": 9934,
+        "1": 987,
+        "2": 2,
+        "3": 110
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "PA",
+      "rows": 1320,
+      "tree_rows": 35661,
+      "strict": 1131,
+      "near": 1241,
+      "prior_artifact_verified": true,
+      "sources": {
+        "PA_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_PLOT.zip",
+          "sha256": "cf97aa6f436b64bd2d1094d98826ade7510337768d48e41ccfb74f3f093ab96b",
+          "bytes": 794871
+        },
+        "PA_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_COND.zip",
+          "sha256": "008899365c1f90be42583e81a80e8c68a1c0d5adce6320573472f8bc6c1f481d",
+          "bytes": 1752440
+        },
+        "PA_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_SUBPLOT.zip",
+          "sha256": "1ba10a37c76e320a32b0d9215d4c4719cb7e622464a18893874864766e83fd94",
+          "bytes": 891518
+        },
+        "PA_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_TREE.zip",
+          "sha256": "243678b57ac10aa1a92db2f5b71812783d005bd98b9fa633f1c35bbcbb6fb91d",
+          "bytes": 76035158
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "45baff22bc8ee0f6b6a3a6e6138789adff8996741ce764242855e555de308240",
+      "baseline_sha256": "26a1e1477478dbb1c42e62afbf4aed01197ae138f845987c64b562594a95d648",
+      "fates": {
+        "0": 33174,
+        "1": 2220,
+        "2": 4,
+        "3": 263
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "TN",
+      "rows": 1176,
+      "tree_rows": 29666,
+      "strict": 759,
+      "near": 969,
+      "prior_artifact_verified": true,
+      "sources": {
+        "TN_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_PLOT.zip",
+          "sha256": "7943bc78c339cd09e8517d8a9a600041b759257a1edace0d2608c5b484b35b83",
+          "bytes": 1007154
+        },
+        "TN_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_COND.zip",
+          "sha256": "8098463badc011e1ec21cc77eb0114224ff8cc5f129c129d00f02bdbf828ecf2",
+          "bytes": 2118849
+        },
+        "TN_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_SUBPLOT.zip",
+          "sha256": "98f408d5fd0d37d3f5f8a93ee3a328108f67a747bddb2dddf5859001fbdf9ba2",
+          "bytes": 1408633
+        },
+        "TN_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/TN_TREE.zip",
+          "sha256": "ae4fa0716e915db5293c23e98a00b24c3903cb4a0aaa55e2972362fd04dd9f7f",
+          "bytes": 75718263
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "df18873ea38aaab8b79592eaf5123d746a1892d04e8f71ca9a3a406a4a497d0e",
+      "baseline_sha256": "9e8eef2ebe409f90f85841210fee18044dd65b61a993b27cbf9107148886cad8",
+      "fates": {
+        "0": 26726,
+        "1": 2155,
+        "2": 6,
+        "3": 779
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "VA",
+      "rows": 1474,
+      "tree_rows": 40772,
+      "strict": 1062,
+      "near": 1342,
+      "prior_artifact_verified": true,
+      "sources": {
+        "VA_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_PLOT.zip",
+          "sha256": "d073bdbfc2f02587997b26cb2f89a8d1601de128d5caa6c36939507d4a3755c3",
+          "bytes": 1431343
+        },
+        "VA_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_COND.zip",
+          "sha256": "4c9c63a94e77304c0a01703114174748c5111363f4fe85e001c5eaace65a0dcf",
+          "bytes": 2950176
+        },
+        "VA_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_SUBPLOT.zip",
+          "sha256": "cf8f045a9d5899dd1839e2f49cdb95fc3ea120ee88c12179586121f94e8d1c43",
+          "bytes": 2638876
+        },
+        "VA_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VA_TREE.zip",
+          "sha256": "d85b866f42634c9f6954b3d51275a43d8fc63f992ca3135ed46040ed80d63ac0",
+          "bytes": 115425812
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "45baff22bc8ee0f6b6a3a6e6138789adff8996741ce764242855e555de308240",
+      "baseline_sha256": "92b23288f0aaf95bceb87bdb60ec233d4f398f7010e37b2f8731f96fe0151801",
+      "fates": {
+        "0": 37853,
+        "1": 2312,
+        "2": 26,
+        "3": 581
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "VT",
+      "rows": 504,
+      "tree_rows": 15344,
+      "strict": 453,
+      "near": 491,
+      "prior_artifact_verified": true,
+      "sources": {
+        "VT_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_PLOT.zip",
+          "sha256": "74946f9daf337b6f619987696d3c78000dea7c930f18dad8b8a6cebaef128eac",
+          "bytes": 166398
+        },
+        "VT_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_COND.zip",
+          "sha256": "5b1e92baf861c933fdcefbed3c20ef4724a2fd46bb78d666a77eed8eacec2699",
+          "bytes": 413952
+        },
+        "VT_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_SUBPLOT.zip",
+          "sha256": "ad3d6e6711d7a96be8ce0d3cd954032c85b86e6c079c08248463e52abfc2d093",
+          "bytes": 191668
+        },
+        "VT_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/VT_TREE.zip",
+          "sha256": "5d7b0e40c69eeba6bae9911b1168167ec83c31be240ed50c5b4c789316e06928",
+          "bytes": 26535396
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "2c014a5e1e55d71fb6ebc11b0432bce1350740d3908130940ea6d8aedb41f19b",
+      "baseline_sha256": "fcc91d0fe33a8e5750a7dfab9b5dc0e8436cf980c2bc0b7f517093e403b87af0",
+      "fates": {
+        "0": 14230,
+        "1": 1018,
+        "2": 2,
+        "3": 94
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "WI",
+      "rows": 2289,
+      "tree_rows": 58578,
+      "strict": 1882,
+      "near": 2085,
+      "prior_artifact_verified": true,
+      "sources": {
+        "WI_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_PLOT.zip",
+          "sha256": "2ae866909bf093225dd0715f335da99ce1825ecca1b4053c2ee1ac6e9333d5e5",
+          "bytes": 2263035
+        },
+        "WI_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_COND.zip",
+          "sha256": "ad599d00cabab33b22d27ca11111f5a1226e1ec2cbfa7755985ff95745a56a57",
+          "bytes": 4990788
+        },
+        "WI_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_SUBPLOT.zip",
+          "sha256": "befbcf002b50d45bee49635e6ec86be864c7631e11f3b21ebc7d0fb4c7dc122f",
+          "bytes": 2358518
+        },
+        "WI_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_TREE.zip",
+          "sha256": "b124c9aa724d361500b43d1ce128e4b0ef3b9c591a42b3282406267de7cad937",
+          "bytes": 159612885
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "c03df9d91ebc7a91f6b09783b6a06c44c0d342e0928cd13768e38f61f9c0b33c",
+      "baseline_sha256": "9658b8a28b05704218f4067ae034572c8838a129c1a4960174f98a7e15fcfff2",
+      "fates": {
+        "0": 53512,
+        "1": 4292,
+        "2": 2,
+        "3": 772
+      },
+      "new_sealed_284b_endpoints": 0
+    },
+    {
+      "state": "WV",
+      "rows": 927,
+      "tree_rows": 24325,
+      "strict": 747,
+      "near": 863,
+      "prior_artifact_verified": true,
+      "sources": {
+        "WV_PLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_PLOT.zip",
+          "sha256": "6c862e001d4a620c2d37e50172a10f436042dfe0eedf51076eb8c61057dd3e0b",
+          "bytes": 493443
+        },
+        "WV_COND.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_COND.zip",
+          "sha256": "75e2af4fe3ee6f79a2806c979dc1a6f00776c1fc79d1f6d7ec58159a917bc615",
+          "bytes": 1135601
+        },
+        "WV_SUBPLOT.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_SUBPLOT.zip",
+          "sha256": "9d015d13416c34b91b4afbfbb7510afd9cac657ba0572e60d9a7d8c2169751e1",
+          "bytes": 565575
+        },
+        "WV_TREE.zip": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WV_TREE.zip",
+          "sha256": "0ef21cc41a42a78dec9505241f8cfff9564ee3f3edf7f1503b4b5c5876d980e5",
+          "bytes": 50620203
+        }
+      },
+      "gpcc": {
+        "sha256": "91135839db294eeee252dd79cd9fcd14cb8d6601d40818b35381881bbae665ff",
+        "bytes": 22549461,
+        "source": "previous verified ForC run 47730120781 artifact 16021780320"
+      },
+      "prior_table_sha256": "45baff22bc8ee0f6b6a3a6e6138789adff8996741ce764242855e555de308240",
+      "baseline_sha256": "f852fc67e916c33cb2f2c1a79201f70e328cf2b10d90775fa4ed82c9f19c8cef",
+      "fates": {
+        "0": 22393,
+        "1": 1714,
+        "2": 5,
+        "3": 213
+      },
+      "new_sealed_284b_endpoints": 0
+    }
+  ],
+  "tree_rows": 472802,
+  "tree_fates": {
+    "0": 432640,
+    "1": 33842,
+    "2": 114,
+    "3": 6206
+  },
+  "conditional_MC_audit": {
+    "neutral": {
+      "nondeterministic_plots": 11863,
+      "mean_mc_error": 0.0013960327992537651,
+      "max_deterministic_error": 3.552713678800501e-15,
+      "standardized_RMS": 1.008962218949996
+    },
+    "species": {
+      "nondeterministic_plots": 10809,
+      "mean_mc_error": 0.00038635801215378417,
+      "max_deterministic_error": 3.552713678800501e-15,
+      "standardized_RMS": 0.998395959296054
+    }
+  },
+  "strict_gpcc": {
+    "support": {
+      "cells": 26,
+      "blocks": 12,
+      "plots": 8466,
+      "groups": {
+        "0": 4524,
+        "1": 3942
+      },
+      "status": "estimated"
+    },
+    "conditional_simulation": {
+      "neutral": {
+        "0": {
+          "tail_M_share": {
+            "mean": 0.4686332512963083,
+            "lo": 0.4478979689260048,
+            "hi": 0.49014699754810215,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.4191128922237063,
+            "lo": 0.3607797185972912,
+            "hi": 0.48221998081880585,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 10.852756976127909,
+            "lo": 9.381169642861083,
+            "hi": 12.950550256216703,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.9316988240305188,
+            "lo": 1.831418976705817,
+            "hi": 2.0346721757923825,
+            "draws": 399
+          }
+        },
+        "1": {
+          "tail_M_share": {
+            "mean": 0.46166017205281734,
+            "lo": 0.4348123371798275,
+            "hi": 0.4969776152475661,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.3882138174569321,
+            "lo": 0.2987676236017649,
+            "hi": 0.4815630213167369,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 13.323828882045587,
+            "lo": 9.939741911248325,
+            "hi": 18.725062129555315,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 2.0038932512814784,
+            "lo": 1.8767155174604795,
+            "hi": 2.182696447260159,
+            "draws": 399
+          }
+        }
+      },
+      "species": {
+        "0": {
+          "tail_M_share": {
+            "mean": 0.4740757163487368,
+            "lo": 0.45909808720223794,
+            "hi": 0.49317679275255455,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.4230334200327611,
+            "lo": 0.3842093874576578,
+            "hi": 0.4717804513118091,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 10.983393175356976,
+            "lo": 9.814049437763762,
+            "hi": 12.748808436259726,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.8497931334039759,
+            "lo": 1.7830454047081257,
+            "hi": 1.9294453943463106,
+            "draws": 399
+          }
+        },
+        "1": {
+          "tail_M_share": {
+            "mean": 0.475273086414964,
+            "lo": 0.46146163435731763,
+            "hi": 0.4900129373910747,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.33333211615258623,
+            "lo": 0.274975739868087,
+            "hi": 0.3857365535098062,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 10.77556340706718,
+            "lo": 9.769825802461424,
+            "hi": 11.891118574535332,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.8061935632654433,
+            "lo": 1.7335042275290304,
+            "hi": 1.882721590357804,
+            "draws": 399
+          }
+        }
+      }
+    },
+    "cell": {
+      "groups": {
+        "0": {
+          "mean_M": {
+            "estimate": 1.5690827896979964,
+            "lo": 1.2598749879290572,
+            "hi": 2.0029267709742897,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.4962358174349902,
+            "lo": 0.451181864827277,
+            "hi": 0.5428153524725374,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.41390258677553243,
+            "lo": 0.25265507308108487,
+            "hi": 0.5591066686877363,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 9.187000545971872,
+            "lo": 5.629326250037166,
+            "hi": 14.24006461876987,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.3835505847682239,
+            "lo": 0.3491936028687026,
+            "hi": 0.41720372497835767,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.3188229805402958,
+            "lo": 0.2840177095786774,
+            "hi": 0.350666436846784,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.1257517449003902,
+            "lo": 0.9231631761724268,
+            "hi": 1.3492231388764389,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.29047473509141297,
+            "lo": 0.2646818025481821,
+            "hi": 0.317136489094887,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.916578937551243,
+            "lo": 5.394417987678505,
+            "hi": 9.118913769300525,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 3.023585620508368,
+            "lo": 2.4136094431064774,
+            "hi": 3.8878839996884564,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.875558211787727,
+            "lo": 3.1857367785925814,
+            "hi": 4.630270948389082,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.2875419470966825,
+            "lo": 1.9787853147532222,
+            "hi": 2.707122567749215,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 8.865501977879434,
+            "lo": 7.398875014628842,
+            "hi": 10.685700581416219,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.40161211198358504,
+            "lo": 0.3834294857218129,
+            "hi": 0.42373968220004976,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 7.6736883317386075,
+            "lo": 5.2682939839276495,
+            "hi": 10.968111211855282,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 1.931698824030519,
+            "lo": 1.6138167363732745,
+            "hi": 2.327631755613758,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.4686012099181441,
+            "lo": 0.44533685810416024,
+            "hi": 0.49399870786856775,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.4199235583317776,
+            "lo": 0.3029880431545988,
+            "hi": 0.5384347507112928,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 10.852756976127909,
+            "lo": 7.762166570474133,
+            "hi": 14.694007490070305,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.36261603433252265,
+            "lo": -0.4750498088346832,
+            "hi": -0.25179493897125305,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.0276346075168461,
+            "lo": 0.0015052280374629622,
+            "hi": 0.0557533966713324,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.006020971556245147,
+            "lo": -0.07923825488712755,
+            "hi": 0.0452394309239133,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -1.665756430156037,
+            "lo": -3.0789174210734824,
+            "hi": 0.04072548493353719,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 10.842099419397334,
+            "lo": 7.722094379613228,
+            "hi": 14.74892130355662,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.29223224811886517,
+            "lo": 0.23072521504955892,
+            "hi": 0.35672659647520416,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 3.168411087658726,
+            "lo": 2.249466206628707,
+            "hi": 4.256716190290451,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.8497931334039766,
+            "lo": 1.4873589852637041,
+            "hi": 2.345869230495803,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.47412424384371127,
+            "lo": 0.4312289117044717,
+            "hi": 0.516760989802724,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.4235363656717367,
+            "lo": 0.27903984742789856,
+            "hi": 0.5541820819297543,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 10.983393175356976,
+            "lo": 7.066415078644383,
+            "hi": 16.261720275466537,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.28071034370598014,
+            "lo": -0.35948177734533504,
+            "hi": -0.2074820096461943,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.02211157359127891,
+            "lo": 0.00817163930218786,
+            "hi": 0.03429340460799841,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": -0.00963377889620426,
+            "lo": -0.05854373765842123,
+            "hi": 0.026245061688891843,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -1.796392629385105,
+            "lo": -2.6113579902270594,
+            "hi": -1.0393350563321784,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 10.960246538781576,
+            "lo": 7.020882269738213,
+            "hi": 16.25794497395457,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.10418703224290969,
+            "lo": 0.0738364689264186,
+            "hi": 0.1502934120171041,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.1419155595262753,
+            "lo": 0.8119022290333471,
+            "hi": 1.5159584728343016,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.06698909793455904,
+            "lo": 0.04903251904428232,
+            "hi": 0.08284259859657218,
+            "valid_draws": 2000
+          }
+        },
+        "1": {
+          "mean_M": {
+            "estimate": 1.5599830165249544,
+            "lo": 1.3301837861147758,
+            "hi": 1.8257712552704293,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.5175336486423598,
+            "lo": 0.4784062785938251,
+            "hi": 0.5609781670354301,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.34095984505975263,
+            "lo": 0.24291658366444624,
+            "hi": 0.42959127021497606,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 9.868598280255107,
+            "lo": 6.4060184992919895,
+            "hi": 14.746761432451677,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.39298561610240607,
+            "lo": 0.36542338590018836,
+            "hi": 0.4204156440466835,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.29109063355254094,
+            "lo": 0.25990122246424624,
+            "hi": 0.32305948293022463,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.2061809331934619,
+            "lo": 0.9646294496021053,
+            "hi": 1.4805015073848233,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.3171392301600839,
+            "lo": 0.2858702116842561,
+            "hi": 0.35321522640308295,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.6933880327951,
+            "lo": 5.457738238703404,
+            "hi": 8.282646769757816,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.6369046308243673,
+            "lo": 2.321628296440658,
+            "hi": 2.992403578986288,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.8033167091457343,
+            "lo": 3.0836649337586213,
+            "hi": 4.558359742471985,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.5383504411013025,
+            "lo": 2.059744646994785,
+            "hi": 3.1629103614183705,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 9.654150646308029,
+            "lo": 8.254808926569492,
+            "hi": 11.500119411920211,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.39861465171763577,
+            "lo": 0.36091378478466807,
+            "hi": 0.44071344604649887,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 9.291614745389591,
+            "lo": 6.080657751786147,
+            "hi": 13.547019898990387,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 2.0038932512814793,
+            "lo": 1.7041299533716692,
+            "hi": 2.331397571639775,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.4620353466026224,
+            "lo": 0.4256782707171747,
+            "hi": 0.5029924017655558,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.39114976338492213,
+            "lo": 0.3005612595557643,
+            "hi": 0.48145803498392803,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 13.323828882045591,
+            "lo": 9.01888509198633,
+            "hi": 18.804175301685245,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.4439102347565249,
+            "lo": -0.6212931330329275,
+            "hi": -0.28905816190091643,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.055498302039737435,
+            "lo": 0.028289516812369457,
+            "hi": 0.07758811526683582,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.0501899183251695,
+            "lo": -0.16719363673808557,
+            "hi": 0.030802049556021963,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -3.4552306017904844,
+            "lo": -7.856138684530095,
+            "hi": -0.6194620333300846,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 13.214961576315055,
+            "lo": 9.07464803974478,
+            "hi": 18.45297161923849,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.29688673767748297,
+            "lo": 0.1872660520135568,
+            "hi": 0.40293979384089756,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 3.9233468309254644,
+            "lo": 2.2965102440758454,
+            "hi": 6.316641972624366,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.8061935632654438,
+            "lo": 1.5506998862634287,
+            "hi": 2.0895231435077695,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.47530287702751817,
+            "lo": 0.44053866652468615,
+            "hi": 0.5116403244354454,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.33397620756085317,
+            "lo": 0.24509588387440343,
+            "hi": 0.4174978242399856,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 10.775563407067182,
+            "lo": 7.351353515129765,
+            "hi": 15.44768509433356,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.24621054674048937,
+            "lo": -0.3292581494239688,
+            "hi": -0.17190158599202734,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.04223077161484168,
+            "lo": 0.028413378989078555,
+            "hi": 0.05566791095300707,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": 0.006983637498899464,
+            "lo": -0.057589851953983646,
+            "hi": 0.06415218096748218,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -0.9069651268120751,
+            "lo": -1.7445628303901024,
+            "hi": -0.14821638991231492,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 10.759092860509636,
+            "lo": 7.323873213265245,
+            "hi": 15.429770904264968,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.10901792797856293,
+            "lo": 0.0684226331059074,
+            "hi": 0.16330976029847827,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.17293401058171,
+            "lo": 0.8452130868888846,
+            "hi": 1.5364499628921775,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.06342069488498664,
+            "lo": 0.048374350099635886,
+            "hi": 0.08088546341528248,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "difference": {
+        "mean_M": {
+          "estimate": -0.009099773173042003,
+          "lo": -0.4781486623526651,
+          "hi": 0.3646616728238207,
+          "valid_draws": 2000
+        },
+        "tail_M_share": {
+          "estimate": 0.021297831207369666,
+          "lo": -0.032064047576083964,
+          "hi": 0.06852793435547093,
+          "valid_draws": 2000
+        },
+        "tail_large_share": {
+          "estimate": -0.0729427417157798,
+          "lo": -0.20874753058629278,
+          "hi": 0.0666296643839998,
+          "valid_draws": 2000
+        },
+        "within_M_var": {
+          "estimate": 0.6815977342832351,
+          "lo": -5.362337963927049,
+          "hi": 5.677634763241188,
+          "valid_draws": 2000
+        },
+        "count_top10_share": {
+          "estimate": 0.009435031334182165,
+          "lo": -0.01902398644228969,
+          "hi": 0.040089427654314884,
+          "valid_draws": 2000
+        },
+        "zero_count_fraction": {
+          "estimate": -0.02773234698775484,
+          "lo": -0.05895319816465565,
+          "hi": 0.0004066752509114075,
+          "valid_draws": 2000
+        },
+        "tail_count_rate": {
+          "estimate": 0.08042918829307166,
+          "lo": -0.15558036475880052,
+          "hi": 0.3543524903946841,
+          "valid_draws": 2000
+        },
+        "rest_count_rate": {
+          "estimate": 0.026664495068670913,
+          "lo": -0.011236963035322099,
+          "hi": 0.06856141283834408,
+          "valid_draws": 2000
+        },
+        "tail_mean_dead_mass": {
+          "estimate": -0.22319090475614356,
+          "lo": -2.135029595945026,
+          "hi": 1.3075387499591913,
+          "valid_draws": 2000
+        },
+        "rest_mean_dead_mass": {
+          "estimate": -0.38668098968400066,
+          "lo": -1.3261558082026297,
+          "hi": 0.31012219867895546,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_count_rate_ratio": {
+          "estimate": -0.07224150264199292,
+          "lo": -0.7330697250980667,
+          "hi": 0.6054199855154052,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_dead_mass_ratio": {
+          "estimate": 0.25080849400462,
+          "lo": -0.4147757683647347,
+          "hi": 0.8987079660814997,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_M_ratio": {
+          "estimate": 0.7886486684285945,
+          "lo": -1.2060078984078868,
+          "hi": 2.578484493018216,
+          "valid_draws": 2000
+        },
+        "homogeneous_tail_M_share": {
+          "estimate": -0.00299746026594927,
+          "lo": -0.03730123925439201,
+          "hi": 0.03516535632488563,
+          "valid_draws": 2000
+        },
+        "homogeneous_within_M_var": {
+          "estimate": 1.6179264136509834,
+          "lo": -2.5805390976494413,
+          "hi": 5.631950458845502,
+          "valid_draws": 2000
+        },
+        "neutral_mean_M": {
+          "estimate": 0.07219442725096026,
+          "lo": -0.307923917416433,
+          "hi": 0.4059936247075258,
+          "valid_draws": 2000
+        },
+        "neutral_tail_M_share": {
+          "estimate": -0.0065658633155216695,
+          "lo": -0.04248092282830974,
+          "hi": 0.029388789643470626,
+          "valid_draws": 2000
+        },
+        "neutral_tail_large_share": {
+          "estimate": -0.028773794946855447,
+          "lo": -0.16043510078682022,
+          "hi": 0.09310762586181559,
+          "valid_draws": 2000
+        },
+        "neutral_within_M_var": {
+          "estimate": 2.4710719059176824,
+          "lo": -2.593831864786129,
+          "hi": 7.798589512134953,
+          "valid_draws": 2000
+        },
+        "neutral_excess_mean_M": {
+          "estimate": -0.08129420042400226,
+          "lo": -0.2643352512021422,
+          "hi": 0.0701869917286388,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_M_share": {
+          "estimate": 0.027863694522891336,
+          "lo": -0.00003346335995502429,
+          "hi": 0.05540450437400218,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_large_share": {
+          "estimate": -0.044168946768924355,
+          "lo": -0.11870545120030046,
+          "hi": 0.024806575735342153,
+          "valid_draws": 2000
+        },
+        "neutral_excess_within_M_var": {
+          "estimate": -1.7894741716344473,
+          "lo": -5.9652629172126606,
+          "hi": 1.3003745389324397,
+          "valid_draws": 2000
+        },
+        "neutral_analytic_var": {
+          "estimate": 2.372862156917721,
+          "lo": -2.581270153742144,
+          "hi": 7.4775176934556065,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var_share": {
+          "estimate": 0.0046544895586178026,
+          "lo": -0.09799083584071824,
+          "hi": 0.11430846308855269,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var": {
+          "estimate": 0.7549357432667385,
+          "lo": -0.7047456160790884,
+          "hi": 2.7959490403604335,
+          "valid_draws": 2000
+        },
+        "species_mean_M": {
+          "estimate": -0.04359957013853277,
+          "lo": -0.545068086246007,
+          "hi": 0.33747477091827977,
+          "valid_draws": 2000
+        },
+        "species_tail_M_share": {
+          "estimate": 0.0011786331838068986,
+          "lo": -0.045413714864775134,
+          "hi": 0.04447167702047146,
+          "valid_draws": 2000
+        },
+        "species_tail_large_share": {
+          "estimate": -0.08956015811088353,
+          "lo": -0.2113010281606844,
+          "hi": 0.0421113769620083,
+          "valid_draws": 2000
+        },
+        "species_within_M_var": {
+          "estimate": -0.20782976828979471,
+          "lo": -6.166228267773339,
+          "hi": 4.529523819059598,
+          "valid_draws": 2000
+        },
+        "species_excess_mean_M": {
+          "estimate": 0.03449979696549077,
+          "lo": -0.03014743168618243,
+          "hi": 0.09118773002057548,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_M_share": {
+          "estimate": 0.020119198023562768,
+          "lo": 0.0039902310968592215,
+          "hi": 0.03738739499424291,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_large_share": {
+          "estimate": 0.016617416395103723,
+          "lo": -0.044046828406826236,
+          "hi": 0.07185298764285016,
+          "valid_draws": 2000
+        },
+        "species_excess_within_M_var": {
+          "estimate": 0.8894275025730298,
+          "lo": -0.023153049648067255,
+          "hi": 1.8709493310018699,
+          "valid_draws": 2000
+        },
+        "species_analytic_var": {
+          "estimate": -0.20115367827193964,
+          "lo": -6.225233590238432,
+          "hi": 4.50924157414435,
+          "valid_draws": 2000
+        },
+        "species_draw_var_share": {
+          "estimate": 0.0048308957356532345,
+          "lo": -0.0480811684848959,
+          "hi": 0.06594414371573623,
+          "valid_draws": 2000
+        },
+        "species_draw_var": {
+          "estimate": 0.03101845105543477,
+          "lo": -0.3356396445659215,
+          "hi": 0.4263849802333341,
+          "valid_draws": 2000
+        },
+        "neutral_minus_homogeneous_tail": {
+          "estimate": -0.0035684030495723995,
+          "lo": -0.023876937270908644,
+          "hi": 0.019694060535907613,
+          "valid_draws": 2000
+        }
+      }
+    },
+    "block": {
+      "groups": {
+        "0": {
+          "mean_M": {
+            "estimate": 1.5690827896979964,
+            "lo": 1.2360544346680111,
+            "hi": 2.0512486336121687,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.4962358174349902,
+            "lo": 0.4408701629579023,
+            "hi": 0.5492038896586959,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.41390258677553243,
+            "lo": 0.2387134696188441,
+            "hi": 0.5748558415359135,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 9.187000545971872,
+            "lo": 5.462879489140914,
+            "hi": 14.785411386039693,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.3835505847682239,
+            "lo": 0.33721284687419434,
+            "hi": 0.42315822097687483,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.3188229805402958,
+            "lo": 0.28100202969472526,
+            "hi": 0.35341310827227534,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.1257517449003902,
+            "lo": 0.8769272412371776,
+            "hi": 1.3854762363797837,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.29047473509141297,
+            "lo": 0.26703452994436483,
+            "hi": 0.3137068842009412,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.916578937551243,
+            "lo": 5.052474529022645,
+            "hi": 9.89584633115916,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 3.023585620508368,
+            "lo": 2.3094854452772506,
+            "hi": 4.083575840697309,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.875558211787727,
+            "lo": 2.9498318812194873,
+            "hi": 4.856738611032652,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.2875419470966825,
+            "lo": 1.8864162052831566,
+            "hi": 2.761912949526699,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 8.865501977879434,
+            "lo": 7.096440232167923,
+            "hi": 10.964679804429782,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.40161211198358504,
+            "lo": 0.37579435026725666,
+            "hi": 0.4345402328506967,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 7.6736883317386075,
+            "lo": 5.045296105899875,
+            "hi": 11.32813772189266,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 1.931698824030519,
+            "lo": 1.5226127667546787,
+            "hi": 2.414927514432209,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.4686012099181441,
+            "lo": 0.4390960810804378,
+            "hi": 0.4984521887453417,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.4199235583317776,
+            "lo": 0.27885270854354677,
+            "hi": 0.5581635516258946,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 10.852756976127909,
+            "lo": 7.170681858497431,
+            "hi": 15.287914397879474,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.36261603433252265,
+            "lo": -0.5083212723888607,
+            "hi": -0.1987564225266918,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.0276346075168461,
+            "lo": -0.002614874254643222,
+            "hi": 0.055667482068653025,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.006020971556245147,
+            "lo": -0.07471880518597741,
+            "hi": 0.03862779529608872,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -1.665756430156037,
+            "lo": -3.218102417901849,
+            "hi": 0.5130760205065299,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 10.842099419397334,
+            "lo": 7.182686319555578,
+            "hi": 15.255385551219947,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.29223224811886517,
+            "lo": 0.20124203659285,
+            "hi": 0.3706722500161123,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 3.168411087658726,
+            "lo": 1.7950176340140303,
+            "hi": 4.616712525384085,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.8497931334039766,
+            "lo": 1.4357268511182917,
+            "hi": 2.427208576148396,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.47412424384371127,
+            "lo": 0.42275710757637774,
+            "hi": 0.5203472494821887,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.4235363656717367,
+            "lo": 0.264631090852156,
+            "hi": 0.5725816866117656,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 10.983393175356976,
+            "lo": 6.816652143162153,
+            "hi": 16.96926400117579,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.28071034370598014,
+            "lo": -0.38931939144759786,
+            "hi": -0.18001576960424778,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.02211157359127891,
+            "lo": 0.005211010160146534,
+            "hi": 0.03708841737317886,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": -0.00963377889620426,
+            "lo": -0.04372777987541987,
+            "hi": 0.023252551124578278,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -1.796392629385105,
+            "lo": -2.670795915537404,
+            "hi": -0.8449181976222496,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 10.960246538781576,
+            "lo": 6.754860582145423,
+            "hi": 16.968470582420405,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.10418703224290969,
+            "lo": 0.06784325333207353,
+            "hi": 0.1519373342863452,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.1419155595262753,
+            "lo": 0.7172034472966613,
+            "hi": 1.5403846874251252,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.06698909793455904,
+            "lo": 0.04329066154200433,
+            "hi": 0.08479060267791118,
+            "valid_draws": 2000
+          }
+        },
+        "1": {
+          "mean_M": {
+            "estimate": 1.5599830165249544,
+            "lo": 1.3236359024886508,
+            "hi": 1.7972592909375174,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.5175336486423598,
+            "lo": 0.46830497351983047,
+            "hi": 0.5616233051322213,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.34095984505975263,
+            "lo": 0.20020055257716945,
+            "hi": 0.4564697934533079,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 9.868598280255107,
+            "lo": 6.4712260904438175,
+            "hi": 13.221337960761497,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.39298561610240607,
+            "lo": 0.36200149176155644,
+            "hi": 0.4220019405893745,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.29109063355254094,
+            "lo": 0.25365190481613464,
+            "hi": 0.32372673718087774,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.2061809331934619,
+            "lo": 0.9623414728086751,
+            "hi": 1.4334065073849618,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.3171392301600839,
+            "lo": 0.2851507104461088,
+            "hi": 0.3544201932475954,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.6933880327951,
+            "lo": 5.036642192729021,
+            "hi": 8.94213597832982,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.6369046308243673,
+            "lo": 2.2375244190194152,
+            "hi": 3.03283193861026,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.8033167091457343,
+            "lo": 3.1468070716447194,
+            "hi": 4.407521845880551,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.5383504411013025,
+            "lo": 1.9798763248737623,
+            "hi": 3.331645638874913,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 9.654150646308029,
+            "lo": 7.926996818244951,
+            "hi": 11.530288489061228,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.39861465171763577,
+            "lo": 0.35390087738551035,
+            "hi": 0.43821958380095133,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 9.291614745389591,
+            "lo": 5.844774537747507,
+            "hi": 13.107412872612796,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 2.0038932512814793,
+            "lo": 1.5910421761651288,
+            "hi": 2.417553298424211,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.4620353466026224,
+            "lo": 0.42256434184323405,
+            "hi": 0.49541055158052427,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.39114976338492213,
+            "lo": 0.2575264991748949,
+            "hi": 0.506661722308324,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 13.323828882045591,
+            "lo": 8.096476985157125,
+            "hi": 18.650840353465135,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.4439102347565249,
+            "lo": -0.6308589538013887,
+            "hi": -0.25267248944059795,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.055498302039737435,
+            "lo": 0.03172859476079225,
+            "hi": 0.07872829874997965,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.0501899183251695,
+            "lo": -0.163888441427149,
+            "hi": 0.04104051025515002,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -3.4552306017904844,
+            "lo": -6.749645404170198,
+            "hi": -1.1531231110794582,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 13.214961576315055,
+            "lo": 8.053940482566704,
+            "hi": 18.44394415118049,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.29688673767748297,
+            "lo": 0.19863153153077234,
+            "hi": 0.388608037085613,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 3.9233468309254644,
+            "lo": 1.8824142677541678,
+            "hi": 6.320095986550666,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.8061935632654438,
+            "lo": 1.506382880563513,
+            "hi": 2.110162126218989,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.47530287702751817,
+            "lo": 0.4352845156827132,
+            "hi": 0.5102097674367754,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.33397620756085317,
+            "lo": 0.20388429016083526,
+            "hi": 0.45174219508487407,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 10.775563407067182,
+            "lo": 7.1041018651245995,
+            "hi": 14.49698581451939,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.24621054674048937,
+            "lo": -0.33677744888289246,
+            "hi": -0.15897191613951037,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.04223077161484168,
+            "lo": 0.022461703293536864,
+            "hi": 0.06106495703036522,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": 0.006983637498899464,
+            "lo": -0.07914254164294211,
+            "hi": 0.07046412087518922,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -0.9069651268120751,
+            "lo": -1.655897980921121,
+            "hi": -0.0998801997110689,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 10.759092860509636,
+            "lo": 7.104972337075425,
+            "hi": 14.462963988080533,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.10901792797856293,
+            "lo": 0.08554092107372757,
+            "hi": 0.14449798952958223,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.17293401058171,
+            "lo": 0.7474994025353662,
+            "hi": 1.5780107887400445,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.06342069488498664,
+            "lo": 0.053675065358430696,
+            "hi": 0.07333624047529967,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "difference": {
+        "mean_M": {
+          "estimate": -0.009099773173042003,
+          "lo": -0.5476588371612368,
+          "hi": 0.35257821118118177,
+          "valid_draws": 2000
+        },
+        "tail_M_share": {
+          "estimate": 0.021297831207369666,
+          "lo": -0.0375138457530585,
+          "hi": 0.07021649210002703,
+          "valid_draws": 2000
+        },
+        "tail_large_share": {
+          "estimate": -0.0729427417157798,
+          "lo": -0.22410274798651184,
+          "hi": 0.05870243182013714,
+          "valid_draws": 2000
+        },
+        "within_M_var": {
+          "estimate": 0.6815977342832351,
+          "lo": -6.192036361069132,
+          "hi": 4.76204391688904,
+          "valid_draws": 2000
+        },
+        "count_top10_share": {
+          "estimate": 0.009435031334182165,
+          "lo": -0.018409791818995963,
+          "hi": 0.04434599884166593,
+          "valid_draws": 2000
+        },
+        "zero_count_fraction": {
+          "estimate": -0.02773234698775484,
+          "lo": -0.0674799481394201,
+          "hi": 0.0022849363541707353,
+          "valid_draws": 2000
+        },
+        "tail_count_rate": {
+          "estimate": 0.08042918829307166,
+          "lo": -0.16798110140856948,
+          "hi": 0.34699620730336456,
+          "valid_draws": 2000
+        },
+        "rest_count_rate": {
+          "estimate": 0.026664495068670913,
+          "lo": -0.014902099012446556,
+          "hi": 0.07842827651343644,
+          "valid_draws": 2000
+        },
+        "tail_mean_dead_mass": {
+          "estimate": -0.22319090475614356,
+          "lo": -2.225468531889597,
+          "hi": 1.209485595413017,
+          "valid_draws": 2000
+        },
+        "rest_mean_dead_mass": {
+          "estimate": -0.38668098968400066,
+          "lo": -1.4969236081862085,
+          "hi": 0.2876974602745897,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_count_rate_ratio": {
+          "estimate": -0.07224150264199292,
+          "lo": -0.6500380991206758,
+          "hi": 0.5131782343968648,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_dead_mass_ratio": {
+          "estimate": 0.25080849400462,
+          "lo": -0.33509655810740624,
+          "hi": 0.9252377577991071,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_M_ratio": {
+          "estimate": 0.7886486684285945,
+          "lo": -1.4133106909239155,
+          "hi": 2.579363078750529,
+          "valid_draws": 2000
+        },
+        "homogeneous_tail_M_share": {
+          "estimate": -0.00299746026594927,
+          "lo": -0.04598327440301396,
+          "hi": 0.030036885070646092,
+          "valid_draws": 2000
+        },
+        "homogeneous_within_M_var": {
+          "estimate": 1.6179264136509834,
+          "lo": -3.176554606982519,
+          "hi": 5.20874011189903,
+          "valid_draws": 2000
+        },
+        "neutral_mean_M": {
+          "estimate": 0.07219442725096026,
+          "lo": -0.3805985591210729,
+          "hi": 0.4648409825872573,
+          "valid_draws": 2000
+        },
+        "neutral_tail_M_share": {
+          "estimate": -0.0065658633155216695,
+          "lo": -0.04780779956345171,
+          "hi": 0.023080179898864652,
+          "valid_draws": 2000
+        },
+        "neutral_tail_large_share": {
+          "estimate": -0.028773794946855447,
+          "lo": -0.1743762050102634,
+          "hi": 0.10804804145240797,
+          "valid_draws": 2000
+        },
+        "neutral_within_M_var": {
+          "estimate": 2.4710719059176824,
+          "lo": -3.2547352579684006,
+          "hi": 7.8857760112967314,
+          "valid_draws": 2000
+        },
+        "neutral_excess_mean_M": {
+          "estimate": -0.08129420042400226,
+          "lo": -0.24114013126864978,
+          "hi": 0.03134863188670782,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_M_share": {
+          "estimate": 0.027863694522891336,
+          "lo": -0.0001267937422518183,
+          "hi": 0.05753859695518383,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_large_share": {
+          "estimate": -0.044168946768924355,
+          "lo": -0.11367872004081767,
+          "hi": 0.017914830089980245,
+          "valid_draws": 2000
+        },
+        "neutral_excess_within_M_var": {
+          "estimate": -1.7894741716344473,
+          "lo": -5.170734603469463,
+          "hi": 0.47305359906265243,
+          "valid_draws": 2000
+        },
+        "neutral_analytic_var": {
+          "estimate": 2.372862156917721,
+          "lo": -3.2249324551866816,
+          "hi": 7.583434188112912,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var_share": {
+          "estimate": 0.0046544895586178026,
+          "lo": -0.0775978260764491,
+          "hi": 0.11421567626448317,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var": {
+          "estimate": 0.7549357432667385,
+          "lo": -0.6450528130296207,
+          "hi": 3.0724055180066987,
+          "valid_draws": 2000
+        },
+        "species_mean_M": {
+          "estimate": -0.04359957013853277,
+          "lo": -0.6287411853685734,
+          "hi": 0.34626551568184355,
+          "valid_draws": 2000
+        },
+        "species_tail_M_share": {
+          "estimate": 0.0011786331838068986,
+          "lo": -0.04818500248789495,
+          "hi": 0.0433804490131707,
+          "valid_draws": 2000
+        },
+        "species_tail_large_share": {
+          "estimate": -0.08956015811088353,
+          "lo": -0.21040121551268665,
+          "hi": 0.051390779257126255,
+          "valid_draws": 2000
+        },
+        "species_within_M_var": {
+          "estimate": -0.20782976828979471,
+          "lo": -6.713294068071382,
+          "hi": 3.63054928982766,
+          "valid_draws": 2000
+        },
+        "species_excess_mean_M": {
+          "estimate": 0.03449979696549077,
+          "lo": -0.02985816894380805,
+          "hi": 0.09112272055336933,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_M_share": {
+          "estimate": 0.020119198023562768,
+          "lo": -0.0023337928360576228,
+          "hi": 0.043180870586468266,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_large_share": {
+          "estimate": 0.016617416395103723,
+          "lo": -0.06469774328450952,
+          "hi": 0.07825341561534052,
+          "valid_draws": 2000
+        },
+        "species_excess_within_M_var": {
+          "estimate": 0.8894275025730298,
+          "lo": -0.21229632937076195,
+          "hi": 1.9618066362171804,
+          "valid_draws": 2000
+        },
+        "species_analytic_var": {
+          "estimate": -0.20115367827193964,
+          "lo": -6.779834627079399,
+          "hi": 3.6844511269113864,
+          "valid_draws": 2000
+        },
+        "species_draw_var_share": {
+          "estimate": 0.0048308957356532345,
+          "lo": -0.03723332690125748,
+          "hi": 0.06150329573302559,
+          "valid_draws": 2000
+        },
+        "species_draw_var": {
+          "estimate": 0.03101845105543477,
+          "lo": -0.1662497866685194,
+          "hi": 0.2767647108808819,
+          "valid_draws": 2000
+        },
+        "neutral_minus_homogeneous_tail": {
+          "estimate": -0.0035684030495723995,
+          "lo": -0.019037387446252867,
+          "hi": 0.021771512739176786,
+          "valid_draws": 2000
+        }
+      }
+    }
+  },
+  "near_gpcc": {
+    "support": {
+      "cells": 26,
+      "blocks": 12,
+      "plots": 9926,
+      "groups": {
+        "0": 5309,
+        "1": 4617
+      },
+      "status": "estimated"
+    },
+    "conditional_simulation": {
+      "neutral": {
+        "0": {
+          "tail_M_share": {
+            "mean": 0.4688866312658516,
+            "lo": 0.4501068407046024,
+            "hi": 0.4890102945133957,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.41090096632139494,
+            "lo": 0.3625464881659367,
+            "hi": 0.4662553831387485,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 10.234853132160989,
+            "lo": 8.887536002835319,
+            "hi": 12.131953604201655,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.8877177799425688,
+            "lo": 1.7937228846908102,
+            "hi": 1.9787529346106612,
+            "draws": 399
+          }
+        },
+        "1": {
+          "tail_M_share": {
+            "mean": 0.4523409120620992,
+            "lo": 0.4273457040879606,
+            "hi": 0.48022621944760013,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.39798074345566137,
+            "lo": 0.31735155718737834,
+            "hi": 0.48054246214475616,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 12.548192385212637,
+            "lo": 9.479418157064424,
+            "hi": 17.246437920827862,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 2.0342406627109098,
+            "lo": 1.9062803905684482,
+            "hi": 2.196598297707589,
+            "draws": 399
+          }
+        }
+      },
+      "species": {
+        "0": {
+          "tail_M_share": {
+            "mean": 0.4741435132736592,
+            "lo": 0.4596821483101605,
+            "hi": 0.4939140000026383,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.4159722836910297,
+            "lo": 0.379479516967888,
+            "hi": 0.4676548631804019,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 10.237957618961794,
+            "lo": 9.216278751471776,
+            "hi": 11.928827200194894,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.8063771678083556,
+            "lo": 1.7448509214706267,
+            "hi": 1.884144133019742,
+            "draws": 399
+          }
+        },
+        "1": {
+          "tail_M_share": {
+            "mean": 0.46232675959615943,
+            "lo": 0.44977269246056767,
+            "hi": 0.477662418529001,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.3331172527692944,
+            "lo": 0.2793711640304365,
+            "hi": 0.3796927131479775,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 9.870877206790869,
+            "lo": 9.052705005650697,
+            "hi": 10.842145582254945,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.8212533593127511,
+            "lo": 1.7581335335662684,
+            "hi": 1.8883376323032497,
+            "draws": 399
+          }
+        }
+      }
+    },
+    "cell": {
+      "groups": {
+        "0": {
+          "mean_M": {
+            "estimate": 1.5229136788012316,
+            "lo": 1.2435476210976335,
+            "hi": 1.9024848969529553,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.4976272551204182,
+            "lo": 0.4617516181360291,
+            "hi": 0.534198575095531,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.40644933579280773,
+            "lo": 0.2503236775923264,
+            "hi": 0.5540761203664533,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 8.426066189900983,
+            "lo": 5.290421850860583,
+            "hi": 12.83773351702401,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.3786677805063658,
+            "lo": 0.348788632144885,
+            "hi": 0.4092736600626959,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.3110778815231771,
+            "lo": 0.28226292657896335,
+            "hi": 0.33747707338652283,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.1056970750533432,
+            "lo": 0.9317202801376032,
+            "hi": 1.3173181754515162,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.29458050589850365,
+            "lo": 0.2716216251134714,
+            "hi": 0.31940954575007585,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.853987144088571,
+            "lo": 5.34670520347823,
+            "hi": 8.910734980834718,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.885724350068153,
+            "lo": 2.3395762410032597,
+            "hi": 3.6270099921780607,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.7534631549390647,
+            "lo": 3.177121443662561,
+            "hi": 4.397540340778964,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.3751357761966068,
+            "lo": 2.056382585631616,
+            "hi": 2.776072964043342,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 8.914984623931561,
+            "lo": 7.720904943105229,
+            "hi": 10.321538147383928,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.3995785395230307,
+            "lo": 0.38224913516131864,
+            "hi": 0.4183321253757696,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 7.194329330657734,
+            "lo": 5.014223743781048,
+            "hi": 10.066054837062866,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 1.8877177799425682,
+            "lo": 1.602819397973314,
+            "hi": 2.2344676060854383,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.468884177156699,
+            "lo": 0.4494733194464507,
+            "hi": 0.4888929893836113,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.4116396408385489,
+            "lo": 0.2996002626574693,
+            "hi": 0.5227837916514202,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 10.234853132160989,
+            "lo": 7.434797434369307,
+            "hi": 13.683483147073877,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.36480410114133655,
+            "lo": -0.47668080783401456,
+            "hi": -0.2526152036750573,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.02874307796371922,
+            "lo": 0.004802555501581192,
+            "hi": 0.05406655986445195,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.005190305045741195,
+            "lo": -0.07696457673548256,
+            "hi": 0.045494929550438296,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -1.8087869422600065,
+            "lo": -3.0493155227866566,
+            "hi": -0.41445564717702754,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 10.218566590791784,
+            "lo": 7.405196345665365,
+            "hi": 13.690594842086982,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.2959551355137489,
+            "lo": 0.2362539606372,
+            "hi": 0.35815168344242143,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 3.0242372601340497,
+            "lo": 2.1536642407365036,
+            "hi": 4.003052797985832,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.8063771678083558,
+            "lo": 1.4790157113824955,
+            "hi": 2.241212537928244,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.47419891804590675,
+            "lo": 0.44143235369746087,
+            "hi": 0.5079199774081203,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.4165191829241679,
+            "lo": 0.2761045093295648,
+            "hi": 0.550770404368757,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 10.237957618961797,
+            "lo": 6.742884558674618,
+            "hi": 14.968264957368605,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.28346348900712415,
+            "lo": -0.36242272211623733,
+            "hi": -0.2144648506560114,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.023428337074511474,
+            "lo": 0.009962402515429207,
+            "hi": 0.0347123160795053,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": -0.010069847131360166,
+            "lo": -0.05775974203317196,
+            "hi": 0.025410038973620517,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -1.8118914290608146,
+            "lo": -2.5925268460638695,
+            "hi": -1.096648053421792,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 10.210729097156399,
+            "lo": 6.704073195870707,
+            "hi": 14.99789356001897,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.11083427108803083,
+            "lo": 0.08109867543550546,
+            "hi": 0.15573123542962672,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.1316987167606767,
+            "lo": 0.829118047429981,
+            "hi": 1.4984388496547103,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.06930563763366832,
+            "lo": 0.05280391968762324,
+            "hi": 0.08449801657559808,
+            "valid_draws": 2000
+          }
+        },
+        "1": {
+          "mean_M": {
+            "estimate": 1.5992383019757028,
+            "lo": 1.3414567649736902,
+            "hi": 1.9427931694190157,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.5004925060201381,
+            "lo": 0.4571801785302902,
+            "hi": 0.5431653638798055,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.3582509867138706,
+            "lo": 0.2505748561286696,
+            "hi": 0.4581361299305305,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 9.330309893174975,
+            "lo": 6.187546703803309,
+            "hi": 13.271972429616463,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.37713681119622916,
+            "lo": 0.34557498707803563,
+            "hi": 0.40336218384608985,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.277538432150981,
+            "lo": 0.24938876882582758,
+            "hi": 0.30402073414140734,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.1867175725909664,
+            "lo": 0.9591173113124076,
+            "hi": 1.4471123679124762,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.3319281254776074,
+            "lo": 0.29917788961423775,
+            "hi": 0.3708366892614966,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.7447116648966245,
+            "lo": 5.403647697002895,
+            "hi": 8.659588606411603,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.674044486612422,
+            "lo": 2.3047889748452888,
+            "hi": 3.1324174632282573,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.5752245185110865,
+            "lo": 2.9135365486305327,
+            "hi": 4.237801978061855,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.522288502926544,
+            "lo": 2.07321372555853,
+            "hi": 3.1794939536549105,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 9.017747698421603,
+            "lo": 7.580087254798827,
+            "hi": 10.700783101151503,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.38713155111339287,
+            "lo": 0.3485951151896487,
+            "hi": 0.42871989467688754,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 8.502120085454505,
+            "lo": 5.987409297893739,
+            "hi": 11.523226159493367,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 2.0342406627109093,
+            "lo": 1.7305326050722005,
+            "hi": 2.4160016983961614,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.45265344781979233,
+            "lo": 0.4121935811958967,
+            "hi": 0.49181573603186945,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.4004331513448446,
+            "lo": 0.30502260672399206,
+            "hi": 0.48959618933906884,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 12.548192385212637,
+            "lo": 8.942147578356474,
+            "hi": 16.98774593229571,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.4350023607352065,
+            "lo": -0.5910034676798736,
+            "hi": -0.2906438694098412,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.04783905820034573,
+            "lo": 0.020544008231062328,
+            "hi": 0.07100294187156805,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.04218216463097396,
+            "lo": -0.14131052740470454,
+            "hi": 0.029199635840066362,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -3.2178824920376616,
+            "lo": -7.131154634124371,
+            "hi": -0.5363554939841266,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 12.43292253766229,
+            "lo": 8.94849533362545,
+            "hi": 16.702867756827462,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.3161607771865743,
+            "lo": 0.22092314803901286,
+            "hi": 0.4010783958631532,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 3.930802452207785,
+            "lo": 2.4090762150715355,
+            "hi": 5.97748082836352,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.8212533593127513,
+            "lo": 1.563440103406943,
+            "hi": 2.149316303675959,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.4623491529216737,
+            "lo": 0.42575640731958736,
+            "hi": 0.4950784443147591,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.3336757354825633,
+            "lo": 0.24705952956120764,
+            "hi": 0.4168215872997336,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 9.870877206790869,
+            "lo": 7.090489661382607,
+            "hi": 13.315733324055657,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.22201505733704852,
+            "lo": -0.3022115495733245,
+            "hi": -0.14328568814259746,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.03814335309846434,
+            "lo": 0.023936145386636593,
+            "hi": 0.05360896414595348,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": 0.024575251231307327,
+            "lo": -0.029011606337717342,
+            "hi": 0.06518533226452264,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -0.5405673136158935,
+            "lo": -1.4531823607488985,
+            "hi": 0.46423241533827403,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 9.86160565602213,
+            "lo": 7.091996384323491,
+            "hi": 13.302759178075867,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.12099535096251417,
+            "lo": 0.08413680464370976,
+            "hi": 0.1673512415566514,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.1932084374043124,
+            "lo": 0.8478266547437869,
+            "hi": 1.5658427187128747,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.06552189670639946,
+            "lo": 0.05137964118624612,
+            "hi": 0.08125365326613986,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "difference": {
+        "mean_M": {
+          "estimate": 0.0763246231744712,
+          "lo": -0.3464157157426799,
+          "hi": 0.492056356447349,
+          "valid_draws": 2000
+        },
+        "tail_M_share": {
+          "estimate": 0.00286525089971984,
+          "lo": -0.045667046197529045,
+          "hi": 0.048746907019360596,
+          "valid_draws": 2000
+        },
+        "tail_large_share": {
+          "estimate": -0.04819834907893711,
+          "lo": -0.18880616081615934,
+          "hi": 0.09604631867064095,
+          "valid_draws": 2000
+        },
+        "within_M_var": {
+          "estimate": 0.904243703273993,
+          "lo": -4.022459542841069,
+          "hi": 5.0617635191066706,
+          "valid_draws": 2000
+        },
+        "count_top10_share": {
+          "estimate": -0.0015309693101366317,
+          "lo": -0.032567517915948155,
+          "hi": 0.02957369114047918,
+          "valid_draws": 2000
+        },
+        "zero_count_fraction": {
+          "estimate": -0.033539449372196106,
+          "lo": -0.05817812565429368,
+          "hi": -0.011248521847844063,
+          "valid_draws": 2000
+        },
+        "tail_count_rate": {
+          "estimate": 0.08102049753762319,
+          "lo": -0.14238905107578673,
+          "hi": 0.34431666721126225,
+          "valid_draws": 2000
+        },
+        "rest_count_rate": {
+          "estimate": 0.037347619579103764,
+          "lo": -0.0035799779710219788,
+          "hi": 0.08261339680968638,
+          "valid_draws": 2000
+        },
+        "tail_mean_dead_mass": {
+          "estimate": -0.1092754791919468,
+          "lo": -1.960664520931544,
+          "hi": 1.4025986694435637,
+          "valid_draws": 2000
+        },
+        "rest_mean_dead_mass": {
+          "estimate": -0.2116798634557311,
+          "lo": -1.0920598261468684,
+          "hi": 0.4951316081004787,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_count_rate_ratio": {
+          "estimate": -0.17823863642797821,
+          "lo": -0.7450481461207629,
+          "hi": 0.4111440676740599,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_dead_mass_ratio": {
+          "estimate": 0.1471527267299373,
+          "lo": -0.49506160457258935,
+          "hi": 0.8273400524727341,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_M_ratio": {
+          "estimate": 0.10276307449004207,
+          "lo": -1.6220749925134315,
+          "hi": 1.84053194955404,
+          "valid_draws": 2000
+        },
+        "homogeneous_tail_M_share": {
+          "estimate": -0.012446988409637816,
+          "lo": -0.04370690407848045,
+          "hi": 0.022445887663427255,
+          "valid_draws": 2000
+        },
+        "homogeneous_within_M_var": {
+          "estimate": 1.3077907547967715,
+          "lo": -1.8070591236590983,
+          "hi": 4.15938067442184,
+          "valid_draws": 2000
+        },
+        "neutral_mean_M": {
+          "estimate": 0.14652288276834113,
+          "lo": -0.17739364346678557,
+          "hi": 0.4939886952042668,
+          "valid_draws": 2000
+        },
+        "neutral_tail_M_share": {
+          "estimate": -0.01623072933690667,
+          "lo": -0.05121474239033145,
+          "hi": 0.020464140981302944,
+          "valid_draws": 2000
+        },
+        "neutral_tail_large_share": {
+          "estimate": -0.011206489493704341,
+          "lo": -0.12307964429377047,
+          "hi": 0.09723625278022313,
+          "valid_draws": 2000
+        },
+        "neutral_within_M_var": {
+          "estimate": 2.313339253051648,
+          "lo": -1.4657899096317972,
+          "hi": 6.563206297498806,
+          "valid_draws": 2000
+        },
+        "neutral_excess_mean_M": {
+          "estimate": -0.07019825959386994,
+          "lo": -0.2708919144711331,
+          "hi": 0.08991176554503647,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_M_share": {
+          "estimate": 0.01909598023662651,
+          "lo": -0.003916801146541677,
+          "hi": 0.04060703610747413,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_large_share": {
+          "estimate": -0.03699185958523277,
+          "lo": -0.10268488629955279,
+          "hi": 0.025641050751159702,
+          "valid_draws": 2000
+        },
+        "neutral_excess_within_M_var": {
+          "estimate": -1.4090955497776552,
+          "lo": -5.174506688598865,
+          "hi": 1.479679885356303,
+          "valid_draws": 2000
+        },
+        "neutral_analytic_var": {
+          "estimate": 2.214355946870505,
+          "lo": -1.4709809748924965,
+          "hi": 6.11845795148309,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var_share": {
+          "estimate": 0.020205641672825403,
+          "lo": -0.07720203376041768,
+          "hi": 0.11478922117957618,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var": {
+          "estimate": 0.9065651920737352,
+          "lo": -0.34898829177349483,
+          "hi": 2.650823784911356,
+          "valid_draws": 2000
+        },
+        "species_mean_M": {
+          "estimate": 0.014876191504395564,
+          "lo": -0.42331329630528464,
+          "hi": 0.41737217347081856,
+          "valid_draws": 2000
+        },
+        "species_tail_M_share": {
+          "estimate": -0.011849765124233025,
+          "lo": -0.05577627284101482,
+          "hi": 0.028580145269322003,
+          "valid_draws": 2000
+        },
+        "species_tail_large_share": {
+          "estimate": -0.0828434474416046,
+          "lo": -0.19980179869794812,
+          "hi": 0.04388852776340035,
+          "valid_draws": 2000
+        },
+        "species_within_M_var": {
+          "estimate": -0.3670804121709281,
+          "lo": -5.275974285321615,
+          "hi": 3.527460969814656,
+          "valid_draws": 2000
+        },
+        "species_excess_mean_M": {
+          "estimate": 0.06144843167007563,
+          "lo": -0.004406433259686604,
+          "hi": 0.13109038743954146,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_M_share": {
+          "estimate": 0.014715016023952865,
+          "lo": -0.00028467697798572467,
+          "hi": 0.03177092688186619,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_large_share": {
+          "estimate": 0.03464509836266749,
+          "lo": -0.011261474584913505,
+          "hi": 0.07224898054977012,
+          "valid_draws": 2000
+        },
+        "species_excess_within_M_var": {
+          "estimate": 1.271324115444921,
+          "lo": 0.14426188681367533,
+          "hi": 2.700671052049012,
+          "valid_draws": 2000
+        },
+        "species_analytic_var": {
+          "estimate": -0.3491234411342692,
+          "lo": -5.335345918457229,
+          "hi": 3.5763626155258508,
+          "valid_draws": 2000
+        },
+        "species_draw_var_share": {
+          "estimate": 0.010161079874483336,
+          "lo": -0.03808472118518543,
+          "hi": 0.06324843768460953,
+          "valid_draws": 2000
+        },
+        "species_draw_var": {
+          "estimate": 0.06150972064363569,
+          "lo": -0.2713948909451692,
+          "hi": 0.3971841333905704,
+          "valid_draws": 2000
+        },
+        "neutral_minus_homogeneous_tail": {
+          "estimate": -0.0037837409272688527,
+          "lo": -0.022940388518284633,
+          "hi": 0.014668531397382598,
+          "valid_draws": 2000
+        }
+      }
+    },
+    "block": {
+      "groups": {
+        "0": {
+          "mean_M": {
+            "estimate": 1.5229136788012316,
+            "lo": 1.2246428474023647,
+            "hi": 1.9597954941651583,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.4976272551204182,
+            "lo": 0.4502661100313162,
+            "hi": 0.5417355783605939,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.40644933579280773,
+            "lo": 0.2323595610505576,
+            "hi": 0.5704133747856014,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 8.426066189900983,
+            "lo": 5.056770226427379,
+            "hi": 13.413637211158495,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.3786677805063658,
+            "lo": 0.33628467284829966,
+            "hi": 0.41730870201251885,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.3110778815231771,
+            "lo": 0.2812622627889926,
+            "hi": 0.3395038324349823,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.1056970750533432,
+            "lo": 0.8714707607738638,
+            "hi": 1.3714154486491859,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.29458050589850365,
+            "lo": 0.2729692704848711,
+            "hi": 0.318090553202382,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.853987144088571,
+            "lo": 4.875153637505669,
+            "hi": 9.660175281305296,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.885724350068153,
+            "lo": 2.2675294010662217,
+            "hi": 3.8334383331701365,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.7534631549390647,
+            "lo": 2.9355782026453534,
+            "hi": 4.6262890246549615,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.3751357761966068,
+            "lo": 1.9766490806524601,
+            "hi": 2.8386903488803807,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 8.914984623931561,
+            "lo": 7.3715583814522425,
+            "hi": 10.639316465685463,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.3995785395230307,
+            "lo": 0.376678314539736,
+            "hi": 0.4271724075799408,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 7.194329330657734,
+            "lo": 4.741006199503211,
+            "hi": 10.428748754815963,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 1.8877177799425682,
+            "lo": 1.5178242620209434,
+            "hi": 2.304622933867364,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.468884177156699,
+            "lo": 0.4434482232262018,
+            "hi": 0.4920812369980998,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.4116396408385489,
+            "lo": 0.2776098097037209,
+            "hi": 0.5456868350710052,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 10.234853132160989,
+            "lo": 6.799473396418388,
+            "hi": 14.198751127917062,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.36480410114133655,
+            "lo": -0.4974033178065862,
+            "hi": -0.21106480829521293,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.02874307796371922,
+            "lo": 0.0021871073570204035,
+            "hi": 0.0546145133654222,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.005190305045741195,
+            "lo": -0.07705211653919852,
+            "hi": 0.04378501239221931,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -1.8087869422600065,
+            "lo": -3.133404527693072,
+            "hi": 0.14271467904585275,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 10.218566590791784,
+            "lo": 6.802323587970666,
+            "hi": 14.185629005300797,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.2959551355137489,
+            "lo": 0.2112826129346474,
+            "hi": 0.3695176601923195,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 3.0242372601340497,
+            "lo": 1.7585558339098273,
+            "hi": 4.265268940410359,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.8063771678083558,
+            "lo": 1.430707976104907,
+            "hi": 2.312782765186959,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.47419891804590675,
+            "lo": 0.43178639139328323,
+            "hi": 0.509212107551667,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.4165191829241679,
+            "lo": 0.2526571208938079,
+            "hi": 0.5650341699680387,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 10.237957618961797,
+            "lo": 6.310315109036172,
+            "hi": 15.552366764216952,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.28346348900712415,
+            "lo": -0.3764775387531444,
+            "hi": -0.18620037371290432,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.023428337074511474,
+            "lo": 0.004734538770086113,
+            "hi": 0.0378828786759461,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": -0.010069847131360166,
+            "lo": -0.04388374306503739,
+            "hi": 0.01797510678733967,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -1.8118914290608146,
+            "lo": -2.551603843730149,
+            "hi": -1.0039760527272665,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 10.210729097156399,
+            "lo": 6.294544191107139,
+            "hi": 15.60961126338127,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.11083427108803083,
+            "lo": 0.07432185113139676,
+            "hi": 0.16000010451197785,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.1316987167606767,
+            "lo": 0.7145025783412142,
+            "hi": 1.4793521799173,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.06930563763366832,
+            "lo": 0.046114337453401336,
+            "hi": 0.08627730724689649,
+            "valid_draws": 2000
+          }
+        },
+        "1": {
+          "mean_M": {
+            "estimate": 1.5992383019757028,
+            "lo": 1.332270271710246,
+            "hi": 1.840270288745095,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.5004925060201381,
+            "lo": 0.45075375652921706,
+            "hi": 0.5472334849443887,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.3582509867138706,
+            "lo": 0.19039806622686442,
+            "hi": 0.47923630539364287,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 9.330309893174975,
+            "lo": 5.898361718080022,
+            "hi": 12.152262426925594,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.37713681119622916,
+            "lo": 0.34649062583643303,
+            "hi": 0.4051805528901876,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.277538432150981,
+            "lo": 0.24204099934038426,
+            "hi": 0.30470031899378236,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.1867175725909664,
+            "lo": 0.9440701820098905,
+            "hi": 1.4361765911752664,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.3319281254776074,
+            "lo": 0.30206384061413555,
+            "hi": 0.36498622181089885,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.7447116648966245,
+            "lo": 4.945689653415204,
+            "hi": 9.129593527209032,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.674044486612422,
+            "lo": 2.253305006104468,
+            "hi": 3.1142196554298858,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.5752245185110865,
+            "lo": 2.8984433775854974,
+            "hi": 4.225284041751532,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.522288502926544,
+            "lo": 1.9839582639423037,
+            "hi": 3.2942331330016263,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 9.017747698421603,
+            "lo": 7.386093088430669,
+            "hi": 10.877795424487093,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.38713155111339287,
+            "lo": 0.35208841428112264,
+            "hi": 0.4217108270967439,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 8.502120085454505,
+            "lo": 5.505593139554856,
+            "hi": 11.37271085944977,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 2.0342406627109093,
+            "lo": 1.6183425812923942,
+            "hi": 2.4230371262480226,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.45265344781979233,
+            "lo": 0.4198980517438482,
+            "hi": 0.48153190127401047,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.4004331513448446,
+            "lo": 0.2530081174748993,
+            "hi": 0.5108362943930483,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 12.548192385212637,
+            "lo": 7.759845066606147,
+            "hi": 17.051655335389224,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.4350023607352065,
+            "lo": -0.6210455370052071,
+            "hi": -0.255199840015576,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.04783905820034573,
+            "lo": 0.01928265770093741,
+            "hi": 0.07539239884222106,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.04218216463097396,
+            "lo": -0.12574340401910386,
+            "hi": 0.031142156757456154,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -3.2178824920376616,
+            "lo": -6.370641914945291,
+            "hi": -0.9706468400719086,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 12.43292253766229,
+            "lo": 7.766324795460157,
+            "hi": 16.698473287900036,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.3161607771865743,
+            "lo": 0.21077281398095613,
+            "hi": 0.4009220738258672,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 3.930802452207785,
+            "lo": 1.885120676142153,
+            "hi": 6.1660363436286545,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.8212533593127513,
+            "lo": 1.5158966995824268,
+            "hi": 2.0939707169063904,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.4623491529216737,
+            "lo": 0.42242565794672476,
+            "hi": 0.4936937289101588,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.3336757354825633,
+            "lo": 0.19667740203796735,
+            "hi": 0.4448141453121946,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 9.870877206790869,
+            "lo": 6.410888024906461,
+            "hi": 12.828741426021518,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.22201505733704852,
+            "lo": -0.3197109922371872,
+            "hi": -0.13196253975448338,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.03814335309846434,
+            "lo": 0.01960119072410904,
+            "hi": 0.057703464078466174,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": 0.024575251231307327,
+            "lo": -0.028687662454012542,
+            "hi": 0.06432286346033705,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -0.5405673136158935,
+            "lo": -1.489718188812793,
+            "hi": 0.29749432596006864,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 9.86160565602213,
+            "lo": 6.408707605351265,
+            "hi": 12.81267663669584,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.12099535096251417,
+            "lo": 0.09295985322757633,
+            "hi": 0.1580762978145986,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.1932084374043124,
+            "lo": 0.7437895254852944,
+            "hi": 1.5817369712690077,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.06552189670639946,
+            "lo": 0.05480081889735684,
+            "hi": 0.0729459748949622,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "difference": {
+        "mean_M": {
+          "estimate": 0.0763246231744712,
+          "lo": -0.425870698655191,
+          "hi": 0.4220598882657706,
+          "valid_draws": 2000
+        },
+        "tail_M_share": {
+          "estimate": 0.00286525089971984,
+          "lo": -0.03999032564292874,
+          "hi": 0.041186638764752107,
+          "valid_draws": 2000
+        },
+        "tail_large_share": {
+          "estimate": -0.04819834907893711,
+          "lo": -0.23336010222083223,
+          "hi": 0.10110067704768634,
+          "valid_draws": 2000
+        },
+        "within_M_var": {
+          "estimate": 0.904243703273993,
+          "lo": -5.551587109946725,
+          "hi": 4.417424299295864,
+          "valid_draws": 2000
+        },
+        "count_top10_share": {
+          "estimate": -0.0015309693101366317,
+          "lo": -0.029951954543578855,
+          "hi": 0.03728861544042047,
+          "valid_draws": 2000
+        },
+        "zero_count_fraction": {
+          "estimate": -0.033539449372196106,
+          "lo": -0.06925304492928216,
+          "hi": -0.009529686029993633,
+          "valid_draws": 2000
+        },
+        "tail_count_rate": {
+          "estimate": 0.08102049753762319,
+          "lo": -0.1539839759149014,
+          "hi": 0.3467573145249724,
+          "valid_draws": 2000
+        },
+        "rest_count_rate": {
+          "estimate": 0.037347619579103764,
+          "lo": 0.0009542976084612285,
+          "hi": 0.0790534659147055,
+          "valid_draws": 2000
+        },
+        "tail_mean_dead_mass": {
+          "estimate": -0.1092754791919468,
+          "lo": -2.364131406063303,
+          "hi": 1.4333785765624958,
+          "valid_draws": 2000
+        },
+        "rest_mean_dead_mass": {
+          "estimate": -0.2116798634557311,
+          "lo": -1.294972003941079,
+          "hi": 0.40273977484760526,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_count_rate_ratio": {
+          "estimate": -0.17823863642797821,
+          "lo": -0.6311917008103335,
+          "hi": 0.3042530998667252,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_dead_mass_ratio": {
+          "estimate": 0.1471527267299373,
+          "lo": -0.45043384137681997,
+          "hi": 0.798148226516188,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_M_ratio": {
+          "estimate": 0.10276307449004207,
+          "lo": -1.4483307299094597,
+          "hi": 1.5279475575777768,
+          "valid_draws": 2000
+        },
+        "homogeneous_tail_M_share": {
+          "estimate": -0.012446988409637816,
+          "lo": -0.04076939875672385,
+          "hi": 0.00949136378063877,
+          "valid_draws": 2000
+        },
+        "homogeneous_within_M_var": {
+          "estimate": 1.3077907547967715,
+          "lo": -2.884570050512434,
+          "hi": 4.124262249198058,
+          "valid_draws": 2000
+        },
+        "neutral_mean_M": {
+          "estimate": 0.14652288276834113,
+          "lo": -0.24335474325425974,
+          "hi": 0.5272530878048733,
+          "valid_draws": 2000
+        },
+        "neutral_tail_M_share": {
+          "estimate": -0.01623072933690667,
+          "lo": -0.04993769345756389,
+          "hi": 0.007494930771322156,
+          "valid_draws": 2000
+        },
+        "neutral_tail_large_share": {
+          "estimate": -0.011206489493704341,
+          "lo": -0.15429945537616904,
+          "hi": 0.11221930631374497,
+          "valid_draws": 2000
+        },
+        "neutral_within_M_var": {
+          "estimate": 2.313339253051648,
+          "lo": -2.81038664116647,
+          "hi": 6.927142595862447,
+          "valid_draws": 2000
+        },
+        "neutral_excess_mean_M": {
+          "estimate": -0.07019825959386994,
+          "lo": -0.27557174956754726,
+          "hi": 0.059348885877242775,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_M_share": {
+          "estimate": 0.01909598023662651,
+          "lo": -0.0034748373683298303,
+          "hi": 0.04130571744393126,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_large_share": {
+          "estimate": -0.03699185958523277,
+          "lo": -0.09634344343309062,
+          "hi": 0.0073749900099799115,
+          "valid_draws": 2000
+        },
+        "neutral_excess_within_M_var": {
+          "estimate": -1.4090955497776552,
+          "lo": -4.645972054384413,
+          "hi": 1.0427042434539795,
+          "valid_draws": 2000
+        },
+        "neutral_analytic_var": {
+          "estimate": 2.214355946870505,
+          "lo": -2.8013665508961396,
+          "hi": 6.601423590175601,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var_share": {
+          "estimate": 0.020205641672825403,
+          "lo": -0.060453274483352824,
+          "hi": 0.12040480261666886,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var": {
+          "estimate": 0.9065651920737352,
+          "lo": -0.32200891072585974,
+          "hi": 2.993624550096804,
+          "valid_draws": 2000
+        },
+        "species_mean_M": {
+          "estimate": 0.014876191504395564,
+          "lo": -0.5053699033682655,
+          "hi": 0.35935106749175083,
+          "valid_draws": 2000
+        },
+        "species_tail_M_share": {
+          "estimate": -0.011849765124233025,
+          "lo": -0.04514636686294744,
+          "hi": 0.02152515784177942,
+          "valid_draws": 2000
+        },
+        "species_tail_large_share": {
+          "estimate": -0.0828434474416046,
+          "lo": -0.22081296040853052,
+          "hi": 0.051369566360032266,
+          "valid_draws": 2000
+        },
+        "species_within_M_var": {
+          "estimate": -0.3670804121709281,
+          "lo": -6.558772416064914,
+          "hi": 2.7807569110244192,
+          "valid_draws": 2000
+        },
+        "species_excess_mean_M": {
+          "estimate": 0.06144843167007563,
+          "lo": -0.011338596580113696,
+          "hi": 0.1278075936256163,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_M_share": {
+          "estimate": 0.014715016023952865,
+          "lo": -0.0053991838393723035,
+          "hi": 0.03149350346248919,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_large_share": {
+          "estimate": 0.03464509836266749,
+          "lo": -0.025459456461059484,
+          "hi": 0.07542333514017123,
+          "valid_draws": 2000
+        },
+        "species_excess_within_M_var": {
+          "estimate": 1.271324115444921,
+          "lo": -0.06074411589575539,
+          "hi": 2.5120729129292902,
+          "valid_draws": 2000
+        },
+        "species_analytic_var": {
+          "estimate": -0.3491234411342692,
+          "lo": -6.629727672408811,
+          "hi": 2.85156847254362,
+          "valid_draws": 2000
+        },
+        "species_draw_var_share": {
+          "estimate": 0.010161079874483336,
+          "lo": -0.03358697006876618,
+          "hi": 0.06334563282132892,
+          "valid_draws": 2000
+        },
+        "species_draw_var": {
+          "estimate": 0.06150972064363569,
+          "lo": -0.09605717850707027,
+          "hi": 0.22860162108643534,
+          "valid_draws": 2000
+        },
+        "neutral_minus_homogeneous_tail": {
+          "estimate": -0.0037837409272688527,
+          "lo": -0.01849578560126569,
+          "hi": 0.01668440758919804,
+          "valid_draws": 2000
+        }
+      }
+    }
+  },
+  "strict_soil": {
+    "support": {
+      "cells": 27,
+      "blocks": 14,
+      "plots": 8970,
+      "groups": {
+        "0": 4291,
+        "1": 4679
+      },
+      "status": "estimated"
+    },
+    "conditional_simulation": {
+      "neutral": {
+        "0": {
+          "tail_M_share": {
+            "mean": 0.47680752783097696,
+            "lo": 0.4577104511239193,
+            "hi": 0.4991877539615721,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.4160482573044842,
+            "lo": 0.3648603887777789,
+            "hi": 0.4731940970970136,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 9.608312211162344,
+            "lo": 8.381600227999,
+            "hi": 11.097744884293153,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.7520050350698815,
+            "lo": 1.6679026707125815,
+            "hi": 1.8370611573413536,
+            "draws": 399
+          }
+        },
+        "1": {
+          "tail_M_share": {
+            "mean": 0.46283239460269837,
+            "lo": 0.4490128743384494,
+            "hi": 0.4820022604866443,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.33712728730298813,
+            "lo": 0.2841097586512969,
+            "hi": 0.3957209631286441,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 10.972132519731904,
+            "lo": 9.71198235413019,
+            "hi": 13.428083191972789,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.8945372533138805,
+            "lo": 1.8148977375824942,
+            "hi": 1.985251235541867,
+            "draws": 399
+          }
+        }
+      },
+      "species": {
+        "0": {
+          "tail_M_share": {
+            "mean": 0.47822493948859973,
+            "lo": 0.4649811688891587,
+            "hi": 0.49015773753906244,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.41237589941921066,
+            "lo": 0.38853717021162343,
+            "hi": 0.4379373321992661,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 9.363648618483907,
+            "lo": 8.616250471047055,
+            "hi": 10.307064690886962,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.6583836059610946,
+            "lo": 1.6070266378322335,
+            "hi": 1.7125072222263817,
+            "draws": 399
+          }
+        },
+        "1": {
+          "tail_M_share": {
+            "mean": 0.48655514701790736,
+            "lo": 0.47623256149563853,
+            "hi": 0.4999070748857569,
+            "draws": 399
+          },
+          "tail_large_share": {
+            "mean": 0.3013359189697598,
+            "lo": 0.26477280047450785,
+            "hi": 0.3425879710438046,
+            "draws": 399
+          },
+          "within_M_var": {
+            "mean": 10.433832971976168,
+            "lo": 9.718912955604132,
+            "hi": 11.193416904970936,
+            "draws": 399
+          },
+          "mean_M": {
+            "mean": 1.7561209202676489,
+            "lo": 1.705222173729043,
+            "hi": 1.8115820445323383,
+            "draws": 399
+          }
+        }
+      }
+    },
+    "cell": {
+      "groups": {
+        "0": {
+          "mean_M": {
+            "estimate": 1.4213988084001712,
+            "lo": 1.120742348092497,
+            "hi": 1.8764028812060667,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.5086341358523362,
+            "lo": 0.4625427833559987,
+            "hi": 0.5525793343067548,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.41941086161217833,
+            "lo": 0.26590661563307205,
+            "hi": 0.5728831951962048,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 8.202675177289024,
+            "lo": 4.81770849243457,
+            "hi": 13.42445039781722,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.3839613334034994,
+            "lo": 0.3528228568724595,
+            "hi": 0.41413691639030775,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.32938062014508795,
+            "lo": 0.29465017777833125,
+            "hi": 0.36389567531794764,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.1267530168351212,
+            "lo": 0.969714773989905,
+            "hi": 1.3139928970590475,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.27794177764035655,
+            "lo": 0.2520615358548074,
+            "hi": 0.30515556998400034,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.416419071527142,
+            "lo": 4.880302670640925,
+            "hi": 8.537506971527701,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.792058984908626,
+            "lo": 2.1652016230403697,
+            "hi": 3.780206730686551,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 4.053917429761444,
+            "lo": 3.424789604958629,
+            "hi": 4.7210065149859695,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.2980958161015095,
+            "lo": 1.9820279936493437,
+            "hi": 2.7243709323232754,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 9.316290684155762,
+            "lo": 7.745518986925976,
+            "hi": 11.115297953287486,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.4120618060728943,
+            "lo": 0.39393173999548686,
+            "hi": 0.43553447558201397,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 6.742532118621761,
+            "lo": 4.45178176696315,
+            "hi": 10.11149266394822,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 1.752005035069882,
+            "lo": 1.4205629670669555,
+            "hi": 2.191376146281513,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.4767449181087878,
+            "lo": 0.45097550940353676,
+            "hi": 0.5042458323165809,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.41660609099337187,
+            "lo": 0.295771219181567,
+            "hi": 0.5439645405469493,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 9.608312211162342,
+            "lo": 6.614540073719528,
+            "hi": 13.748181276271401,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.33060622666971073,
+            "lo": -0.43478533799681396,
+            "hi": -0.22693022056067522,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.031889217743548415,
+            "lo": 0.00619055462375379,
+            "hi": 0.05996086990359716,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": 0.0028047706188064625,
+            "lo": -0.05808925723245961,
+            "hi": 0.04914868915536566,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -1.4056370338733188,
+            "lo": -2.711661113486924,
+            "hi": 0.36123259120453016,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 9.578293298400443,
+            "lo": 6.5853993819113406,
+            "hi": 13.73760606646724,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.29606121794706886,
+            "lo": 0.22862489247011109,
+            "hi": 0.36002082038516775,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 2.8357611797786824,
+            "lo": 1.9164478636287459,
+            "hi": 3.9218543347069414,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.6583836059610946,
+            "lo": 1.3072310072836033,
+            "hi": 2.193152956592703,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.4781885007254979,
+            "lo": 0.43090627453623725,
+            "hi": 0.5235263412253046,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.4124239044714959,
+            "lo": 0.2633454475064374,
+            "hi": 0.5578099774832479,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 9.363648618483907,
+            "lo": 5.658238200420732,
+            "hi": 14.952589907555463,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.2369847975609234,
+            "lo": -0.3198192391656936,
+            "hi": -0.1668776802635667,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.03044563512683829,
+            "lo": 0.017819549180192414,
+            "hi": 0.04313643428102672,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": 0.006986957140682426,
+            "lo": -0.01942398366079601,
+            "hi": 0.02952665057730558,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -1.1609734411948835,
+            "lo": -1.8383309497267335,
+            "hi": -0.5437115937096709,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 9.386835235386098,
+            "lo": 5.6607421650007534,
+            "hi": 15.03098306948367,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.08864906371984428,
+            "lo": 0.06478813375338263,
+            "hi": 0.12123931165624112,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 0.8321341549094217,
+            "lo": 0.5902795194864687,
+            "hi": 1.1070093797888076,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.0646831120358935,
+            "lo": 0.04600612824236441,
+            "hi": 0.08103522342020927,
+            "valid_draws": 2000
+          }
+        },
+        "1": {
+          "mean_M": {
+            "estimate": 1.5214484020077945,
+            "lo": 1.3027558113903803,
+            "hi": 1.771395258446056,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.5210601036519721,
+            "lo": 0.48722044491184485,
+            "hi": 0.5521114254227699,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.29472602399102105,
+            "lo": 0.20508544454256736,
+            "hi": 0.38452705279454463,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 9.50060273149113,
+            "lo": 6.1658057035667015,
+            "hi": 13.338541517136585,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.4036064072667219,
+            "lo": 0.37430069454889187,
+            "hi": 0.42851294867848333,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.29265057194085436,
+            "lo": 0.2602909123231103,
+            "hi": 0.3228647189229443,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.2529587889250018,
+            "lo": 1.017538685897855,
+            "hi": 1.5176751581013328,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.32293840585313555,
+            "lo": 0.2955844639678304,
+            "hi": 0.3564859727609443,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.327151930762834,
+            "lo": 5.142063565930534,
+            "hi": 7.901795156398443,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.507125289905292,
+            "lo": 2.1974014183681168,
+            "hi": 2.8287161312427203,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.8798692450807994,
+            "lo": 3.1537037834093784,
+            "hi": 4.592999018814513,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.523668025781769,
+            "lo": 2.080754508514506,
+            "hi": 3.1124991130528192,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 9.791501958024464,
+            "lo": 8.551401788786483,
+            "hi": 11.094283514313116,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.3978850894548281,
+            "lo": 0.3631370575337173,
+            "hi": 0.4320231355412346,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 8.221511195698314,
+            "lo": 5.358397091111203,
+            "hi": 11.754041577278201,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 1.8945372533138798,
+            "lo": 1.6233802850964574,
+            "hi": 2.2056154337038523,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.4628558502458653,
+            "lo": 0.4324173591034003,
+            "hi": 0.4927010780236745,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.3378255289484349,
+            "lo": 0.26668105640565215,
+            "hi": 0.40547380642423136,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 10.972132519731904,
+            "lo": 7.673442194228309,
+            "hi": 14.805741794060177,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.37308885130608527,
+            "lo": -0.5207618183997512,
+            "hi": -0.24835931510220982,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.0582042534061068,
+            "lo": 0.0423592720265276,
+            "hi": 0.07200275724741692,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.04309950495741388,
+            "lo": -0.10794054820663347,
+            "hi": 0.0077947126768463625,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -1.4715297882407743,
+            "lo": -2.4681622000247474,
+            "hi": -0.5298760150242052,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 10.930485828173747,
+            "lo": 7.640336886380086,
+            "hi": 14.736084970671483,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.24783661724284456,
+            "lo": 0.17791839934470438,
+            "hi": 0.3340196194610346,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 2.708974632475434,
+            "lo": 1.8774204344743248,
+            "hi": 3.6158416814934307,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.7561209202676484,
+            "lo": 1.5070826261973804,
+            "hi": 2.0229471439179374,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.4865673627802639,
+            "lo": 0.45680674055371434,
+            "hi": 0.5142163939156104,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.301679295706551,
+            "lo": 0.2287704613844764,
+            "hi": 0.3775954694555371,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 10.433832971976166,
+            "lo": 7.036220679631361,
+            "hi": 14.44952930844974,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.2346725182598539,
+            "lo": -0.31300138110222575,
+            "hi": -0.16347643955844235,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.03449274087170817,
+            "lo": 0.02345628493405702,
+            "hi": 0.04586825160481342,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": -0.006953271715529952,
+            "lo": -0.049467872236730555,
+            "hi": 0.0319848898052546,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -0.9332302404850363,
+            "lo": -1.5559686343415595,
+            "hi": -0.3799219875458243,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 10.426227837275627,
+            "lo": 7.058952761612026,
+            "hi": 14.416465880290458,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.09738811581751745,
+            "lo": 0.0683556605970058,
+            "hi": 0.1407558268520024,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.0153906841564233,
+            "lo": 0.716582798845917,
+            "hi": 1.360822873903794,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.0649707607910372,
+            "lo": 0.049109599256001585,
+            "hi": 0.08215774566444904,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "difference": {
+        "mean_M": {
+          "estimate": 0.10004959360762333,
+          "lo": -0.3554262412315171,
+          "hi": 0.40932788135426995,
+          "valid_draws": 2000
+        },
+        "tail_M_share": {
+          "estimate": 0.012425967799635895,
+          "lo": -0.043865618275245294,
+          "hi": 0.05919705691449809,
+          "valid_draws": 2000
+        },
+        "tail_large_share": {
+          "estimate": -0.12468483762115729,
+          "lo": -0.2548440085034165,
+          "hi": 0.001147491115392347,
+          "valid_draws": 2000
+        },
+        "within_M_var": {
+          "estimate": 1.297927554202106,
+          "lo": -4.382843873615009,
+          "hi": 6.010716173931195,
+          "valid_draws": 2000
+        },
+        "count_top10_share": {
+          "estimate": 0.019645073863222506,
+          "lo": -0.011285686679108935,
+          "hi": 0.050596991166863954,
+          "valid_draws": 2000
+        },
+        "zero_count_fraction": {
+          "estimate": -0.03673004820423359,
+          "lo": -0.06877452234524839,
+          "hi": -0.008183870506103152,
+          "valid_draws": 2000
+        },
+        "tail_count_rate": {
+          "estimate": 0.1262057720898806,
+          "lo": -0.11567470243181652,
+          "hi": 0.39202197296457286,
+          "valid_draws": 2000
+        },
+        "rest_count_rate": {
+          "estimate": 0.044996628212779,
+          "lo": 0.017387332489246017,
+          "hi": 0.07645632339998257,
+          "valid_draws": 2000
+        },
+        "tail_mean_dead_mass": {
+          "estimate": -0.0892671407643082,
+          "lo": -2.047585870647595,
+          "hi": 1.6319992306174316,
+          "valid_draws": 2000
+        },
+        "rest_mean_dead_mass": {
+          "estimate": -0.2849336950033341,
+          "lo": -1.2840604113382086,
+          "hi": 0.3701952924451508,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_count_rate_ratio": {
+          "estimate": -0.17404818468064498,
+          "lo": -0.966839400911959,
+          "hi": 0.6293154145168909,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_dead_mass_ratio": {
+          "estimate": 0.22557220968025948,
+          "lo": -0.48602127333155587,
+          "hi": 0.9289294746928514,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_M_ratio": {
+          "estimate": 0.47521127386870177,
+          "lo": -1.7611289710362488,
+          "hi": 2.171694016066154,
+          "valid_draws": 2000
+        },
+        "homogeneous_tail_M_share": {
+          "estimate": -0.014176716618066187,
+          "lo": -0.05054156772500832,
+          "hi": 0.021130398120222417,
+          "valid_draws": 2000
+        },
+        "homogeneous_within_M_var": {
+          "estimate": 1.478979077076553,
+          "lo": -2.3193597332667144,
+          "hi": 5.266853721785286,
+          "valid_draws": 2000
+        },
+        "neutral_mean_M": {
+          "estimate": 0.14253221824399787,
+          "lo": -0.19152528582289385,
+          "hi": 0.40141978322700017,
+          "valid_draws": 2000
+        },
+        "neutral_tail_M_share": {
+          "estimate": -0.013889067862922488,
+          "lo": -0.05038148806447448,
+          "hi": 0.015791181684103872,
+          "valid_draws": 2000
+        },
+        "neutral_tail_large_share": {
+          "estimate": -0.07878056204493694,
+          "lo": -0.1995371364650725,
+          "hi": 0.027193733512140415,
+          "valid_draws": 2000
+        },
+        "neutral_within_M_var": {
+          "estimate": 1.3638203085695615,
+          "lo": -2.724553922983269,
+          "hi": 5.256249564741114,
+          "valid_draws": 2000
+        },
+        "neutral_excess_mean_M": {
+          "estimate": -0.04248262463637453,
+          "lo": -0.18135444575674073,
+          "hi": 0.06998001554146452,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_M_share": {
+          "estimate": 0.026315035662558384,
+          "lo": -0.0022625106826982097,
+          "hi": 0.05639364896935938,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_large_share": {
+          "estimate": -0.045904275576220344,
+          "lo": -0.08697925243702861,
+          "hi": -0.002461750147634314,
+          "valid_draws": 2000
+        },
+        "neutral_excess_within_M_var": {
+          "estimate": -0.06589275436745545,
+          "lo": -2.097147687144824,
+          "hi": 1.3710278609392725,
+          "valid_draws": 2000
+        },
+        "neutral_analytic_var": {
+          "estimate": 1.3521925297733048,
+          "lo": -2.748141900819629,
+          "hi": 5.230574606622774,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var_share": {
+          "estimate": -0.048224600704224296,
+          "lo": -0.13652363231831818,
+          "hi": 0.05893859425542839,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var": {
+          "estimate": -0.12678654730324856,
+          "lo": -0.8192820709541149,
+          "hi": 0.48753677606953344,
+          "valid_draws": 2000
+        },
+        "species_mean_M": {
+          "estimate": 0.09773731430655386,
+          "lo": -0.3823939408672851,
+          "hi": 0.4275635762561439,
+          "valid_draws": 2000
+        },
+        "species_tail_M_share": {
+          "estimate": 0.008378862054766012,
+          "lo": -0.042252453946401716,
+          "hi": 0.04984627509841593,
+          "valid_draws": 2000
+        },
+        "species_tail_large_share": {
+          "estimate": -0.11074460876494491,
+          "lo": -0.23425187102612502,
+          "hi": 0.011893321895903948,
+          "valid_draws": 2000
+        },
+        "species_within_M_var": {
+          "estimate": 1.0701843534922588,
+          "lo": -4.578607101092761,
+          "hi": 5.869013414515535,
+          "valid_draws": 2000
+        },
+        "species_excess_mean_M": {
+          "estimate": 0.0023122793010694753,
+          "lo": -0.06534484230926947,
+          "hi": 0.06099587611852144,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_M_share": {
+          "estimate": 0.004047105744869883,
+          "lo": -0.01117513593122757,
+          "hi": 0.018829436329813997,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_large_share": {
+          "estimate": -0.013940228856212378,
+          "lo": -0.0619942159449167,
+          "hi": 0.029301447177082784,
+          "valid_draws": 2000
+        },
+        "species_excess_within_M_var": {
+          "estimate": 0.22774320070984722,
+          "lo": -0.6152766587769307,
+          "hi": 1.123817462629146,
+          "valid_draws": 2000
+        },
+        "species_analytic_var": {
+          "estimate": 1.0393926018895296,
+          "lo": -4.666019932827921,
+          "hi": 5.834604937190564,
+          "valid_draws": 2000
+        },
+        "species_draw_var_share": {
+          "estimate": 0.008739052097673172,
+          "lo": -0.03226482938644421,
+          "hi": 0.061606869647313316,
+          "valid_draws": 2000
+        },
+        "species_draw_var": {
+          "estimate": 0.18325652924700164,
+          "lo": -0.05589066469187952,
+          "hi": 0.45880363098761046,
+          "valid_draws": 2000
+        },
+        "neutral_minus_homogeneous_tail": {
+          "estimate": 0.00028764875514369903,
+          "lo": -0.02161756510827794,
+          "hi": 0.02434717627759187,
+          "valid_draws": 2000
+        }
+      }
+    },
+    "block": {
+      "groups": {
+        "0": {
+          "mean_M": {
+            "estimate": 1.4213988084001712,
+            "lo": 1.0645892374022474,
+            "hi": 1.9004117743334288,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.5086341358523362,
+            "lo": 0.4543754483256871,
+            "hi": 0.5559182492625692,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.41941086161217833,
+            "lo": 0.24539953276211213,
+            "hi": 0.5724533740177885,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 8.202675177289024,
+            "lo": 4.55211405343267,
+            "hi": 13.923584054646058,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.3839613334034994,
+            "lo": 0.35182175964066054,
+            "hi": 0.41469785010274846,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.32938062014508795,
+            "lo": 0.2904122550466644,
+            "hi": 0.36701290039520956,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.1267530168351212,
+            "lo": 0.9712035397750701,
+            "hi": 1.3257184644785125,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.27794177764035655,
+            "lo": 0.25348072613723593,
+            "hi": 0.30690393603437416,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.416419071527142,
+            "lo": 4.621394970620866,
+            "hi": 8.73359711508325,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.792058984908626,
+            "lo": 2.0502378497885063,
+            "hi": 3.833536313880263,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 4.053917429761444,
+            "lo": 3.4207773145953633,
+            "hi": 4.768181872034056,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.2980958161015095,
+            "lo": 1.8948547504726543,
+            "hi": 2.6972476999009345,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 9.316290684155762,
+            "lo": 7.4948589440442035,
+            "hi": 11.266538740854774,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.4120618060728943,
+            "lo": 0.39197244811659027,
+            "hi": 0.4415129916901539,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 6.742532118621761,
+            "lo": 4.152071106024099,
+            "hi": 10.35088572934977,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 1.752005035069882,
+            "lo": 1.3303418458551561,
+            "hi": 2.2086891180242483,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.4767449181087878,
+            "lo": 0.44698811363312174,
+            "hi": 0.5082537635904875,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.41660609099337187,
+            "lo": 0.2744822589243032,
+            "hi": 0.5576736321037831,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 9.608312211162342,
+            "lo": 5.968698248357772,
+            "hi": 13.707442037527708,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.33060622666971073,
+            "lo": -0.45651992329949875,
+            "hi": -0.18523794765803864,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.031889217743548415,
+            "lo": 0.004693244948138955,
+            "hi": 0.054890834420655676,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": 0.0028047706188064625,
+            "lo": -0.05555792796394073,
+            "hi": 0.04163968420854392,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -1.4056370338733188,
+            "lo": -2.7456738507764005,
+            "hi": 0.5998117205991004,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 9.578293298400443,
+            "lo": 5.948023841567421,
+            "hi": 13.723986784840545,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.29606121794706886,
+            "lo": 0.21104568334095325,
+            "hi": 0.36437404578036076,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 2.8357611797786824,
+            "lo": 1.5712268846006283,
+            "hi": 3.996540375645185,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.6583836059610946,
+            "lo": 1.2393911581209462,
+            "hi": 2.220250876806445,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.4781885007254979,
+            "lo": 0.42308203668150646,
+            "hi": 0.5233393240335156,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.4124239044714959,
+            "lo": 0.24579254693591904,
+            "hi": 0.5602328639839734,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 9.363648618483907,
+            "lo": 5.323297357873855,
+            "hi": 15.241329725861585,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.2369847975609234,
+            "lo": -0.33374888118900475,
+            "hi": -0.16057206230302923,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.03044563512683829,
+            "lo": 0.019503302258399052,
+            "hi": 0.04300233817493137,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": 0.006986957140682426,
+            "lo": -0.019999345782853027,
+            "hi": 0.035653786096266224,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -1.1609734411948835,
+            "lo": -1.8140426608351883,
+            "hi": -0.5882202089461525,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 9.386835235386098,
+            "lo": 5.327997811752626,
+            "hi": 15.361290300004832,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.08864906371984428,
+            "lo": 0.059981734115653,
+            "hi": 0.12256554958857313,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 0.8321341549094217,
+            "lo": 0.48949953041594846,
+            "hi": 1.1747995996573006,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.0646831120358935,
+            "lo": 0.039952489971233636,
+            "hi": 0.0806054441800256,
+            "valid_draws": 2000
+          }
+        },
+        "1": {
+          "mean_M": {
+            "estimate": 1.5214484020077945,
+            "lo": 1.297636925103201,
+            "hi": 1.7224818648626905,
+            "valid_draws": 2000
+          },
+          "tail_M_share": {
+            "estimate": 0.5210601036519721,
+            "lo": 0.47297336985053984,
+            "hi": 0.5586590818835613,
+            "valid_draws": 2000
+          },
+          "tail_large_share": {
+            "estimate": 0.29472602399102105,
+            "lo": 0.1500914747148942,
+            "hi": 0.41675573723125353,
+            "valid_draws": 2000
+          },
+          "within_M_var": {
+            "estimate": 9.50060273149113,
+            "lo": 6.045837233419133,
+            "hi": 13.423816944573431,
+            "valid_draws": 2000
+          },
+          "count_top10_share": {
+            "estimate": 0.4036064072667219,
+            "lo": 0.3682022349219012,
+            "hi": 0.43116564706915156,
+            "valid_draws": 2000
+          },
+          "zero_count_fraction": {
+            "estimate": 0.29265057194085436,
+            "lo": 0.25713775617245355,
+            "hi": 0.32389652120876267,
+            "valid_draws": 2000
+          },
+          "tail_count_rate": {
+            "estimate": 1.2529587889250018,
+            "lo": 0.9726746957942518,
+            "hi": 1.4966557694970095,
+            "valid_draws": 2000
+          },
+          "rest_count_rate": {
+            "estimate": 0.32293840585313555,
+            "lo": 0.2965609159048559,
+            "hi": 0.357061649237499,
+            "valid_draws": 2000
+          },
+          "tail_mean_dead_mass": {
+            "estimate": 6.327151930762834,
+            "lo": 4.73429929689353,
+            "hi": 8.847892385432681,
+            "valid_draws": 2000
+          },
+          "rest_mean_dead_mass": {
+            "estimate": 2.507125289905292,
+            "lo": 2.1479155068832907,
+            "hi": 2.852502416355024,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_count_rate_ratio": {
+            "estimate": 3.8798692450807994,
+            "lo": 3.0118762708479214,
+            "hi": 4.566072581218,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_dead_mass_ratio": {
+            "estimate": 2.523668025781769,
+            "lo": 1.9647751014567338,
+            "hi": 3.339010571578661,
+            "valid_draws": 2000
+          },
+          "tail_vs_rest_M_ratio": {
+            "estimate": 9.791501958024464,
+            "lo": 8.07693623263589,
+            "hi": 11.392398823085161,
+            "valid_draws": 2000
+          },
+          "homogeneous_tail_M_share": {
+            "estimate": 0.3978850894548281,
+            "lo": 0.35139809186065374,
+            "hi": 0.44058487470963814,
+            "valid_draws": 2000
+          },
+          "homogeneous_within_M_var": {
+            "estimate": 8.221511195698314,
+            "lo": 5.137354571942529,
+            "hi": 12.015805276597055,
+            "valid_draws": 2000
+          },
+          "neutral_mean_M": {
+            "estimate": 1.8945372533138798,
+            "lo": 1.5395107385705022,
+            "hi": 2.209921521959898,
+            "valid_draws": 2000
+          },
+          "neutral_tail_M_share": {
+            "estimate": 0.4628558502458653,
+            "lo": 0.42105681622134833,
+            "hi": 0.49906347943190243,
+            "valid_draws": 2000
+          },
+          "neutral_tail_large_share": {
+            "estimate": 0.3378255289484349,
+            "lo": 0.231134657465375,
+            "hi": 0.4211689240170675,
+            "valid_draws": 2000
+          },
+          "neutral_within_M_var": {
+            "estimate": 10.972132519731904,
+            "lo": 7.047919416934297,
+            "hi": 15.142550687356579,
+            "valid_draws": 2000
+          },
+          "neutral_excess_mean_M": {
+            "estimate": -0.37308885130608527,
+            "lo": -0.5350161084126456,
+            "hi": -0.20957380911669246,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_M_share": {
+            "estimate": 0.0582042534061068,
+            "lo": 0.03756531341249485,
+            "hi": 0.07549024476426745,
+            "valid_draws": 2000
+          },
+          "neutral_excess_tail_large_share": {
+            "estimate": -0.04309950495741388,
+            "lo": -0.11671322493335431,
+            "hi": 0.006996266792497432,
+            "valid_draws": 2000
+          },
+          "neutral_excess_within_M_var": {
+            "estimate": -1.4715297882407743,
+            "lo": -2.3155384480549843,
+            "hi": -0.5739045113541238,
+            "valid_draws": 2000
+          },
+          "neutral_analytic_var": {
+            "estimate": 10.930485828173747,
+            "lo": 7.006329910467838,
+            "hi": 15.092346911316959,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var_share": {
+            "estimate": 0.24783661724284456,
+            "lo": 0.15604461916644258,
+            "hi": 0.33207867106526584,
+            "valid_draws": 2000
+          },
+          "neutral_draw_var": {
+            "estimate": 2.708974632475434,
+            "lo": 1.4625943655460332,
+            "hi": 3.834045081193226,
+            "valid_draws": 2000
+          },
+          "species_mean_M": {
+            "estimate": 1.7561209202676484,
+            "lo": 1.4607542845076547,
+            "hi": 2.020281895889156,
+            "valid_draws": 2000
+          },
+          "species_tail_M_share": {
+            "estimate": 0.4865673627802639,
+            "lo": 0.4506285438150632,
+            "hi": 0.5175880338528137,
+            "valid_draws": 2000
+          },
+          "species_tail_large_share": {
+            "estimate": 0.301679295706551,
+            "lo": 0.18931493437324867,
+            "hi": 0.399011843736129,
+            "valid_draws": 2000
+          },
+          "species_within_M_var": {
+            "estimate": 10.433832971976166,
+            "lo": 6.691373580302083,
+            "hi": 14.622189502247002,
+            "valid_draws": 2000
+          },
+          "species_excess_mean_M": {
+            "estimate": -0.2346725182598539,
+            "lo": -0.3257109925731679,
+            "hi": -0.14314981269736393,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_M_share": {
+            "estimate": 0.03449274087170817,
+            "lo": 0.015417811506618117,
+            "hi": 0.052526740183483495,
+            "valid_draws": 2000
+          },
+          "species_excess_tail_large_share": {
+            "estimate": -0.006953271715529952,
+            "lo": -0.0603333130898841,
+            "hi": 0.033414570972402614,
+            "valid_draws": 2000
+          },
+          "species_excess_within_M_var": {
+            "estimate": -0.9332302404850363,
+            "lo": -1.6440632393714119,
+            "hi": -0.3196097922738671,
+            "valid_draws": 2000
+          },
+          "species_analytic_var": {
+            "estimate": 10.426227837275627,
+            "lo": 6.704181402735589,
+            "hi": 14.584905420181792,
+            "valid_draws": 2000
+          },
+          "species_draw_var_share": {
+            "estimate": 0.09738811581751745,
+            "lo": 0.0700332723152841,
+            "hi": 0.13245896295720122,
+            "valid_draws": 2000
+          },
+          "species_draw_var": {
+            "estimate": 1.0153906841564233,
+            "lo": 0.6253254606640843,
+            "hi": 1.3912652015516696,
+            "valid_draws": 2000
+          },
+          "neutral_minus_homogeneous_tail": {
+            "estimate": 0.0649707607910372,
+            "lo": 0.05292220331106224,
+            "hi": 0.07510178672855282,
+            "valid_draws": 2000
+          }
+        }
+      },
+      "difference": {
+        "mean_M": {
+          "estimate": 0.10004959360762333,
+          "lo": -0.3926432839045182,
+          "hi": 0.40869633292966534,
+          "valid_draws": 2000
+        },
+        "tail_M_share": {
+          "estimate": 0.012425967799635895,
+          "lo": -0.05448211983723851,
+          "hi": 0.06559925183182552,
+          "valid_draws": 2000
+        },
+        "tail_large_share": {
+          "estimate": -0.12468483762115729,
+          "lo": -0.2809898385900831,
+          "hi": -0.0011597688406707555,
+          "valid_draws": 2000
+        },
+        "within_M_var": {
+          "estimate": 1.297927554202106,
+          "lo": -5.444634109481067,
+          "hi": 6.110782442016503,
+          "valid_draws": 2000
+        },
+        "count_top10_share": {
+          "estimate": 0.019645073863222506,
+          "lo": -0.01156957741000844,
+          "hi": 0.04440489048429476,
+          "valid_draws": 2000
+        },
+        "zero_count_fraction": {
+          "estimate": -0.03673004820423359,
+          "lo": -0.07022427814101276,
+          "hi": -0.009502755766983874,
+          "valid_draws": 2000
+        },
+        "tail_count_rate": {
+          "estimate": 0.1262057720898806,
+          "lo": -0.15667026352052996,
+          "hi": 0.34359666481109047,
+          "valid_draws": 2000
+        },
+        "rest_count_rate": {
+          "estimate": 0.044996628212779,
+          "lo": 0.013749885224328922,
+          "hi": 0.08261164949249715,
+          "valid_draws": 2000
+        },
+        "tail_mean_dead_mass": {
+          "estimate": -0.0892671407643082,
+          "lo": -1.9117805730104975,
+          "hi": 1.88768198506418,
+          "valid_draws": 2000
+        },
+        "rest_mean_dead_mass": {
+          "estimate": -0.2849336950033341,
+          "lo": -1.3840879144544251,
+          "hi": 0.3506205023381122,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_count_rate_ratio": {
+          "estimate": -0.17404818468064498,
+          "lo": -0.9337816849713964,
+          "hi": 0.3680662130111043,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_dead_mass_ratio": {
+          "estimate": 0.22557220968025948,
+          "lo": -0.4039543147966746,
+          "hi": 1.0940441505551148,
+          "valid_draws": 2000
+        },
+        "tail_vs_rest_M_ratio": {
+          "estimate": 0.47521127386870177,
+          "lo": -2.1634715601385808,
+          "hi": 2.4221188827928466,
+          "valid_draws": 2000
+        },
+        "homogeneous_tail_M_share": {
+          "estimate": -0.014176716618066187,
+          "lo": -0.06093128953309842,
+          "hi": 0.02145858718602856,
+          "valid_draws": 2000
+        },
+        "homogeneous_within_M_var": {
+          "estimate": 1.478979077076553,
+          "lo": -3.1547056909579925,
+          "hi": 5.276322590890036,
+          "valid_draws": 2000
+        },
+        "neutral_mean_M": {
+          "estimate": 0.14253221824399787,
+          "lo": -0.21173126034823525,
+          "hi": 0.3848701027394401,
+          "valid_draws": 2000
+        },
+        "neutral_tail_M_share": {
+          "estimate": -0.013889067862922488,
+          "lo": -0.05908123149897669,
+          "hi": 0.017256564088499907,
+          "valid_draws": 2000
+        },
+        "neutral_tail_large_share": {
+          "estimate": -0.07878056204493694,
+          "lo": -0.2122856446871336,
+          "hi": 0.017957063932064525,
+          "valid_draws": 2000
+        },
+        "neutral_within_M_var": {
+          "estimate": 1.3638203085695615,
+          "lo": -3.448844137823518,
+          "hi": 5.2733949974527645,
+          "valid_draws": 2000
+        },
+        "neutral_excess_mean_M": {
+          "estimate": -0.04248262463637453,
+          "lo": -0.19844558987767316,
+          "hi": 0.0516030285101021,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_M_share": {
+          "estimate": 0.026315035662558384,
+          "lo": -0.0048710763938958025,
+          "hi": 0.05731496714313341,
+          "valid_draws": 2000
+        },
+        "neutral_excess_tail_large_share": {
+          "estimate": -0.045904275576220344,
+          "lo": -0.09159741410301815,
+          "hi": 0.005061384163325289,
+          "valid_draws": 2000
+        },
+        "neutral_excess_within_M_var": {
+          "estimate": -0.06589275436745545,
+          "lo": -2.248118672264783,
+          "hi": 1.146778863498012,
+          "valid_draws": 2000
+        },
+        "neutral_analytic_var": {
+          "estimate": 1.3521925297733048,
+          "lo": -3.465629640052905,
+          "hi": 5.239396932599381,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var_share": {
+          "estimate": -0.048224600704224296,
+          "lo": -0.13619883417583958,
+          "hi": 0.06486116959174863,
+          "valid_draws": 2000
+        },
+        "neutral_draw_var": {
+          "estimate": -0.12678654730324856,
+          "lo": -0.6432723929132536,
+          "hi": 0.45444877716886767,
+          "valid_draws": 2000
+        },
+        "species_mean_M": {
+          "estimate": 0.09773731430655386,
+          "lo": -0.412054292384924,
+          "hi": 0.4172323474600342,
+          "valid_draws": 2000
+        },
+        "species_tail_M_share": {
+          "estimate": 0.008378862054766012,
+          "lo": -0.04730369624444327,
+          "hi": 0.05288955980049653,
+          "valid_draws": 2000
+        },
+        "species_tail_large_share": {
+          "estimate": -0.11074460876494491,
+          "lo": -0.2274922141613267,
+          "hi": 0.005346494546707421,
+          "valid_draws": 2000
+        },
+        "species_within_M_var": {
+          "estimate": 1.0701843534922588,
+          "lo": -5.577024090877058,
+          "hi": 5.925256246896849,
+          "valid_draws": 2000
+        },
+        "species_excess_mean_M": {
+          "estimate": 0.0023122793010694753,
+          "lo": -0.05230296356092211,
+          "hi": 0.06000418831065736,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_M_share": {
+          "estimate": 0.004047105744869883,
+          "lo": -0.014679019167034972,
+          "hi": 0.020437553537423707,
+          "valid_draws": 2000
+        },
+        "species_excess_tail_large_share": {
+          "estimate": -0.013940228856212378,
+          "lo": -0.07502493510273106,
+          "hi": 0.03155797269198919,
+          "valid_draws": 2000
+        },
+        "species_excess_within_M_var": {
+          "estimate": 0.22774320070984722,
+          "lo": -0.5178604870946834,
+          "hi": 1.0143533500962334,
+          "valid_draws": 2000
+        },
+        "species_analytic_var": {
+          "estimate": 1.0393926018895296,
+          "lo": -5.6900830514690455,
+          "hi": 5.867129259565165,
+          "valid_draws": 2000
+        },
+        "species_draw_var_share": {
+          "estimate": 0.008739052097673172,
+          "lo": -0.03397405595147709,
+          "hi": 0.06219428930596119,
+          "valid_draws": 2000
+        },
+        "species_draw_var": {
+          "estimate": 0.18325652924700164,
+          "lo": 0.00028513425339257454,
+          "hi": 0.3815080095603083,
+          "valid_draws": 2000
+        },
+        "neutral_minus_homogeneous_tail": {
+          "estimate": 0.00028764875514369903,
+          "lo": -0.015192688732168178,
+          "hi": 0.026500499865667822,
+          "valid_draws": 2000
+        }
+      }
+    }
+  },
+  "protocol_sha": "1d25687acf5c71f2ef7ec0c00b94b3a5beb035f9",
+  "execution_sha": "1d25687acf5c71f2ef7ec0c00b94b3a5beb035f9",
+  "run_id": 47987739258,
+  "job_id": 147213172945,
+  "artifact_id": 16134439723,
+  "baseline_artifacts": [
+    {
+      "name": "count-mass-WV",
+      "id": 16135742315,
+      "expired": false
+    },
+    {
+      "name": "count-mass-MI",
+      "id": 16135586840,
+      "expired": false
+    },
+    {
+      "name": "count-mass-OH",
+      "id": 16135571415,
+      "expired": false
+    },
+    {
+      "name": "count-mass-NC",
+      "id": 16135528562,
+      "expired": false
+    },
+    {
+      "name": "count-mass-ME",
+      "id": 16135508452,
+      "expired": false
+    },
+    {
+      "name": "count-mass-IL",
+      "id": 16135468673,
+      "expired": false
+    },
+    {
+      "name": "count-mass-WI",
+      "id": 16135463539,
+      "expired": false
+    },
+    {
+      "name": "count-mass-TN",
+      "id": 16135423792,
+      "expired": false
+    },
+    {
+      "name": "count-mass-NH",
+      "id": 16135423569,
+      "expired": false
+    },
+    {
+      "name": "count-mass-VT",
+      "id": 16135371828,
+      "expired": false
+    },
+    {
+      "name": "count-mass-KY",
+      "id": 16135362018,
+      "expired": false
+    },
+    {
+      "name": "count-mass-IN",
+      "id": 16135209629,
+      "expired": false
+    },
+    {
+      "name": "count-mass-VA",
+      "id": 16135067958,
+      "expired": false
+    },
+    {
+      "name": "count-mass-PA",
+      "id": 16134623779,
+      "expired": false
+    },
+    {
+      "name": "count-mass-MN",
+      "id": 16134379708,
+      "expired": false
+    }
+  ],
+  "absolute_tail_mass_point_diagnostic": {
+    "strict_gpcc": {
+      "0": {
+        "observed": {
+          "mean_M": 1.5690827896979964,
+          "tail_mass": 0.77863508076896,
+          "rest_mass": 0.7904477089290365,
+          "tail_plot_mean_M": 7.7863508076896,
+          "rest_plot_mean_M": 0.8782752321433739
+        },
+        "neutral": {
+          "mean_M": 1.931698824030519,
+          "tail_mass": 0.9051964061381573,
+          "rest_mass": 1.0265024178923619,
+          "tail_plot_mean_M": 9.051964061381574,
+          "rest_plot_mean_M": 1.1405582421026244
+        },
+        "species": {
+          "mean_M": 1.8497931334039766,
+          "tail_mass": 0.8770317706424497,
+          "rest_mass": 0.9727613627615269,
+          "tail_plot_mean_M": 8.770317706424496,
+          "rest_plot_mean_M": 1.0808459586239187
+        }
+      },
+      "1": {
+        "observed": {
+          "mean_M": 1.5599830165249544,
+          "tail_mass": 0.8073437023622744,
+          "rest_mass": 0.75263931416268,
+          "tail_plot_mean_M": 8.073437023622743,
+          "rest_plot_mean_M": 0.8362659046252
+        },
+        "neutral": {
+          "mean_M": 2.0038932512814793,
+          "tail_mass": 0.9258695129104942,
+          "rest_mass": 1.0780237383709852,
+          "tail_plot_mean_M": 9.258695129104941,
+          "rest_plot_mean_M": 1.197804153745539
+        },
+        "species": {
+          "mean_M": 1.8061935632654438,
+          "tail_mass": 0.8584889970886501,
+          "rest_mass": 0.9477045661767937,
+          "tail_plot_mean_M": 8.5848899708865,
+          "rest_plot_mean_M": 1.0530050735297707
+        }
+      }
+    },
+    "near_gpcc": {
+      "0": {
+        "observed": {
+          "mean_M": 1.5229136788012316,
+          "tail_mass": 0.7578433537671951,
+          "rest_mass": 0.7650703250340366,
+          "tail_plot_mean_M": 7.578433537671951,
+          "rest_plot_mean_M": 0.8500781389267074
+        },
+        "neutral": {
+          "mean_M": 1.8877177799425682,
+          "tail_mass": 0.8851209979524417,
+          "rest_mass": 1.0025967819901267,
+          "tail_plot_mean_M": 8.851209979524416,
+          "rest_plot_mean_M": 1.1139964244334741
+        },
+        "species": {
+          "mean_M": 1.8063771678083558,
+          "tail_mass": 0.8565820985575516,
+          "rest_mass": 0.9497950692508041,
+          "tail_plot_mean_M": 8.565820985575515,
+          "rest_plot_mean_M": 1.0553278547231157
+        }
+      },
+      "1": {
+        "observed": {
+          "mean_M": 1.5992383019757028,
+          "tail_mass": 0.8004067854792098,
+          "rest_mass": 0.798831516496493,
+          "tail_plot_mean_M": 8.004067854792098,
+          "rest_plot_mean_M": 0.8875905738849922
+        },
+        "neutral": {
+          "mean_M": 2.0342406627109093,
+          "tail_mass": 0.9208060496713124,
+          "rest_mass": 1.113434613039597,
+          "tail_plot_mean_M": 9.208060496713124,
+          "rest_plot_mean_M": 1.2371495700439965
+        },
+        "species": {
+          "mean_M": 1.8212533593127513,
+          "tail_mass": 0.8420549479340033,
+          "rest_mass": 0.9791984113787482,
+          "tail_plot_mean_M": 8.420549479340032,
+          "rest_plot_mean_M": 1.0879982348652757
+        }
+      }
+    },
+    "strict_soil": {
+      "0": {
+        "observed": {
+          "mean_M": 1.4213988084001712,
+          "tail_mass": 0.7229719546121615,
+          "rest_mass": 0.6984268537880097,
+          "tail_plot_mean_M": 7.229719546121614,
+          "rest_plot_mean_M": 0.776029837542233
+        },
+        "neutral": {
+          "mean_M": 1.752005035069882,
+          "tail_mass": 0.8352594969705747,
+          "rest_mass": 0.9167455380993073,
+          "tail_plot_mean_M": 8.352594969705747,
+          "rest_plot_mean_M": 1.0186061534436748
+        },
+        "species": {
+          "mean_M": 1.6583836059610946,
+          "tail_mass": 0.7930199701622807,
+          "rest_mass": 0.8653636357988139,
+          "tail_plot_mean_M": 7.930199701622806,
+          "rest_plot_mean_M": 0.961515150887571
+        }
+      },
+      "1": {
+        "observed": {
+          "mean_M": 1.5214484020077945,
+          "tail_mass": 0.7927660620513087,
+          "rest_mass": 0.7286823399564858,
+          "tail_plot_mean_M": 7.927660620513087,
+          "rest_plot_mean_M": 0.8096470443960953
+        },
+        "neutral": {
+          "mean_M": 1.8945372533138798,
+          "tail_mass": 0.8768976512050621,
+          "rest_mass": 1.0176396021088177,
+          "tail_plot_mean_M": 8.768976512050621,
+          "rest_plot_mean_M": 1.1307106690097974
+        },
+        "species": {
+          "mean_M": 1.7561209202676484,
+          "tail_mass": 0.8544711248978798,
+          "rest_mass": 0.9016497953697686,
+          "tail_plot_mean_M": 8.544711248978798,
+          "rest_plot_mean_M": 1.0018331059664096
+        }
+      }
+    }
+  },
+  "decision": "relative_mortality_concentration_exceeds_count_conditioned_nulls_not_absolute_tail_mass_or_large_tree_vulnerability",
+  "limitations": [
+    "Size-specific stem interval death fractions and additional eligible-versus-dead mass summaries described in protocol were not fully emitted by the summary script; individual baseline records retained for a separate exact count diagnostic. Primary count-conditioned and tail outcomes complete.",
+    "Absolute tail mass point diagnostics reconstructed from product of aggregate mortality mean and tail share; no paired bootstrap uncertainty for absolute tail-mass contrasts in this summary."
+  ]
+}

@@ -1,0 +1,81 @@
+name: FIA broad US spatial pooling and harmonized adult comparison
+on:
+  push:
+    branches: [analysis/fia-biomass-compensation-20261207]
+    paths:
+      - scripts/analyze_fia_spatial_pooling.py
+      - .github/workflows/fia-spatial-pooling.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy pandas requests xarray netCDF4 cftime pyreadr rdata
+      - uses: actions/download-artifact@v4
+        with:
+          name: forc-biomass-flux-macro
+          run-id: 47730120781
+          github-token: ${{ github.token }}
+          path: build/archived
+      - run: |
+          mkdir -p build/archived-climate
+          f=$(find build/archived -name gpcc.nc -type f -print -quit)
+          test -n "$f"
+          cp "$f" build/archived-climate/gpcc.nc
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-appalachia
+          run-id: 47738434721
+          github-token: ${{ github.token }}
+          path: build/prior/appalachia
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-northeast
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/northeast
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-central_hardwoods
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/central_hardwoods
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-great_lakes
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/great_lakes
+      - uses: actions/download-artifact@v4
+        with:
+          name: size-species-southern_uplands
+          run-id: 47738618722
+          github-token: ${{ github.token }}
+          path: build/prior/southern_uplands
+      - uses: actions/download-artifact@v4
+        with:
+          name: fia-water-stress-reuse
+          run-id: 47760505000
+          github-token: ${{ github.token }}
+          path: build/water
+      - run: python scripts/analyze_fia_spatial_pooling.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fia-spatial-pooling
+          path: |
+            build/fia_spatial_pooling/result.json
+            build/fia_spatial_pooling/*_cells.csv
+          if-no-files-found: warn
+          retention-days: 30

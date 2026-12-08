@@ -105,7 +105,7 @@ assert np.allclose(sp.groupby("ordinal").size().reindex(raw.ordinal),raw.richnes
 rows=[];pairs=[]
 for oid,t in trees.groupby("ordinal",sort=False):
     u=t[t.fate.isin([0,1])].copy()
-    dt=float(raw.iloc[int(oid)].dt)
+    dt=float(raw.iloc[int(oid)]["dt"])
     B0=float(t.mass.sum());n=len(u);d=int((u.fate==1).sum())
     obs=float(u.loc[u.fate==1,"mass"].sum()/dt)
     row={"ordinal":int(oid),"n":n,"d":d,"d_rate":d/dt,"obs_M":obs}
@@ -136,6 +136,7 @@ for oid,t in trees.groupby("ordinal",sort=False):
 z=pd.DataFrame(rows)
 assert z.ordinal.is_unique and len(z)==len(raw)
 z=z.rename(columns={"n0":"n0_tree"})
+q=q.rename(columns={"M0":"M0_size"})
 q=q.merge(z,on="ordinal",validate="one_to_one")
 assert np.allclose(q.obs_M,q.M,atol=1e-8)
 assert np.allclose(q.departure,q.species_alloc+q.size_alloc+q.within_size_alloc,atol=1e-10)

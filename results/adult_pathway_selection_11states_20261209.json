@@ -1,0 +1,2040 @@
+{
+  "schema": "kanso.adult_pathway_selection_11states.v1",
+  "status": "incomplete_11state_diagnostic",
+  "source_run": 48142663635,
+  "fixed_input_artifact": 16206436697,
+  "states": [
+    "AL",
+    "KY",
+    "ME",
+    "MI",
+    "MO",
+    "NC",
+    "NY",
+    "OH",
+    "PA",
+    "SC",
+    "WI"
+  ],
+  "missing": "GA",
+  "new_confirmatory_endpoints": 0,
+  "state_audits": [
+    {
+      "state": "AL",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_PLOT.zip",
+          "bytes": 1317719,
+          "sha256": "1a76387f1f00f52c033dbf02837ebab9519dfbbfc0a82c66eb08a248eff8adcf"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_COND.zip",
+          "bytes": 3129853,
+          "sha256": "a7e2199eae8ec5d2afda8f850ad14c540c7f9e37f4164ee700f418b4690d0fb1"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_SUBPLOT.zip",
+          "bytes": 1834208,
+          "sha256": "219697ef283083da11509b7e41f891d76316c7fb4f80a4cfe8e1efc16c304cad"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_TREE.zip",
+          "bytes": 111201451,
+          "sha256": "0e5d36b5048c2562076920787986bd3eed428c021accd9951f6bb02b52a88b6d"
+        }
+      },
+      "prior_pairs_in_state": 1469,
+      "complete_design_pairs": 1036,
+      "exact_current_triplets": 1036,
+      "tree_rows": 99915,
+      "complete_pairs": 405,
+      "unique_intervals": 1763,
+      "failed_interval_occurrences": {
+        "invalid_adult_biomass_or_design": 236,
+        "baseline_link_identity": 470,
+        "unverified_new_adult": 59,
+        "empty_adult_stock": 11,
+        "unverified_adult_promotion": 23,
+        "adult_exit_or_unknown": 2
+      },
+      "identity_max_error": 4.263256414560601e-14
+    },
+    {
+      "state": "KY",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_PLOT.zip",
+          "bytes": 707573,
+          "sha256": "eff1e342b7878c253e561ecfc27bad19ecec58742c9949dccabdcd6622ad4bfe"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_COND.zip",
+          "bytes": 1452557,
+          "sha256": "f1214b63dd5777d145ae61b0ec57e0ebda120f5fd823fd6a9a0f31ec32c36052"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_SUBPLOT.zip",
+          "bytes": 730948,
+          "sha256": "aa5b73a828ea17eaa35f12569de83b9303214b32b2ae249c86ba4e7d3b2e63a4"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_TREE.zip",
+          "bytes": 46141969,
+          "sha256": "4e6106afdc48157e83d40f6e4c3568fecf764287f6f270b191afd1736b7e1cf9"
+        }
+      },
+      "prior_pairs_in_state": 1042,
+      "complete_design_pairs": 748,
+      "exact_current_triplets": 748,
+      "tree_rows": 68945,
+      "complete_pairs": 289,
+      "unique_intervals": 1391,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 445,
+        "unverified_adult_promotion": 21,
+        "unverified_new_adult": 99,
+        "empty_adult_stock": 6,
+        "adult_exit_or_unknown": 7
+      },
+      "identity_max_error": 4.618527782440651e-14
+    },
+    {
+      "state": "ME",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_PLOT.zip",
+          "bytes": 707534,
+          "sha256": "f73b5692b1f9ac4789327bfef5fdc798dfbf3a15e4694b84f1b7d0bbd9df17ab"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_COND.zip",
+          "bytes": 1873083,
+          "sha256": "a828a595491468c8e28a40d86b54fc9b91531b60938df63fcea6ec6780360c58"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_SUBPLOT.zip",
+          "bytes": 830534,
+          "sha256": "7d2aaaaf14d683a34f1f1315e364ea3144e751d436f3c6cce171af64b7213cf2"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_TREE.zip",
+          "bytes": 129569856,
+          "sha256": "2dd60ffd75f70fdb3d916306076b6e3d3bcddab14f76b0e08c7fca5b9a70149d"
+        }
+      },
+      "prior_pairs_in_state": 3148,
+      "complete_design_pairs": 1879,
+      "exact_current_triplets": 1879,
+      "tree_rows": 261974,
+      "complete_pairs": 1433,
+      "unique_intervals": 3145,
+      "failed_interval_occurrences": {
+        "unverified_new_adult": 76,
+        "baseline_link_identity": 305,
+        "empty_adult_stock": 54,
+        "unverified_adult_promotion": 43,
+        "adult_exit_or_unknown": 1,
+        "baseline_adult_unresolved": 14
+      },
+      "identity_max_error": 5.684341886080802e-14
+    },
+    {
+      "state": "MI",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_PLOT.zip",
+          "bytes": 2116536,
+          "sha256": "978fced4cbea1c00d4c0d0d00c340c5abf3ce6f26ad87b4275541b3b1c5574db"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_COND.zip",
+          "bytes": 4648827,
+          "sha256": "223469b94f95dca760f6db4d3a4bc0227e0922528682872816185e14af1f4bbe"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_SUBPLOT.zip",
+          "bytes": 1994124,
+          "sha256": "3e6f9f0e0bf354b4f359c80d64b2ed250f47a469e494c1c60a7ba3a7fd5ddf38"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+          "bytes": 198564388,
+          "sha256": "04aaa73346fcee46a7ca5d22c5f8e53e0bb749173abf0e1573c11e3a4ba23ee7"
+        }
+      },
+      "prior_pairs_in_state": 2984,
+      "complete_design_pairs": 805,
+      "exact_current_triplets": 805,
+      "tree_rows": 112647,
+      "complete_pairs": 502,
+      "unique_intervals": 1610,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 235,
+        "unverified_adult_promotion": 15,
+        "unverified_new_adult": 76,
+        "empty_adult_stock": 27,
+        "adult_exit_or_unknown": 1
+      },
+      "identity_max_error": 5.3290705182007514e-14
+    },
+    {
+      "state": "MO",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_PLOT.zip",
+          "bytes": 1508095,
+          "sha256": "e87be536ef8198698bce1b7ec3cc4ab3fea3c710dad86697dbc27528048a2a93"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_COND.zip",
+          "bytes": 2467469,
+          "sha256": "3b30eebf7cf40a3f85bc08c53344c37ea92dd88d1e193312496f3b142c093719"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_SUBPLOT.zip",
+          "bytes": 1643284,
+          "sha256": "0268bee42c92400b6ef77a4a8a570523dbe1c4ae8b2320dba2bbf8478b059057"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_TREE.zip",
+          "bytes": 74450401,
+          "sha256": "bb02043272dad34c1a38a2803a741449878c23f35f0c74049571557e7a86f1c0"
+        }
+      },
+      "prior_pairs_in_state": 3037,
+      "complete_design_pairs": 871,
+      "exact_current_triplets": 871,
+      "tree_rows": 88918,
+      "complete_pairs": 355,
+      "unique_intervals": 1742,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 614,
+        "unverified_new_adult": 26,
+        "unverified_adult_promotion": 17,
+        "empty_adult_stock": 4
+      },
+      "identity_max_error": 3.108624468950438e-14
+    },
+    {
+      "state": "NC",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_PLOT.zip",
+          "bytes": 1618239,
+          "sha256": "2c13963af246809f4c268c1da54a838df8bbe93050010af93c77aa8a3e744e36"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_COND.zip",
+          "bytes": 3259293,
+          "sha256": "56840e81b188e0693a057e96b47cfc2a393ef1efeb2489bed5933612011f0ef8"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_SUBPLOT.zip",
+          "bytes": 3148495,
+          "sha256": "81a2bf58e2a4f3caca12efada61265369d0ff02926fd96f74b84c532935ac6b9"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_TREE.zip",
+          "bytes": 113896527,
+          "sha256": "dc267a086d9f6581126372dffa78d2dbcb5bca31886095feec5a0ec2f6b6c095"
+        }
+      },
+      "prior_pairs_in_state": 1189,
+      "complete_design_pairs": 915,
+      "exact_current_triplets": 915,
+      "tree_rows": 106894,
+      "complete_pairs": 212,
+      "unique_intervals": 1634,
+      "failed_interval_occurrences": {
+        "invalid_adult_biomass_or_design": 271,
+        "baseline_link_identity": 553,
+        "unverified_new_adult": 106,
+        "empty_adult_stock": 22,
+        "unverified_adult_promotion": 9,
+        "adult_exit_or_unknown": 6
+      },
+      "identity_max_error": 9.103828801926284e-14
+    },
+    {
+      "state": "NY",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_PLOT.zip",
+          "bytes": 785030,
+          "sha256": "12c7b6b3cc4e6464e0444db19c730e6d70d6aaeded0eabc635190a5c38b676bc"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_COND.zip",
+          "bytes": 1655184,
+          "sha256": "b405feda092e3fb74ef4911c9a308105d0745d2c895627b7e71fd8c67022f5a1"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_SUBPLOT.zip",
+          "bytes": 819868,
+          "sha256": "e52629f8b741c13c171b37cd8e965cb69412e462ce890cce8444250adde5d830"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_TREE.zip",
+          "bytes": 78372529,
+          "sha256": "ae6e3cc17a4362f266f5b30a0e1b8795b632a316d790bdce129a66ff932c7d4b"
+        }
+      },
+      "prior_pairs_in_state": 1388,
+      "complete_design_pairs": 702,
+      "exact_current_triplets": 702,
+      "tree_rows": 90888,
+      "complete_pairs": 492,
+      "unique_intervals": 1372,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 165,
+        "unverified_adult_promotion": 18,
+        "unverified_new_adult": 50,
+        "empty_adult_stock": 7,
+        "adult_exit_or_unknown": 1
+      },
+      "identity_max_error": 5.3290705182007514e-14
+    },
+    {
+      "state": "OH",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_PLOT.zip",
+          "bytes": 642528,
+          "sha256": "a784825f27c2cbb6e22bedef340814e531dd40c7b84f61620942820affe6cab4"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_COND.zip",
+          "bytes": 1067322,
+          "sha256": "2048e6d80a5abadafcb8ea92d6ec1941947421801c0f039249cf037bc29b3ec7"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_SUBPLOT.zip",
+          "bytes": 732490,
+          "sha256": "71dfc42bc09a9ee8d061af8238f17851beedc9f51371c21e8d8c0fe71bfb2ee2"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_TREE.zip",
+          "bytes": 30474044,
+          "sha256": "fed61cad80a641e5a33316075598f4b60473d566660cfe33f4d91dbccff4072b"
+        }
+      },
+      "prior_pairs_in_state": 532,
+      "complete_design_pairs": 207,
+      "exact_current_triplets": 207,
+      "tree_rows": 18664,
+      "complete_pairs": 130,
+      "unique_intervals": 387,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 77,
+        "unverified_adult_promotion": 3,
+        "unverified_new_adult": 5,
+        "empty_adult_stock": 1
+      },
+      "identity_max_error": 5.1514348342607263e-14
+    },
+    {
+      "state": "PA",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_PLOT.zip",
+          "bytes": 794871,
+          "sha256": "cf97aa6f436b64bd2d1094d98826ade7510337768d48e41ccfb74f3f093ab96b"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_COND.zip",
+          "bytes": 1752440,
+          "sha256": "008899365c1f90be42583e81a80e8c68a1c0d5adce6320573472f8bc6c1f481d"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_SUBPLOT.zip",
+          "bytes": 891518,
+          "sha256": "1ba10a37c76e320a32b0d9215d4c4719cb7e622464a18893874864766e83fd94"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_TREE.zip",
+          "bytes": 76035158,
+          "sha256": "243678b57ac10aa1a92db2f5b71812783d005bd98b9fa633f1c35bbcbb6fb91d"
+        }
+      },
+      "prior_pairs_in_state": 1876,
+      "complete_design_pairs": 1138,
+      "exact_current_triplets": 1138,
+      "tree_rows": 104575,
+      "complete_pairs": 757,
+      "unique_intervals": 1976,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 344,
+        "baseline_adult_unresolved": 8,
+        "unverified_new_adult": 42,
+        "unverified_adult_promotion": 14,
+        "empty_adult_stock": 23
+      },
+      "identity_max_error": 5.684341886080802e-14
+    },
+    {
+      "state": "SC",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_PLOT.zip",
+          "bytes": 1424543,
+          "sha256": "38777a2d5e1eaa4a3453fd43150b325a1dfd6307f29b763db69a9770efdc74fc"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_COND.zip",
+          "bytes": 2801371,
+          "sha256": "bdd9b8cba352d8fa4cb709c9762809597e068d262d97b5d11be2b9872362b351"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_SUBPLOT.zip",
+          "bytes": 2639911,
+          "sha256": "ec9e51cf159814fdf168a2f7ee24738b2b2fba0d1fbae6c82d5094c546323b0a"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_TREE.zip",
+          "bytes": 101136605,
+          "sha256": "8684db2c9443bc93b9334fa8d88744207c1a2186ef8d16209cdcf9b9c4311e39"
+        }
+      },
+      "prior_pairs_in_state": 1230,
+      "complete_design_pairs": 927,
+      "exact_current_triplets": 927,
+      "tree_rows": 86053,
+      "complete_pairs": 288,
+      "unique_intervals": 1461,
+      "failed_interval_occurrences": {
+        "baseline_link_identity": 574,
+        "invalid_adult_biomass_or_design": 166,
+        "unverified_adult_promotion": 17,
+        "empty_adult_stock": 16,
+        "unverified_new_adult": 51,
+        "adult_exit_or_unknown": 2
+      },
+      "identity_max_error": 5.684341886080802e-14
+    },
+    {
+      "state": "WI",
+      "status": "completed",
+      "sources": {
+        "PLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_PLOT.zip",
+          "bytes": 2263035,
+          "sha256": "2ae866909bf093225dd0715f335da99ce1825ecca1b4053c2ee1ac6e9333d5e5"
+        },
+        "COND": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_COND.zip",
+          "bytes": 4990788,
+          "sha256": "ad599d00cabab33b22d27ca11111f5a1226e1ec2cbfa7755985ff95745a56a57"
+        },
+        "SUBPLOT": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_SUBPLOT.zip",
+          "bytes": 2358518,
+          "sha256": "befbcf002b50d45bee49635e6ec86be864c7631e11f3b21ebc7d0fb4c7dc122f"
+        },
+        "TREE": {
+          "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_TREE.zip",
+          "bytes": 159612885,
+          "sha256": "b124c9aa724d361500b43d1ce128e4b0ef3b9c591a42b3282406267de7cad937"
+        }
+      },
+      "prior_pairs_in_state": 4189,
+      "complete_design_pairs": 1038,
+      "exact_current_triplets": 1038,
+      "tree_rows": 127519,
+      "complete_pairs": 686,
+      "unique_intervals": 2076,
+      "failed_interval_occurrences": {
+        "empty_adult_stock": 67,
+        "baseline_link_identity": 284,
+        "unverified_new_adult": 56,
+        "unverified_adult_promotion": 19
+      },
+      "identity_max_error": 4.973799150320701e-14
+    }
+  ],
+  "original": {
+    "pairs": 22084,
+    "plots": 13958,
+    "cells": 57
+  },
+  "adult": {
+    "pairs": 5549,
+    "plots": 4840,
+    "cells": 55
+  },
+  "selection": {
+    "pairs": 22084,
+    "plots": 13958,
+    "cells": 57,
+    "retained": 5549,
+    "retained_plots": 4840,
+    "retention": 0.25126788625249047,
+    "original_early": {
+      "N_early": 2.8625694892803346,
+      "G_early": 3.947771983466228,
+      "M_early": 1.085202494185893,
+      "T_early": 3.0442163221539813
+    },
+    "retained_early": {
+      "N_early": 1.9670846943392086,
+      "G_early": 3.166878200418288,
+      "M_early": 1.1997935060790796,
+      "T_early": 3.177858602884435
+    }
+  },
+  "selection_exposure_sign": {
+    "increase": {
+      "pairs": 5426,
+      "plots": 5047,
+      "cells": 39,
+      "retained": 1106,
+      "retained_plots": 1100,
+      "retention": 0.20383339476594176,
+      "original_early": {
+        "N_early": 2.4142742258519663,
+        "G_early": 3.5368335652548324,
+        "M_early": 1.122559339402866,
+        "T_early": 3.107623542213134
+      },
+      "retained_early": {
+        "N_early": 1.769724652781158,
+        "G_early": 3.042607739684875,
+        "M_early": 1.2728830869037167,
+        "T_early": 3.019603896474612
+      }
+    },
+    "decrease": {
+      "pairs": 5293,
+      "plots": 5006,
+      "cells": 45,
+      "retained": 1392,
+      "retained_plots": 1381,
+      "retention": 0.2629888532023427,
+      "original_early": {
+        "N_early": 3.3432226428761065,
+        "G_early": 4.377471618875585,
+        "M_early": 1.0342489759994775,
+        "T_early": 3.129589076953523
+      },
+      "retained_early": {
+        "N_early": 2.1325214203524765,
+        "G_early": 3.4111628721609972,
+        "M_early": 1.2786414518085203,
+        "T_early": 3.40783836219921
+      }
+    },
+    "unchanged": {
+      "pairs": 11365,
+      "plots": 8382,
+      "cells": 53,
+      "retained": 3051,
+      "retained_plots": 2699,
+      "retention": 0.2684557853057633,
+      "original_early": {
+        "N_early": 2.94740418100526,
+        "G_early": 4.0081143017945955,
+        "M_early": 1.0607101207893357,
+        "T_early": 2.8966374918294
+      },
+      "retained_early": {
+        "N_early": 1.9947774185090579,
+        "G_early": 3.1275099000349815,
+        "M_early": 1.1327324815259237,
+        "T_early": 3.1560072534516914
+      }
+    }
+  },
+  "selection_by_state": {
+    "AL": {
+      "pairs": 1469,
+      "plots": 985,
+      "cells": 4,
+      "retained": 405,
+      "retained_plots": 351,
+      "retention": 0.2756977535738598,
+      "original_early": {
+        "N_early": 2.7692828887337857,
+        "G_early": 4.0404141149723385,
+        "M_early": 1.2711312262385528,
+        "T_early": 4.2638753005827015
+      },
+      "retained_early": {
+        "N_early": 2.925944879719191,
+        "G_early": 4.311385790111414,
+        "M_early": 1.3854409103922238,
+        "T_early": 4.230515790827619
+      }
+    },
+    "KY": {
+      "pairs": 1042,
+      "plots": 878,
+      "cells": 8,
+      "retained": 289,
+      "retained_plots": 268,
+      "retention": 0.27735124760076774,
+      "original_early": {
+        "N_early": 2.2488861045424056,
+        "G_early": 3.5610046912036655,
+        "M_early": 1.31211858666126,
+        "T_early": 3.575486346774217
+      },
+      "retained_early": {
+        "N_early": 1.924159565434544,
+        "G_early": 3.327579519660833,
+        "M_early": 1.403419954226289,
+        "T_early": 3.48635736440299
+      }
+    },
+    "ME": {
+      "pairs": 3148,
+      "plots": 1806,
+      "cells": 6,
+      "retained": 1433,
+      "retained_plots": 1040,
+      "retention": 0.4552096569250318,
+      "original_early": {
+        "N_early": 2.1928761018477942,
+        "G_early": 3.139973040034191,
+        "M_early": 0.9470969381863968,
+        "T_early": 3.1283763014346904
+      },
+      "retained_early": {
+        "N_early": 2.325617323088135,
+        "G_early": 3.2313078917761136,
+        "M_early": 0.905690568687978,
+        "T_early": 3.2841568815795017
+      }
+    },
+    "MI": {
+      "pairs": 2984,
+      "plots": 1721,
+      "cells": 9,
+      "retained": 502,
+      "retained_plots": 502,
+      "retention": 0.16823056300268097,
+      "original_early": {
+        "N_early": 3.4137472685637325,
+        "G_early": 4.177327365223576,
+        "M_early": 0.763580096659844,
+        "T_early": 2.0827158672148722
+      },
+      "retained_early": {
+        "N_early": 1.3849403082214666,
+        "G_early": 2.3884637266891895,
+        "M_early": 1.003523418467723,
+        "T_early": 2.359390264037006
+      }
+    },
+    "MO": {
+      "pairs": 3037,
+      "plots": 1523,
+      "cells": 10,
+      "retained": 355,
+      "retained_plots": 355,
+      "retention": 0.11689166941060257,
+      "original_early": {
+        "N_early": 2.949344833560986,
+        "G_early": 3.832736643912586,
+        "M_early": 0.8833918103516001,
+        "T_early": 2.0462986023541743
+      },
+      "retained_early": {
+        "N_early": 1.0122941692544354,
+        "G_early": 2.3532319348645188,
+        "M_early": 1.3409377656100838,
+        "T_early": 2.31478866597109
+      }
+    },
+    "NC": {
+      "pairs": 1189,
+      "plots": 914,
+      "cells": 8,
+      "retained": 212,
+      "retained_plots": 209,
+      "retention": 0.17830109335576114,
+      "original_early": {
+        "N_early": 3.0152017653413656,
+        "G_early": 4.416537235883324,
+        "M_early": 1.4013354705419583,
+        "T_early": 4.516813770384073
+      },
+      "retained_early": {
+        "N_early": 2.808498832826297,
+        "G_early": 4.254953870008862,
+        "M_early": 1.4464550371825649,
+        "T_early": 4.077073620993284
+      }
+    },
+    "NY": {
+      "pairs": 1388,
+      "plots": 1314,
+      "cells": 8,
+      "retained": 492,
+      "retained_plots": 470,
+      "retention": 0.35446685878962536,
+      "original_early": {
+        "N_early": 1.5158641620469704,
+        "G_early": 3.116264822906646,
+        "M_early": 1.6004006608596757,
+        "T_early": 2.9718722189786244
+      },
+      "retained_early": {
+        "N_early": 1.2643431733390198,
+        "G_early": 2.9178749441119924,
+        "M_early": 1.6535317707729724,
+        "T_early": 2.9647226966341234
+      }
+    },
+    "OH": {
+      "pairs": 532,
+      "plots": 439,
+      "cells": 4,
+      "retained": 130,
+      "retained_plots": 117,
+      "retention": 0.24436090225563908,
+      "original_early": {
+        "N_early": 2.501810271617447,
+        "G_early": 4.020270394630538,
+        "M_early": 1.5184601230130905,
+        "T_early": 3.7540597333210233
+      },
+      "retained_early": {
+        "N_early": 2.514217063187753,
+        "G_early": 3.793702174609606,
+        "M_early": 1.279485111421853,
+        "T_early": 3.7326882483517596
+      }
+    },
+    "PA": {
+      "pairs": 1876,
+      "plots": 1248,
+      "cells": 7,
+      "retained": 757,
+      "retained_plots": 608,
+      "retention": 0.4035181236673774,
+      "original_early": {
+        "N_early": 2.307724485970801,
+        "G_early": 3.595254003724634,
+        "M_early": 1.287529517753833,
+        "T_early": 3.3694969377049366
+      },
+      "retained_early": {
+        "N_early": 2.0396418587621437,
+        "G_early": 3.260999592025805,
+        "M_early": 1.2213577332636611,
+        "T_early": 3.2511079652490182
+      }
+    },
+    "SC": {
+      "pairs": 1230,
+      "plots": 707,
+      "cells": 6,
+      "retained": 288,
+      "retained_plots": 234,
+      "retention": 0.23414634146341465,
+      "original_early": {
+        "N_early": 3.6862490796197465,
+        "G_early": 4.717873948357482,
+        "M_early": 1.0316248687377347,
+        "T_early": 4.80352899982235
+      },
+      "retained_early": {
+        "N_early": 3.3172724484742067,
+        "G_early": 4.505125235165469,
+        "M_early": 1.1878527866912616,
+        "T_early": 4.544673091822694
+      }
+    },
+    "WI": {
+      "pairs": 4189,
+      "plots": 2423,
+      "cells": 8,
+      "retained": 686,
+      "retained_plots": 686,
+      "retention": 0.16376223442349008,
+      "original_early": {
+        "N_early": 3.959546399529804,
+        "G_early": 4.779447839987646,
+        "M_early": 0.8199014404578421,
+        "T_early": 2.277587938878766
+      },
+      "retained_early": {
+        "N_early": 1.4767304321667107,
+        "G_early": 2.603789558790158,
+        "M_early": 1.1270591266234466,
+        "T_early": 2.6494373910939792
+      }
+    }
+  },
+  "provinces": {
+    "211": {
+      "selection": {
+        "pairs": 2976,
+        "plots": 1973,
+        "cells": 12,
+        "retained": 1234,
+        "retained_plots": 965,
+        "retention": 0.4146505376344086,
+        "original_early": {
+          "N_early": 2.131853762138428,
+          "G_early": 3.216252598390217,
+          "M_early": 1.0843988362517887,
+          "T_early": 3.1244267941079586
+        },
+        "retained_early": {
+          "N_early": 2.1964713344634434,
+          "G_early": 3.181784917059558,
+          "M_early": 0.9853135825961143,
+          "T_early": 3.2130646704130723
+        }
+      },
+      "original_same_states": {
+        "status": "estimated",
+        "rows": 2976,
+        "plots": 1973,
+        "cells": 12,
+        "increase": 265,
+        "decrease": 373,
+        "unchanged": 2338,
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": -0.03548106231681517,
+            "lo": -0.6671470574586871,
+            "hi": 0.4204224502648285
+          },
+          "G": {
+            "estimate": -0.01762720350960226,
+            "lo": -0.31535696392331364,
+            "hi": 0.30123570585219556
+          },
+          "M": {
+            "estimate": 0.017853858807216103,
+            "lo": -0.2223257316212492,
+            "hi": 0.39117321295011104
+          },
+          "T": {
+            "estimate": 0.029927639123837724,
+            "lo": -0.21102600489947101,
+            "hi": 0.26978668460758626
+          }
+        }
+      },
+      "adult": {
+        "pairs": 1234,
+        "plots": 965,
+        "cells": 11,
+        "increase": 130,
+        "decrease": 92,
+        "unchanged": 1012,
+        "states": [
+          "ME",
+          "NY",
+          "PA"
+        ],
+        "status": "estimated",
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": 0.11197277640196461,
+            "lo": -0.39682022089624813,
+            "hi": 0.3784043249642641
+          },
+          "S": {
+            "estimate": 0.11653306107749047,
+            "lo": -0.23724120956228795,
+            "hi": 0.34524389011479517
+          },
+          "R": {
+            "estimate": -0.04244378361170551,
+            "lo": -0.12090689154651924,
+            "hi": 0.008760384827324604
+          },
+          "M": {
+            "estimate": -0.0378834989361783,
+            "lo": -0.13336825912433065,
+            "hi": 0.17357332205897577
+          },
+          "R_link": {
+            "estimate": -0.001952660073253214,
+            "lo": -0.020238388648092086,
+            "hi": 0.014260820066177852
+          },
+          "R_new": {
+            "estimate": -0.04049112353845206,
+            "lo": -0.12813430623033112,
+            "hi": 0.019647118411696734
+          },
+          "M_small": {
+            "estimate": 0.0587808820048466,
+            "lo": -0.04111196142056288,
+            "hi": 0.17346813226852065
+          },
+          "M_large": {
+            "estimate": -0.09666438094102726,
+            "lo": -0.16928699251203036,
+            "hi": 0.08681625936352275
+          },
+          "prior_N": {
+            "estimate": 0.060690313942656254,
+            "lo": -0.44991782153142207,
+            "hi": 0.5000811259828749
+          },
+          "prior_G": {
+            "estimate": 0.1422655327571617,
+            "lo": -0.23988015639511423,
+            "hi": 0.5140075161579901
+          },
+          "prior_M": {
+            "estimate": 0.08157521881450511,
+            "lo": -0.03095571334149124,
+            "hi": 0.2799954094051644
+          },
+          "prior_T": {
+            "estimate": 0.17471030983900265,
+            "lo": -0.1314429151153299,
+            "hi": 0.4613221962062027
+          }
+        },
+        "adult_production": {
+          "estimate": 0.07408927746578495,
+          "interval": [
+            -0.27234402109685407,
+            0.3001747035639684
+          ]
+        }
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 2.5536921268053137,
+          "S": 2.7553167120182396,
+          "R": 0.6417644398811913,
+          "M": 0.8433890250941171,
+          "R_link": 0.054485280607706854,
+          "R_new": 0.5872791592734844,
+          "M_small": 0.3732719549100652,
+          "M_large": 0.47011707018405186,
+          "R_share_gross": 0.1889164288943635,
+          "large_mortality_share": 0.5574142610304772,
+          "linked_share_ingrowth": 0.08489918920685854,
+          "ordinary_gain_to_mortality": 4.027893475991506
+        },
+        "late": {
+          "N": 2.420620644154912,
+          "S": 2.8049713335164563,
+          "R": 0.6525423165619406,
+          "M": 1.0368930059234844,
+          "R_link": 0.05162397054907694,
+          "R_new": 0.6009183460128638,
+          "M_small": 0.429645036536616,
+          "M_large": 0.6072479693868683,
+          "R_share_gross": 0.1887316674938202,
+          "large_mortality_share": 0.5856418800376005,
+          "linked_share_ingrowth": 0.07911206559149898,
+          "ordinary_gain_to_mortality": 3.334494138090018
+        }
+      }
+    },
+    "212": {
+      "selection": {
+        "pairs": 5507,
+        "plots": 3186,
+        "cells": 10,
+        "retained": 979,
+        "retained_plots": 979,
+        "retention": 0.17777374250953332,
+        "original_early": {
+          "N_early": 3.4719760322004984,
+          "G_early": 4.209808597136709,
+          "M_early": 0.7378325649362105,
+          "T_early": 2.12289439810737
+        },
+        "retained_early": {
+          "N_early": 1.3922808648957112,
+          "G_early": 2.3979044606983777,
+          "M_early": 1.0056235958026667,
+          "T_early": 2.3895491092002645
+        }
+      },
+      "original_same_states": {
+        "status": "estimated",
+        "rows": 5507,
+        "plots": 3186,
+        "cells": 10,
+        "increase": 1784,
+        "decrease": 1589,
+        "unchanged": 2134,
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": 0.11370001156297888,
+            "lo": -0.642406221068601,
+            "hi": 0.6920046839568793
+          },
+          "G": {
+            "estimate": 0.1249745722805622,
+            "lo": -0.4914691786934157,
+            "hi": 0.6027554479181431
+          },
+          "M": {
+            "estimate": 0.011274560717570749,
+            "lo": -0.16094919795971468,
+            "hi": 0.16684136503478553
+          },
+          "T": {
+            "estimate": -0.027326084156343744,
+            "lo": -0.07616604342381891,
+            "hi": 0.30075772428233694
+          }
+        }
+      },
+      "adult": {
+        "pairs": 979,
+        "plots": 979,
+        "cells": 10,
+        "increase": 155,
+        "decrease": 458,
+        "unchanged": 366,
+        "states": [
+          "MI",
+          "WI"
+        ],
+        "status": "estimated",
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": -0.26601954608876943,
+            "lo": -0.4119889745847311,
+            "hi": 0.4488723427721492
+          },
+          "S": {
+            "estimate": -0.1376888069562583,
+            "lo": -0.18472489900015368,
+            "hi": 0.6511919396431667
+          },
+          "R": {
+            "estimate": -0.03012174168099447,
+            "lo": -0.11398115735160147,
+            "hi": 0.013922456722199833
+          },
+          "M": {
+            "estimate": 0.0982089974515175,
+            "lo": 0.013808274698202021,
+            "hi": 0.2692952086064503
+          },
+          "R_link": {
+            "estimate": 0.0010495368424464104,
+            "lo": -0.008879342561157008,
+            "hi": 0.006620850093000011
+          },
+          "R_new": {
+            "estimate": -0.03117127852344096,
+            "lo": -0.11397649111909817,
+            "hi": 0.00868951405408295
+          },
+          "M_small": {
+            "estimate": 0.06257049341723753,
+            "lo": 0.016823083220769787,
+            "hi": 0.37466395353903587
+          },
+          "M_large": {
+            "estimate": 0.03563850403427961,
+            "lo": -0.2073108000998254,
+            "hi": 0.13905784938675642
+          },
+          "prior_N": {
+            "estimate": -0.16147432315672403,
+            "lo": -0.5575402024306334,
+            "hi": 0.002553315039225528
+          },
+          "prior_G": {
+            "estimate": -0.06719181787432016,
+            "lo": -0.25144816681317755,
+            "hi": 0.047101779333323365
+          },
+          "prior_M": {
+            "estimate": 0.09428250528240407,
+            "lo": -0.004668430953627497,
+            "hi": 0.32131103348729834
+          },
+          "prior_T": {
+            "estimate": -0.042573912311534415,
+            "lo": -0.20571113511471054,
+            "hi": 0.022545409887154307
+          }
+        },
+        "adult_production": {
+          "estimate": -0.16781054863725275,
+          "interval": [
+            -0.19607367254259198,
+            0.6165444906341657
+          ]
+        }
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 1.901557890139682,
+          "S": 2.402174047587204,
+          "R": 0.5244729169268438,
+          "M": 1.0250890743743661,
+          "R_link": 0.04120708023510336,
+          "R_new": 0.4832658366917405,
+          "M_small": 0.4954944609071765,
+          "M_large": 0.5295946134671897,
+          "R_share_gross": 0.1792060755144512,
+          "large_mortality_share": 0.5166327753423893,
+          "linked_share_ingrowth": 0.07856855693627958,
+          "ordinary_gain_to_mortality": 2.855017225015537
+        },
+        "late": {
+          "N": 1.988641618434502,
+          "S": 2.6343089275109883,
+          "R": 0.5787960602769697,
+          "M": 1.2244633693534566,
+          "R_link": 0.04677995881956648,
+          "R_new": 0.5320161014574033,
+          "M_small": 0.5051298823933243,
+          "M_large": 0.7193334869601321,
+          "R_share_gross": 0.180136056081827,
+          "large_mortality_share": 0.5874683595802102,
+          "linked_share_ingrowth": 0.08082287014390006,
+          "ordinary_gain_to_mortality": 2.624092372387218
+        }
+      }
+    },
+    "221": {
+      "selection": {
+        "pairs": 1506,
+        "plots": 1189,
+        "cells": 13,
+        "retained": 462,
+        "retained_plots": 402,
+        "retention": 0.30677290836653387,
+        "original_early": {
+          "N_early": 2.4774291916676083,
+          "G_early": 3.820895991237613,
+          "M_early": 1.3434667995700045,
+          "T_early": 3.6408223191900593
+        },
+        "retained_early": {
+          "N_early": 2.369741805215776,
+          "G_early": 3.577926797220706,
+          "M_early": 1.208184992004929,
+          "T_early": 3.589741246876036
+        }
+      },
+      "original_same_states": {
+        "status": "estimated",
+        "rows": 1506,
+        "plots": 1189,
+        "cells": 13,
+        "increase": 147,
+        "decrease": 229,
+        "unchanged": 1130,
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": -0.3528286940199957,
+            "lo": -0.6421674599743995,
+            "hi": 0.050508219433005416
+          },
+          "G": {
+            "estimate": -0.1553163702169675,
+            "lo": -0.36237113010142846,
+            "hi": 0.08049862808700449
+          },
+          "M": {
+            "estimate": 0.19751232380302844,
+            "lo": -0.10709227067161957,
+            "hi": 0.34964387328212493
+          },
+          "T": {
+            "estimate": -0.22710725109532354,
+            "lo": -0.40819257995234204,
+            "hi": 0.16902888209894193
+          }
+        }
+      },
+      "adult": {
+        "pairs": 462,
+        "plots": 402,
+        "cells": 12,
+        "increase": 54,
+        "decrease": 69,
+        "unchanged": 339,
+        "states": [
+          "KY",
+          "ME",
+          "NY",
+          "OH",
+          "PA"
+        ],
+        "status": "estimated",
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": -0.4075841353106326,
+            "lo": -0.7909961303986598,
+            "hi": 0.31732298798392966
+          },
+          "S": {
+            "estimate": 0.03855895208908013,
+            "lo": -0.4896640143948502,
+            "hi": 0.28056677148834314
+          },
+          "R": {
+            "estimate": -0.09659685033136174,
+            "lo": -0.21193976397906003,
+            "hi": 0.1268925157855136
+          },
+          "M": {
+            "estimate": 0.3495462370683503,
+            "lo": -0.10448981811339104,
+            "hi": 0.5917436893270208
+          },
+          "R_link": {
+            "estimate": -0.0014860230927048327,
+            "lo": -0.012318808721798608,
+            "hi": 0.013493809112657365
+          },
+          "R_new": {
+            "estimate": -0.09511082723865691,
+            "lo": -0.2064809127578373,
+            "hi": 0.12905177964233497
+          },
+          "M_small": {
+            "estimate": 0.0677971162309817,
+            "lo": -0.07437090003425759,
+            "hi": 0.18438839190372144
+          },
+          "M_large": {
+            "estimate": 0.28174912083736864,
+            "lo": -0.1332851468410805,
+            "hi": 0.49431378159913064
+          },
+          "prior_N": {
+            "estimate": -0.46839986779817117,
+            "lo": -0.707259789538574,
+            "hi": 0.16321958434878087
+          },
+          "prior_G": {
+            "estimate": -0.1924025352062463,
+            "lo": -0.2961577570758939,
+            "hi": 0.12475121613696535
+          },
+          "prior_M": {
+            "estimate": 0.27599733259192466,
+            "lo": -0.06939520776726756,
+            "hi": 0.44817940201118067
+          },
+          "prior_T": {
+            "estimate": -0.14769011676158772,
+            "lo": -0.31448153995781325,
+            "hi": 0.14465020224310493
+          }
+        },
+        "adult_production": {
+          "estimate": -0.05803789824228161,
+          "interval": [
+            -0.41502465702366986,
+            0.34860487159529896
+          ]
+        }
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 3.0998270087386866,
+          "S": 3.8737503651514076,
+          "R": 0.4512183657474637,
+          "M": 1.225141722160185,
+          "R_link": 0.03099431950261264,
+          "R_new": 0.420224046244851,
+          "M_small": 0.37003879093743586,
+          "M_large": 0.8551029312227492,
+          "R_share_gross": 0.10432870011841348,
+          "large_mortality_share": 0.6979624607959813,
+          "linked_share_ingrowth": 0.06869028801890442,
+          "ordinary_gain_to_mortality": 3.530178307268022
+        },
+        "late": {
+          "N": 2.989685467399192,
+          "S": 3.8596773181793984,
+          "R": 0.42979344675316256,
+          "M": 1.29978529753337,
+          "R_link": 0.03298474109375354,
+          "R_new": 0.396808705659409,
+          "M_small": 0.3894318176934269,
+          "M_large": 0.9103534798399429,
+          "R_share_gross": 0.10019731344641061,
+          "large_mortality_share": 0.7003875806008423,
+          "linked_share_ingrowth": 0.07674556544064111,
+          "ordinary_gain_to_mortality": 3.3001379328361238
+        }
+      }
+    },
+    "222": {
+      "selection": {
+        "pairs": 1858,
+        "plots": 1126,
+        "cells": 15,
+        "retained": 250,
+        "retained_plots": 247,
+        "retention": 0.13455328310010764,
+        "original_early": {
+          "N_early": 4.2110083469269854,
+          "G_early": 5.327067421108276,
+          "M_early": 1.1160590741812906,
+          "T_early": 2.60806163415911
+        },
+        "retained_early": {
+          "N_early": 1.7633627424904774,
+          "G_early": 3.200144516190949,
+          "M_early": 1.436781773700471,
+          "T_early": 3.3147875733396
+        }
+      },
+      "original_same_states": {
+        "status": "estimated",
+        "rows": 1858,
+        "plots": 1126,
+        "cells": 15,
+        "increase": 347,
+        "decrease": 64,
+        "unchanged": 1447,
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": 0.6811731697791142,
+            "lo": -0.8159771444201269,
+            "hi": 1.3556674224482563
+          },
+          "G": {
+            "estimate": 0.44470211706433255,
+            "lo": -0.7149874993133797,
+            "hi": 0.9673682010017284
+          },
+          "M": {
+            "estimate": -0.23647105271478613,
+            "lo": -0.45697852267940825,
+            "hi": 0.5346807292990587
+          },
+          "T": {
+            "estimate": -0.12261205200326686,
+            "lo": -0.3888622574036085,
+            "hi": 0.21597254808596866
+          }
+        }
+      },
+      "adult": {
+        "pairs": 250,
+        "plots": 247,
+        "cells": 15,
+        "increase": 63,
+        "decrease": 17,
+        "unchanged": 170,
+        "states": [
+          "MI",
+          "NY",
+          "OH",
+          "PA",
+          "WI"
+        ],
+        "status": "insufficient_support"
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 2.621988443502808,
+          "S": 3.5499418921206236,
+          "R": 0.5228269116590685,
+          "M": 1.4507803602768847,
+          "R_link": 0.053824454665772035,
+          "R_new": 0.46900245699329635,
+          "M_small": 0.44230912391125676,
+          "M_large": 1.008471236365628,
+          "R_share_gross": 0.12837137015336209,
+          "large_mortality_share": 0.6951233032773886,
+          "linked_share_ingrowth": 0.10294889850825155,
+          "ordinary_gain_to_mortality": 2.80729524281842
+        },
+        "late": {
+          "N": 2.3693180925072985,
+          "S": 3.6568064525561494,
+          "R": 0.569824017164122,
+          "M": 1.8573123772129734,
+          "R_link": 0.052689047416532,
+          "R_new": 0.51713496974759,
+          "M_small": 0.577791767918228,
+          "M_large": 1.2795206092947453,
+          "R_share_gross": 0.134817562416767,
+          "large_mortality_share": 0.6889097520659153,
+          "linked_share_ingrowth": 0.09246547325041299,
+          "ordinary_gain_to_mortality": 2.275670221970213
+        }
+      }
+    },
+    "223": {
+      "selection": {
+        "pairs": 3029,
+        "plots": 1695,
+        "cells": 12,
+        "retained": 418,
+        "retained_plots": 408,
+        "retention": 0.13799933971607792,
+        "original_early": {
+          "N_early": 2.776678926555577,
+          "G_early": 3.7051279232196594,
+          "M_early": 0.9284489966640829,
+          "T_early": 2.4040812905067686
+        },
+        "retained_early": {
+          "N_early": 1.381800995375368,
+          "G_early": 2.649877071484838,
+          "M_early": 1.2680760761094705,
+          "T_early": 2.635170103256355
+        }
+      },
+      "original_same_states": {
+        "status": "estimated",
+        "rows": 3029,
+        "plots": 1695,
+        "cells": 12,
+        "increase": 1051,
+        "decrease": 494,
+        "unchanged": 1484,
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": -0.07977325284332201,
+            "lo": -0.38581751206949333,
+            "hi": 0.29782084746738285
+          },
+          "G": {
+            "estimate": -0.05620322811890613,
+            "lo": -0.3386250834843747,
+            "hi": 0.24664409043812469
+          },
+          "M": {
+            "estimate": 0.0235700247244169,
+            "lo": -0.13651013917022287,
+            "hi": 0.1922365262140876
+          },
+          "T": {
+            "estimate": -0.14087824389569703,
+            "lo": -0.27105686158028847,
+            "hi": 0.08249959834953188
+          }
+        }
+      },
+      "adult": {
+        "pairs": 418,
+        "plots": 408,
+        "cells": 12,
+        "increase": 256,
+        "decrease": 57,
+        "unchanged": 105,
+        "states": [
+          "AL",
+          "KY",
+          "MO",
+          "OH"
+        ],
+        "status": "estimated",
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": 0.2921570721753609,
+            "lo": -0.04845294110307573,
+            "hi": 0.8095566800398196
+          },
+          "S": {
+            "estimate": 0.1591993734797146,
+            "lo": -0.04731318779512839,
+            "hi": 0.5041914426427124
+          },
+          "R": {
+            "estimate": 0.013903134326188896,
+            "lo": -0.03913618817128105,
+            "hi": 0.12062400727039459
+          },
+          "M": {
+            "estimate": -0.11905456436945767,
+            "lo": -0.4363964277457684,
+            "hi": 0.3067078951704308
+          },
+          "R_link": {
+            "estimate": -0.0028192514615457877,
+            "lo": -0.007129975609846197,
+            "hi": 0.0055200809756097615
+          },
+          "R_new": {
+            "estimate": 0.016722385787734658,
+            "lo": -0.035128921258468546,
+            "hi": 0.12384856275851915
+          },
+          "M_small": {
+            "estimate": -0.016596291639143806,
+            "lo": -0.1351436538176082,
+            "hi": 0.056831892771107645
+          },
+          "M_large": {
+            "estimate": -0.10245827273031378,
+            "lo": -0.35186190221268093,
+            "hi": 0.2978093646385611
+          },
+          "prior_N": {
+            "estimate": 0.054635735386937674,
+            "lo": -0.2915946469093282,
+            "hi": 0.4820676063246033
+          },
+          "prior_G": {
+            "estimate": -0.011874552159799647,
+            "lo": -0.12941825267280657,
+            "hi": 0.2711196737072038
+          },
+          "prior_M": {
+            "estimate": -0.06651028754673767,
+            "lo": -0.35333591540148035,
+            "hi": 0.26643582848770625
+          },
+          "prior_T": {
+            "estimate": -0.04175552185189043,
+            "lo": -0.20875252493996127,
+            "hi": 0.2555390259923573
+          }
+        },
+        "adult_production": {
+          "estimate": 0.1731025078059035,
+          "interval": [
+            -0.009865637056049615,
+            0.5599645857308208
+          ]
+        }
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 1.7376062004353785,
+          "S": 2.71489337565235,
+          "R": 0.37943081072214985,
+          "M": 1.3567179859391212,
+          "R_link": 0.022691592406424273,
+          "R_new": 0.3567392183157255,
+          "M_small": 0.3180775601517086,
+          "M_large": 1.0386404257874127,
+          "R_share_gross": 0.12262154443704693,
+          "large_mortality_share": 0.7655536644695287,
+          "linked_share_ingrowth": 0.05980429571134882,
+          "ordinary_gain_to_mortality": 2.2807423638838302
+        },
+        "late": {
+          "N": 1.6388720970428405,
+          "S": 2.9868515557790274,
+          "R": 0.37093110282064384,
+          "M": 1.7189105615568299,
+          "R_link": 0.028263585481044524,
+          "R_new": 0.34266751733959927,
+          "M_small": 0.43504161676201375,
+          "M_large": 1.2838689447948162,
+          "R_share_gross": 0.11046906263293911,
+          "large_mortality_share": 0.7469085207272255,
+          "linked_share_ingrowth": 0.07619632127400976,
+          "ordinary_gain_to_mortality": 1.953436515951419
+        }
+      }
+    },
+    "231": {
+      "selection": {
+        "pairs": 1699,
+        "plots": 1153,
+        "cells": 10,
+        "retained": 461,
+        "retained_plots": 407,
+        "retention": 0.27133608004708654,
+        "original_early": {
+          "N_early": 3.094663349264569,
+          "G_early": 4.292393936474466,
+          "M_early": 1.197730587209896,
+          "T_early": 4.52329652368259
+        },
+        "retained_early": {
+          "N_early": 3.13304105525856,
+          "G_early": 4.4780706146114095,
+          "M_early": 1.3450295593528496,
+          "T_early": 4.366509460219219
+        }
+      },
+      "original_same_states": {
+        "status": "estimated",
+        "rows": 1699,
+        "plots": 1153,
+        "cells": 10,
+        "increase": 647,
+        "decrease": 828,
+        "unchanged": 224,
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": -0.29636607634164613,
+            "lo": -0.5953895110470688,
+            "hi": -0.14275921439042635
+          },
+          "G": {
+            "estimate": -0.08810083512936011,
+            "lo": -0.23735031106378052,
+            "hi": 0.04924806153103691
+          },
+          "M": {
+            "estimate": 0.2082652412122865,
+            "lo": 0.14175540627577304,
+            "hi": 0.3710928089196009
+          },
+          "T": {
+            "estimate": -0.31677738933216076,
+            "lo": -0.582009367791613,
+            "hi": -0.17887372748624486
+          }
+        }
+      },
+      "adult": {
+        "pairs": 461,
+        "plots": 407,
+        "cells": 9,
+        "increase": 118,
+        "decrease": 280,
+        "unchanged": 63,
+        "states": [
+          "AL",
+          "KY",
+          "NC",
+          "SC"
+        ],
+        "status": "insufficient_support"
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 3.2400761815266765,
+          "S": 3.704756855784033,
+          "R": 0.8204573280141633,
+          "M": 1.2851380022715209,
+          "R_link": 0.053609024968770826,
+          "R_new": 0.7668483030453924,
+          "M_small": 0.3643560409676381,
+          "M_large": 0.9207819613038827,
+          "R_share_gross": 0.18130795464923607,
+          "large_mortality_share": 0.7164848908649284,
+          "linked_share_ingrowth": 0.06534041825005844,
+          "ordinary_gain_to_mortality": 3.5211893009153425
+        },
+        "late": {
+          "N": 3.6786718863119843,
+          "S": 4.2403614245303185,
+          "R": 0.7555269579616313,
+          "M": 1.3172164961799648,
+          "R_link": 0.0546434104211754,
+          "R_new": 0.700883547540456,
+          "M_small": 0.4175892771367731,
+          "M_large": 0.8996272190431919,
+          "R_share_gross": 0.1512297513710213,
+          "large_mortality_share": 0.6829759736931508,
+          "linked_share_ingrowth": 0.0723248983313583,
+          "ordinary_gain_to_mortality": 3.792761779844417
+        }
+      }
+    },
+    "232": {
+      "selection": {
+        "pairs": 1776,
+        "plots": 1140,
+        "cells": 10,
+        "retained": 370,
+        "retained_plots": 315,
+        "retention": 0.20833333333333334,
+        "original_early": {
+          "N_early": 3.1453767214580255,
+          "G_early": 4.381013689109726,
+          "M_early": 1.2356369676517005,
+          "T_early": 4.5326143939092916
+        },
+        "retained_early": {
+          "N_early": 3.0715515881441244,
+          "G_early": 4.372210934041062,
+          "M_early": 1.3006593458969384,
+          "T_early": 4.372670391909871
+        }
+      },
+      "original_same_states": {
+        "status": "estimated",
+        "rows": 1776,
+        "plots": 1140,
+        "cells": 10,
+        "increase": 524,
+        "decrease": 1003,
+        "unchanged": 249,
+        "valid_draws": 1000,
+        "per_20pp": {
+          "N": {
+            "estimate": 0.12529491747748372,
+            "lo": 0.008457377297396105,
+            "hi": 0.6054392698179984
+          },
+          "G": {
+            "estimate": 0.08605961571577128,
+            "lo": -0.028520582533320613,
+            "hi": 0.4391795249647939
+          },
+          "M": {
+            "estimate": -0.03923530176171289,
+            "lo": -0.31080575253892995,
+            "hi": 0.11956643017224639
+          },
+          "T": {
+            "estimate": -0.125320185077634,
+            "lo": -0.26340854349258264,
+            "hi": 0.12185337245419485
+          }
+        }
+      },
+      "adult": {
+        "pairs": 370,
+        "plots": 315,
+        "cells": 8,
+        "increase": 69,
+        "decrease": 252,
+        "unchanged": 49,
+        "states": [
+          "AL",
+          "NC",
+          "SC"
+        ],
+        "status": "insufficient_support"
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 2.761202835555829,
+          "S": 3.146332593110296,
+          "R": 0.891588977806875,
+          "M": 1.2767187353613418,
+          "R_link": 0.0662762544577764,
+          "R_new": 0.8253127233490986,
+          "M_small": 0.38568751614714947,
+          "M_large": 0.8910312192141924,
+          "R_share_gross": 0.22080393641829946,
+          "large_mortality_share": 0.6979072167856997,
+          "linked_share_ingrowth": 0.07433498630815549,
+          "ordinary_gain_to_mortality": 3.1627338575667907
+        },
+        "late": {
+          "N": 3.57456421112679,
+          "S": 4.020154604115988,
+          "R": 0.8172965598976163,
+          "M": 1.2628869528868145,
+          "R_link": 0.0621004966708649,
+          "R_new": 0.7551960632267516,
+          "M_small": 0.3866352202253846,
+          "M_large": 0.8762517326614299,
+          "R_share_gross": 0.16895189887963855,
+          "large_mortality_share": 0.6938481157465591,
+          "linked_share_ingrowth": 0.07598281911114896,
+          "ordinary_gain_to_mortality": 3.8304704573562556
+        }
+      }
+    },
+    "234": {
+      "selection": {
+        "pairs": 21,
+        "plots": 12,
+        "cells": 2,
+        "retained": 0,
+        "retained_plots": 0,
+        "retention": 0,
+        "original_early": {
+          "N_early": 2.645302526566173,
+          "G_early": 4.059225080665814,
+          "M_early": 1.41392255409964,
+          "T_early": 3.8750581390615984
+        },
+        "retained_early": {}
+      },
+      "original_same_states": {
+        "status": "insufficient_support",
+        "rows": 21,
+        "plots": 12,
+        "cells": 2,
+        "increase": 10,
+        "decrease": 1,
+        "unchanged": 10
+      },
+      "adult": {
+        "status": "no_retained_pairs"
+      }
+    },
+    "251": {
+      "selection": {
+        "pairs": 494,
+        "plots": 234,
+        "cells": 7,
+        "retained": 67,
+        "retained_plots": 67,
+        "retention": 0.13562753036437247,
+        "original_early": {
+          "N_early": 3.5845824678069005,
+          "G_early": 4.339796205926238,
+          "M_early": 0.7552137381193372,
+          "T_early": 2.160989255793474
+        },
+        "retained_early": {
+          "N_early": 1.2762503220842305,
+          "G_early": 2.565868301877556,
+          "M_early": 1.2896179797933258,
+          "T_early": 2.5387202260283885
+        }
+      },
+      "original_same_states": {
+        "status": "insufficient_support",
+        "rows": 494,
+        "plots": 234,
+        "cells": 7,
+        "increase": 170,
+        "decrease": 80,
+        "unchanged": 244
+      },
+      "adult": {
+        "pairs": 67,
+        "plots": 67,
+        "cells": 5,
+        "increase": 51,
+        "decrease": 3,
+        "unchanged": 13,
+        "states": [
+          "MO"
+        ],
+        "status": "insufficient_support"
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 1.9774302936377501,
+          "S": 2.791986925115133,
+          "R": 0.4490773304577353,
+          "M": 1.2636339619351185,
+          "R_link": 0.03098591129322274,
+          "R_new": 0.41809141916451253,
+          "M_small": 0.47318556577740845,
+          "M_large": 0.7904483961577098,
+          "R_share_gross": 0.1385586014487576,
+          "large_mortality_share": 0.6255358909056414,
+          "linked_share_ingrowth": 0.0689990547098858,
+          "ordinary_gain_to_mortality": 2.5648758684908484
+        },
+        "late": {
+          "N": 1.4671292143728647,
+          "S": 2.9876303208664696,
+          "R": 0.2880274803143836,
+          "M": 1.8085285868079883,
+          "R_link": 0.0338331652000769,
+          "R_new": 0.2541943151143066,
+          "M_small": 0.45182900155021,
+          "M_large": 1.3566995852577788,
+          "R_share_gross": 0.0879296610929724,
+          "large_mortality_share": 0.7501676197733332,
+          "linked_share_ingrowth": 0.11746505980314036,
+          "ordinary_gain_to_mortality": 1.811228102820489
+        }
+      }
+    },
+    "M211": {
+      "selection": {
+        "pairs": 2025,
+        "plots": 1379,
+        "cells": 6,
+        "retained": 943,
+        "retained_plots": 743,
+        "retention": 0.465679012345679,
+        "original_early": {
+          "N_early": 1.5834673076700838,
+          "G_early": 3.015901125942288,
+          "M_early": 1.4324338182722043,
+          "T_early": 2.9974179073680234
+        },
+        "retained_early": {
+          "N_early": 1.6443280449600943,
+          "G_early": 3.051526045241149,
+          "M_early": 1.407198000281055,
+          "T_early": 3.118403578747807
+        }
+      },
+      "original_same_states": {
+        "status": "insufficient_support",
+        "rows": 2025,
+        "plots": 1379,
+        "cells": 6,
+        "increase": 267,
+        "decrease": 262,
+        "unchanged": 1496
+      },
+      "adult": {
+        "pairs": 943,
+        "plots": 743,
+        "cells": 5,
+        "increase": 147,
+        "decrease": 81,
+        "unchanged": 715,
+        "states": [
+          "ME",
+          "NY"
+        ],
+        "status": "insufficient_support"
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 1.2053293880914686,
+          "S": 1.7777763793637182,
+          "R": 0.6159883574128083,
+          "M": 1.188435348685058,
+          "R_link": 0.05520266046780668,
+          "R_new": 0.5607856969450017,
+          "M_small": 0.39938064988253996,
+          "M_large": 0.7890546988025182,
+          "R_share_gross": 0.25733036666013637,
+          "large_mortality_share": 0.6639441511694903,
+          "linked_share_ingrowth": 0.08961640232887111,
+          "ordinary_gain_to_mortality": 2.014215362598481
+        },
+        "late": {
+          "N": 1.8285360773090176,
+          "S": 2.3137237337217704,
+          "R": 0.7587614179280456,
+          "M": 1.2439490743407984,
+          "R_link": 0.06345718895703081,
+          "R_new": 0.6953042289710146,
+          "M_small": 0.3959378868477432,
+          "M_large": 0.8480111874930548,
+          "R_share_gross": 0.2469536484238557,
+          "large_mortality_share": 0.6817089260204953,
+          "linked_share_ingrowth": 0.0836325984132321,
+          "ordinary_gain_to_mortality": 2.469944481672618
+        }
+      }
+    },
+    "M221": {
+      "selection": {
+        "pairs": 1193,
+        "plots": 871,
+        "cells": 9,
+        "retained": 365,
+        "retained_plots": 307,
+        "retention": 0.30595138306789604,
+        "original_early": {
+          "N_early": 2.395107557765652,
+          "G_early": 3.853884292013898,
+          "M_early": 1.4587767342482452,
+          "T_early": 3.621641910268135
+        },
+        "retained_early": {
+          "N_early": 1.7464480070553032,
+          "G_early": 3.1296066862569343,
+          "M_early": 1.3831586792016306,
+          "T_early": 3.1343749224853297
+        }
+      },
+      "original_same_states": {
+        "status": "insufficient_support",
+        "rows": 1193,
+        "plots": 871,
+        "cells": 9,
+        "increase": 214,
+        "decrease": 370,
+        "unchanged": 609
+      },
+      "adult": {
+        "pairs": 365,
+        "plots": 307,
+        "cells": 9,
+        "increase": 63,
+        "decrease": 83,
+        "unchanged": 219,
+        "states": [
+          "KY",
+          "NC",
+          "PA",
+          "SC"
+        ],
+        "status": "insufficient_support"
+      },
+      "adult_realized_budget": {
+        "early": {
+          "N": 2.4739692627259964,
+          "S": 3.4834064663212634,
+          "R": 0.3675621775412688,
+          "M": 1.3769993811365355,
+          "R_link": 0.02637784692169501,
+          "R_new": 0.3411843306195738,
+          "M_small": 0.37909304760416396,
+          "M_large": 0.9979063335323717,
+          "R_share_gross": 0.09544668148027373,
+          "large_mortality_share": 0.7246962832392333,
+          "linked_share_ingrowth": 0.07176431236245297,
+          "ordinary_gain_to_mortality": 2.7966378900505053
+        },
+        "late": {
+          "N": 2.2378035731855834,
+          "S": 3.630637266474055,
+          "R": 0.3223711844302014,
+          "M": 1.7152048777186726,
+          "R_link": 0.026013140506424823,
+          "R_new": 0.2963580439237766,
+          "M_small": 0.44802133373052283,
+          "M_large": 1.26718354398815,
+          "R_share_gross": 0.08155084625646539,
+          "large_mortality_share": 0.7387942749285914,
+          "linked_share_ingrowth": 0.08069313190136289,
+          "ordinary_gain_to_mortality": 2.304685872956471
+        }
+      }
+    }
+  },
+  "adult_realized_budget": {
+    "early": {
+      "N": 2.253034925085469,
+      "S": 2.8158380944712236,
+      "R": 0.5812981923256448,
+      "M": 1.1441013617113993,
+      "R_link": 0.04583018158813974,
+      "R_new": 0.5354680107375053,
+      "M_small": 0.4024147527821566,
+      "M_large": 0.7416866089292427,
+      "R_share_gross": 0.17111418066590023,
+      "large_mortality_share": 0.6482700167577755,
+      "linked_share_ingrowth": 0.07884108740263474,
+      "ordinary_gain_to_mortality": 2.9692616410448776
+    },
+    "late": {
+      "N": 2.3771956306610735,
+      "S": 3.0961347301374396,
+      "R": 0.6008639427393315,
+      "M": 1.319803042215697,
+      "R_link": 0.04806268323631108,
+      "R_new": 0.5528012595030205,
+      "M_small": 0.4420740960332709,
+      "M_large": 0.8777289461824265,
+      "R_share_gross": 0.1625274975475653,
+      "large_mortality_share": 0.6650454030692999,
+      "linked_share_ingrowth": 0.07998929510929526,
+      "ordinary_gain_to_mortality": 2.801174534853486
+    }
+  },
+  "execution": {
+    "run_id": 48145620240,
+    "job_id": 147758676550,
+    "commit": "e17eb041fb07577274bcbdf18f3143ca6c19e1c4",
+    "artifact_id": 16208337470,
+    "artifact_digest": "sha256:f3f6512b214f2d31d396f78046af242e25b35786ce6736e81f6b6a867079183a"
+  }
+}

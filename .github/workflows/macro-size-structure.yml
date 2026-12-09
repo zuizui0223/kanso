@@ -1,0 +1,106 @@
+name: Forest size structure and biomass at risk
+on:
+  push:
+    branches: ['analysis/macro-demographic-compensation-20261209']
+    paths:
+      - scripts/analyze_macro_size_structure.py
+      - .github/workflows/macro-size-structure.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests xarray pyreadr
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-fixed-input
+          github-token: ${{ github.token }}
+          path: build/fixed_input
+      - run: python scripts/analyze_macro_size_structure.py macro
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macro-size-structure
+          path: build/size_structure/macro/summary.json
+          if-no-files-found: warn
+          retention-days: 30
+  state:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 11
+      matrix:
+        state: [AL, KY, ME, MI, MO, NC, NY, OH, PA, SC, WI]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-fixed-input
+          github-token: ${{ github.token }}
+          path: build/fixed_input
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-aggregate
+          github-token: ${{ github.token }}
+          path: build/adult_input
+      - run: python scripts/analyze_macro_size_structure.py state --state ${{ matrix.state }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: size-structure-state-${{ matrix.state }}
+          path: |
+            build/size_structure/${{ matrix.state }}/audit.json
+            build/size_structure/${{ matrix.state }}/structure.csv
+          if-no-files-found: warn
+          retention-days: 30
+  direct:
+    needs: state
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-aggregate
+          github-token: ${{ github.token }}
+          path: build/adult_input
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: size-structure-state-*
+          path: build/structure_states
+      - run: python scripts/analyze_macro_size_structure.py direct
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: direct-size-structure
+          path: build/size_structure/direct/summary.json
+          if-no-files-found: warn
+          retention-days: 30

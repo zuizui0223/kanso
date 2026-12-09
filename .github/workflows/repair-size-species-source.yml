@@ -1,0 +1,28 @@
+name: Resolve species tolerance and FIA reference source schema
+on:
+  push:
+    branches: ['analysis/macro-demographic-compensation-20261209']
+    paths:
+      - scripts/repair_size_species_source.py
+      - .github/workflows/repair-size-species-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests lxml
+      - run: python scripts/repair_size_species_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: repaired-tolerance-reference
+          path: build/trait_source_repair/
+          if-no-files-found: error
+          retention-days: 30

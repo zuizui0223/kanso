@@ -1,0 +1,44 @@
+name: Adult tree pathways 11-state selection diagnostic
+on:
+  push:
+    branches: ['analysis/macro-demographic-compensation-20261209']
+    paths:
+      - scripts/analyze_adult_pathway_selection.py
+      - .github/workflows/adult-pathway-selection.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests xarray pyreadr
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-fixed-input
+          github-token: ${{ github.token }}
+          path: build/fixed_input
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          pattern: adult-pathways-state-*
+          github-token: ${{ github.token }}
+          path: build/state_outputs
+      - run: python scripts/analyze_adult_pathway_selection.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: adult-selection-11states
+          path: build/adult_selection/summary.json
+          if-no-files-found: warn
+          retention-days: 30

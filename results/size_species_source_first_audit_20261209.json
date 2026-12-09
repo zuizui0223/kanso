@@ -1,0 +1,36 @@
+{
+  "schema": "kanso.size_species_source_audit.v1",
+  "status": "unresolved",
+  "compiled_source": {
+    "url": "https://figshare.com/ndownloader/articles/23716989?private_link=16882b3e610e873638b7",
+    "final_url": "https://figshare.com/ndownloader/articles/23716989?private_link=16882b3e610e873638b7",
+    "bytes": 109007,
+    "sha256": "133251854a530aa6abb165f85e2c1b24e5acf40b1775858512f4d29cae85ce6e"
+  },
+  "members": [
+    "data.zip",
+    "Auxiliary functions.R",
+    "Main analysis code.R"
+  ],
+  "compiled_error": "AssertionError()",
+  "original_metadata_receipt": {
+    "url": "https://api.figshare.com/v2/articles/3565671/versions/1",
+    "final_url": "https://api.figshare.com/v2/articles/3565671/versions/1",
+    "bytes": 4157,
+    "sha256": "3e9345c79dfcd5f510e209e210b154a91d667909acc661b0c491d4bf57c65973"
+  },
+  "original_files": [
+    {
+      "id": 5640945,
+      "name": "appendix-A.htm",
+      "size": 640325,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/5640945",
+      "supplied_md5": "eb69d0ae4d60e743e56ba4e828d422cc",
+      "computed_md5": "eb69d0ae4d60e743e56ba4e828d422cc",
+      "mimetype": "text/html"
+    }
+  ],
+  "original_title": "Appendix A. A table showing shade, drought, and waterlogging tolerance for 806 species of woody plants from the temperate Northern Hemisphere.",
+  "reference_error": "HTTPError('404 Client Error: Not Found for url: https://apps.fs.usda.gov/fia/datamart/CSV/REF_SPECIES.zip')"
+}

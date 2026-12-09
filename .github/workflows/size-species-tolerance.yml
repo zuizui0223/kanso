@@ -1,0 +1,65 @@
+name: Species drought tolerance and size-class composition
+on:
+  push:
+    branches: ['analysis/macro-demographic-compensation-20261209']
+    paths:
+      - scripts/capture_size_species_tolerance.py
+      - .github/workflows/size-species-tolerance.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests
+      - run: python scripts/capture_size_species_tolerance.py source
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: species-tolerance-source
+          path: build/size_species_tolerance/source/
+          if-no-files-found: error
+          retention-days: 30
+  state:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 11
+      matrix:
+        state: [AL, KY, ME, MI, MO, NC, NY, OH, PA, SC, WI]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-fixed-input
+          github-token: ${{ github.token }}
+          path: build/fixed_input
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-aggregate
+          github-token: ${{ github.token }}
+          path: build/adult_input
+      - run: python scripts/capture_size_species_tolerance.py state --state ${{ matrix.state }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: species-composition-${{ matrix.state }}
+          path: |
+            build/size_species_tolerance/${{ matrix.state }}/audit.json
+            build/size_species_tolerance/${{ matrix.state }}/composition.csv
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,264 @@
+{
+  "schema": "kanso.trait_source_repair.v1",
+  "status": "schema_captured",
+  "compiled_receipt": {
+    "url": "https://figshare.com/ndownloader/articles/23716989?private_link=16882b3e610e873638b7",
+    "final_url": "https://figshare.com/ndownloader/articles/23716989",
+    "bytes": 109007,
+    "sha256": "e348d849391ab5143af441660d6967ca3618a1068ded944d08faf388ca527eb3"
+  },
+  "compiled_error": "AssertionError()",
+  "original_receipt": {
+    "url": "https://ndownloader.figshare.com/files/5640945",
+    "final_url": "https://s3-eu-west-1.amazonaws.com/pstorage-wiley-856416/5640945/appendixA.htm",
+    "bytes": 640325,
+    "sha256": "e91b256ec92c7879ad7bb85d86157660760ce30dd7f4bfed763244d2c7968d1f"
+  },
+  "original_schema": [
+    {
+      "index": 0,
+      "shape": [
+        807,
+        9
+      ],
+      "preview": {
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "index": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": [
+          [
+            "Species",
+            "Aggregate species",
+            "Data set 1",
+            "Data set 2",
+            "Evergreen",
+            "Gymnosperm",
+            "Shade tolerance",
+            "Drought tolerance",
+            "Waterlogging tolerance"
+          ],
+          [
+            "Abelia × grandiflora (A. chinesis × A. uniflora)",
+            "N",
+            "East Asia",
+            "East Asia",
+            "Y",
+            "N",
+            "3.5",
+            "2",
+            "1"
+          ],
+          [
+            "Abies alba",
+            "N",
+            "Europe",
+            "Europe",
+            "Y",
+            "Y",
+            "4.6±0.06",
+            "1.81±0.28",
+            "1.02±0.02"
+          ],
+          [
+            "Abies amabilis",
+            "N",
+            "North America",
+            "North America",
+            "Y",
+            "Y",
+            "4.21±0.37",
+            "0.83±0.17",
+            "1"
+          ],
+          [
+            "Abies balsamea",
+            "N",
+            "North America",
+            "North America",
+            "Y",
+            "Y",
+            "5.01±0.09",
+            "1",
+            "2"
+          ],
+          [
+            "Abies concolor",
+            "N",
+            "North America",
+            "North America",
+            "Y",
+            "Y",
+            "4.33±0.28",
+            "1.91±0.12",
+            "1.02±0.02"
+          ]
+        ]
+      }
+    }
+  ],
+  "reference_receipt": {
+    "url": "https://apps.fs.usda.gov/fia/datamart/CSV/FIADB_REFERENCE.zip",
+    "final_url": "https://apps.fs.usda.gov/fia/datamart/CSV/FIADB_REFERENCE.zip",
+    "bytes": 6498779,
+    "sha256": "1b7d8736b590ba931e51cd09d85dfc89df2a5ca748cd2f061ccb2a4779215180"
+  },
+  "reference_members": [
+    "BEGINEND.csv",
+    "DATAMART_MOST_RECENT_INV.csv",
+    "EVALIDATOR_ESTIMATE_GRP.csv",
+    "EVALIDATOR_POP_ESTIMATE.csv",
+    "EVALIDATOR_VARIABLE_LIBRARY.csv",
+    "GRND_LYR_FNCTL_GRP.csv",
+    "GRND_LYR_MICROQUAD.csv",
+    "REF_CITATION.csv",
+    "REF_DAMAGE_AGENT.csv",
+    "REF_DAMAGE_AGENT_GROUP.csv",
+    "REF_DIFFERENCE_TEST_PER_ACRE.csv",
+    "REF_DIFFERENCE_TEST_TOTALS.csv",
+    "REF_FIADB_VERSION.csv",
+    "REF_FOREST_TYPE.csv",
+    "REF_FOREST_TYPE_GROUP.csv",
+    "REF_FVS_LOC_NAME.csv",
+    "REF_FVS_VAR_NAME.csv",
+    "REF_GRM_TYPE.csv",
+    "REF_GRND_LYR.csv",
+    "REF_HABTYP_DESCRIPTION.csv",
+    "REF_HABTYP_PUBLICATION.csv",
+    "REF_INTL_TO_DOYLE_FACTOR.csv",
+    "REF_INVASIVE_SPECIES.csv",
+    "REF_LICHEN_SPECIES.csv",
+    "REF_LICHEN_SPP_COMMENTS.csv",
+    "REF_NVCS_HIERARCHY_STRCT.csv",
+    "REF_NVCS_LEVEL_1_CODES.csv",
+    "REF_NVCS_LEVEL_2_CODES.csv",
+    "REF_NVCS_LEVEL_3_CODES.csv",
+    "REF_NVCS_LEVEL_4_CODES.csv",
+    "REF_NVCS_LEVEL_5_CODES.csv",
+    "REF_NVCS_LEVEL_6_CODES.csv",
+    "REF_NVCS_LEVEL_7_CODES.csv",
+    "REF_NVCS_LEVEL_8_CODES.csv",
+    "REF_OWNGRPCD.csv",
+    "REF_PLANT_DICTIONARY.csv",
+    "REF_POP_ATTRIBUTE.csv",
+    "REF_POP_EVAL_TYP_DESCR.csv",
+    "REF_RESEARCH_STATION.csv",
+    "REF_SIEQN.csv",
+    "REF_SPECIES.csv",
+    "REF_SPECIES_GROUP.csv",
+    "REF_STATE_ELEV.csv",
+    "REF_TREE_CARBON_RATIO_DEAD.csv",
+    "REF_TREE_DECAY_PROP.csv",
+    "REF_TREE_STND_DEAD_CR_PROP.csv",
+    "REF_UNIT.csv"
+  ],
+  "reference_schema": {
+    "rows": 2697,
+    "columns": [
+      "SPCD",
+      "COMMON_NAME",
+      "SHARED_COMMON_NAME_IND",
+      "GENUS",
+      "SPECIES",
+      "VARIETY",
+      "SUBSPECIES",
+      "SCIENTIFIC_NAME",
+      "SPECIES_SYMBOL",
+      "E_SPGRPCD",
+      "W_SPGRPCD",
+      "C_SPGRPCD",
+      "P_SPGRPCD",
+      "MAJOR_SPGRPCD",
+      "STOCKING_SPGRPCD",
+      "FOREST_TYPE_SPGRPCD",
+      "JENKINS_SPGRPCD",
+      "JENKINS_SAPLING_ADJUSTMENT",
+      "SFTWD_HRDWD",
+      "WOODLAND",
+      "WOOD_SPGR_GREENVOL_DRYWT",
+      "WOOD_SPGR_GREENVOL_DRYWT_CIT",
+      "BARK_SPGR_GREENVOL_DRYWT",
+      "BARK_SPGR_GREENVOL_DRYWT_CIT",
+      "MC_PCT_GREEN_WOOD",
+      "MC_PCT_GREEN_WOOD_CIT",
+      "MC_PCT_GREEN_BARK",
+      "MC_PCT_GREEN_BARK_CIT",
+      "BARK_VOL_PCT",
+      "BARK_VOL_PCT_CIT",
+      "CWD_DECAY_RATIO1",
+      "CWD_DECAY_RATIO2",
+      "CWD_DECAY_RATIO3",
+      "CWD_DECAY_RATIO4",
+      "CWD_DECAY_RATIO5",
+      "DWM_CARBON_RATIO",
+      "CARBON_RATIO_LIVE",
+      "DRYWT_TO_GREENWT_CONVERSION",
+      "CREATED_DATE",
+      "MODIFIED_DATE"
+    ],
+    "sha256": "55a996b9431f6108dcfff395d3547e3ef36ea7cdde47144f8a73f1f2a24002eb",
+    "preview": [
+      {
+        "SPCD": 5093,
+        "GENUS": "Crataegus",
+        "SPECIES": "uniflora"
+      },
+      {
+        "SPCD": 5145,
+        "GENUS": "Acer",
+        "SPECIES": "campestre"
+      },
+      {
+        "SPCD": 5146,
+        "GENUS": "Acer",
+        "SPECIES": "circinatum"
+      },
+      {
+        "SPCD": 5147,
+        "GENUS": "Acer",
+        "SPECIES": "ginnala"
+      },
+      {
+        "SPCD": 5148,
+        "GENUS": "Acer",
+        "SPECIES": "griseum"
+      },
+      {
+        "SPCD": 5149,
+        "GENUS": "Acer",
+        "SPECIES": "mono"
+      },
+      {
+        "SPCD": 5150,
+        "GENUS": "Acer",
+        "SPECIES": "palmatum"
+      },
+      {
+        "SPCD": 5151,
+        "GENUS": "Acer",
+        "SPECIES": "pseudoplatanus"
+      }
+    ]
+  },
+  "execution": {
+    "run_id": 48308928641,
+    "job_id": 148320586818,
+    "artifact_id": 16286937450,
+    "artifact_digest": "sha256:102a07eed89177042d8d3c39e3a8c27729582ea2a29de7b9ea1814b3e9e03e98"
+  }
+}

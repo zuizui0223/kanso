@@ -1,0 +1,91 @@
+name: Direct adult-tree biomass pathways
+on:
+  push:
+    branches: ['analysis/macro-demographic-compensation-20261209']
+    paths:
+      - scripts/analyze_macro_adult_tree_pathways.py
+      - .github/workflows/macro-adult-tree-pathways.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests xarray pyreadr
+      - uses: actions/download-artifact@v4
+        with:
+          name: macro-demographic-balance
+          run-id: 48138871359
+          github-token: ${{ github.token }}
+          path: build/prior_macro
+      - run: python scripts/analyze_macro_adult_tree_pathways.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adult-pathways-fixed-input
+          path: |
+            build/adult_pathways/fixed_pairs.csv
+            build/adult_pathways/prep.json
+          if-no-files-found: error
+          retention-days: 30
+  state:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        state: [ME, NY, MI, WI, OH, PA, MO, KY, NC, GA, AL, SC]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: adult-pathways-fixed-input
+          path: build/fixed_input
+      - run: python scripts/analyze_macro_adult_tree_pathways.py state --state ${{ matrix.state }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: adult-pathways-state-${{ matrix.state }}
+          path: |
+            build/adult_pathways/${{ matrix.state }}/audit.json
+            build/adult_pathways/${{ matrix.state }}/pairs.csv
+          if-no-files-found: warn
+          retention-days: 30
+  aggregate:
+    needs: [prepare, state]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: adult-pathways-state-*
+          path: build/state_outputs
+      - run: python scripts/analyze_macro_adult_tree_pathways.py aggregate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: adult-pathways-aggregate
+          path: build/adult_pathways/aggregate/
+          if-no-files-found: warn
+          retention-days: 30

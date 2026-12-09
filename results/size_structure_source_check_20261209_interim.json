@@ -1,0 +1,196 @@
+{
+  "schema": "kanso.size_structure_source_check_receipt.v1",
+  "status": "interim_source_validation_not_ecological_result",
+  "records": [
+    {
+      "run": 48280789335,
+      "tag": "STRUCTURE_STATE ",
+      "mode": "exact_source",
+      "audits": [
+        {
+          "job_id": 148222491774,
+          "state": "OH",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_TREE.zip",
+            "bytes": 30470368,
+            "sha256": "d34ac231c4ced5618f5088d6107857c5125f87514357ca6e23af77a22fda34a9"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        },
+        {
+          "job_id": 148222491972,
+          "state": "PA",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_TREE.zip",
+            "bytes": 76031600,
+            "sha256": "1fed27fbe21348a8b0d27ab149efc830e2f3e26fdaec3f081d17f3bab0eabf62"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        },
+        {
+          "job_id": 148222491990,
+          "state": "KY",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_TREE.zip",
+            "bytes": 46141496,
+            "sha256": "cfddbef9956f4fe5c556ed686e7965c61f493230974f7e5d06d6d5279c649c9c"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        },
+        {
+          "job_id": 148222492042,
+          "state": "NC",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_TREE.zip",
+            "bytes": 113894130,
+            "sha256": "e1450457f6f1ec56034a3692a438d146f8d7d386de53ff46b2f8ab47587c3ff1"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        },
+        {
+          "job_id": 148222492043,
+          "state": "NY",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_TREE.zip",
+            "bytes": 78371039,
+            "sha256": "201c39aefce1d93e39913024b6ae44adc1a59a9ec5809828b80413d4d35e4a28"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        },
+        {
+          "job_id": 148222492052,
+          "state": "ME",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_TREE.zip",
+            "bytes": 129567600,
+            "sha256": "8fcbc613c2554d642d062b7a8c03fce3b866bde2d597f5772e751c990d5739a4"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        },
+        {
+          "job_id": 148222492053,
+          "state": "MO",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_TREE.zip",
+            "bytes": 74444123,
+            "sha256": "40eb1d6f59277f97c11acc3c295766fd667aec21b800110657c4e55911706d62"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        },
+        {
+          "job_id": 148222492203,
+          "state": "WI",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_TREE.zip",
+            "bytes": 159611357,
+            "sha256": "71a7eea1e636ddcc5514b1556927f58e33062e70e10a451fb7a6c75fe48a0836"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        },
+        {
+          "job_id": 148222492555,
+          "state": "MI",
+          "status": "unresolved",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+            "bytes": 198546816,
+            "sha256": "205a0b9a20c37921b6a41b2027ccc240638099b17e34dae7c5a0118bb710277a"
+          },
+          "error": "AssertionError('raw TREE snapshot changed')"
+        }
+      ],
+      "uncompleted": [
+        "state (SC)",
+        "state (AL)"
+      ],
+      "aggregate": []
+    },
+    {
+      "run": 48281267040,
+      "tag": "CURRENT_STRUCTURE_STATE ",
+      "mode": "current_source_sensitivity",
+      "audits": [
+        {
+          "job_id": 148224165239,
+          "state": "MO",
+          "status": "completed",
+          "mode": "updated_source_full_flux_reproduction",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_TREE.zip",
+            "bytes": 74444123,
+            "sha256": "40eb1d6f59277f97c11acc3c295766fd667aec21b800110657c4e55911706d62"
+          },
+          "old_tree_sha256": "bb02043272dad34c1a38a2803a741449878c23f35f0c74049571557e7a86f1c0",
+          "exact_source": false,
+          "expected_pairs": 355,
+          "reproduced_pairs": 355,
+          "tree_rows": 33931,
+          "max_flux_stock_error": 1.7763568394002505e-15,
+          "failures": {},
+          "pairs": 355,
+          "stock_check": "all_old_fluxes_and_stocks_reproduced"
+        },
+        {
+          "job_id": 148224165379,
+          "state": "MI",
+          "status": "completed",
+          "mode": "updated_source_full_flux_reproduction",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+            "bytes": 198546816,
+            "sha256": "205a0b9a20c37921b6a41b2027ccc240638099b17e34dae7c5a0118bb710277a"
+          },
+          "old_tree_sha256": "04aaa73346fcee46a7ca5d22c5f8e53e0bb749173abf0e1573c11e3a4ba23ee7",
+          "exact_source": false,
+          "expected_pairs": 502,
+          "reproduced_pairs": 502,
+          "tree_rows": 66846,
+          "max_flux_stock_error": 1.7763568394002505e-15,
+          "failures": {},
+          "pairs": 502,
+          "stock_check": "all_old_fluxes_and_stocks_reproduced"
+        },
+        {
+          "job_id": 148224165811,
+          "state": "AL",
+          "status": "completed",
+          "mode": "updated_source_full_flux_reproduction",
+          "source": {
+            "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_TREE.zip",
+            "bytes": 111202360,
+            "sha256": "4bc893c1d104977da5f0d4988fdcad42ef72e80b02cc048f7639eea83dfad340"
+          },
+          "old_tree_sha256": "0e5d36b5048c2562076920787986bd3eed428c021accd9951f6bb02b52a88b6d",
+          "exact_source": false,
+          "expected_pairs": 405,
+          "reproduced_pairs": 405,
+          "tree_rows": 42051,
+          "max_flux_stock_error": 1.7763568394002505e-15,
+          "failures": {},
+          "pairs": 405,
+          "stock_check": "all_old_fluxes_and_stocks_reproduced"
+        }
+      ],
+      "uncompleted": [
+        "state (WI)",
+        "state (ME)",
+        "state (PA)",
+        "state (KY)",
+        "state (NC)",
+        "state (NY)",
+        "state (OH)",
+        "state (SC)"
+      ],
+      "aggregate": []
+    }
+  ],
+  "new_confirmatory_endpoints": 0
+}

@@ -1,0 +1,135 @@
+{
+  "schema": "kanso.direct_size_concentration.v1",
+  "status": "unresolved",
+  "audits": [
+    {
+      "state": "MI",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+        "bytes": 198546816,
+        "sha256": "205a0b9a20c37921b6a41b2027ccc240638099b17e34dae7c5a0118bb710277a"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "MO",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_TREE.zip",
+        "bytes": 74444123,
+        "sha256": "40eb1d6f59277f97c11acc3c295766fd667aec21b800110657c4e55911706d62"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "KY",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_TREE.zip",
+        "bytes": 46141496,
+        "sha256": "cfddbef9956f4fe5c556ed686e7965c61f493230974f7e5d06d6d5279c649c9c"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "AL",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_TREE.zip",
+        "bytes": 111202360,
+        "sha256": "4bc893c1d104977da5f0d4988fdcad42ef72e80b02cc048f7639eea83dfad340"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "NC",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_TREE.zip",
+        "bytes": 113894130,
+        "sha256": "e1450457f6f1ec56034a3692a438d146f8d7d386de53ff46b2f8ab47587c3ff1"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "NY",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_TREE.zip",
+        "bytes": 78371039,
+        "sha256": "201c39aefce1d93e39913024b6ae44adc1a59a9ec5809828b80413d4d35e4a28"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "ME",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/ME_TREE.zip",
+        "bytes": 129567600,
+        "sha256": "8fcbc613c2554d642d062b7a8c03fce3b866bde2d597f5772e751c990d5739a4"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "WI",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/WI_TREE.zip",
+        "bytes": 159611357,
+        "sha256": "71a7eea1e636ddcc5514b1556927f58e33062e70e10a451fb7a6c75fe48a0836"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "PA",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_TREE.zip",
+        "bytes": 76031600,
+        "sha256": "1fed27fbe21348a8b0d27ab149efc830e2f3e26fdaec3f081d17f3bab0eabf62"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    },
+    {
+      "state": "OH",
+      "status": "unresolved",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_TREE.zip",
+        "bytes": 30470368,
+        "sha256": "d34ac231c4ced5618f5088d6107857c5125f87514357ca6e23af77a22fda34a9"
+      },
+      "error": "AssertionError('raw TREE snapshot changed')"
+    }
+  ],
+  "missing_states": [
+    "AL",
+    "KY",
+    "ME",
+    "MI",
+    "MO",
+    "NC",
+    "NY",
+    "OH",
+    "PA",
+    "SC",
+    "WI"
+  ],
+  "original": {
+    "pairs": 5549,
+    "plots": 4840,
+    "cells": 55,
+    "increase": 1106,
+    "decrease": 1392,
+    "unchanged": 3051
+  },
+  "execution": {
+    "run_id": 48280789335,
+    "job_id": 148229953749,
+    "commit": "1f694ef45de6344b3120af5410493c1b69184d70",
+    "artifact_id": 16272813038,
+    "artifact_digest": "sha256:de5eb6629fe9e6e2aa4c574e0ab1966694f676cf463200d456885ae34193b768"
+  },
+  "interpretation": "unresolved_exact_source"
+}

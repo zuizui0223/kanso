@@ -1,0 +1,882 @@
+{
+  "schema": "kanso.direct_size_concentration.v1",
+  "status": "exploratory",
+  "audits": [
+    {
+      "state": "KY",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/KY_TREE.zip",
+        "bytes": 46141496,
+        "sha256": "cfddbef9956f4fe5c556ed686e7965c61f493230974f7e5d06d6d5279c649c9c"
+      },
+      "old_tree_sha256": "4e6106afdc48157e83d40f6e4c3568fecf764287f6f270b191afd1736b7e1cf9",
+      "exact_source": false,
+      "expected_pairs": 289,
+      "reproduced_pairs": 289,
+      "tree_rows": 27387,
+      "max_flux_stock_error": 0,
+      "failures": {},
+      "pairs": 289,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    },
+    {
+      "state": "AL",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/AL_TREE.zip",
+        "bytes": 111202360,
+        "sha256": "4bc893c1d104977da5f0d4988fdcad42ef72e80b02cc048f7639eea83dfad340"
+      },
+      "old_tree_sha256": "0e5d36b5048c2562076920787986bd3eed428c021accd9951f6bb02b52a88b6d",
+      "exact_source": false,
+      "expected_pairs": 405,
+      "reproduced_pairs": 405,
+      "tree_rows": 42051,
+      "max_flux_stock_error": 1.7763568394002505e-15,
+      "failures": {},
+      "pairs": 405,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    },
+    {
+      "state": "MO",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MO_TREE.zip",
+        "bytes": 74444123,
+        "sha256": "40eb1d6f59277f97c11acc3c295766fd667aec21b800110657c4e55911706d62"
+      },
+      "old_tree_sha256": "bb02043272dad34c1a38a2803a741449878c23f35f0c74049571557e7a86f1c0",
+      "exact_source": false,
+      "expected_pairs": 355,
+      "reproduced_pairs": 355,
+      "tree_rows": 33931,
+      "max_flux_stock_error": 1.7763568394002505e-15,
+      "failures": {},
+      "pairs": 355,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    },
+    {
+      "state": "SC",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/SC_TREE.zip",
+        "bytes": 101129614,
+        "sha256": "77cd465f7af6111b7eea4c0f96f9de0e60e16a458d05b92f85ea92d356ef6594"
+      },
+      "old_tree_sha256": "8684db2c9443bc93b9334fa8d88744207c1a2186ef8d16209cdcf9b9c4311e39",
+      "exact_source": false,
+      "expected_pairs": 288,
+      "reproduced_pairs": 288,
+      "tree_rows": 30177,
+      "max_flux_stock_error": 1.7763568394002505e-15,
+      "failures": {},
+      "pairs": 288,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    },
+    {
+      "state": "MI",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/MI_TREE.zip",
+        "bytes": 198546816,
+        "sha256": "205a0b9a20c37921b6a41b2027ccc240638099b17e34dae7c5a0118bb710277a"
+      },
+      "old_tree_sha256": "04aaa73346fcee46a7ca5d22c5f8e53e0bb749173abf0e1573c11e3a4ba23ee7",
+      "exact_source": false,
+      "expected_pairs": 502,
+      "reproduced_pairs": 502,
+      "tree_rows": 66846,
+      "max_flux_stock_error": 1.7763568394002505e-15,
+      "failures": {},
+      "pairs": 502,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    },
+    {
+      "state": "OH",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/OH_TREE.zip",
+        "bytes": 30470368,
+        "sha256": "d34ac231c4ced5618f5088d6107857c5125f87514357ca6e23af77a22fda34a9"
+      },
+      "old_tree_sha256": "fed61cad80a641e5a33316075598f4b60473d566660cfe33f4d91dbccff4072b",
+      "exact_source": false,
+      "expected_pairs": 130,
+      "reproduced_pairs": 130,
+      "tree_rows": 12132,
+      "max_flux_stock_error": 1.7763568394002505e-15,
+      "failures": {},
+      "pairs": 130,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    },
+    {
+      "state": "NC",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NC_TREE.zip",
+        "bytes": 113894130,
+        "sha256": "e1450457f6f1ec56034a3692a438d146f8d7d386de53ff46b2f8ab47587c3ff1"
+      },
+      "old_tree_sha256": "dc267a086d9f6581126372dffa78d2dbcb5bca31886095feec5a0ec2f6b6c095",
+      "exact_source": false,
+      "expected_pairs": 212,
+      "reproduced_pairs": 212,
+      "tree_rows": 25141,
+      "max_flux_stock_error": 1.7763568394002505e-15,
+      "failures": {},
+      "pairs": 212,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    },
+    {
+      "state": "NY",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/NY_TREE.zip",
+        "bytes": 78371039,
+        "sha256": "201c39aefce1d93e39913024b6ae44adc1a59a9ec5809828b80413d4d35e4a28"
+      },
+      "old_tree_sha256": "ae6e3cc17a4362f266f5b30a0e1b8795b632a316d790bdce129a66ff932c7d4b",
+      "exact_source": false,
+      "expected_pairs": 492,
+      "reproduced_pairs": 492,
+      "tree_rows": 61587,
+      "max_flux_stock_error": 2.6645352591003757e-15,
+      "failures": {},
+      "pairs": 492,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    },
+    {
+      "state": "PA",
+      "status": "completed",
+      "mode": "updated_source_full_flux_reproduction",
+      "source": {
+        "url": "https://apps.fs.usda.gov/fia/datamart/CSV/PA_TREE.zip",
+        "bytes": 76031600,
+        "sha256": "1fed27fbe21348a8b0d27ab149efc830e2f3e26fdaec3f081d17f3bab0eabf62"
+      },
+      "old_tree_sha256": "243678b57ac10aa1a92db2f5b71812783d005bd98b9fa633f1c35bbcbb6fb91d",
+      "exact_source": false,
+      "expected_pairs": 757,
+      "reproduced_pairs": 757,
+      "tree_rows": 73390,
+      "max_flux_stock_error": 1.9984014443252818e-15,
+      "failures": {},
+      "pairs": 757,
+      "stock_check": "all_old_fluxes_and_stocks_reproduced"
+    }
+  ],
+  "missing_states": [
+    "ME",
+    "WI"
+  ],
+  "original": {
+    "pairs": 5549,
+    "plots": 4840,
+    "cells": 55,
+    "increase": 1106,
+    "decrease": 1392,
+    "unchanged": 3051
+  },
+  "eligible": {
+    "pairs": 3430,
+    "plots": 3114,
+    "cells": 45,
+    "increase": 881,
+    "decrease": 873,
+    "unchanged": 1676
+  },
+  "initial_fraction_quartiles": [
+    0.5091512277838735,
+    0.7344911992814253,
+    0.846672885642072
+  ],
+  "initial_stock_quartiles": [
+    68.48974422329358,
+    120.54257706459012,
+    176.86188707787494
+  ],
+  "mean_fraction_equal_plot": 0.6427951397363042,
+  "provinces": {
+    "211": {
+      "pairs": 523,
+      "plots": 443,
+      "cells": 6,
+      "increase": 119,
+      "decrease": 22,
+      "unchanged": 382,
+      "status": "insufficient_support"
+    },
+    "212": {
+      "pairs": 468,
+      "plots": 468,
+      "cells": 7,
+      "increase": 62,
+      "decrease": 109,
+      "unchanged": 297,
+      "status": "insufficient_support"
+    },
+    "221": {
+      "pairs": 386,
+      "plots": 345,
+      "cells": 11,
+      "increase": 27,
+      "decrease": 65,
+      "unchanged": 294,
+      "status": "estimated",
+      "fraction_quartiles": [
+        0.6190041950705107,
+        0.7762463070481012,
+        0.8743901136935568
+      ],
+      "fraction_IQR": 0.25538591862304605,
+      "logstock_quartiles": [
+        4.407382020859598,
+        4.864942047755985,
+        5.245224756756192
+      ],
+      "logstock_IQR": 0.8378427358965945,
+      "valid_draws": 978,
+      "coefficients": {
+        "exposure_at_medians": {
+          "N": {
+            "estimate": -0.06915385544197242,
+            "lo": -3.3147062475245517,
+            "hi": 0.965086757610887,
+            "valid_draws": 978
+          },
+          "G": {
+            "estimate": 0.227638866166215,
+            "lo": -2.7197659751291434,
+            "hi": 0.9290591031401998,
+            "valid_draws": 978
+          },
+          "M": {
+            "estimate": 0.29679272160818704,
+            "lo": -0.4231255706198035,
+            "hi": 1.1881694230617132,
+            "valid_draws": 978
+          },
+          "S": {
+            "estimate": 0.10915310323632162,
+            "lo": -3.024416286521336,
+            "hi": 0.7039152147725287,
+            "valid_draws": 978
+          },
+          "R": {
+            "estimate": 0.11848576292989357,
+            "lo": -0.0419040103649466,
+            "hi": 0.49844176785665456,
+            "valid_draws": 978
+          },
+          "M_small": {
+            "estimate": 0.1269986697458095,
+            "lo": -0.11040953659148056,
+            "hi": 0.753715489516809,
+            "valid_draws": 978
+          },
+          "M_large": {
+            "estimate": 0.1697940518623773,
+            "lo": -0.5477579593835635,
+            "hi": 0.8080687306037468,
+            "valid_draws": 978
+          }
+        },
+        "size_fraction_interaction": {
+          "N": {
+            "estimate": 0.3417886870014347,
+            "lo": -1.5303494220776281,
+            "hi": 1.6285194439875548,
+            "valid_draws": 978
+          },
+          "G": {
+            "estimate": 0.18065621527985828,
+            "lo": -0.8427229131542856,
+            "hi": 0.7955321965544004,
+            "valid_draws": 978
+          },
+          "M": {
+            "estimate": -0.16113247172157621,
+            "lo": -0.9157820942779578,
+            "hi": 0.8120689585907387,
+            "valid_draws": 978
+          },
+          "S": {
+            "estimate": 0.09447487689918099,
+            "lo": -0.9569443650841599,
+            "hi": 0.6772584560759903,
+            "valid_draws": 978
+          },
+          "R": {
+            "estimate": 0.08618133838067712,
+            "lo": -0.0016272603379389689,
+            "hi": 0.21961818396029034,
+            "valid_draws": 978
+          },
+          "M_small": {
+            "estimate": -0.20805149616468932,
+            "lo": -1.1448109672093374,
+            "hi": 0.16148163240223923,
+            "valid_draws": 978
+          },
+          "M_large": {
+            "estimate": 0.046919024443113105,
+            "lo": -0.6560020930560243,
+            "hi": 0.7816272631621922,
+            "valid_draws": 978
+          }
+        },
+        "stock_interaction": {
+          "N": {
+            "estimate": -0.2568775539869304,
+            "lo": -1.5807695682417489,
+            "hi": 1.8084433629002812,
+            "valid_draws": 978
+          },
+          "G": {
+            "estimate": 0.2044537829520604,
+            "lo": -1.3176850695339184,
+            "hi": 1.336597724159166,
+            "valid_draws": 978
+          },
+          "M": {
+            "estimate": 0.46133133693899026,
+            "lo": -0.6883895758451452,
+            "hi": 1.2247618840620262,
+            "valid_draws": 978
+          },
+          "S": {
+            "estimate": 0.10697771448104344,
+            "lo": -1.190858854002823,
+            "hi": 1.3053020964774738,
+            "valid_draws": 978
+          },
+          "R": {
+            "estimate": 0.09747606847101699,
+            "lo": -0.21917650004754025,
+            "hi": 0.3920962249059223,
+            "valid_draws": 978
+          },
+          "M_small": {
+            "estimate": 0.14422568682945308,
+            "lo": -0.17531747076664883,
+            "hi": 0.8225604637208275,
+            "valid_draws": 978
+          },
+          "M_large": {
+            "estimate": 0.3171056501095371,
+            "lo": -0.8222310196100646,
+            "hi": 1.1844650354849657,
+            "valid_draws": 978
+          }
+        }
+      }
+    },
+    "222": {
+      "pairs": 75,
+      "plots": 72,
+      "cells": 10,
+      "increase": 7,
+      "decrease": 2,
+      "unchanged": 66,
+      "status": "insufficient_support"
+    },
+    "223": {
+      "pairs": 418,
+      "plots": 408,
+      "cells": 12,
+      "increase": 256,
+      "decrease": 57,
+      "unchanged": 105,
+      "status": "estimated",
+      "fraction_quartiles": [
+        0.5794137957720368,
+        0.745247894659973,
+        0.835785623164428
+      ],
+      "fraction_IQR": 0.25637182739239117,
+      "logstock_quartiles": [
+        4.3162712693480945,
+        4.722401743160695,
+        5.015011974532554
+      ],
+      "logstock_IQR": 0.6987407051844592,
+      "valid_draws": 998,
+      "coefficients": {
+        "exposure_at_medians": {
+          "N": {
+            "estimate": 0.48987997741397454,
+            "lo": 0.08515376726532758,
+            "hi": 1.5699027913409516,
+            "valid_draws": 998
+          },
+          "G": {
+            "estimate": 0.31197575401308436,
+            "lo": -0.34068006134922035,
+            "hi": 0.8878610653958838,
+            "valid_draws": 998
+          },
+          "M": {
+            "estimate": -0.17790422340089115,
+            "lo": -1.13917013153882,
+            "hi": 0.09594683181463023,
+            "valid_draws": 998
+          },
+          "S": {
+            "estimate": 0.3083435463858049,
+            "lo": -0.21279193406065844,
+            "hi": 0.8318389804453101,
+            "valid_draws": 998
+          },
+          "R": {
+            "estimate": 0.003632207627279431,
+            "lo": -0.11804487598467657,
+            "hi": 0.06603040352381571,
+            "valid_draws": 998
+          },
+          "M_small": {
+            "estimate": -0.027350845248324176,
+            "lo": -0.2321162109675275,
+            "hi": 0.05967207226092871,
+            "valid_draws": 998
+          },
+          "M_large": {
+            "estimate": -0.15055337815256606,
+            "lo": -0.9475316849656955,
+            "hi": 0.12129590382764274,
+            "valid_draws": 998
+          }
+        },
+        "size_fraction_interaction": {
+          "N": {
+            "estimate": -0.033037020874870086,
+            "lo": -0.5071532020701611,
+            "hi": 0.4365493379541202,
+            "valid_draws": 998
+          },
+          "G": {
+            "estimate": 0.07843977328611183,
+            "lo": -0.08132689384113209,
+            "hi": 0.3532735623786516,
+            "valid_draws": 998
+          },
+          "M": {
+            "estimate": 0.11147679416098229,
+            "lo": -0.2818714555477273,
+            "hi": 0.7078871427551278,
+            "valid_draws": 998
+          },
+          "S": {
+            "estimate": 0.10748313533128304,
+            "lo": -0.05614527700379963,
+            "hi": 0.35730128666238214,
+            "valid_draws": 998
+          },
+          "R": {
+            "estimate": -0.02904336204517133,
+            "lo": -0.07259914785724297,
+            "hi": 0.07976940516982506,
+            "valid_draws": 998
+          },
+          "M_small": {
+            "estimate": 0.030446820120146566,
+            "lo": -0.07186604825466897,
+            "hi": 0.14587577825798623,
+            "valid_draws": 998
+          },
+          "M_large": {
+            "estimate": 0.0810299740408357,
+            "lo": -0.2752695036325006,
+            "hi": 0.6343997994809661,
+            "valid_draws": 998
+          }
+        },
+        "stock_interaction": {
+          "N": {
+            "estimate": 0.3628985494338215,
+            "lo": -0.12197469073562986,
+            "hi": 1.200981836596201,
+            "valid_draws": 998
+          },
+          "G": {
+            "estimate": 0.13145498971289266,
+            "lo": -0.1748066149142569,
+            "hi": 0.32952579269845356,
+            "valid_draws": 998
+          },
+          "M": {
+            "estimate": -0.23144355972092925,
+            "lo": -1.2580243233317399,
+            "hi": 0.18509594747792332,
+            "valid_draws": 998
+          },
+          "S": {
+            "estimate": 0.09860313729125705,
+            "lo": -0.17093867329553686,
+            "hi": 0.31883619536333435,
+            "valid_draws": 998
+          },
+          "R": {
+            "estimate": 0.03285185242163573,
+            "lo": -0.09022745899297777,
+            "hi": 0.08332597477355197,
+            "valid_draws": 998
+          },
+          "M_small": {
+            "estimate": -0.00799025077332106,
+            "lo": -0.14885956332999692,
+            "hi": 0.09426999476614942,
+            "valid_draws": 998
+          },
+          "M_large": {
+            "estimate": -0.22345330894760804,
+            "lo": -1.1661594467923602,
+            "hi": 0.1199613765288363,
+            "valid_draws": 998
+          }
+        }
+      }
+    },
+    "231": {
+      "pairs": 461,
+      "plots": 407,
+      "cells": 9,
+      "increase": 118,
+      "decrease": 280,
+      "unchanged": 63,
+      "status": "insufficient_support"
+    },
+    "232": {
+      "pairs": 370,
+      "plots": 315,
+      "cells": 8,
+      "increase": 69,
+      "decrease": 252,
+      "unchanged": 49,
+      "status": "insufficient_support"
+    },
+    "251": {
+      "pairs": 67,
+      "plots": 67,
+      "cells": 5,
+      "increase": 51,
+      "decrease": 3,
+      "unchanged": 13,
+      "status": "insufficient_support"
+    },
+    "M211": {
+      "pairs": 297,
+      "plots": 282,
+      "cells": 2,
+      "increase": 109,
+      "decrease": 0,
+      "unchanged": 188,
+      "status": "insufficient_support"
+    },
+    "M221": {
+      "pairs": 365,
+      "plots": 307,
+      "cells": 9,
+      "increase": 63,
+      "decrease": 83,
+      "unchanged": 219,
+      "status": "insufficient_support"
+    }
+  },
+  "equal_province_summary": {
+    "status": "insufficient_support",
+    "provinces": 2,
+    "unique_cells": 21
+  },
+  "normalized_mortality": {
+    "support": {
+      "pairs": 3138,
+      "plots": 2860,
+      "cells": 45,
+      "increase": 812,
+      "decrease": 780,
+      "unchanged": 1546
+    },
+    "by_interval": {
+      "early": {
+        "large_rate_early": 0.009923293158266604,
+        "small_rate_early": 0.013293427899889937,
+        "difference_early": -0.003370134741623333,
+        "initial_large_share_ratio_of_means": 0.755157790579989,
+        "mortality_large_share_ratio_of_means": 0.6920351123290619
+      },
+      "late": {
+        "large_rate_late": 0.010312182814510525,
+        "small_rate_late": 0.014218318023872339,
+        "difference_late": -0.0039061352093618155,
+        "initial_large_share_ratio_of_means": 0.7740120445209104,
+        "mortality_large_share_ratio_of_means": 0.7113822926959639
+      }
+    },
+    "model": {
+      "provinces": {
+        "211": {
+          "pairs": 488,
+          "plots": 418,
+          "cells": 6,
+          "increase": 115,
+          "decrease": 20,
+          "unchanged": 353,
+          "status": "insufficient_support"
+        },
+        "212": {
+          "pairs": 415,
+          "plots": 415,
+          "cells": 7,
+          "increase": 54,
+          "decrease": 101,
+          "unchanged": 260,
+          "status": "insufficient_support"
+        },
+        "221": {
+          "pairs": 365,
+          "plots": 327,
+          "cells": 11,
+          "increase": 26,
+          "decrease": 63,
+          "unchanged": 276,
+          "status": "estimated",
+          "fraction_quartiles": [
+            0.6487833270171288,
+            0.7839673010486509,
+            0.8807621360540301
+          ],
+          "fraction_IQR": 0.23197880903690127,
+          "logstock_quartiles": [
+            4.470545025764114,
+            4.917225061277164,
+            5.28150175926523
+          ],
+          "logstock_IQR": 0.8109567335011159,
+          "valid_draws": 978,
+          "coefficients": {
+            "exposure_at_medians": {
+              "difference": {
+                "estimate": -0.001278247019515525,
+                "lo": -0.013203563134273006,
+                "hi": 0.005959297678525665,
+                "valid_draws": 978
+              },
+              "large_rate": {
+                "estimate": 0.002199178150102651,
+                "lo": -0.0024509228066140966,
+                "hi": 0.008101098321103029,
+                "valid_draws": 978
+              },
+              "small_rate": {
+                "estimate": 0.003477425169618175,
+                "lo": -0.0027809680224568575,
+                "hi": 0.015865876972304772,
+                "valid_draws": 978
+              }
+            },
+            "size_fraction_interaction": {
+              "difference": {
+                "estimate": 0.005597265234660835,
+                "lo": -0.004014758171772602,
+                "hi": 0.018433774970532175,
+                "valid_draws": 978
+              },
+              "large_rate": {
+                "estimate": 0.0034818085548143246,
+                "lo": -0.0030834483934188794,
+                "hi": 0.009982452282570104,
+                "valid_draws": 978
+              },
+              "small_rate": {
+                "estimate": -0.002115456679846514,
+                "lo": -0.01251080939503143,
+                "hi": 0.0035628945794792173,
+                "valid_draws": 978
+              }
+            },
+            "stock_interaction": {
+              "difference": {
+                "estimate": 0.0005254150582168494,
+                "lo": -0.01660085801896526,
+                "hi": 0.012086352592902312,
+                "valid_draws": 978
+              },
+              "large_rate": {
+                "estimate": -0.0001790165997819803,
+                "lo": -0.008046009996427753,
+                "hi": 0.007057044379366735,
+                "valid_draws": 978
+              },
+              "small_rate": {
+                "estimate": -0.0007044316579988238,
+                "lo": -0.007814387156611485,
+                "hi": 0.012689081729033552,
+                "valid_draws": 978
+              }
+            }
+          }
+        },
+        "222": {
+          "pairs": 72,
+          "plots": 69,
+          "cells": 10,
+          "increase": 7,
+          "decrease": 2,
+          "unchanged": 63,
+          "status": "insufficient_support"
+        },
+        "223": {
+          "pairs": 394,
+          "plots": 386,
+          "cells": 12,
+          "increase": 244,
+          "decrease": 55,
+          "unchanged": 95,
+          "status": "estimated",
+          "fraction_quartiles": [
+            0.6154943020448979,
+            0.7543178384539453,
+            0.8377752469412264
+          ],
+          "fraction_IQR": 0.22228094489632855,
+          "logstock_quartiles": [
+            4.431092433838784,
+            4.7538444066602,
+            5.035827868152101
+          ],
+          "logstock_IQR": 0.6047354343133167,
+          "valid_draws": 998,
+          "coefficients": {
+            "exposure_at_medians": {
+              "difference": {
+                "estimate": 0.0024883840248604698,
+                "lo": -0.0031597673435952837,
+                "hi": 0.007040415527384544,
+                "valid_draws": 998
+              },
+              "large_rate": {
+                "estimate": -0.0004371768136501249,
+                "lo": -0.009483131686532706,
+                "hi": 0.002514796959054513,
+                "valid_draws": 998
+              },
+              "small_rate": {
+                "estimate": -0.002925560838510588,
+                "lo": -0.010098276195795206,
+                "hi": -0.00008847062476472593,
+                "valid_draws": 998
+              }
+            },
+            "size_fraction_interaction": {
+              "difference": {
+                "estimate": 0.0038214066270541875,
+                "lo": -0.004705077145822062,
+                "hi": 0.007502027887554833,
+                "valid_draws": 998
+              },
+              "large_rate": {
+                "estimate": 0.0031123618464337795,
+                "lo": -0.0023140992646814617,
+                "hi": 0.006977977202251081,
+                "valid_draws": 998
+              },
+              "small_rate": {
+                "estimate": -0.0007090447806204068,
+                "lo": -0.00606053696353078,
+                "hi": 0.005663400304430432,
+                "valid_draws": 998
+              }
+            },
+            "stock_interaction": {
+              "difference": {
+                "estimate": -0.0033602993448970395,
+                "lo": -0.009841389528221027,
+                "hi": 0.00024124161544626999,
+                "valid_draws": 998
+              },
+              "large_rate": {
+                "estimate": -0.004045138717767569,
+                "lo": -0.013406771455002695,
+                "hi": 0.0015992667486163718,
+                "valid_draws": 998
+              },
+              "small_rate": {
+                "estimate": -0.0006848393728705311,
+                "lo": -0.006398291401992118,
+                "hi": 0.004666859859610693,
+                "valid_draws": 998
+              }
+            }
+          }
+        },
+        "231": {
+          "pairs": 395,
+          "plots": 350,
+          "cells": 9,
+          "increase": 99,
+          "decrease": 241,
+          "unchanged": 55,
+          "status": "insufficient_support"
+        },
+        "232": {
+          "pairs": 305,
+          "plots": 261,
+          "cells": 8,
+          "increase": 52,
+          "decrease": 214,
+          "unchanged": 39,
+          "status": "insufficient_support"
+        },
+        "251": {
+          "pairs": 60,
+          "plots": 60,
+          "cells": 5,
+          "increase": 45,
+          "decrease": 3,
+          "unchanged": 12,
+          "status": "insufficient_support"
+        },
+        "M211": {
+          "pairs": 294,
+          "plots": 279,
+          "cells": 2,
+          "increase": 108,
+          "decrease": 0,
+          "unchanged": 186,
+          "status": "insufficient_support"
+        },
+        "M221": {
+          "pairs": 350,
+          "plots": 295,
+          "cells": 9,
+          "increase": 62,
+          "decrease": 81,
+          "unchanged": 207,
+          "status": "insufficient_support"
+        }
+      },
+      "equal_province_summary": {
+        "status": "insufficient_support",
+        "provinces": 2,
+        "unique_cells": 21
+      }
+    }
+  },
+  "execution": {
+    "run_id": 48281267040,
+    "job_id": 148231606244,
+    "commit": "65447cf573b394b10ed77bd4728518667c1540e6",
+    "artifact_id": 16272317907,
+    "artifact_digest": "sha256:dbd82958f15bfe665238105aa59b9fd2545f281a2b4480f26e0a08644029f55b"
+  },
+  "interpretation": "incomplete_updated_source_sensitivity"
+}

@@ -1,0 +1,10 @@
+# Direct adult size structure terminal decision (2026-12-09)
+Exact-source run 48280789335: 10 completed state downloads differ in SHA256 from old TREE ZIP; SC cancelled. No eligible states, no historical size result. Updated-source run 48281267040: nine states reproduce ALL archived adult pair stock and eight component rates for both intervals, with no newly eligible pairs. ME/WI cancelled, GA already missing. 3,430 pairs/3,114 plots/45 cells; initial fraction of adult mass in DBH>=25.4 cm pair median .734 (quartiles .509, .847). Only provinces 221 and 223 satisfy interaction support; every net/growth/recruitment/mortality size interaction interval includes zero. Equal-province aggregate gate fails. This is not evidence of absent effect or complete historical replication.
+## Size-specific realized mortality, both size classes positive at both starts
+3,138 pairs, 2,860 plots, 45 cells. Equal-plot mean of annual class mortality biomass / starting class biomass.
+| Interval | Large (>=25.4 cm) | Small adult (12.7–<25.4 cm) | Large share of stock (ratio of means) | Large share of death biomass (ratio of means) |
+|---|---:|---:|---:|---:|
+| Early | 0.9923% | 1.3293% | 75.52% | 69.20% |
+| Late | 1.0312% | 1.4218% | 77.40% | 71.14% |
+Large-tree absolute losses reflect mass at risk, not necessarily a higher fractional loss; these descriptive summaries lack uncertainty and do not measure individual death probabilities or drought effects. Only 221/223 meet climate-model support; large-minus-small rate response intervals overlap zero in both. In 223 small-class rate alone is negative, exploratory and not robust evidence of size difference. No generalization to all forests, no new sealed endpoint. 
+Next: external published species drought tolerance scores (Niinemets & Valladares 2006; doi:10.6084/m9.figshare.3565671.v1) joined to FIA species codes using exact binomial identity; quantify trait coverage and biomass-weighted scores by size class before inference. Separate species identity, intrinsic tolerance rankings, and climate response. 

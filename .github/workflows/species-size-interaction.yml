@@ -1,0 +1,56 @@
+name: Exact species drought tolerance and adult biomass interactions
+on:
+  push:
+    branches: ['analysis/macro-demographic-compensation-20261209']
+    paths:
+      - scripts/analyze_species_size_tolerance.py
+      - .github/workflows/species-size-interaction.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests lxml
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48308928641
+          name: repaired-tolerance-reference
+          github-token: ${{ github.token }}
+          path: build/trait_source
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-fixed-input
+          github-token: ${{ github.token }}
+          path: build/fixed_input
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48142663635
+          name: adult-pathways-aggregate
+          github-token: ${{ github.token }}
+          path: build/adult_input
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48306930794
+          pattern: species-composition-*
+          github-token: ${{ github.token }}
+          path: build/composition
+      - run: python scripts/analyze_species_size_tolerance.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: species-size-interaction
+          path: build/trait_analysis/
+          if-no-files-found: warn
+          retention-days: 30
